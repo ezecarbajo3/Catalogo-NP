@@ -5711,7 +5711,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (historia económica; contexto, no menciona monedas)
 - Consultada: 2026-11-28 (agente de la ronda 1, nivel 2; lectura directa)
-- Cita clave: "la interrupción de las importaciones durante la Guerra había tornado prácticamente nulo el suministro" (p. 81); "El consumo de aluminio había sido muy pequeño en los años treinta" (p. 81); falta de lingotes de aluminio y otros no ferrosos para el sector militar y los semielaborados (p. 73, paráfrasis); primera producción local registrada, unas 200 t de lingotes en 1953 a partir de desechos (nota al gráfico 2, p. 82).
+- Cita clave: "la interrupción de las importaciones durante la Guerra había tornado prácticamente nulo el suministro" (p. 81); "El consumo de aluminio había sido muy pequeño en los años treinta" (p. 81); falta de lingotes de aluminio y otros no ferrosos para el sector militar y los semielaborados (p. 73 según el agente; pp. 92 y 100 según el auditor, paráfrasis); nota al gráfico 2 (p. 82): salvo en 1953, las estadísticas no registran producción local; en 1953, "la elaboración de 200 toneladas de lingotes fundidos a partir de desechos" (verificado por el auditor).
 - Usada en: serie 14
 
 ### F-0543
@@ -5773,3 +5773,14 @@ Formato de cada entrada:
 - Consultada: 2026-11-28 (agentes de la ronda 1, nivel 1, y de la ronda 2; leído entero, 115.742 caracteres, por resumen)
 - Cita clave: Ley 12.155 (1935), "Crea el Banco Central de la República Argentina como entidad rectora" (p. 31); Decreto 8.503 del 25/03/1946 (BO 05/04/1946), "Nacionaliza el Banco Central de la República Argentina"; cartas orgánicas de 1973 (Ley 20.539) y 1992 (Ley 24.144). Constancia negativa: no trae la Ley 13.571 ni ninguna norma de moneda de 1942 o 1950.
 - Usada en: serie 14
+
+### F-0549
+- Título: InfoLEG / argentina.gob.ar — fichas de la Ley 13.571 ("Régimen del sistema bancario oficial") y del Decreto 8.503/1946 ("Nacionalización del Banco Central de la República Argentina")
+- Autor / institución: Ministerio de Justicia, InfoLEG (Información Legislativa y Documental)
+- URL: https://www.argentina.gob.ar/normativa/nacional/ley-13571-191471 ; https://servicios.infoleg.gob.ar/infolegInternet/verNorma.do?id=312191 (abierta con sesión; también https://www.argentina.gob.ar/normativa/nacional/decreto-8503-1946-312191)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-28 (agente auditor; lectura por resumen de la ficha, no del texto de la norma)
+- Cita clave: Ley 13.571, "REGIMEN DEL SISTEMA BANCARIO OFICIAL", sanción 23-09-1949, Boletín Oficial 10-10-1949 (N.º 16468, p. 1), deroga el Decreto 12.596. Decreto 8.503, 25-03-1946, BO 05-04-1946 (N.º 15451, p. 2), "NACIONALIZACION DEL BANCO CENTRAL DE LA REPUBLICA ARGENTINA".
+- Usada en: serie 14
+
