@@ -2488,8 +2488,8 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1 (registro institucional de museo)
 - Consultada: 2026-11-09 (agentes de las rondas 1, niveles 2 y 4; leídos los primeros 100.000–200.000 de ≈500.000 caracteres)
-- Cita clave: "piezas menores en dicho metal de 50 centavos conocido como 'medio patacón' de 12,5 gramos" (fichas 7, 8 y 26, altas del 1/01/1995). Ensayos belgas de 1879 de 80, 40 y 20 centavos fuertes y "Un patacón" (fichas 43–46); los "1880" de plata de 1 peso son "copias realizadas con posterioridad con cuños originales modificando la fecha"; ficha 55: ensayo de níquel de 1936 con la Libertad de Oudiné, "CINCUENTA CENTAVOS". No se vio ningún ensayo de 50 c de la Ley 1130.
-- Usada en: serie 04, serie 09
+- Cita clave: "piezas menores en dicho metal de 50 centavos conocido como 'medio patacón' de 12,5 gramos" (fichas 7, 8 y 26, altas del 1/01/1995). Ensayos belgas de 1879 de 80, 40 y 20 centavos fuertes y "Un patacón" (fichas 43–46); los "1880" de plata de 1 peso son "copias realizadas con posterioridad con cuños originales modificando la fecha"; ficha 55: ensayo de níquel de 1936 con la Libertad de Oudiné, "CINCUENTA CENTAVOS". No se vio ningún ensayo de 50 c de la Ley 1130. Revisión 2026-11-28 (tarde, serie 14; agente de la ronda 2, fichas 31–99 leídas por resumen con frases literales): ficha 51, 20 centavos 1942, Tipo "Acuñación", Metal "Cobre Aluminio", 5 g, 24 mm; "cabeza de ganado" y "espiga de trigo" a los lados de "20 / CENTAVOS", "REPUBLICA ARGENTINA" en arco; la Libertad de Bazor con rama de laurel, "LIBERTAD" y "1942" en el exergo, descripta como reverso; "Grafila de puntos borrosa. Canto estriado recto." En las fichas 31–99 no hay ensayos de 1941–1950 de 5, 10 ni 20 c; el tramo desde ≈300.000 caracteres sigue sin leer.
+- Usada en: serie 04, serie 09, serie 14
 - Revisión 2026-11-19 (serie 07; lectura de agente, primeros 100.000 de ≈500.000 caracteres): sin ensayos de 1 o 2 c de 1882–1896; ensayos de 1935 en cobre: reg. 27, 2 centavos, 3,3 g, 20,2 mm; reg. 28, 1 centavo, 1,5 g, 16,1 mm ("Ensayo presentado por Casa de Moneda de la Nación", paráfrasis). Usada también en serie 07.
 - Revisión 2026-11-20 (serie 07, investigación 3; dos lecturas de agente, ficha 26): "En cobre se acuñaron piezas de 2 centavos de 10 gramos y 1 centavo de 5 gramos"; el texto cita como fuente a Janson, *La moneda circulante en el territorio argentino 1574-2019* (2020), sin página. La tabla de la Ley 1130 del PDF no se renderiza en la lectura automática.
 - Revisión 2026-11-21 (serie 07, investigación 4; lectura de agente, caracteres 100.000–200.000): ficha 47, ensayo "PMN 1881" en cobre, 19,8 g, 37,3 mm, "corresponde a las primeras emisiones que realizó Casa de Moneda en 1881"; fichas 52 y 53, ensayos de cobre de la ley del 25/09/1878 (pesos fuertes): 2 centavos de 9,5 g y 30,5 mm con "CT" y "ESSAI", y 1 centavo de 4,7 g y 25,2 mm; ficha 61, 1 centavo de cobre "19.." (siglo XX). Sin ensayos, cuadros ni decretos del cobre de 1882–1896 en ese tramo; quedan sin leer los caracteres 200.000–500.000.
@@ -4751,8 +4751,8 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 — catálogo, SOLO PISTA
 - Consultada: 2026-11-24 (agente de la ronda 1, nivel 4)
-- Cita clave: El tipo de bronce de aluminio (KM 42, 4,2 g, 21,2 mm) reemplazó el diseño de Oudiné "when the government switched to aluminum bronze because nickel prices rose"; "Recorded mintage: 10,255,000" (del tipo de 1942, no del cuproníquel); sin variantes; bibliografía: Cunietti-Ferrando, Janson, Michael & Schmidt.
-- Usada en: serie 09
+- Cita clave: El tipo de bronce de aluminio (KM 42, 4,2 g, 21,2 mm) reemplazó el diseño de Oudiné "when the government switched to aluminum bronze because nickel prices rose"; "Recorded mintage: 10,255,000" (del tipo de 1942, no del cuproníquel); sin variantes; bibliografía: Cunietti-Ferrando, Janson, Michael & Schmidt. Revisión 2026-11-28 (tarde, serie 14; agente de mercado): la página llama a 1942 "lowest mintage date" del 20 c.
+- Usada en: serie 09, serie 14
 - Revisión 2026-11-28 (serie 14, investigación 1; agente de la ronda 1, nivel 4): 20 c 1942: 10.255.000, 4,2 g, 21,2 mm, sin variantes listadas. Usada también en serie 14.
 
 ### F-0451
@@ -5702,4 +5702,74 @@ Formato de cada entrada:
 - Nivel: 1 (constancia y pista)
 - Consultada: 2026-11-28 (agentes de la ronda 1, nivel 1, y de la ronda 2; lectura directa de las páginas, no de los PDF)
 - Cita clave: la página de 1943 (fechada 3/01/1944) enlaza el PDF …/PublicacionesEstadisticas/Memorias/mem1943.pdf; la de 1944 anuncia "Annual Report, 1944 (PDF)" sin que el lector devolviera la URL; el índice lista las Memorias de 1942–1950. Los PDF no aparecieron en resultados de búsqueda y no se abrieron.
+- Usada en: serie 14
+
+### F-0542
+- Título: "El empeño de producir aluminio" (documento de trabajo del CEEED)
+- Autor / institución: Centro de Estudios Económicos de la Empresa y el Desarrollo (CEEED), Facultad de Ciencias Económicas, Universidad de Buenos Aires
+- URL: https://www.economicas.uba.ar/wp-content/uploads/2016/03/CEEED-El-empe%C3%B1o-de-prroducir-aluminio.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (historia económica; contexto, no menciona monedas)
+- Consultada: 2026-11-28 (agente de la ronda 1, nivel 2; lectura directa)
+- Cita clave: "la interrupción de las importaciones durante la Guerra había tornado prácticamente nulo el suministro" (p. 81); "El consumo de aluminio había sido muy pequeño en los años treinta" (p. 81); falta de lingotes de aluminio y otros no ferrosos para el sector militar y los semielaborados (p. 73, paráfrasis); primera producción local registrada, unas 200 t de lingotes en 1953 a partir de desechos (nota al gráfico 2, p. 82).
+- Usada en: serie 14
+
+### F-0543
+- Título: uCoin — "Argentina 5 centavos 1942–1950" (tid 21355) y numisquare — "5 centavos 1942 1950" (ficha 4941300430)
+- Autor / institución: uCoin.net; numisquare.com (agregadores; solo pista)
+- URL: https://ca.ucoin.net/coin/argentina-5-centavos-1942-1950/?tid=21355 ; https://www.numisquare.com/5-centavos-1942-1950-4941300430.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-11-28 (agente de la ronda 1, nivel 4; lectura directa)
+- Cita clave: tiradas 1942 2.130.000; 1943 15.778.000; 1944 21.081.000; 1945 21.600.000; 1946 20.460.000; 1947 22.520.000; 1948 42.790.000; 1949 35.470.000; 1950 13.500.000 (iguales a Numista 3241). numisquare: CJ 214–222, Schön 43, grabador "Lucien Georges Bazor", 2 g, 17 mm, 1,3 mm, Cu 92 / Al 8, "in circulation until 1 January 1951". uCoin: "Alignment: Medal (180°)" y llama anverso a la cara del toro y la espiga.
+- Usada en: serie 14
+
+### F-0544
+- Título: "Argentina 1949 20 centavos" (página de la wiki)
+- Autor / institución: coinvarieties.com
+- URL: https://coinvarieties.com/index.php/Argentina_1949_20_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 — catálogo, SOLO PISTA
+- Consultada: 2026-11-28 (agente de la ronda 1, nivel 4; lectura directa)
+- Cita clave: "67,115,000 (highest mintage date)"; 4,2 g, 21,2 mm; no lista variedades; repite que el cambio al bronce de aluminio fue por la suba del níquel.
+- Usada en: serie 14
+
+### F-0545
+- Título: coin-identifier — "10 Centavos, Argentina 1942–1950" (ficha 1468) y worldcoinsinfo — "Argentina 10 centavos" y "Argentina 5 centavos"
+- Autor / institución: coin-identifier.com; worldcoinsinfo.com (agregadores; solo pista)
+- URL: https://coin-identifier.com/coins/10-centavos-argentina-1942-1950-1468 ; https://worldcoinsinfo.com/es/paginas/argentina-10-centavos-monedas.html ; https://worldcoinsinfo.com/es/paginas/argentina-5-centavos-monedas.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-11-28 (agente de la ronda 1, nivel 4; lectura directa)
+- Cita clave: 10 c: coin-identifier, 3,0 g, 19,5 mm, 1,5 mm, canto estriado; worldcoinsinfo, 3,00 g y "19.0 mm". 5 c (worldcoinsinfo): KM 40, 17,0 mm, 2,00 g, canto estriado, un asiento por año 1942–1950; los 5 y 10 c de San Martín de 1950 (KM 43 y 44) son entradas aparte.
+- Usada en: serie 14
+
+### F-0546
+- Título: NumisCorner — "Coin, Argentina, 20 Centavos, 1950, VF(30-35), Aluminum-Bronze, KM:42" (artículo 387977)
+- Autor / institución: NumisCorner (comercio, Francia)
+- URL: https://www.numiscorner.com/products/387977-coin-argentina-20-centavos-1950-vf-30-35-aluminum-bronze-km-42
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio; precio de venta, no subasta)
+- Consultada: 2026-11-28 (agente de la ronda 1, nivel 3; lectura directa)
+- Cita clave: 20 c 1950, VF 30–35, 5 €, marcado como vendido; repite la tirada de catálogo 40.071.000; sin nota de rareza.
+- Usada en: serie 14
+
+### F-0547
+- Título: Greysheet / CPG — "1946 10 Centavos, World Coins, KM 41" (gsid 235848)
+- Autor / institución: CDN Publishing (Greysheet & CPG Price Guide)
+- URL: https://beta.greysheet.com/prices/item/1946-10-centavos-world-coins-km-41-235848/gsid/235848
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (guía de precios; sin precios visibles)
+- Consultada: 2026-11-28 (agente de la ronda 1, nivel 3; lectura directa)
+- Cita clave: la pieza figura como "1946 10 Centavos" con la referencia "CJ#209" y "listed in the Greysheet & CPG Price Guide"; la página no muestra precios ni población.
+- Usada en: serie 14
+
+### F-0548
+- Título: Dossier legislativo N.º 344, "Legislación nacional: Banco Central de la República Argentina" (agosto de 2026)
+- Autor / institución: Biblioteca del Congreso de la Nación (BCN)
+- URL: https://bcn.gob.ar/uploads/adjuntos/Dossier-N-344-legis-nacional-Banco-Central-de-la-Republica-ago-2026.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (compilación oficial de normas)
+- Consultada: 2026-11-28 (agentes de la ronda 1, nivel 1, y de la ronda 2; leído entero, 115.742 caracteres, por resumen)
+- Cita clave: Ley 12.155 (1935), "Crea el Banco Central de la República Argentina como entidad rectora" (p. 31); Decreto 8.503 del 25/03/1946 (BO 05/04/1946), "Nacionaliza el Banco Central de la República Argentina"; cartas orgánicas de 1973 (Ley 20.539) y 1992 (Ley 24.144). Constancia negativa: no trae la Ley 13.571 ni ninguna norma de moneda de 1942 o 1950.
 - Usada en: serie 14
