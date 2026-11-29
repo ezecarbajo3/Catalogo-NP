@@ -6,9 +6,9 @@ anios: "1942–1950"
 denominaciones: [20 centavos, 10 centavos, 5 centavos]
 metal: "bronce de aluminio (920 partes de cobre y 80 de aluminio)"
 km: [KM 42 (20 c), KM 41 (10 c), KM 40 (5 c)]
-estado: a revisar
-sesiones: [i1 2026-11-28, i2 2026-11-28]
-ultima_actualizacion: "2026-11-28"
+estado: completa
+sesiones: [i1 2026-11-28, i2 2026-11-28, r 2026-11-29]
+ultima_actualizacion: "2026-11-29"
 ---
 
 # 20, 10 y 5 centavos de bronce de aluminio 1942–1950
@@ -29,18 +29,19 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Considerandos del Decreto 119.976: "la imposibilidad de obtener nuevas provisiones de cospeles en el exterior"; tampoco podían fabricarse en el país en cuproníquel, pero sí en otros metales (paráfrasis) [F-0024] · probable.
 - El decreto aprobó "una cabeza de la Libertad más convencional y moderna, obra del escultor francés Lucien Bazor" [F-0024] · probable.
 - Antes del decreto, el BCRA había propuesto un "programa de emergencia" con billetes de 50 c y la acuñación de monedas de 5, 10 y 20 c [F-0024] · probable.
-- **Decreto 15.026/46:** "se ampliaron los límites de emisión de las denominadas monedas subsidiarias por habitante" [F-0453] · confirmado (nota de la Memoria institucional del BCRA, p. 46).
+- **Decreto-Ley 14.957/46 (24/05/1946; BO 30/07/1946; ratificado por la Ley 12.962):** nueva Carta Orgánica del BCRA; su capítulo VI, "Emisión de moneda y garantías metálicas" (arts. 22 a 30); "a diferencia del régimen de 1935", el BCRA "tenía a su cargo también los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor (monedas subsidiarias)" y debía reemplazarlos a medida que el desgaste los retiraba de la circulación [F-0453] · confirmado (pp. 41 y 46, relectura literal en la revisión). Ver serie 11.
+- **Decreto 15.026/46:** "se ampliaron los límites de emisión de las denominadas monedas subsidiarias por habitante" y dejó sin efecto la limitación de la Ley 12.155 [F-0453] · confirmado (nota 19 de la Memoria institucional del BCRA, p. 46; lo de la Ley 12.155, por paráfrasis del lector).
 - **Decreto 8.503 (25/03/1946, BO 05/04/1946):** nacionaliza el BCRA [F-0548, F-0549] · confirmado (contexto; no trata de monedas).
 - **Ley 13.571:** el BCRA pasó a ser "el encargado exclusivo de la emisión de billetes y monedas metálicas de la Nación Argentina" [F-0453] · confirmado (p. 64). La ficha de InfoLEG la titula "Régimen del sistema bancario oficial", sancionada el 23/09/1949 y publicada en el Boletín Oficial el 10/10/1949 [F-0549] · confirmado (fecha y título; ficha leída por resumen, no el texto). El Dossier N.º 344 de la BCN, leído entero, no la incluye [F-0548] (constancia negativa).
 - **Decreto-Ley 13.126/57 (BO 29/10/1957):** el Directorio del BCRA pasa a "fijar los valores y características de los billetes y monedas subsidiarias que emita" [F-0453] · confirmado (marco posterior a la serie).
 - **Fin de la serie:** no se encontró la norma que terminó la acuñación del bronce de aluminio ni la que creó las monedas de San Martín de 1950 (serie 15). Se buscó en InfoLEG, SAIJ, Boletín Oficial, la Memoria institucional del BCRA (tramos 0–≈290.000 y 300.000–465.000) y catálogos: sin resultado.
-- **Cese de curso legal y desmonetización:** la tabla del BCRA tiene una sola fila por denominación, con emisión "1896": 5 c, cese 31/01/1965 y desmonetización 01/07/1965; 10 c, 21/01/1966 y 01/07/1966; 20 c, 31/01/1967 y 01/04/1967 [F-0257, F-0453] · confirmado (las fechas; F-0453 copia la tabla de F-0257, así que es una sola fuente oficial); que alcancen al bronce de aluminio es un supuesto (ver Supuestos). Numista dice que el 10 c se desmonetizó el 1/01/1951, sin norma [F-0534] · a confirmar; numisquare dice del 5 c "in circulation until 1 January 1951" [F-0543] · a confirmar (dos agregadores, posible origen común; ver Discrepancias).
+- **Cese de curso legal y desmonetización:** la tabla del BCRA tiene una sola fila por denominación, con emisión "1896": 5 c, cese 31/01/1965 y desmonetización 01/07/1965; 10 c, 21/01/1966 y 01/07/1966; 20 c, 31/01/1967 y 01/04/1967 [F-0257, F-0453] · confirmado (las fechas; F-0453 copia la tabla de F-0257, así que es una sola fuente oficial); que alcancen al bronce de aluminio es un supuesto (ver Supuestos). En la revisión se releyó en literal la tabla de la p. 207 de F-0453: mismas filas y fechas, sin columna de metal ni de cambio de aleación; las pp. 202–221 no mencionan el aluminio ni el bronce de aluminio [F-0453] (constancia). Numista dice que el 10 c se desmonetizó el 1/01/1951, sin norma [F-0534] · a confirmar; numisquare dice del 5 c "in circulation until 1 January 1951" [F-0543] · a confirmar (dos agregadores, posible origen común; ver Discrepancias).
 
 ## Contexto histórico y económico
 - El cuproníquel de 5, 10 y 20 c (Ley 3321, 1896–1942) dependía de cospeles y metal importados; la Argentina dejó en septiembre de 1939 las importaciones de metal de Alemania y las reemplazó hasta principios de 1942 por níquel y cobre de los Estados Unidos [F-0232] · probable. Ver series 09, 10 y 11 y `temas/moneda-de-niquel-ley-3321.md`.
 - Memoria del BCRA de 1942 (Octavo Ejercicio, p. 83), citada por Testolino: "El empleo del níquel en la industria bélica hacía imposible obtener del extranjero la provisión de cospeles"; "Era necesario recurrir a discos que pudieran fabricarse en el país con metales que hubiera en existencia" [F-0024] · probable (cita de segunda mano de un documento oficial).
 - 8/12/1941: Estados Unidos entra en la guerra; en marzo de 1942 (el 11 o el 12) el submarino alemán U-126 hunde al este de Cuba el carguero estadounidense "Texan", que iba de Nueva York a Río de Janeiro, Montevideo y Buenos Aires y, según Rey, llevaba metales para acuñar; la noticia se conoce en la Argentina a fines de abril de 1942 [F-0232, F-0514] · probable (fecha y carga del "Texan" discutidas en la serie 12). Tras la noticia, "la gente acaparó las monedas para prevenir el faltante de cambio" [F-0232] · probable.
-- 19/05/1942: vuelven a circular billetes de 50 c por la suspensión de la entrega de níquel [F-0232] · probable (cuatro días después del Decreto 119.976).
+- 19/05/1942: vuelven a circular billetes de 50 c por la suspensión de la entrega de níquel [F-0232]; la tabla del BCRA da para el billete de 50 c "(1) Primer diseño" la emisión "19/05/42" (cese de curso legal 31/12/60, desmonetización 31/12/62) [F-0453] · confirmado (fecha; el motivo, probable por Rey). Cuatro días después del Decreto 119.976. El mismo billete tuvo un "(2) Segundo diseño" emitido el "27/02/50" [F-0453] · confirmado.
 - En 1942 se emitieron "nuevas piezas de bronce y aluminio, con la provisión de los cospeles en fundiciones y fábricas de nuestro país"; epílogo de Rey: "monedas de bronce y aluminio, fabricadas con cospeles de industria argentina" [F-0232] · probable. También una página de divulgación habla de "discos nacionales de bronce de aluminio" en 1942 por la escasez de níquel [F-0222] · probable (coincide con Rey).
 - La lista oficial de países para los que acuñó la Casa de Moneda de EE. UU. durante la guerra (entre ellos Bolivia, Perú y Ecuador) no incluye a la Argentina [F-0538] · confirmado (constancia negativa; concuerda con los cospeles nacionales).
 - **El aluminio en la Argentina de la guerra:** el consumo había sido "muy pequeño en los años treinta" y la interrupción de las importaciones durante la guerra había dejado el suministro "prácticamente nulo"; faltaban lingotes de aluminio y otros no ferrosos para el sector militar y los semielaborados; el único año con producción local registrada en las estadísticas del estudio es 1953, con unas 200 t de lingotes fundidos a partir de desechos [F-0542] · probable (estudio de historia económica, una sola fuente; no menciona las monedas).
@@ -54,7 +55,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Para el 50 c de 1941 se adoptó la Libertad con gorro frigio de los níqueles de 1896 (Oudiné), con el busto de "iguales dimensiones que en los 20 centavos de plata" [F-0024] · probable (serie 12).
 - Testolino conjetura que Bazor se basó en el busto de los 5 francos franceses de 1933 [F-0024] · a confirmar (opinión del autor).
 - **Reverso:** "(de escaso valor artístico) mostraba el valor grande entre dos líneas verticales", "flanqueado por una espiga de trigo y una cabeza de toro" [F-0024] · probable. Los catálogos describen el reverso de forma confusa (coinscatalog llama "head of cow" a una cara; uCoin invierte las caras) [F-0535] · pista.
-- **Grabador del reverso y de los cuños nacionales:** no identificado. Testolino atribuye los diseños a Bazor sin precisar el reverso; ninguna fuente dice quién abrió los cuños en Buenos Aires (se buscó en IFINRA, CNBA, Academia, prensa y catálogos: sin resultado).
+- **Grabador del reverso y de los cuños nacionales:** no identificado. Testolino atribuye los diseños a Bazor sin precisar el reverso; ninguna fuente dice quién abrió los cuños en Buenos Aires (se buscó en IFINRA, CNBA, Academia, prensa y catálogos: sin resultado; en la revisión, también en fuentes francesas y alemanas y en la línea de tiempo de la Casa de Moneda, que no tiene entradas de 1940–1941 y cuya contratación de grabadores europeos es de 1946 [F-0519]). La wiki coinvarieties atribuye el diseño del 10 c de 1945 a Oudiné [F-0550] · pista (catálogo; contradice a Testolino y no se tiene en cuenta salvo como error posible del catálogo).
 - **Cuños:** "habían sido confeccionados en la Monnaie de París" y, "transportados en el vapor 'Cabo de Hornos' llegaron al país en setiembre de 1941"; no fueron a depósito, sino que la cabeza de Bazor "se difundió a través de las emisiones corrientes de 5, 10 y 20 centavos desde 1942" [F-0024] · probable. Los modelos (del 50 c) se habían aprobado el "11 de setiembre" (1940, año deducido por el orden del relato) "y se telegrafió a Francia" [F-0024] · probable; los trámites sufrieron "serios entorpecimientos y tardanzas por la guerra" [F-0024] · probable.
 - Ensayos previos relacionados: CGB vendió ensayos de París de 1940 del 50 c de Bazor en metal amarillo ("bronce o latón"), 5,81 g, 23,99 mm, con "LIBERTAD / 50 cts / LUCIEN BAZOR / ESSAI" [F-0510] · probable (mercado). El Museo Janson guarda un ensayo de 10 c de bronce de 1940 con la Libertad de Oudiné, 2,1 g, 18,48 mm, presentado por la Casa de Moneda [F-0231] · probable (registro de museo leído por resumen; cita literal pendiente): el bronce ya se había probado para el 10 c dos años antes, con otro diseño.
 - Opiniones sobre la Libertad de Bazor: Testolino recoge las de Jorge N. Ferrari (1956) y Arnaldo J. Cunietti-Ferrando (1964) [F-0024]; según la serie 12, Ferrari, citando a Wayte Raymond, la llamó "una verdadera innovación" y Cunietti la juzgó "pesada" · a confirmar (las citas literales no están registradas en `fuentes.md`). "Excesivamente convencional" fue el dictamen del BCRA de 1940 [F-0024] · probable. Testolino la llama "más convencional y moderna" [F-0024] · probable.
@@ -68,8 +69,8 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 | Peso 20 c | 4 g (Numista) · 4,2 g (uCoin, coinscatalog, coinvarieties) · 5 g (ficha 51 del Museo Janson) | F-0534; F-0535, F-0450; F-0231 | a confirmar (ver Discrepancias) |
 | Diámetro 20 c | 21 mm · 21,2 mm · 24 mm (museo) | F-0534; F-0535, F-0450; F-0231 | a confirmar |
 | Espesor 20 c | 1,78 mm (Numista) · 1,5 mm (uCoin, coinscatalog) | F-0534; F-0535 | a confirmar |
-| Peso 10 c | 3,0 g | F-0534, F-0537, F-0545 | pista |
-| Diámetro 10 c | 19,5 mm (Numista, numisquare, coin-identifier) · 19,0 mm (worldcoinsinfo) | F-0534, F-0537, F-0545 | pista (ver Discrepancias) |
+| Peso 10 c | 3,0 g | F-0534, F-0537, F-0545, F-0550 | pista |
+| Diámetro 10 c | 19,5 mm (Numista, numisquare, coin-identifier, coinvarieties) · 19,0 mm (worldcoinsinfo) | F-0534, F-0537, F-0545, F-0550 | pista (ver Discrepancias) |
 | Espesor 10 c | 1,5 mm | F-0534, F-0537 | pista |
 | Peso 5 c | 2 g | F-0495 (Numista 3241), F-0543, F-0545 | pista |
 | Diámetro 5 c | 17 mm | F-0495, F-0543, F-0545 | pista |
@@ -81,7 +82,7 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 | Referencias cruzadas | KM 40 ("Previously KM#15"), KM 41, KM 42 ("Prev. KM#17"); CJ 196–204 para el 20 c, CJ 209 para el 10 c de 1946 (Greysheet), CJ 214–222 y Schön 43 para el 5 c (el índice de esta base ordena la serie en CJ 196–222, solo como referencia de orden) | F-0495, F-0534, F-0536, F-0543, F-0547 | pista |
 
 ## Acuñación y tiradas
-- **No hay ninguna tirada con fuente oficial.** Se buscaron las Memorias anuales del BCRA 1942–1950 (las páginas de 1943 y 1944 existen, pero los PDF no aparecen en resultados de búsqueda) [F-0541], los boletines estadísticos de 1942–1943, la Memoria de Hacienda de 1942 y la Memoria institucional del BCRA: sin cifras. En la investigación 2 se buscaron además Memorias del BCRA en inglés, el *Anuario estadístico*, la *Revista de Economía Argentina* y los informes anuales del Director de la Casa de Moneda de EE. UU. de 1945–1950 en FRASER (que en otras décadas recopilaban acuñaciones de países extranjeros): los PDF aparecen en resultados pero dan client_error (`pendientes-chrome.md` #135); sin cifras. Ver `pendientes-chrome.md` #80, #136 y #137.
+- **No hay ninguna tirada con fuente oficial.** Se buscaron las Memorias anuales del BCRA 1942–1950 (las páginas de 1943 y 1944 existen, pero los PDF no aparecen en resultados de búsqueda) [F-0541], los boletines estadísticos de 1942–1943, la Memoria de Hacienda de 1942 y la Memoria institucional del BCRA: sin cifras. En la investigación 2 se buscaron además Memorias del BCRA en inglés, el *Anuario estadístico*, la *Revista de Economía Argentina* y los informes anuales del Director de la Casa de Moneda de EE. UU. de 1945–1950 en FRASER (que en otras décadas recopilaban acuñaciones de países extranjeros): los PDF aparecen en resultados pero dan client_error (`pendientes-chrome.md` #135); sin cifras. En la revisión (2026-11-29): el Boletín Estadístico del BCRA de agosto de 1948 (boldat194808.pdf) es un escaneo sin texto legible por la lectura automática; ningún PDF de Memoria anual de 1942–1950 apareció en resultados (sí la página de 1951, que enlaza su PDF); el *Documentos Históricos 1* del Museo Janson, en su primer tramo, trata de 1789–1863 [F-0258]; no apareció ningún espejo de los informes de la Casa de Moneda de EE. UU. fuera de FRASER. Ver `pendientes-chrome.md` #80, #136, #137, #146 y #147.
 - Todas las cifras de la tabla son de catálogo (solo pista). Para el 20 c, Numista, uCoin, NGC y coinscatalog dan la misma serie con distinto redondeo (unidades, miles, decenas de miles), señal de un origen común no identificado [F-0534, F-0535, F-0536]. Para el 10 c, numisquare copia a Numista [F-0537, F-0534]. Para el 5 c, Numista [F-0495] y uCoin y numisquare [F-0543] dan las mismas cifras año por año (sin contraste independiente). La wiki coinvarieties llama a 1942 "lowest mintage date" y a 1949 "highest mintage date" del 20 c [F-0450, F-0544].
 
 | Año | Denom. | Tirada (catálogo) | Fuente | Confianza | Nota |
@@ -118,7 +119,7 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 - **Presentaciones:** solo se conocen piezas sueltas de circulación; no se encontró ninguna mención de estuches, carteras ni series oficiales (se buscó en mercado y comunidad).
 
 ## Circulación, retiro, desmonetización y fundiciones
-- Las nuevas piezas salen en 1942, el mismo año en que vuelven los billetes de 50 c (19/05/1942) [F-0232] · probable. No se encontró la fecha exacta de su puesta en circulación.
+- Las nuevas piezas salen en 1942, el mismo año en que vuelven los billetes de 50 c (19/05/1942) [F-0232, F-0453] · probable (la fecha del billete, confirmada). No se encontró la fecha exacta de su puesta en circulación.
 - Cese y desmonetización: ver Normativa y Supuestos (tabla del BCRA de 1965–1967 sin fila propia para el bronce de aluminio [F-0257]; Numista, 1/01/1951 para el 10 c [F-0534]).
 - No se encontraron datos de retiros, fundiciones, exportaciones ni canjes específicos de la serie (se buscó en fuentes oficiales, estudios y comunidad).
 
@@ -129,7 +130,7 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 
 ## Por año
 ### 1942
-- Decreto 119.976 del 15 de mayo [F-0024] · probable; billetes de 50 c desde el 19 de mayo [F-0232] · probable; cospeles nacionales [F-0232] · probable.
+- Decreto 119.976 del 15 de mayo [F-0024] · probable; billetes de 50 c desde el 19 de mayo [F-0232, F-0453] · confirmado; cospeles nacionales [F-0232] · probable. Dirigía la Casa de Moneda Antonio García Morales (director de junio de 1927 a junio de 1946) [F-0006] · probable.
 - Museo Janson, ficha N.º 51: 20 centavos 1942, Casa de Moneda de la Nación, Tipo "Acuñación" (no ensayo, aunque está en el inventario de Ensayos), "Cobre Aluminio", 5 g, 24 mm, "Canto estriado recto", "Grafila de puntos borrosa"; describe "cabeza de ganado" y "espiga de trigo" a los lados de "20 / CENTAVOS" con "REPUBLICA ARGENTINA" en arco, y llama reverso a la cara de la Libertad de Bazor, con rama de laurel, "LIBERTAD" y "1942" en el exergo [F-0231] · probable (segunda lectura, por resumen con frases literales; peso y diámetro no coinciden con los catálogos, ver Discrepancias).
 - Variantes de fecha del 20 c (Numista): CJ 196.1 "Date large - nine closed" y CJ 196.2 "Small Date - Nine Open" [F-0534] · a confirmar.
 - Tiradas de catálogo: 20 c ≈ 10,3 millones, 10 c 15,5 millones, 5 c 2,1 millones (la menor de la serie) [F-0534, F-0535, F-0495] · pista. En el mismo año hay piezas de cuproníquel fechadas 1942 (series 09–11).
@@ -137,7 +138,8 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 ### 1943–1946
 - Tiradas de catálogo estables, entre 12 y 22 millones por denominación y año [F-0534, F-0535, F-0495] · pista.
 - 27/12/1944: se inaugura el edificio actual de la Casa de Moneda [F-0519] · confirmado (el cuadernillo del museo del BCRA fecha en 1944 una nueva planta de producción [F-0435] · confirmado).
-- Decreto 15.026/46: amplía los límites de emisión de moneda subsidiaria por habitante [F-0453] · confirmado.
+- 24/05/1946: Decreto-Ley 14.957, el BCRA a cargo también de las monedas subsidiarias [F-0453] · confirmado. Decreto 15.026/46: amplía los límites de emisión de moneda subsidiaria por habitante [F-0453] · confirmado.
+- 1946: la Casa de Moneda contrata técnicos y artistas europeos (Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi) para formar personal y lograr independencia de los establecimientos extranjeros [F-0519] · probable (paráfrasis del lector). En junio termina la dirección de García Morales [F-0006] · probable.
 - 1944: un 20 c en NGC MS64 [F-0539] · a confirmar.
 
 ### 1947–1949
@@ -145,7 +147,8 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 - 1949: Numista marca subentradas del 20 c sin detalle [F-0534] · a revisar; la wiki coinvarieties no lista variedades para el 20 c de 1949 [F-0544] · pista.
 
 ### 1950
-- Un 20 c de 1950 en VF 30–35 se vendió a 5 € en un comercio francés [F-0546] · probable (precio de comercio, una sola ficha).
+- Un 20 c de 1950 en VF 30–35 se vendió a 5 € en un comercio francés, y otro en EF 40–45 al mismo precio [F-0546] · probable (precios de comercio).
+- 27/02/1950: segundo diseño del billete de 50 c [F-0453] · confirmado; la Casa de Moneda fecha en 1950 el primer billete diseñado en la Casa, de 50 c [F-0519] · probable (ver Supuestos).
 - Última fecha conocida del tipo en los catálogos [F-0534, F-0535, F-0495] · pista; Testolino ilustra un 5 c de 1950 (KM 40) con la Libertad de Bazor [F-0024] · probable (que exista la fecha). En 1950 la Casa de Moneda acuña su primera moneda conmemorativa, obra de Mario Baiardi [F-0519] · probable (paráfrasis; serie 15).
 
 ## Variantes y errores
@@ -154,29 +157,32 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 | 20 c 1942 fecha grande, 9 cerrado (CJ 196.1) | tamaño de los dígitos de la fecha y bucle del 9 cerrado | Numista, a partir de la numeración de Janson [F-0534] | a confirmar |
 | 20 c 1942 fecha chica, 9 abierto (CJ 196.2) | fecha más chica y 9 con el bucle abierto; Numista la marca en ≈4 % de los ejemplares de sus usuarios frente a ≈17 % de la otra | [F-0534] | a confirmar |
 | 20 c 1949, subentradas | Numista las marca sin describirlas; coinvarieties no lista ninguna [F-0544] | [F-0534] | a revisar |
-- Museo Janson, fichas 31–99 del inventario de Ensayos (lectura por resumen): ningún ensayo de 1941–1950 de 5, 10 o 20 c [F-0231] · probable (constancia parcial; falta el tramo desde ≈300.000 caracteres).
-- No se encontraron sobrefechas, errores de acuñación (descentradas, dobles, cospel equivocado) ni variantes de canto comentados en foros, subastas o catálogos (se buscó en foronum, Numista, numismatikforum, monedasuruguay, Reddit, YouTube, Heritage, Spink, CGB, eBay). Foronum por año dio client_error (`pendientes-chrome.md` #139). En la investigación 2 se buscó otra vez en Coin Community Forum, CoinTalk, foros hispanos, Facebook, uCoin, numisquare, worldcoinsinfo y coin-identifier, y en anuncios de comercios y casas: ninguna fuente menciona variantes del 10 c ni del 5 c, ni errores de acuñación [F-0543, F-0545].
+- Museo Janson, inventario de Ensayos: en las fichas 31–99 (investigación 2) y en el tramo final, de ≈300.000 caracteres al fin, que trata de la reforma de 1969 y de piezas de 1970–1975 (revisión), no hay ningún ensayo de 1939–1952 de 5, 10, 20 o 50 c, ni de bronce de aluminio, ni con el nombre de Bazor [F-0231] · probable (constancia completa por lecturas de resumen; la única pieza de la serie es la ficha 51).
+- La wiki coinvarieties no registra variantes del 10 c de 1945 [F-0550] · pista.
+- No se encontraron sobrefechas, errores de acuñación (descentradas, dobles, cospel equivocado) ni variantes de canto comentados en foros, subastas o catálogos (se buscó en foronum, Numista, numismatikforum, monedasuruguay, Reddit, YouTube, Heritage, Spink, CGB, eBay). Foronum por año dio client_error (`pendientes-chrome.md` #139). En la investigación 2 se buscó otra vez en Coin Community Forum, CoinTalk, foros hispanos, Facebook, uCoin, numisquare, worldcoinsinfo y coin-identifier, y en anuncios de comercios y casas: ninguna fuente menciona variantes del 10 c ni del 5 c, ni errores de acuñación [F-0543, F-0545]. En la revisión se buscó en Reddit (r/coins, r/numismatics, r/argentina, r/CoinSales), YouTube, blogs de coleccionistas argentinos, Instagram y Facebook públicos, y en comercios y subastas (errores, rollos, ensayos de 1941–1942): sin resultados; la variante de fecha del 20 c de 1942 no aparece fuera de Numista (ni en coinvarieties ni en el mercado).
 
 ## Falsificaciones conocidas
-- No se encontró ninguna mención de falsificaciones de época ni modernas (tres búsquedas en español e inglés en comunidad y mercado en la investigación 1; otra vez sin resultado en la investigación 2).
+- No se encontró ninguna mención de falsificaciones de época ni modernas (tres búsquedas en español e inglés en comunidad y mercado en la investigación 1; otra vez sin resultado en la investigación 2 y en la revisión).
 
 ## Personajes
 - **Lucien Bazor**, autor de la Libertad del anverso [F-0024] · probable. Datos biográficos (París, 1889–1974; grabador general de la Monnaie de Paris de 1930 a 1958, sucedido por Raymond Joly) [F-0513] · pista (enciclopedia). Rey lo llama "Luciano Bazor, de la Monnaie de París" [F-0232] · probable.
-- **Antonio García Morales**, director de la Casa de Moneda en 1939–1940, que encargó y corrigió el dibujo de Bazor [F-0024] · probable (serie 12).
+- **Antonio García Morales**, que encargó y corrigió el dibujo de Bazor en 1939–1940 [F-0024] · probable (serie 12); según Matassi (IFINRA) fue director de la Casa de Moneda "entre junio de 1927 y junio de 1946" [F-0006] · probable (una sola fuente, lectura por resumen), es decir, durante la creación de la serie y sus primeros cuatro años de acuñación. No se identificó a su sucesor (1946–1950).
+- **Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi**, técnicos y artistas europeos contratados por la Casa de Moneda en 1946 [F-0519] · probable; ninguna fuente los vincula con las monedas de esta serie.
 - **Étienne Moeneclaey**, de la Monnaie de Paris, que envió los ensayos del 50 c en septiembre de 1940 [F-0024] · probable (serie 12).
 - **Arnaldo J. Cunietti-Ferrando**, numismático, que juzgó la Libertad "pesada" (1964) [F-0024] · a confirmar; **Jorge N. Ferrari**, que la llamó "una verdadera innovación" (1956) [F-0024] · a confirmar (citas literales no registradas; "excesivamente convencional" es el dictamen del BCRA de 1940).
-- **Mario Baiardi**, autor de la primera moneda conmemorativa de la Casa de Moneda (1950) [F-0519] · probable (contexto del fin de la serie).
+- **Mario Baiardi**, autor de la primera moneda conmemorativa de la Casa de Moneda (1950), con un San Martín anciano [F-0519] · probable (contexto del fin de la serie).
 
 ## Fabricación
 - Cospeles: discos fabricados en "fundiciones y fábricas de nuestro país" [F-0232] · probable, con "metales que hubiera en existencia" [F-0024] · probable; ninguna fuente dice si el cobre y el aluminio eran de origen nacional. No se identificó ninguna fundición ni fábrica (se buscó en estudios, prensa y fuentes oficiales: sin resultado; en la investigación 2, también Fabricaciones Militares, fundiciones y prensa en inglés). No consta producción local de aluminio hasta 1953 (y entonces a partir de desechos), y la guerra había dejado casi sin suministro el que se importaba [F-0542] · probable (contexto). Ver Supuestos.
 - Cuños del anverso: de la Monnaie de Paris, llegados en septiembre de 1941 en el "Cabo de Hornos" [F-0024] · probable. El 50 c de níquel se había empezado a acuñar el 10/01/1941 con elementos hechos por la Casa de Moneda adaptando los diseños de 5, 10 y 20 c, es decir, antes de la llegada de esos cuños [F-0024] · probable (p. 14, paráfrasis del lector) (Testolino no discute la relación entre ambos hechos).
 - 1942: la Casa de Moneda incorpora máquinas calcográficas (para billetes) [F-0519, F-0435] · confirmado (contexto; no afecta las monedas).
-- 27/12/1944: nuevo edificio de la Casa de Moneda [F-0519] · confirmado.
+- 27/12/1944: nuevo edificio de la Casa de Moneda, en terrenos de Puerto Nuevo (hoy Retiro) [F-0519] · confirmado.
+- 1946: la Casa contrata maestros europeos para formar personal propio e independizarse de los establecimientos extranjeros [F-0519] · probable; 1948: cambia la impresión calcográfica húmeda por seca (billetes) [F-0519] · probable (contexto).
 
 ## La voz de la época (prensa, debates, testimonios)
 - Memoria del BCRA de 1942: imposibilidad de obtener cospeles del extranjero y necesidad de "discos que pudieran fabricarse en el país" [F-0024] · probable.
 - Acaparamiento de monedas tras la noticia del "Texan" (abril de 1942) [F-0232] · probable.
-- No se encontró prensa de época (La Nación, La Prensa, *Buenos Aires Herald*, NYT) sobre las nuevas monedas, ni apodos populares (dos búsquedas de prensa y varias de comunidad sin resultado; no hay hemeroteca indexada).
+- No se encontró prensa de época (La Nación, La Prensa, *Buenos Aires Herald*, NYT) sobre las nuevas monedas, ni apodos populares (dos búsquedas de prensa y varias de comunidad sin resultado; no hay hemeroteca indexada). En la revisión se buscó otra vez en *New York Times*, *Time*, *Review of the River Plate*, La Nación y La Prensa, en el Diario de Sesiones de 1942 y en francés y alemán: sin resultado.
 
 ## Vida posterior (existencias guardadas, ventas oficiales, tesoros, colecciones célebres)
 - Un 20 c de 1942 de "Cobre Aluminio" está en el inventario del Museo Janson del BCRA (ficha 51) [F-0231] · probable.
@@ -191,12 +197,13 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 - eBay.de: anuncio de un 20 c 1944 NGC MS64 "GEM BU" (sin precio visible) [F-0539] · a confirmar.
 - Spink, subasta 323, lote 524: lote de 112 monedas menores argentinas 1822–1942, VG a AU, USD 160; no consta que incluya bronce de aluminio [F-0540] · a confirmar.
 - Contexto: CGB ofreció un ensayo de París del 50 c de Bazor de 1940 (MS, mancha de oxidación) a 400 € [F-0510] · probable.
-- NumisCorner: 20 c 1950, VF 30–35, vendido a 5 € (precio de comercio) [F-0546] · probable (una sola ficha).
+- NumisCorner: 20 c 1950, VF 30–35, vendido a 5 €, y otro 20 c 1950 en EF 40–45, también a 5 € y "no longer available" (precios de comercio) [F-0546] · probable.
+- Silver Age Coins: valores orientativos del 20 c 1950 (F USD 0,15, VF 0,50, EF 1,50, AU 3, UNC 6, BU 7,50), sin stock; no son ventas [F-0551] · a confirmar.
 - Greysheet / CPG lista el 10 c de 1946 (KM 41, "CJ#209") sin precios visibles [F-0547] · probable (que figura; sin precios).
-- Sin resultados realizados de Heritage, Stack's Bowers, Noonans, Künker, Noble, Aureo & Calicó, Soler y Llach ni Catawiki en los resultados de búsqueda (investigación 1; en la investigación 2 se buscó además en PCGS, numisbids, sixbid, acsearch, MA-Shops, Delcampe, Roldán y Ponce: sin resultados realizados ni censos).
+- Sin resultados realizados de Heritage, Stack's Bowers, Noonans, Künker, Noble, Aureo & Calicó, Soler y Llach ni Catawiki en los resultados de búsqueda (investigación 1; en la investigación 2 se buscó además en PCGS, numisbids, sixbid, acsearch, MA-Shops, Delcampe, Roldán y Ponce: sin resultados realizados ni censos; en la revisión, en Jesús Vico, Tauler & Fau, Cayón, Ibercoin, Teutoburger, Emporium Hamburg, Rauch, Sincona, CNG, Baldwin's, NAC, Downies y subastas argentinas, y censos PCGS CoinFacts y NGC: nada; Heritage y CGB solo devolvieron el 20 c de cuproníquel de 1899).
 
 ## Graduación: puntos de desgaste y problemas típicos
-- Ninguna fuente describe puntos de desgaste ni problemas típicos de la serie (se buscó en foros, Reddit, YouTube, NGC y catálogos: sin resultado). Ver Supuestos.
+- Ninguna fuente describe puntos de desgaste ni problemas típicos de la serie (se buscó en foros, Reddit, YouTube, NGC y catálogos: sin resultado; en la revisión, también descripciones de comerciantes sobre manchas, corrosión o pátina del bronce de aluminio: nada). Ver Supuestos.
 
 ## Discrepancias
 - **Peso y diámetro del 20 c:** 4 g y 21 mm (Numista) [F-0534]; 4,2 g y 21,2 mm (uCoin, coinscatalog, coinvarieties) [F-0535, F-0450]; 5 g y 24 mm (ficha 51 del Museo Janson, lectura por resumen) [F-0231]. La ficha del museo coincide en medidas con el ensayo de 50 c de Bazor (5,81 g, 23,99 mm) [F-0510] más que con el 20 c de circulación: podría ser un error de la ficha o de la lectura, o una pieza distinta.
@@ -209,22 +216,22 @@ Ninguna fuente oficial leída da pesos ni medidas; todo lo que sigue es de catá
 - **Cuños de París y 50 c:** Testolino destina a los 5, 10 y 20 c de 1942 los cuños de Bazor llegados en septiembre de 1941, y dice a la vez que el 50 c de 1941 se acuñó con elementos nacionales desde enero [F-0024]: no hay contradicción de fechas, pero no explica cómo cuños hechos para un 50 c sirvieron para piezas de 17 a 21 mm.
 
 ## Pistas para la próxima sesión
-Estado tras la investigación 2 (2026-11-28, tarde). Lo intentado y sin resultado se marca con "(i2: …)".
-- **Texto del Decreto 119.976/42** (Boletín Oficial de mayo de 1942; *Anales de Legislación Argentina* 1942): `pendientes-chrome.md` #138 (i2: sin resultado en Google Books ni en InfoLEG; el Dossier N.º 344 de la BCN no lo trae [F-0548]; el "Decreto Reglamentario 118.755/1942" de InfoLEG que salió en una búsqueda parece ser de trabajo a domicilio, descartado).
-- **Memorias anuales del BCRA 1942–1950** y boletines estadísticos: #80, #136, #137 (i2: sin PDF en resultados, tampoco en inglés).
-- **Informes del Director de la Casa de Moneda de EE. UU. 1945–1950** (FRASER): los PDF aparecen en resultados pero dan client_error (#135, ampliada a la serie 14). Si recopilan acuñaciones extranjeras, podrían ser la primera fuente oficial (aunque extranjera) de tiradas.
+Estado tras la revisión (2026-11-29, medianoche), consolidado para una r2. Lo intentado y sin resultado se marca con "(r: …)".
+- **Texto del Decreto 119.976/42** (Boletín Oficial de mayo de 1942; *Anales de Legislación Argentina* 1942): `pendientes-chrome.md` #138 (r: sin Boletín Oficial, SAIJ, Digesto ni Google Books en resultados).
+- **Memorias anuales del BCRA 1942–1951** y boletines estadísticos: #80, #136, #137. Nuevo: la página "annual-report-1951" enlaza su PDF, que no salió en resultados y podría traer el cambio de 1950 o series retrospectivas (#147); los boletines de 1948 son escaneos sin texto (#146).
+- **Informes del Director de la Casa de Moneda de EE. UU. 1945–1950** (FRASER, client_error): #135 (r: no hay espejos en HathiTrust, archive.org, govinfo ni Google Books en resultados).
 - Memoria del Departamento de Hacienda 1942, t. III (pp. 270, 287 y 291, citadas por Rey), y siguientes (#122).
-- Norma que terminó la serie y creó la San Martín de 1950 (serie 15); norma del cese de 1965–1967. Texto de la Ley 13.571 (fecha ya resuelta por la ficha de InfoLEG [F-0549]): ver qué artículo da al BCRA la emisión de monedas.
-- Contraste de tiradas del 10 c y del 20 c por año en fuentes no derivadas de Numista: #139 (coinscatalog por año, coin-brothers coin5744/5731/5757, foronum por año). El 5 c ya se contrastó con uCoin y numisquare, que coinciden [F-0543].
-- Inventario de Ensayos del Museo Janson: fichas 31–99 leídas (i2); falta el tramo desde ≈300.000 caracteres (#129).
-- FENyMA, *Jornario 2006* (redirección que la lectura automática no sigue): #143.
-- Anuncios de eBay de 10 c 1942 y 5 c (grado, certificado, precio pedido): #144; eBay.de 305923192146 (#140).
-- coinvarieties "Argentina 1945 10 centavos" y "Argentina 1945 5 centavos" (aparecieron en resultados, sin abrir por cupo).
-- Citas literales de Ferrari (1956) y Cunietti-Ferrando (1964) sobre la Libertad de Bazor, con página, en Testolino (pp. 17–18) [F-0024].
-- Fundiciones y fábricas que hicieron los cospeles y origen del aluminio (prensa industrial de 1942, memorias de empresas metalúrgicas, *Review of the River Plate*) (i2: sin resultado; solo el contexto de F-0542).
-- Grabador del reverso (toro y espiga) (i2: sin resultado en estudios ni en el cuadernillo del BCRA sobre escultura en monedas).
-- Fichas de CGB de ensayos de Bazor (#141): en la i2 solo reaparecieron los ensayos de 50 c de 1940.
-- Para la serie 15: Numista 4834 (5 c San Martín 1950, cuproníquel, 2 g, 17 mm, 1,2 mm, 3.460.000, desmonetización "1 de enero de 1970") solo como pista; worldcoinsinfo separa los 5 y 10 c de San Martín de 1950 (KM 43 y 44) [F-0545].
+- Norma que terminó la serie y creó la San Martín de 1950 (serie 15); norma del cese de 1965–1967 (r: sin resultados oficiales). Texto de la Ley 13.571.
+- Contraste de tiradas del 10 c y del 20 c en fuentes no derivadas de Numista: #139.
+- *La Patria a través de sus monedas* (archive.org, PROVENANCE_REQUIRED otra vez): #32 y #95.
+- coinvarieties "Argentina 1945 5 centavos" (denegada por el clasificador): #148; otras páginas de coinvarieties del 10 c (1942, 1949) solo vistas como enlaces.
+- Anuncios de eBay (grado, certificado, precio): #144 (r: tres más con client_error).
+- Citas literales de Ferrari (1956) y Cunietti-Ferrando (1964) sobre la Libertad de Bazor, en Testolino (pp. 17–18) [F-0024] (r: nada fuera de Testolino).
+- Director de la Casa de Moneda de 1946 a 1950 (sucesor de García Morales) y grabador del reverso.
+- Fundiciones y fábricas que hicieron los cospeles y origen del aluminio (r: sin resultado).
+- Fichas de CGB de ensayos de Bazor (#141; r: denegada por el clasificador).
+- Para la serie 15: Numista 4834 (5 c San Martín 1950) y worldcoinsinfo (KM 43 y 44) solo como pista [F-0545]; la línea de tiempo de la Casa de Moneda (1946, maestros europeos; 1950, Baiardi) [F-0519].
+- Cerradas en la revisión: inventario de Ensayos del Museo Janson (#129, leído hasta el final); FENyMA 2006 (#143) sigue en Chrome.
 
 ## Supuestos
 - Los cuños de París llegados en 1941 habrían servido como modelo o punzón de la cabeza, reducida en la Casa de Moneda para cada diámetro, y no como cuños de trabajo de las piezas de 1942. Se apoya en: Testolino dice que se hicieron para el 50 c y que su cabeza "se difundió" en los 5, 10 y 20 c [F-0024], y los diámetros de catálogo (17, 19,5 y 21 mm) son distintos de los del 50 c (≈24 mm) [F-0534, F-0495, F-0510]. · supuesto
@@ -235,6 +242,7 @@ Estado tras la investigación 2 (2026-11-28, tarde). Lo intentado y sin resultad
 - La baja tirada del 5 c de 1942 se explicaría porque el decreto es de mediados de mayo y ese año se acuñó todavía mucho 5 c de cuproníquel (8.692.000 según catálogo [F-0494], serie 11). · supuesto
 - El salto de las tiradas en 1947–1949 podría relacionarse con la ampliación de los límites de moneda subsidiaria del Decreto 15.026/46 [F-0453] y con la inflación de posguerra. Se apoya solo en la coincidencia de fechas; ninguna fuente lo vincula. · supuesto
 - Las fechas de 1942–1946 serían más difíciles en alto grado que las de 1947–1950, por tiradas menores y valores de guía mayores [F-0534, F-0536]. · supuesto
+- El "primer billete diseñado en Casa de Moneda" que la Casa fecha en 1950, de 50 c [F-0519], sería el billete de 50 c de "segundo diseño" emitido el 27/02/1950 según la tabla del BCRA [F-0453]. Se apoya en: mismo valor y mismo año; ninguna fuente dice que sean el mismo billete. · supuesto
 - En el anverso, los primeros puntos en gastarse serían el gorro frigio y el pelo sobre la frente de la Libertad, y en el reverso la cabeza de toro y la espiga, por ser los relieves más altos que describen las fuentes [F-0024]. Ninguna fuente de graduación lo afirma. · supuesto
 
 ---

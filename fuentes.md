@@ -105,6 +105,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-03
 - Cita clave: Castilla señala que el personal novicio se ejercitó "por haber fabricado con cobre los diferentes tipos de moneda proyectada"; obras del edificio 12/07/1879 – 31/01/1881. Bibliografía: "Memorias de Casa de Moneda años 1881-1910".
 - Usada en: serie 01, temas/casa-de-moneda.md, serie 03
+- Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, por resumen): Antonio García Morales, "Director de Casa de Moneda entre junio de 1927 y junio de 1946", también jurado del concurso del edificio (1939). No nombra a su sucesor. Usada también en serie 14.
 
 ### F-0007
 - Título: Argentine International Trade Under Inconvertible Paper Money, 1880-1900
@@ -2503,6 +2504,7 @@ Formato de cada entrada:
 - Revisión 2026-11-27 (serie 12, revisión; agente de la ronda 2, caracteres 0–400.000 por resumen, con tramos truncados): la única ficha de 50 c fechada 1936–1941 es la 55; no hay ensayos de Bazor ("ESSAI") de 1940 ni piezas de 1941. Fichas 52–53 (1878), 56 (10 c 1958), 59–60 (50 c 1996), 66 (50 c 1881), 71–72 (50 c aluminio 1958, 1,8 g, 23 mm) fuera de rango; ficha 10 (ensayo de 10 c de bronce 1940, alta 01/01/1995, motivo "Otros") y ficha 51 (20 c 1942) para la serie 14. Ficha 55: ingreso "Donación", ubicación "Bóveda" (resumen). Falta revisar el tramo 400.000–500.000 y las fichas 1–9, 11–31 y 32–36 en detalle.
 - Revisión 2026-11-27 (serie 13, investigación 1; dos lecturas de agente por resumen, primeros 100.000 caracteres): regs. 27 y 28, ensayos de 1935 de 2 c (cobre, 3,3 g, 20,2 mm) y 1 c (1,5 g, 16,1 mm), con el valor "entre dos ramas de laurel con frutos", "Ensayo presentado por Casa de Moneda de la Nación, como muestra para diseño de monedas de la línea Peso Moneda Nacional"; sin ensayos de 1 o 2 c de 1938–1950 en ese tramo. Usada también en serie 13.
 - Usada también en serie 14 (2026-11-28).
+- Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, tramos 300.000–400.000 y 400.000–500.000 por resumen): el tramo final trata de la reforma de 1969 (Ley 18.188) y fichas de ≈1970–1975 (ej. 1 peso Ley 18.188 de 1975, bronce, 5,1 g, 22,3 mm); ninguna ficha de 1939–1952, de bronce de aluminio ni con "Bazor". Inventario leído completo.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2814,6 +2816,7 @@ Formato de cada entrada:
 - Usada en: serie 04
 - Revisión 2026-11-21 (serie 07, investigación 4; lectura de agente, caracteres 0–100.000 de 466.907): nada del 2 c, la Ley 1130, 1892, el níquel ni la Ley 3321; solo un informe del Banco Nacional del 16/08/1831 sobre la circulación de cobre (fuera de rango). Usada también en serie 07.
 - Revisión 2026-11-24 (serie 09, investigación 1; lectura de agente, caracteres 0–100.000, repetida): sin níquel ni Ley 3321 · constancia.
+- Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 1, nivel 1, caracteres 0–100.000): documentos de 1789–1863; nada de centavos, aluminio, Bazor ni el Decreto 119.976. Usada también en serie 14 (constancia).
 
 ### F-0259
 - Título: Libros históricos (Historia económica bancaria)
@@ -4793,6 +4796,7 @@ Formato de cada entrada:
 - Revisión 2026-11-27 (serie 13, investigación 1; agente de la ronda 2, lectura por resumen de los caracteres 0–200.000 de ≈465.000): la Carta Orgánica de 1935 pone la emisión de subsidiaria "a cargo del Estado Nacional" con un tope por habitante; el Decreto 15.026/46 amplió los límites; Decreto-Ley 13.126/57 (BO 29/10/1957): el BCRA emite "billetes y monedas subsidiarias" y su Directorio fija valores y características (derogado por la Ley 20.539 del 11/09/1973). Sin el Decreto 29.159, el cambio de aleación ni la norma del cese de 1959 en ese tramo. Usada también en serie 13.
 - Revisión 2026-11-28 (serie 13, revisión; lectura web-fetch pedida por la sesión principal desde su propia búsqueda; pp. 202–214 en literal desde el carácter 310.000; pp. 26–201 solo por resumen): p. 207, tabla de monedas del peso moneda nacional: "1 centavo 1882 21/04/59 02/01/60"; "2 centavos 1882 21/04/59 02/01/60"; p. 203, nota 121: la información sale de la página web institucional del BCRA (Emisiones_anteriores.asp), es decir, de la misma tabla que F-0257 (no es una fuente independiente). Las pp. 202–214 no mencionan 1939, el Decreto 29.159, el bronce ni el cobre, ni citan la norma de 1959. p. 46, nota 19 (por resumen): "Mediante el Decreto 15.026/46, se ampliaron los límites de emisión de las denominadas monedas subsidiarias por habitante". Discrepancia interna del original: la Ley 3.871 figura como del 05/11/1881 (p. 203) y del 04/11/1899 (p. 207).
 - Revisión 2026-11-28 (serie 14, investigación 1; agentes de la ronda 1 —caracteres 0–100.000— y de la ronda 2 —caracteres 100.000–≈290.000—, por resumen): p. 46, nota: "Mediante el Decreto 15.026/46, se ampliaron los límites de emisión de las denominadas monedas subsidiarias por habitante"; p. 29: el tope de la Ley 12.155 "en ningún caso podía exceder de 20 pesos moneda nacional por habitante"; p. 64 (Ley 13.571): el BCRA "era el encargado exclusivo de la emisión de billetes y monedas metálicas de la Nación Argentina". Constancia: esos tramos no mencionan el Decreto 119.976, 1942, el aluminio, el bronce, los cospeles, 1950 ni la norma del cese de los 5, 10 y 20 c. Usada también en serie 14.
+- Revisión 2026-11-29 (serie 14, revisión; lectura web-fetch pedida por la sesión principal desde su propia búsqueda; pp. 33–53 y 196–221 en literal, citas de hasta 125 caracteres): p. 207, tabla de monedas m$n igual a F-0257 (5 c "1896 31/01/65 01/07/65"; 10 c "1896 21/01/66 01/07/66"; 20 c "1896 31/01/67 01/04/67"), sin columna de metal; p. 208, billetes: "50 centavos (1) 19/05/42 31/12/60 31/12/62" y "50 centavos (2) 27/02/50 31/12/60 29/12/62", notas "(1) Primer diseño", "(2) Segundo diseño"; pp. 202–221 sin "aluminio"; p. 41, "Decreto Ley 14.957/46, ratificado por la Ley 12.962", "fue emitido el 24/05/46 y publicado en el Boletín Oficial el 30/07/46", cap. VI "Emisión de moneda y garantías metálicas" (arts. 22 a 30); p. 46, "el BCRA tenía a su cargo también los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor (monedas subsidiarias)19"; nota 19, Decreto 15.026/46 (amplía límites; según el lector, deja sin efecto la limitación de la Ley 12.155).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5482,6 +5486,7 @@ Formato de cada entrada:
 - Cita clave: 1969: "El 1° de enero cambia el signo monetario a Peso Ley 18.188." No tiene entradas entre 1927 y 1942; no menciona el níquel de 1941, los 50 c ni la desmonetización de 1978. 1944: "El 27 de diciembre se inaugura el actual edificio de Casa de Moneda Argentina."
 - Usada en: serie 12
 - Revisión 2026-11-28 (serie 14, investigación 1; agentes de la ronda 1, niveles 1 y 2): 1942: "La Casa incorpora a sus talleres las primeras máquinas calcográficas" (billetes); 1944: "El 27 de diciembre se inaugura el actual edificio de Casa de Moneda Argentina"; 1950: se acuña la primera moneda conmemorativa, obra de Mario Baiardi (paráfrasis). No nombra directores ni el bronce de aluminio. Usada también en serie 14.
+- Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, paráfrasis con citas parciales): sin entradas de 1940 ni 1941; 1942, máquinas calcográficas y billetes grabados en acero, fabricados en Inglaterra, a un color; 1944, edificio en terrenos fiscales de Puerto Nuevo (hoy Retiro); 1946, contrata técnicos y artistas europeos para formar personal y lograr independencia de establecimientos extranjeros: "Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi"; 1948, Primer Plan Quinquenal, "se cambia el sistema de impresión calcográfica húmeda por seca"; 1949, "La Casa imprime los primeros sellos postales calcográficos"; 1950, "Se imprime en huecograbado el primer billete diseñado en Casa de Moneda" (50 centavos) y Baiardi diseña una moneda conmemorativa con San Martín anciano; 1952, primer billete de 1 peso diseñado e impreso íntegramente en la Casa. No menciona Bazor ni el bronce de aluminio. Usada también en serie 14.
 
 ### F-0520
 - Título: Argentina 50 centavos 1941 (KM 39), ficha de catálogo con foto de NumisCorner (coin5761)
@@ -5753,6 +5758,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-28 (agente de la ronda 1, nivel 3; lectura directa)
 - Cita clave: 20 c 1950, VF 30–35, 5 €, marcado como vendido; repite la tirada de catálogo 40.071.000; sin nota de rareza.
 - Usada en: serie 14
+- Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 1, nivel 3): otra ficha del mismo comercio, https://www.numiscorner.com/products/756306-coin-argentina-20-centavos-1950-ef-40-45-aluminum-bronze-km-42 , 20 c 1950 EF(40-45), 5 €, "no longer available"; cita tirada 40.071.000, 4 g, 21,2 mm (datos de catálogo).
 
 ### F-0547
 - Título: Greysheet / CPG — "1946 10 Centavos, World Coins, KM 41" (gsid 235848)
@@ -5784,3 +5790,22 @@ Formato de cada entrada:
 - Cita clave: Ley 13.571, "REGIMEN DEL SISTEMA BANCARIO OFICIAL", sanción 23-09-1949, Boletín Oficial 10-10-1949 (N.º 16468, p. 1), deroga el Decreto 12.596. Decreto 8.503, 25-03-1946, BO 05-04-1946 (N.º 15451, p. 2), "NACIONALIZACION DEL BANCO CENTRAL DE LA REPUBLICA ARGENTINA".
 - Usada en: serie 14
 
+### F-0550
+- Título: "Argentina 1945 10 centavos" (página de la wiki)
+- Autor / institución: CoinVarieties (wiki colaborativa)
+- URL: https://coinvarieties.com/index.php/Argentina_1945_10_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 4; por resumen)
+- Cita clave: "3 g, aluminum bronze, 19.5 mm diameter, reeded edge" (extraído por la herramienta); sin variantes listadas; atribuye el diseño a Oudiné (según el resumen; contradice a Testolino, F-0024). Enlaza páginas de 1942 10 c, 1945 2 y 5 c, 1946 2 c y 1949 10 y 20 c.
+- Usada en: serie 14
+
+### F-0551
+- Título: "1950 Argentinian 20 Cents" (ficha de comercio, artículo 24212)
+- Autor / institución: Silver Age Coins (comercio)
+- URL: https://www.silveragecoins.com/en/details?item=24212
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio; valores orientativos, no ventas)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 3; por resumen)
+- Cita clave: 20 c 1950 sin stock; valores F 0,15 / VF 0,50 / EF 1,50 / AU 3,00 / UNC 6,00 / BU 7,50 USD; "Previously KM# 17". Existe también ficha del 20 c 1945 (item=24207), no leída.
+- Usada en: serie 14
