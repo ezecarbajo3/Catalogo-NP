@@ -6008,6 +6008,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agentes de la ronda 1, nivel 4, y de la ronda 2, tiradas; por resumen de la herramienta, cifras no literales)
 - Cita clave: 10 c 1950 (KM 44): 17.510.000, 3 g, 19 mm, cuproníquel, canto estriado, "Coin ↑↓". 20 c 1950 (KM 45): 86.770.000, 4,02 g, 21,4 mm, cuproníquel, estriado, "Coin ↑↓". 20 c KM 48 (cuproníquel): 1951 85.780.000; 1952 69.800.000. 20 c KM 48a (acero niquelado): 1952 12.860.000; 1953 36.890.000; 4 g, 21 mm, canto liso, "Coin ↑↓". KM 51 (10 c de acero niquelado, 3 g, 19 mm, canto liso; título de la página no devuelto): 1954 117.200.000; 1955 97.050.000; 1956 122.600.000.
 - Usada en: serie 15
+- Verificación del auditor (2026-11-29, serie 15, investigación 2, en la web): el título de la ficha KM 51 es 'Argentine 10 Centavos "Jose de San Martin" 1954–1956 KM# 51', con 117.200.000 / 97.050.000 / 122.600.000, acero niquelado, 3 g, 19 mm, canto liso y "Coin ↑↓". El eje no consta para el 20 c KM 48.
 
 ### F-0571
 - Título: worldcoinscatalog.com — "20 centavos" (ficha 1518, busto pequeño 1954–1956); y títulos de numisquare "20 centavos smaller head smooth edge 1954–1956" (8292368470) y coin-identifier 1480 "20 Centavos (smaller head, smooth edge) Argentina 1954–1956"
@@ -6018,6 +6019,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 2, tiradas, por resumen; los otros dos, solo títulos de resultados del agente de la ronda 1, nivel 4)
 - Cita clave: 20 c de acero niquelado, Buenos Aires: 1954 52.563.000; 1955 46.952.000; 1956 35.995.000 (resumen, no literal). Títulos: "smaller head, smooth edge", 1954–1956.
 - Usada en: serie 15
+- Verificación del auditor (2026-11-29, serie 15, investigación 2, en la web): NGC y coinscatalog numeran KM 52 el 20 c de busto pequeño 1954–1956; coinscatalog redondea 52.560.000 / 46.950.000 / 36.000.000, 4 g, 21 mm, canto liso.
 
 ### F-0572
 - Título: Pezzano, L., "Las monedas sanmartinianas de la ley 18.188", *El Reverso* n.º 77 (agosto de 2022), con referencia a Madonna, J., "Novedades sobre los anversos en las amonedaciones moneda nacional y pesos ley 18.188", *Jornario de las XXXVII Jornadas Nacionales de Numismática y Medallística*, San Francisco, 2018, pp. 108–120
