@@ -879,6 +879,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-04
 - Cita clave: la Ley 1.130 "estableció un sistema bimetalista atenuado con base en el Peso Oro o Argentino"; la primera actividad de la ceca fue "la acuñación de moneda metálica".
 - Usada en: serie 01, temas/casa-de-moneda.md
+- Revisión 2026-11-29 (serie 15, investigación 2; agente de la ronda 2, por resumen con extractos): para 1950, "Ese mismo año se acuña la primera moneda conmemorativa confeccionada por Mario Baiardi", que "porta la figura de San Martín anciano, de perfil y vistiendo levita" (mismo texto que F-0519); Baiardi entre los maestros de 1946; "acero" solo para billetes (1942) y guilloches (1948); no nombra director de 1946–1956. Usada también en serie 15.
 
 ### F-0079
 - Título: Origen y desarrollo del Banco de la Nación Argentina desde 1891 a 1910
@@ -5835,6 +5836,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agentes de la ronda 1, nivel 2, y de la ronda 2, por resumen; citas a verificar contra el PDF)
 - Cita clave: p. 162: "«Serie San Martín Anciano», acuñadas en acero enchapado entre 1950 y 1956" (5, 10, 20 y 50 c, CJ 223–251), de las más frecuentes con contramarcas peronistas; p. 163, fig. 12: "50 centavos 1953. Acero enchapado. Contramarca «PERON» en anverso. CJ: #224."; contramarcas "rudimentarias", hechas con punzones; vistas en monedas posteriores a 1955, más profusas "entre 1969 y 1971"; las "PV" son frecuentes en la "Serie Libertad". Su cuadro de desmonetización (Boletín Estadístico del BCRA de diciembre de 1967, vía Madonna, nota 49) no incluye esta serie; según el resumen del agente de la ronda 2, solo trae el cuproníquel 1896–1942 y el bronce de aluminio 1942–1950. Cita a Janson 2011 y a Madonna (2017/2018), "Novedades sobre los anversos en las amonedaciones Moneda Nacional y Pesos Ley 18.188".
 - Usada en: serie 15
+- Revisión 2026-11-29 (serie 15, investigación 2; agente de la ronda 1, nivel 2, copia de monedasuruguay.com, por resumen): repite "Serie San Martín Anciano", "acero enchapado entre 1950 y 1956" y CJ #223–251 (p. 162); cuadro de desmonetización solo con cuproníquel 1896–1942 y bronce de aluminio 1942–1950; pie de la fig. 12 (p. 163): "50 centavos 1953. Acero enchapado. Contramarca «PERON» en anverso. CJ: #224". Sigue sin lectura literal verificada (#153).
 
 ### F-0554
 - Título: "Biography: Mario Baiardi" (blog Stamp Engravers, marzo de 2017)
@@ -5966,3 +5968,93 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 2; por resumen)
 - Cita clave: constancia negativa: trata solo de 25 y 50 c fechados 2013 (acero revestido de cuproníquel) y 2 pesos 2017; nada de 1950–1956 ni del boceto de Evita.
 - Usada en: serie 15 (constancia)
+
+### F-0567
+- Título: Comunicación "A" 20 (22/04/1981), CIRMO 1 - 4, "Circulación monetaria" — hoja del punto I "Billetes y monedas en circulación"
+- Autor / institución: Banco Central de la República Argentina (firman M. C. Bruzón y E. Salama)
+- URL: https://www.bcra.gob.ar/Pdfs/comytexord/A0020.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 1, por resumen; relectura web-fetch pedida por la sesión principal desde su propia búsqueda, texto crudo, citas literales cortas)
+- Cita clave: "a partir del 1° de enero de 1970 el Banco Central ha emitido billetes y monedas que conforman la actual" / "línea monetaria, cuya unidad es el peso." Cita la Ley 18.188 y el Decreto Reglamentario 7.250/69. No menciona "moneda nacional", centavos, cese de curso legal, desmonetización, retiro ni canje.
+- Usada en: serie 15
+
+### F-0568
+- Título: Comunicación "A" 2 (01/07/1980), CIRMO 1 - 1, texto ordenado "Circulación monetaria" (con hojas reemplazadas hasta el 25/11/1981)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/Pdfs/comytexord/A0002.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-29 (lectura web-fetch pedida por la sesión principal desde su propia búsqueda, texto crudo, citas literales cortas)
+- Cita clave: punto I igual a la "A" 20 (línea del peso desde el 1/01/1970); II.2: "Corresponde retirar de circulación y remitir al Banco Central, para su canje y anulación, las" / "monedas alteradas y los billetes con inscripciones, figuras o leyendas." No menciona "moneda nacional", centavos, cese de curso legal ni desmonetización.
+- Usada en: serie 15
+
+### F-0569
+- Título: Comunicación "A" 71 (25/11/1981), CIRMO 1 - 1 — puesta en circulación del billete de $ 1.000.000
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0071.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-29 (agente de la ronda 2, normas; por resumen con citas)
+- Cita clave: constancia negativa: "este Banco ha puesto en circulación, en la fecha, el billete de $ 1,0 millón"; no trata retiro, cese ni canje de monedas de centavos.
+- Usada en: serie 15 (constancia)
+
+### F-0570
+- Título: coinscatalog.net — fichas "10 Centavos Jose de San Martin KM# 44" (1950), "20 Centavos General San Martin KM# 45" (1950), "20 Centavos General San Martin Republic KM# 48" (1951–1952), "20 Centavos Republic General San Martin KM# 48a" (1952–1953) y "10 Centavos Jose de San Martin KM# 51" (acero, 1954–1956)
+- Autor / institución: coinscatalog.net (agregador de catálogo; solo pista)
+- URL: https://coinscatalog.net/argentina/coin-10-centavos-jose-de-san-martin-km-44-republic-decimal-coinage ; https://coinscatalog.net/argentina/coin-20-centavos-general-san-martin-km-45-republic-decimal-coinage ; https://coinscatalog.net/argentina/coin-20-centavos-general-san-martin-republic-km-48-republic-decimal-coinage ; https://coinscatalog.net/argentina/coin-20-centavos-republic-general-san-martin-km-48a-republic-decimal-coinage ; https://coinscatalog.net/argentina/coin-10-centavos-jose-de-san-martin-km-51-republic-decimal-coinage
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (SOLO PISTA)
+- Consultada: 2026-11-29 (agentes de la ronda 1, nivel 4, y de la ronda 2, tiradas; por resumen de la herramienta, cifras no literales)
+- Cita clave: 10 c 1950 (KM 44): 17.510.000, 3 g, 19 mm, cuproníquel, canto estriado, "Coin ↑↓". 20 c 1950 (KM 45): 86.770.000, 4,02 g, 21,4 mm, cuproníquel, estriado, "Coin ↑↓". 20 c KM 48 (cuproníquel): 1951 85.780.000; 1952 69.800.000. 20 c KM 48a (acero niquelado): 1952 12.860.000; 1953 36.890.000; 4 g, 21 mm, canto liso, "Coin ↑↓". KM 51 (10 c de acero niquelado, 3 g, 19 mm, canto liso; título de la página no devuelto): 1954 117.200.000; 1955 97.050.000; 1956 122.600.000.
+- Usada en: serie 15
+
+### F-0571
+- Título: worldcoinscatalog.com — "20 centavos" (ficha 1518, busto pequeño 1954–1956); y títulos de numisquare "20 centavos smaller head smooth edge 1954–1956" (8292368470) y coin-identifier 1480 "20 Centavos (smaller head, smooth edge) Argentina 1954–1956"
+- Autor / institución: worldcoinscatalog.com; numisquare; coin-identifier.com (catálogos; solo pista)
+- URL: https://worldcoinscatalog.com/argentina/1518-20-centavos ; https://www.numisquare.com/20-centavos-smaller-head-smooth-edge-1954-1956-8292368470.html (título) ; https://coin-identifier.com/coins/20-centavos-smaller-head-smooth-edge-argentina-1954-1956-1480 (título)
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (SOLO PISTA)
+- Consultada: 2026-11-29 (agente de la ronda 2, tiradas, por resumen; los otros dos, solo títulos de resultados del agente de la ronda 1, nivel 4)
+- Cita clave: 20 c de acero niquelado, Buenos Aires: 1954 52.563.000; 1955 46.952.000; 1956 35.995.000 (resumen, no literal). Títulos: "smaller head, smooth edge", 1954–1956.
+- Usada en: serie 15
+
+### F-0572
+- Título: Pezzano, L., "Las monedas sanmartinianas de la ley 18.188", *El Reverso* n.º 77 (agosto de 2022), con referencia a Madonna, J., "Novedades sobre los anversos en las amonedaciones moneda nacional y pesos ley 18.188", *Jornario de las XXXVII Jornadas Nacionales de Numismática y Medallística*, San Francisco, 2018, pp. 108–120
+- Autor / institución: Luciano Pezzano; Centro Filatélico y Numismático de San Francisco (Córdoba)
+- URL: https://monedasuruguay.com/bib/rev/rev077.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 2; por resumen de la herramienta, no literal)
+- Cita clave: datos de publicación del trabajo de Madonna (nota 11 de Pezzano); según Pezzano, la documentación del BCRA muestra que el anverso de las monedas sanmartinianas de 1978–1981 es la cara del retrato. No trata la serie de 1950–1956. El texto de Madonna no se leyó.
+- Usada en: serie 15
+
+### F-0573
+- Título: coinvarieties — "Argentina 1950 50 centavos KM 43"
+- Autor / institución: coinvarieties.com (wiki de variedades; solo pista)
+- URL: https://coinvarieties.com/index.php/Argentina_1950_50_centavos_KM_43
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo / comunidad (SOLO PISTA)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 3; por resumen)
+- Cita clave: ficha rotulada "50 centavos" pero con el número KM 43 (5 c 1950), cuproníquel, 17 mm, diseño de Baiardi, tirada 3.460.000, "common in all grades" (resumen, no literal); la propia ficha advierte que la imagen dice "10 centavos". Ficha mezclada: no hay 50 c de 1950 en ninguna otra fuente.
+- Usada en: serie 15
+
+### F-0574
+- Título: Anuncios de eBay (solo títulos vistos en resultados de búsqueda; las páginas dan client_error)
+- Autor / institución: vendedores de eBay.de y eBay.com
+- URL: https://www.ebay.de/itm/236358260241 ; https://www.ebay.de/itm/395966010614 ; https://www.ebay.com/itm/156955662953 ; https://www.ebay.de/itm/326322763712
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 3; solo títulos)
+- Cita clave: "1950 Argentinien 10 Centavos *GROSSER BROCKAGE FEHLER* seltene & einzigartige Münze!!!"; "1952-1956 ARGENTINIEN 5 10 20 50 Centavos Kursmünzensatz Lot 4 Jose De San Martin"; "1952 Argentina 50 Centavos unc Coin"; "ARGENTINA 1952 20 centavos-KM52- San Martin- R1643". Sin precio, fecha ni estado verificados.
+- Usada en: serie 15
+
+### F-0575
+- Título: ponencia en aacademica.org (documento 000-027/137) con referencia a Antonio A. García Morales como director de la Casa de Moneda
+- Autor / institución: Acta Académica (repositorio de ponencias; autor no registrado por el agente)
+- URL: https://www.aacademica.org/000-027/137.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 2; por resumen)
+- Cita clave: García Morales fue director de la Casa de Moneda "entre 1935 y 1946" (resumen). No nombra a su sucesor.
+- Usada en: serie 15
