@@ -31,6 +31,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Cese de curso legal y desmonetización:** sin fuente oficial propia. Los catálogos y un comercio dan desmonetización el 1/01/1970 [F-0558, F-0561] · a confirmar (pista). La tabla del BCRA tiene una sola fila de 50 c ("1941", cese 31/01/1969, desmonetización 29/03/1978) y filas de 5, 10 y 20 c fechadas "1896" (cese 31/01/1965, 21/01/1966 y 31/01/1967; desmonetización 01/07/1965, 01/07/1966 y 01/04/1967) [F-0257, F-0453] · confirmado (lo que dice la tabla); a qué monedas alcanzan esas filas, ver Supuestos. Blanco y Nazarala dan un cuadro de desmonetización (del Boletín Estadístico del BCRA de diciembre de 1967, vía Madonna) que incluye el cuproníquel 1896–1942 y el bronce de aluminio 1942–1950, pero **no** esta serie [F-0553] · probable.
 
 ## Contexto histórico y económico
+- Antes de la serie: desde 1942 los 5, 10 y 20 c se acuñaban en bronce de aluminio con la Libertad de Bazor, por la imposibilidad de obtener cospeles en el exterior [F-0024] · probable (serie 14); el 50 c de níquel de 1941 fue reemplazado por el billete, que volvió el 19/05/1942 [F-0232] · probable (series 12 y 14). Antonio García Morales dirigió la Casa de Moneda hasta junio de 1946 [F-0006] · probable.
 - 1950 fue el "Año del Libertador General San Martín", fórmula usada en las leyes de ese año [F-0556] · confirmado; el centenario de la muerte de San Martín (1850) [F-0565] · confirmado (el BCRA fecha el 150.º aniversario con "1850" y "2000").
 - La Casa de Moneda enmarca sus cambios de 1948 en el Primer Plan Quinquenal [F-0519] · confirmado.
 - En 1946 la Casa de Moneda contrató técnicos y artistas europeos "para que formen escuela" y la independicen de establecimientos extranjeros: Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi [F-0519] · confirmado (lo que dice la Casa; el año está en discusión, ver Discrepancias).
@@ -213,4 +214,137 @@ Todos los valores son de catálogo (pista) salvo los de museo, que son de un eje
 
 (Texto corrido que integra toda la Parte 1. Reglas en `PROTOCOLO.md` §6.2. Confianza dentro del texto: `[F-####]` = confirmado; `[F-#### · probable]`; `[F-#### · a confirmar]`; supuestos en párrafo aparte con `> **Supuesto.**`. Las cifras de catálogo se marcan `pista`.)
 
-HISTORIA_PENDIENTE
+## 1. Antes de la moneda
+
+Cuando terminó la década de 1940, las monedas chicas de la Argentina eran de un metal de emergencia. Desde 1942 los 5, 10 y 20 centavos se acuñaban en bronce de aluminio, con la Libertad de Bazor, porque la guerra había cortado la llegada de cospeles del exterior [F-0024 · probable] (serie 14). El cincuenta centavos de níquel puro de 1941 había sido un experimento corto, y el billete de 50 centavos había vuelto en 1942 (series 12 y 14). La moneda subsidiaria, en suma, seguía siendo la de un país que había improvisado durante la guerra.
+
+En esos años cambió también quién mandaba sobre la moneda. La Ley 13.571, sancionada el 23 de septiembre de 1949 y publicada el 10 de octubre, hizo del Banco Central el "encargado exclusivo" de emitir billetes y monedas metálicas [F-0549, F-0453]. Y cambió la Casa de Moneda. Según su propia línea de tiempo, en 1946 contrató un grupo de técnicos y artistas europeos "para que formen escuela" y preparen al personal, con el fin de independizarse de los establecimientos extranjeros en la producción de todos los valores; entre ellos nombra a Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi [F-0519]. El año de esa llegada está en discusión: el museo del Banco Central fecha en 1948 el ingreso de Baiardi y el del contingente de Pietro Nicastro [F-0552], la prensa italiana dice que Garrasi trabajaba en la Casa desde 1948 [F-0555 · a confirmar] y un blog de grabadores filatélicos también pone en 1948 la invitación a Baiardi [F-0554 · a confirmar]. La Casa enmarca en el Primer Plan Quinquenal las mejoras técnicas que hizo en 1948 [F-0519].
+
+Esa generación de grabadores italianos es la que firmaría la serie de San Martín. Su director en esos años no está identificado: Antonio García Morales había dejado la Casa en junio de 1946 [F-0006 · probable] y no se encontró quién lo sucedió.
+
+## 2. El nacimiento
+
+1950 fue, por disposición oficial, el "Año del Libertador General San Martín": se cumplían cien años de su muerte, ocurrida en 1850 [F-0565]. La fórmula se usaba en los documentos del Estado; por ejemplo, la Ley 13.922, del presupuesto de 1951–1952, sancionada el 4 de agosto de 1950 y publicada en el Boletín Oficial el 22 de agosto, cierra "a 4 de agosto del Año del Libertador General San Martín, 1950" [F-0556]. No se encontró, en cambio, la ley que declaró el año ni su número; la pista de una "Ley 13.661" no apareció en ningún resultado.
+
+Ese mismo año, dice la Casa de Moneda, "se acuña la primera moneda conmemorativa", obra de Mario Baiardi, con la figura de San Martín anciano, de perfil y vestido con levita [F-0519]. La Casa vivía un año de estrenos: también en 1950 imprimió en huecograbado el primer billete diseñado en sus talleres, el de 50 centavos conmemorativo de la Constitución de 1949 [F-0519]. Los catálogos identifican esa moneda conmemorativa con los 5, 10 y 20 centavos de cuproníquel de 1950 que llevan la leyenda del Año del Libertador [F-0558, F-0559 · pista].
+
+Lo que no apareció es la norma que la creó. Se buscó en InfoLEG, en el sitio de normativa del Estado, en el SAIJ, en el Boletín Oficial y en el Banco Central. En los resultados figura un "Decreto 21256 / 1950", que salió en búsquedas tanto del Año del Libertador como de las monedas de ese año, pero su texto dio error del servidor las dos veces que se intentó leerlo, y no se sabe qué regula [pendientes-chrome #149].
+
+## 3. El diseño
+
+La cara principal muestra a San Martín viejo, de perfil, con levita [F-0519]; los catálogos agregan que mira a la derecha, sin sombrero, con bigote y corbata [F-0560 · pista]. No se encontró de qué retrato o escultura tomó Baiardi la efigie. Las fichas de 1950 llevan la leyenda del Año del Libertador; una ficha de catálogo del cinco centavos se titula directamente "Año del Libertador General San Martín" [F-0558 · pista]. El mismo catálogo no se pone de acuerdo sobre cuál es el anverso: llama anverso al retrato en el cinco centavos de 1950 y reverso en el veinte centavos del mismo año [F-0558 · pista].
+
+El retrato siguió en las monedas de 1951 en adelante, ya sin la leyenda conmemorativa, y los catálogos atribuyen a Baiardi todos los tipos, incluidos los de acero y el 50 centavos [F-0558, F-0560, F-0562 · pista]. Sin embargo, Baiardi trabajó en el país "hasta 1953, año en que regresó a Italia" [F-0552]; un blog lo hace quedarse cuatro años y dice que en 1952 el Banco de Italia le ofreció el puesto de grabador jefe [F-0554 · a confirmar].
+
+En las piezas de acero, los catálogos distinguen un busto grande, que asignan al 10 y al 20 centavos de 1952–1953 y al 5 centavos de 1953, y un busto pequeño, que asignan al 5 centavos de 1954–1956 [F-0559, F-0560 · pista]. Uno de ellos describe el busto grande como "en alto relieve y de mayor tamaño" que en las emisiones anteriores del tipo [F-0560 · pista].
+
+> **Supuesto.** El busto pequeño de 1954–1956 podría ser un retoque del retrato hecho después de la partida de Baiardi. Se apoya en que Baiardi volvió a Italia en 1953 [F-0552] y en que los catálogos fechan el busto pequeño desde 1954 [F-0560]. Para confirmarlo o descartarlo habría que ver si el busto pequeño conserva su firma y buscar quién grabó en la Casa en 1954.
+
+## 4. La fabricación y la acuñación, año por año
+
+**Una serie, dos metales.** Los catálogos describen dos aleaciones que se superponen. Primero, cuproníquel macizo: el 5 centavos de 1950 pesa 2 gramos y mide 17 mm, con 1,2 mm de espesor; el 20 centavos, 4 gramos, 21 mm (21,30 según otro catálogo) y 1,6 mm; el 5 centavos de 1951–1953, 2 gramos y 17,2 mm; el 10 centavos de 1951–1952, 3 gramos, 19 mm y 1,5 mm, con canto estriado [F-0558, F-0559, F-0560 · pista]. Después, acero revestido, que un imán atrae: el 5 centavos de 1953–1956, 2 gramos, 17 mm, canto liso y 1,35 mm de espesor según un catálogo (1,2 según otro); el 10 centavos de 1952–1953, 3 gramos, 19 mm, canto liso; el 20 centavos de 1952–1953, 4 gramos, 21 mm y 1,6 mm; y el 50 centavos de 1952–1956, 5 gramos, 23 mm y 1,8 mm [F-0558, F-0559, F-0560, F-0561, F-0562 · pista]. Los ejemplares de museo se acercan a esas cifras: un 5 centavos de 1954 de Yale, de acero revestido de cuproníquel, pesa 2,01 gramos y mide 17,25 mm [F-0499]; un 10 centavos de 1953 de Aberdeen, catalogado "Nickel / steel", pesa 3,05 gramos y mide 19 por 1,2 mm [F-0485]. La ceca es la Casa de Moneda de Buenos Aires [F-0519, F-0558 · probable]. No hay dato del eje.
+
+Qué recubría al acero no está claro. El estudio de IFINRA sobre el 50 centavos de 1941 dice que en 1952 lo reemplazaron piezas "de acero enchapado en cuproníquel" con el perfil de San Martín anciano [F-0232 · probable], y la ficha de Yale dice lo mismo del 5 centavos [F-0499]; Numista habla, para el 20 y el 50 centavos, de acero revestido de níquel [F-0558 · pista], y el museo de Aberdeen anota "Nickel / steel" [F-0485]. El cuadernillo del museo del Banco Central resume el período con las tres palabras juntas: piezas "en bronce de aluminio, en acero enchapado en níquel y en cuproníquel", sin fechas [F-0435]. Un estudio numismático va más lejos y dice que toda la "Serie San Martín Anciano" se acuñó "en acero enchapado entre 1950 y 1956" [F-0553 · a confirmar: leído solo por resumen, y contradice a los catálogos para 1950–1951].
+
+Tampoco se sabe de dónde salieron los cospeles de acero, si se importaron o se hicieron en el país, ni quién los enchapaba. Se buscó en español y en inglés; los informes anuales de la Casa de Moneda de los Estados Unidos, que traen estadísticas de acuñación de otros países, no se pudieron leer [pendientes-chrome #135]. Lo único que dice la Casa de Moneda sobre su equipamiento en esos años se refiere a billetes: en 1952 hizo por primera vez entero un billete, el de 1 peso, y en 1954 incorporó una guillocheadora alemana "KAEMPF" [F-0519]. La escasez mundial de níquel de los años de la guerra de Corea aparece en títulos de foros y de la revista *Time*, pero ninguna fuente la vincula con la decisión argentina, y queda como pista.
+
+**Las tiradas.** No se encontró ninguna tirada oficial. La Memoria del Banco Central de 1951 está en un PDF escaneado sin texto [pendientes-chrome #147] y las de 1950 y 1952–1956 no aparecieron en ningún resultado [#137]. Todas las cifras que siguen son de catálogo y sirven solo como pista.
+
+En **1950**, el 20 centavos de cuproníquel habría tenido 86.770.000 piezas, cifra en la que coinciden Numista y foronum [F-0558, F-0559 · pista]; el 5 centavos, 3.460.000, aunque la tabla de Numista es ambigua y tiene una fila "indeterminada" [F-0558 · pista]; del 10 centavos no se obtuvo cifra. Un 10 centavos de 1950 está en el Fitzwilliam Museum de Cambridge [F-0563].
+
+En **1951**, todo era cuproníquel: 34.994.000 piezas de 5 centavos y 98.521.000 de 10 centavos [F-0558, F-0560 · pista]; el 20 centavos no magnético de 1951–1952 existe en los catálogos, pero sin cifra legible [F-0560 · pista].
+
+En **1952** empezó el acero. Llegó el 50 centavos, el primero de ese valor desde el níquel de 1941 [F-0232 · probable], con 29.736.000 piezas [F-0558 · pista]. Los catálogos registran ese año el 10 centavos en los dos metales (67.328.000 de cuproníquel y 33.240.000 de acero) y el 20 centavos también en los dos (12.862.500 de acero), además de 33.110.000 de 5 centavos de cuproníquel [F-0558, F-0559, F-0560 · pista].
+
+En **1953**, el 5 centavos se habría acuñado en los dos metales: 20.129.000 de cuproníquel según Numista y 36.300.000 de acero según foronum y lastdodo [F-0558, F-0559 · pista]. El acero dio 106.685.000 de 10 centavos, 36.892.679 de 20 centavos y 62.814.000 de 50 centavos [F-0558, F-0559, F-0560 · pista]. Ese año Baiardi volvió a Italia [F-0552].
+
+> **Supuesto.** El paso al acero habría sido gradual, con cospeles de los dos metales en uso a la vez durante 1952 y 1953. Se apoya en que los catálogos registran el 10 y el 20 centavos de 1952 y el 5 centavos de 1953 en las dos aleaciones [F-0558, F-0559, F-0560]. Haría falta la Memoria del Banco Central o un informe de la Casa de Moneda con la acuñación por metal.
+
+De **1954 a 1956** la serie fue solo de acero. El 5 centavos de busto pequeño habría tenido 50.640.000 piezas en 1954, 42.200.000 en 1955 y 36.870.000 en 1956 [F-0560 · pista]. El 50 centavos habría llegado a 132.224.000 en 1954, la cifra más alta de la serie en los catálogos, y bajado a 75.490.000 en 1955 y 19.120.000 en 1956 [F-0558 · pista]. Del 10 y el 20 centavos de esos años no se obtuvieron cifras, aunque un catálogo titula una ficha "20 centavos 1954–1956".
+
+No se encontraron estuches, pruebas ni ensayos. El inventario de Ensayos del Museo Janson no tiene, en el tramo revisado, ninguno de 1950–1957 de estos valores; lo más cercano son dos ensayos de 50 centavos de aluminio de 1958 [F-0231].
+
+## 5. La moneda en la calle
+
+No apareció ninguna nota de prensa de 1950 a 1956 sobre las monedas nuevas; se buscó en La Nación, Clarín, *Mundo Peronista* y *Democracia*, y hará falta una hemeroteca. Tampoco aparecieron apodos de época. El nombre que usa hoy la comunidad es "Serie San Martín Anciano" [F-0553 · probable].
+
+Lo que sí se sabe es que estas monedas circularon mucho tiempo. Blanco y Nazarala, que estudiaron las marcas políticas hechas a mano sobre monedas después de 1955, cuentan la serie de San Martín entre las más contramarcadas, y dicen que esas marcas abundan sobre todo entre 1969 y 1971, cuando la moneda ya circulaba como resto [F-0553 · probable]. Ilustran un 50 centavos de 1953 de acero con "PERON" estampado en la cara del retrato [F-0553 · probable]. Las marcas "PV" las asocian sobre todo con la serie siguiente, la de la Libertad [F-0553 · probable].
+
+El acero trajo un problema que el cuproníquel no tenía: se oxida. Un comercio que vende hoy el 50 centavos advierte que las piezas pueden tener rayas, suciedad o daño por oxidación [F-0561 · probable].
+
+## 6. El destino
+
+La serie terminó en 1956. En 1957 la reemplazó una versión "de acero enchapado en níquel" (la Libertad, serie 16) [F-0232 · probable], el mismo año en que el Decreto-Ley 13.126/57, publicado el 29 de octubre, dejó en manos del Directorio del Banco Central la fijación de valores y características de las monedas subsidiarias [F-0453]. No se encontró la norma que cerró la serie de San Martín.
+
+Tampoco hay fuente oficial del fin del curso legal. Los catálogos y un comercio dan como fecha de desmonetización el 1.º de enero de 1970 [F-0558, F-0561 · a confirmar]. La tabla del Banco Central no tiene filas propias para estas monedas: tiene una sola fila de 50 centavos, fechada "1941", con cese el 31 de enero de 1969 y desmonetización el 29 de marzo de 1978, y filas de 5, 10 y 20 centavos fechadas "1896", con ceses el 31 de enero de 1965, el 21 de enero de 1966 y el 31 de enero de 1967 y desmonetizaciones el 1.º de julio de 1965, el 1.º de julio de 1966 y el 1.º de abril de 1967 [F-0257, F-0453]. Blanco y Nazarala publican un cuadro de desmonetización tomado de un boletín del Banco Central de 1967 que incluye el cuproníquel de 1896–1942 y el bronce de aluminio de 1942–1950, pero no esta serie [F-0553 · probable].
+
+> **Supuesto.** Las filas de la tabla del Banco Central cubrirían también las monedas de San Martín, que entonces habrían dejado de tener curso legal el 31/01/1965 (5 c), el 21/01/1966 (10 c), el 31/01/1967 (20 c) y el 31/01/1969 (50 c). Se apoya en que la tabla no tiene otras filas para esas denominaciones del peso moneda nacional [F-0257, F-0453]. Lo contradicen la fecha de 1970 de los catálogos [F-0558] y que el cuadro de Blanco y Nazarala no incluya la serie [F-0553]. Haría falta la norma o la comunicación del Banco Central que fijó el cese.
+
+No se encontraron datos de retiros, fundiciones o exportaciones.
+
+## 7. La vida posterior
+
+Las contramarcas son la marca más visible que dejó la política sobre estas monedas: en los años de la Revolución Libertadora y la Resistencia Peronista se estamparon a mano letras políticas sobre las monedas en circulación, con punzones rudimentarios, y la serie de San Martín, que seguía en la calle, fue de las más usadas para eso [F-0553 · probable].
+
+El mismo taller de grabado dejó otra historia sin terminar. Tras la muerte de Eva Perón en 1952, la Casa de Moneda diseñó cuños con su rostro, obra del "maestro de grabadores" Mario Baiardi, que no llegaron a usarse por el derrocamiento de 1955 [F-0552]. Décadas después se rescataron, y Jorge Nicastro, hijo del maestro Pietro Nicastro y luego Gerente Técnico de la Casa, actualizó esos cuños de los años cincuenta; en el borde inferior del retrato van, en microletra, la firma de Baiardi y las iniciales "J.N." [F-0552]. Según el resumen de un agente, la emisión fue de 1997 [F-0552 · probable]. La prensa italiana cuenta una historia paralela: un boceto de Renato Garrasi para una moneda de 5 pesos con Evita, de 1952–1953, quedó sin acuñar por el golpe del 16 de septiembre de 1955 y se halló por casualidad durante unas refacciones, según la presidenta del Banco Central, Mercedes Marcó del Pont; César Ceccoli había presentado otros cuatro bocetos, rechazados; Garrasi volvió a Italia y diseñó sellos y monedas de 10 y 30 liras [F-0555 · a confirmar]. La misma nota habla de una moneda de 2004 con diseño de Garrasi y 5.000 ejemplares [F-0555 · a confirmar], lo que no coincide con la fecha del museo.
+
+> **Supuesto.** Los cuños de Evita rescatados serían los de la moneda de 1997 por el 50.º aniversario de la Ley 13.010, la del voto femenino. Se apoya en que el museo fecha en 1997 la emisión con los cuños de Baiardi, según el resumen del agente [F-0552], y en que en los resultados de búsqueda aparece una moneda del Banco Central del "50.º aniversario Ley N.º 13.010", que no se leyó. Habría que leer esa página y la del 50.º aniversario de la muerte de Eva Perón (2002).
+
+Hay ejemplares de la serie en museos de Gran Bretaña y Estados Unidos: un 10 centavos de 1950 en el Fitzwilliam Museum [F-0563], un 10 centavos de 1953 en Aberdeen [F-0485] y un 5 centavos de 1954 en Yale [F-0499].
+
+## 8. La moneda hoy
+
+Es una serie abundante y barata. Un comercio europeo vende el 50 centavos de 1952–1956 con año al azar, a 8,95 euros, en estados de Good a Very Fine [F-0561 · probable], y en eBay se vendió un lote de tres 50 centavos de 1954–1955, en Fine a VF, por 1,92 dólares [F-0564 · probable]. No se encontraron resultados de subasta ni censos de PCGS o NGC; se buscó en Heritage, Stack's Bowers, Spink, Künker, Jesús Vico, Áureo & Calicó, Cayón, Tauler & Fau, numisbids y acsearch.
+
+Ninguna fuente señala una fecha escasa. Si se miran solo las tiradas de catálogo, las menores serían el 5 centavos de 1950 (3,46 millones, cifra dudosa), el 20 centavos de acero de 1952 (12,9 millones) y el 50 centavos de 1956 (19,1 millones) [F-0558 · pista]; pero en una serie de acero que se oxida, la rareza real puede estar en el estado más que en la fecha, y eso nadie lo midió todavía.
+
+## 9. Variantes, errores, pruebas y falsificaciones
+
+**El canto del cinco centavos de 1950.** Numista, que cita la numeración del catálogo de referencia, separa un 5 centavos de 1950 con 15 estrías por centímetro (CJ 244.1, "rara") y otro con 21 (CJ 244.2, "común") [F-0558 · a confirmar]. Para identificarlas hay que contar las estrías en un centímetro de canto. La ficha tiene una contradicción: las frecuencias que registran sus usuarios son las inversas, 99 % para la "rara" y 1,4 % para la "común" [F-0558 · pista]. El catálogo de referencia del mercado nombra además variantes de canto grueso, fino e irregular para el 20 centavos de 1950–1951, pero ni Numista ni foronum las registran [F-0558, F-0559], y quedan a revisar.
+
+**Cuproníquel o acero.** En los años en que conviven los dos metales (10 y 20 centavos de 1952, 5 centavos de 1953), la prueba más simple es un imán: el acero es magnético y el cuproníquel no; además, en el 5 y el 10 centavos el cuproníquel tiene canto estriado y el acero liso [F-0559, F-0560 · a confirmar]. En el 20 centavos de acero los catálogos no coinciden: Numista dice estriado y otras fichas, liso [F-0558, F-0560 · pista].
+
+**Busto grande y busto pequeño.** Se distinguen por el tamaño y el relieve del busto; los catálogos ponen el grande en 1952–1953 y el pequeño en el 5 centavos de 1954–1956 [F-0559, F-0560 · a confirmar]. Falta una fuente que diga si también el 10, el 20 y el 50 centavos cambiaron de busto.
+
+**Errores.** Se anunció en eBay un "brockage" (impresión invertida de una cara sobre la otra) de un 10 centavos de 1950, que no se pudo leer [pendientes-chrome #107], y un lote de 50 centavos que "puede tener un error" sin decir cuál [F-0564 · a confirmar]. No se encontraron pruebas ni ensayos.
+
+**Contramarcas y falsificaciones.** Las contramarcas políticas no son variantes de la Casa de Moneda, sino marcas hechas después. Blanco y Nazarala advierten que es difícil separar las de época de las modernas, porque se hacían con punzones simples [F-0553 · probable]. No se encontraron falsificaciones de la serie.
+
+## 10. Cómo se gasta: guía de graduación
+
+Ninguna fuente describe todavía qué se gasta primero en el San Martín anciano. Lo único documentado es el problema típico del acero: oxidación, rayas y suciedad [F-0561 · probable].
+
+> **Supuesto.** En las piezas de acero revestido, el desgaste dejaría a la vista el acero en los puntos altos y, con él, la oxidación. Se apoya en que el acero va recubierto por otra aleación [F-0232, F-0499, F-0558] y en que el comercio advierte daño por oxidación [F-0561]. Haría falta comparar ejemplares en distintos estados o una guía de una graduadora.
+
+## 11. Curiosidades
+
+La serie nació el mismo año que el primer billete diseñado en la Casa de Moneda, el de 50 centavos de la Constitución de 1949 [F-0519]. Cincuenta años después, el 17 de agosto de 2000, el Banco Central emitió un 50 centavos por el 150.º aniversario de la muerte de San Martín, de cobre y aluminio, 5,80 gramos y 25,2 mm, con un millón de piezas y el Libertador de frente; su página no menciona las monedas de 1950 [F-0565]. En 1960, la Ley 15.538 encargó al Instituto Nacional Sanmartiniano llevar registros "numismáticos y filatélicos" y estudiar las "efigies" sanmartinianas [F-0557].
+
+## 12. Lo que todavía no sabemos
+
+Casi todo lo oficial. Faltan la norma que creó las monedas de 1950 (el Decreto 21256/1950 es la pista más concreta), la ley del Año del Libertador, la norma del paso al acero y del 50 centavos, la que cerró la serie y la del cese y la desmonetización. Faltan todas las tiradas oficiales, que deberían estar en las Memorias del Banco Central de 1950 a 1956 o en los informes de la Casa de Moneda de los Estados Unidos. Faltan el origen de los cospeles de acero, el director de la Casa de Moneda en esos años y el modelo del retrato.
+
+Quedan abiertas varias discrepancias: si en 1950–1951 hubo acero o solo cuproníquel [F-0553 frente a F-0558]; si el acero iba enchapado en níquel o en cuproníquel [F-0232, F-0499 frente a F-0558, F-0485]; si los maestros italianos llegaron en 1946 o en 1948 [F-0519 frente a F-0552]; si Baiardi se quedó hasta 1953 o cuatro años [F-0552 frente a F-0554]; las dos cifras del 5 centavos de 1953; el canto del 50 y del 20 centavos de acero; la rareza de las variantes de canto del 5 centavos de 1950; cuál es el anverso; las pequeñas diferencias de diámetro y espesor; y el año de la moneda hecha con los cuños de Evita (1997 o 2004). Siguen sin verificar cuatro supuestos: el alcance de las filas de la tabla del Banco Central, el autor del busto pequeño, el paso gradual al acero y la identidad de la moneda de 1997, más el de la guía de desgaste.
+
+## 13. Cronología
+
+- 1946 · La Casa de Moneda contrata maestros europeos, entre ellos Baiardi, Nicastro, Cerichelli y Garrasi (fecha de la Casa) [F-0519]
+- 1948 · Ingresan Baiardi y el contingente de Pietro Nicastro (fecha del museo del BCRA) [F-0552]
+- 1949-09-23 · Se sanciona la Ley 13.571 (BO 10/10/1949): el BCRA, emisor exclusivo de billetes y monedas [F-0549]
+- 1950 · "Año del Libertador General San Martín", centenario de la muerte de San Martín (1850) [F-0556, F-0565]
+- 1950 · Primer billete diseñado en la Casa de Moneda (50 c de la Constitución de 1949) [F-0519]
+- 1950 · Primera moneda conmemorativa de la Casa, de Baiardi, con San Martín anciano [F-0519]
+- 1950-08-04 · Ley 13.922 cerrada "en el Año del Libertador General San Martín" (BO 22/08/1950) [F-0556]
+- 1952 · Primer 50 c de acero enchapado con San Martín anciano [F-0232 · probable]
+- 1952 · Muerte de Eva Perón; la Casa diseña cuños con su rostro, que no se usan [F-0552]
+- 1953 · Baiardi vuelve a Italia [F-0552]
+- 1954 · La Casa incorpora una guillocheadora "KAEMPF" [F-0519]
+- 1955 · Derrocamiento de Perón; quedan sin usar los cuños de Evita [F-0552]
+- 1956 · Última fecha de la serie en los catálogos [F-0558, F-0560 · pista]
+- 1957 · La sucede una moneda de acero enchapado en níquel (serie 16) [F-0232 · probable]
+- 1957-10-29 · Decreto-Ley 13.126/57 en el BO: el Directorio del BCRA fija las características de la moneda subsidiaria [F-0453]
+- 1960-09-30 · Ley 15.538: el Instituto Nacional Sanmartiniano, a cargo de registros numismáticos sanmartinianos [F-0557]
+- 1969–1971 · Mayor profusión de contramarcas peronistas en monedas en circulación [F-0553 · probable]
+- 1970-01-01 · Desmonetización según los catálogos [F-0558 · a confirmar]
+- 2000-08-17 · 50 c del 150.º aniversario de la muerte de San Martín [F-0565]
+- 2011-09-03 · La prensa italiana informa el hallazgo del boceto de Evita de Garrasi [F-0555 · a confirmar]
