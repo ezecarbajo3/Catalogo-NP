@@ -2505,6 +2505,7 @@ Formato de cada entrada:
 - Revisión 2026-11-27 (serie 13, investigación 1; dos lecturas de agente por resumen, primeros 100.000 caracteres): regs. 27 y 28, ensayos de 1935 de 2 c (cobre, 3,3 g, 20,2 mm) y 1 c (1,5 g, 16,1 mm), con el valor "entre dos ramas de laurel con frutos", "Ensayo presentado por Casa de Moneda de la Nación, como muestra para diseño de monedas de la línea Peso Moneda Nacional"; sin ensayos de 1 o 2 c de 1938–1950 en ese tramo. Usada también en serie 13.
 - Usada también en serie 14 (2026-11-28).
 - Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, tramos 300.000–400.000 y 400.000–500.000 por resumen): el tramo final trata de la reforma de 1969 (Ley 18.188) y fichas de ≈1970–1975 (ej. 1 peso Ley 18.188 de 1975, bronce, 5,1 g, 22,3 mm); ninguna ficha de 1939–1952, de bronce de aluminio ni con "Bazor". Inventario leído completo.
+- Revisión 2026-11-29 (serie 15, investigación 1; agente de la ronda 1, nivel 1, tramo 200.000–300.000 por resumen): sin ensayos de 1950–1957 de 5, 10, 20 o 50 c en ese tramo; fichas 71 y 72, 50 c de aluminio de 1958 (1,8 g, 23 mm; reverso "50 / CENTAVOS"). Constancia para la serie 15.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2527,6 +2528,7 @@ Formato de cada entrada:
 - Revisión 2026-11-27 (serie 12, revisión; lectura web-fetch pedida por la sesión principal, literal): sección "La provisión de cospeles": "Hasta enero de 1942 se recibieron remesas en Buenos Aires, pero a fines de abril se conoció la noticia del hundimiento del buque de carga “Texan”"; nota 7: "El carguero estadounidense SS Texan fue hundido el 11 de marzo de 1942, al este de la Isla de Cuba por el submarino alemán U-126" ... "Había zarpado del puerto de New York cargado de metales rumbo a las ciudades de Río de Janeiro, Montevideo y Buenos Aires" ... "La embarcación cubana Yo Yo rescató con vida a la mayoría de la tripulación". Cuadro, fila 1941: "1941 11.044.714 8.044.700 7.771.513 3.014.153 -" (nota 9: Memoria de Hacienda 1941, t. III, p. 166); "estas cifras provienen de diferentes dependencias y puede haber una aparente contradicción". El artículo no menciona 1969 ni 1978.
 - Revisión 2026-11-27 (serie 13, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, literal): "Por requerimiento al Banco Central de varias entidades comerciales e industriales, en 1939 se acuñaron nuevas monedas de cobre de 1 y 2 centavos, de 2 y 3 gramos de peso respectivamente"; licitación del 3/05/1939 "entre empresas argentinas y europeas para la provisión de cospeles de cobre, para las monedas de 1 y 2 centavos"; "En 1940 se remitieron los cospeles de cobre y de níquel puro para acuñar las monedas de 1, 2 y 50 centavos." No dice quién ganó la licitación del cobre ni da cantidades de 1 y 2 c; no menciona el Decreto 29.159. Otras citas literales de la misma lectura: "En 1896 habían comenzado a circular monedas de cuproníquel de 5, 10 y 20 centavos, pero dejaron de acuñarse las piezas de cobre de 1 y 2 centavos"; "tuvo que prescindir en septiembre de 1939 de las importaciones de metal de Alemania y reemplazarlas hasta principios de 1942, por las provisiones de níquel y cobre de los Estados Unidos"; "emitiendo en 1942 nuevas piezas de bronce y aluminio, con la provisión de los cospeles en fundiciones y fábricas de nuestro país". Usada también en serie 13.
 - Revisión 2026-11-28 (serie 14, investigación 1; agente de la ronda 1, nivel 2, citas breves sin página): tras la noticia del hundimiento del "Texan", "la gente acaparó las monedas para prevenir el faltante de cambio"; epílogo: "monedas de bronce y aluminio, fabricadas con cospeles de industria argentina"; "Luciano Bazor, de la Monnaie de París"; no nombra fundiciones ni da tiradas del bronce de aluminio; cita la Memoria del Departamento de Hacienda 1942, t. III, pp. 270, 287 y 291, para sus cifras de 1942 (del 50 c). Usada también en serie 14.
+- Revisión 2026-11-29 (serie 15, investigación 1; agentes de la ronda 1 y 2, por resumen): epílogo: el 50 c de níquel "fue reemplazado en 1952, por la emisión de las piezas del mismo valor de acero enchapado en cuproníquel", con el perfil de San Martín anciano; en 1957, otra versión "de acero enchapado en níquel". Sin norma, tiradas ni cese. Usada también en serie 15.
 
 ### F-0233
 - Título: "La Compañía Sudamericana de Billetes de Banco" y "Cartas de lectores"; reseña de *Cartas E. Oudiné* — Cuadernos de Numismática y Ciencias Históricas, t. XXIX, n.º 125 (diciembre de 2009)
@@ -2804,6 +2806,7 @@ Formato de cada entrada:
 - Revisión 2026-11-27 (serie 12, investigación 1; lectura web-fetch pedida por la sesión principal desde su propia búsqueda, literal): una sola fila de monedas de 50 c del peso moneda nacional: "| 50 centavos | 1941 | 31/01/1969 | 29/03/1978 |"; billetes de 50 c: "(1) | 19/5/1942 | 31/12/1960 | 31/12/1962" y "(2) | 27/2/1950 | 31/12/1960 | 29/12/1962"; la página no menciona el níquel ni la norma de cese o desmonetización. Usada en serie 12.
 - Revisión 2026-11-27 (serie 13, investigación 1; agentes de la ronda 1 y 2, por resumen): filas "1 centavo" y "2 centavos" con emisión 1882, cese 21/04/1959 y desmonetización 02/01/1960; ninguna fila para las piezas de 1939–1950; sin norma ni metal. Usada también en serie 13.
 - Usada también en serie 14 (2026-11-28).
+- Revisión 2026-11-29 (serie 15, investigación 1; agente de la ronda 2, por resumen): el resumen no trajo filas propias de las monedas de 1950–1956; según lecturas anteriores, la tabla solo tiene la fila de 50 c "1941" y las de 5, 10 y 20 c "1896" (ver supuesto en la serie 12). Usada también en serie 15.
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -5133,6 +5136,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-25 (agente de la ronda 1, nivel 4, investigación 2; resumen de WebFetch)
 - Cita clave: "Copper nickel", 2,31 g, "19 mm", espesor ≈1,2 mm; sin fecha ni procedencia. (El objeto 88020, ABDMS073534, es un 10 c de 1953, "Nickel / steel", 3,05 g, 19 × 1,2 mm: fuera de la serie.)
 - Usada en: serie 10
+- Usada también en serie 15 (2026-11-29): objeto 88020 (ABDMS073534), 10 c de 1953, "Nickel / steel", 3,05 g, 19 × 1,2 mm (según la lectura de la serie 10); la ficha 88020 y la 95370 aparecieron otra vez en resultados, sin releer.
 
 ### F-0486
 - Título: "Argentina 1913 R Top 3 10 Centavos VF-EF (VF-30)" (título de producto)
@@ -5279,6 +5283,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-26 (agente de nivel 1, lectura por resumen)
 - Cita clave: 5 c de 1954 con San Martín, acero revestido de cuproníquel, 2,01 g, 17,25 mm (no es de la serie 11; sirve para la serie 15).
 - Usada en: serie 11 (descartada)
+- Usada también en serie 15 (2026-11-29): 5 c de 1954 con San Martín, acero revestido de cuproníquel, 2,01 g, 17,25 mm.
 
 ### F-0500
 - Título: [Artículo sobre los "níqueles" de la Ley 3321, 1896–1942; título ilegible en la extracción] — *El Telégrafo del Centro*, año 23, n.º 73 (marzo de 2019), pp. 8–10
@@ -5487,6 +5492,7 @@ Formato de cada entrada:
 - Usada en: serie 12
 - Revisión 2026-11-28 (serie 14, investigación 1; agentes de la ronda 1, niveles 1 y 2): 1942: "La Casa incorpora a sus talleres las primeras máquinas calcográficas" (billetes); 1944: "El 27 de diciembre se inaugura el actual edificio de Casa de Moneda Argentina"; 1950: se acuña la primera moneda conmemorativa, obra de Mario Baiardi (paráfrasis). No nombra directores ni el bronce de aluminio. Usada también en serie 14.
 - Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, paráfrasis con citas parciales): sin entradas de 1940 ni 1941; 1942, máquinas calcográficas y billetes grabados en acero, fabricados en Inglaterra, a un color; 1944, edificio en terrenos fiscales de Puerto Nuevo (hoy Retiro); 1946, contrata técnicos y artistas europeos para formar personal y lograr independencia de establecimientos extranjeros: "Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi"; 1948, Primer Plan Quinquenal, "se cambia el sistema de impresión calcográfica húmeda por seca"; 1949, "La Casa imprime los primeros sellos postales calcográficos"; 1950, "Se imprime en huecograbado el primer billete diseñado en Casa de Moneda" (50 centavos, alusivo a la Constitución de 1949, verificado por el auditor) y Baiardi diseña una moneda conmemorativa con San Martín anciano; 1952, primer billete de 1 peso diseñado e impreso íntegramente en la Casa. No menciona Bazor ni el bronce de aluminio. Usada también en serie 14.
+- Revisión 2026-11-29 (serie 15, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, literal): 1950: "Ese mismo año se acuña la primera moneda conmemorativa confeccionada por Mario Baiardi que porta la figura de San Martín anciano, de perfil y vistiendo levita."; 1952: primer billete hecho íntegramente en la Casa (1 peso m$n, "circuló a partir de 1952"); 1954: máquina guillocheadora "KAEMPF" modelo "NOVA", alemana. Sin entradas de 1947, 1951, 1953, 1955, 1956 ni 1957; no menciona monedas de acero. Usada también en serie 15.
 
 ### F-0520
 - Título: Argentina 50 centavos 1941 (KM 39), ficha de catálogo con foto de NumisCorner (coin5761)
@@ -5809,3 +5815,153 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 3; por resumen)
 - Cita clave: 20 c 1950 sin stock; valores F 0,15 / VF 0,50 / EF 1,50 / AU 3,00 / UNC 6,00 / BU 7,50 USD; "Previously KM# 17". Existe también ficha del 20 c 1945 (item=24207), no leída.
 - Usada en: serie 14
+
+### F-0552
+- Título: La escultura en las monedas y los billetes de la República Argentina (mayo de 2006)
+- Autor / institución: Natalia J. Dergam Dylon y Daniel A. Rey — Museo Histórico y Numismático "Dr. José Evaristo Uriburu (h)", Banco Central de la República Argentina (serie BCRA y Vos)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/BCRAyVos/2006_escultura_mon_bill.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (publicación institucional del museo del BCRA)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 2, por resumen; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, citas literales)
+- Cita clave: nota 12 (p. 22): "El escultor y grabador italiano Mario Baiardi nació en Valenza en 1909. Ingresó en la Casa de Moneda Argentina en 1948"; "Trabajó en nuestro país hasta 1953, año en que regresó a Italia, donde falleció en 1972." p. 15: tras la muerte de Eva Perón en 1952 la Casa de Moneda diseñó cuños con su rostro, "que no llegaron a utilizarse" por el derrocamiento de 1955; los cuños eran del "maestro de grabadores Mario Baiardi". Nota 13: Pietro Nicastro vino en el contingente de 1948; su hijo Jorge Nicastro llegó a Gerente Técnico de la Casa de Moneda. No menciona las monedas de San Martín de 1950–1956, el "Año del Libertador" ni a Cerichelli o Garrasi.
+- Usada en: serie 15
+
+### F-0553
+- Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
+- Autor / institución: Blanco, S. y Nazarala, D.
+- URL: https://digitum.um.es/digitum/bitstream/10201/66428/1/Blanco_Nazarala.pdf ; copia: https://monedasuruguay.com/bib/hecate/hecate05.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-11-29 (agentes de la ronda 1, nivel 2, y de la ronda 2, por resumen; citas a verificar contra el PDF)
+- Cita clave: p. 162: "«Serie San Martín Anciano», acuñadas en acero enchapado entre 1950 y 1956" (5, 10, 20 y 50 c, CJ 223–251), de las más frecuentes con contramarcas peronistas; p. 163, fig. 12: "50 centavos 1953. Acero enchapado. Contramarca «PERON» en anverso. CJ: #224."; contramarcas "rudimentarias", hechas con punzones; vistas en monedas posteriores a 1955, más profusas "entre 1969 y 1971"; las "PV" son frecuentes en la "Serie Libertad". Su cuadro de desmonetización (Boletín Estadístico del BCRA de diciembre de 1967, vía Madonna) no incluye esta serie. Cita a Janson 2011 y a Madonna (2017/2018), "Novedades sobre los anversos en las amonedaciones Moneda Nacional y Pesos Ley 18.188".
+- Usada en: serie 15
+
+### F-0554
+- Título: "Biography: Mario Baiardi" (blog Stamp Engravers, marzo de 2017)
+- Autor / institución: blog de grabadores filatélicos (anónimo)
+- URL: https://stampengravers.blogspot.com/2017/03/biography-mario-baiardi.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 2; por resumen)
+- Cita clave (paráfrasis): nació el 19/08/1909 en "Valinza" (Valenza); estudió escultura y grabado, después en Turín y Roma; en 1938 grabó un sello aéreo del Vaticano (San Pedro); llegó a la Casa de Moneda argentina en 1948 con otros grabadores italianos para fundar una escuela; estuvo cuatro años; Nicastro lo consideraba "un fenómeno"; en 1952 el Banco de Italia le ofreció el puesto de grabador jefe; murió en 1972.
+- Usada en: serie 15
+
+### F-0555
+- Título: "Argentina, trovato bozzetto di artista italiano per moneta Evita" (3/09/2011)
+- Autor / institución: Lorenzo Briotti — Blitz Quotidiano (archivio)
+- URL: https://archivio.blitzquotidiano.it/cronaca-mondo/argentinatrovato-bozzetto-artista-italiano-per-moneta-evita-951173
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual)
+- Consultada: 2026-11-29 (agentes de la ronda 1, nivel 2, y de la ronda 2; por resumen)
+- Cita clave (paráfrasis): boceto de Renato Garrasi para una moneda de 5 pesos con Evita, encargado en 1952–1953, no acuñado por el golpe del 16/09/1955; hallado "per caso" en obras de refacción (según Mercedes Marcó del Pont, presidenta del BCRA); Garrasi trabajaba en la Casa de Moneda desde 1948 con otros italianos (según Juan Castillo, jefe de grabado), luego volvió a Italia y diseñó sellos y monedas de 10 y 30 liras; César Ceccoli presentó otros cuatro bocetos rechazados. Da una moneda de 2004 con diseño de Garrasi, 5.000 ejemplares, "por los 50 años" (dato dudoso).
+- Usada en: serie 15
+
+### F-0556
+- Título: Ley 13.922 (presupuesto 1951–1952), texto
+- Autor / institución: Congreso de la Nación — argentina.gob.ar / InfoLEG
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-183905/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 1; lectura directa)
+- Cita clave: fórmula de cierre "a 4 de agosto del Año del Libertador General San Martín, 1950"; sancionada el 4/08/1950, BO 22/08/1950 (n.º 16.718). No regula monedas ni medallas: solo prueba el uso oficial de la leyenda.
+- Usada en: serie 15
+
+### F-0557
+- Título: Ley 15.538 (Instituto Nacional Sanmartiniano, 30/09/1960), texto
+- Autor / institución: Congreso de la Nación — argentina.gob.ar / InfoLEG
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-298743/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 1; lectura directa)
+- Cita clave: art. 2, incisos d y e: encarga registros "numismáticos y filatélicos" y estudiar "las efigies, distintivos y emblemas" sanmartinianos. No menciona las monedas de 1950.
+- Usada en: serie 15
+
+### F-0558
+- Título: Numista — fichas 4834 (5 c 1950, KM 43), 4577 (20 c 1950, KM 45), 3242 (5 c 1951–1953, KM 46), 8092 (20 c 1952–1953, KM 48a) y 3258 (50 c 1952–1956, KM 49)
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/4834 ; https://pl.numista.com/4577 ; https://numista.com/3242 ; https://numista.com/8092 ; https://pl.numista.com/3258
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (SOLO PISTA)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 4; lectura directa)
+- Cita clave: 5 c 1950: CJ 244, cuproníquel, 2 g, 17 mm, 1,2 mm, grabador Mario Baiardi, tirada 3.460.000 (tabla ambigua, con una fila "Undetermined"); variantes CJ 244.1 "rara" (15 estrías/cm) y 244.2 "común" (21/cm), con frecuencias de usuarios invertidas (99 % / 1,4 %). 20 c 1950: CJ 228, Schön 48, cuproníquel, 4 g, 21 mm, 1,6 mm, Baiardi, tirada 86.770.000, sin variantes de canto; pone el retrato como reverso. 5 c 1951–1953: 2 g, 17,2 mm, 1,2 mm; 1951: 34.994.000; 1952: 33.110.000; 1953: 20.129.000. 20 c 1952–1953 acero revestido de níquel: 4 g, 21 mm, 1,6 mm; 1952: 12.862.500; 1953: 36.892.679. 50 c 1952–1956: níquel sobre acero, 5 g, 23 mm, 1,8 mm, CJ 223–227, Schön 52; 1952: 29.736.000; 1953: 62.814.000; 1954: 132.224.000; 1955: 75.490.000; 1956: 19.120.000; canto liso y moleteado en la misma ficha. Todas: desmonetización 1/01/1970.
+- Usada en: serie 15
+
+### F-0559
+- Título: foronum, catálogo — fichas n-1521 (20 c 1950), n-1525 (10 c 1952–1953) y n-1535 (5 c 1953); y lastdodo, "Argentina 5 centavos 1953 steel clad with copper-nickel" (ítem 3697009)
+- Autor / institución: foronum (catálogo) y LastDodo (catálogo de coleccionistas)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1521-20-centavos ; https://en.foronum.com/coins-catalog/argentina/n-1525-10-centavos/coins-catalog ; https://en.foronum.com/coins-catalog/argentina/n-1535-5-centavos ; https://www.lastdodo.com/en/items/3697009-argentina-5-centavos-1953-steel-clad-with-copper-nickel
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (SOLO PISTA)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 4; lectura directa)
+- Cita clave: 20 c 1950, KM 45, 86.770.000, 4 g, 21,30 mm, canto "ribbed". 10 c 1952–1953, KM 47, acero niquelado, 3 g, 19 mm, canto liso, "busto grande, magnética"; 1952: 33.240.000; 1953: 106.685.000. 5 c 1953, KM 46, cuproníquel sobre acero, 2 g, 17 mm, canto liso, "Busto del General San Martín grande - Magnética", 36.300.000. Lastdodo: KM 46a, Schön 49a.1, 36.300.000, 2 g, 17 mm, 1,35 mm, canto liso; distingue KM 46 (cuproníquel macizo) de KM 46a (acero revestido).
+- Usada en: serie 15
+
+### F-0560
+- Título: numisquare — fichas "10 centavos larger head smooth edge 1952–1953" (3038069660), "10 centavos reeded edge" (3724907890), "5 centavos smaller head smooth edge 1954–1956" (7300799490) y "20 centavos non magnetic reeded edge 1951–1952" (5381278590)
+- Autor / institución: numisquare (catálogo, en parte tras registro)
+- URL: https://www.numisquare.com/10-centavos-larger-head-smooth-edge-1952-1953-3038069660.html ; https://www.numisquare.com/10-centavos-reeded-edge-3724907890.html ; https://www.numisquare.com/5-centavos-smaller-head-smooth-edge-1954-1956-7300799490.html ; https://www.numisquare.com/20-centavos-non-magnetic-reeded-edge-1951-1952-5381278590.html
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (SOLO PISTA)
+- Consultada: 2026-11-29 (agentes de la ronda 1, niveles 3 y 4; lectura directa, datos parciales por registro)
+- Cita clave: 10 c busto grande 1952–1953: 33.240.000 / 106.685.000, 3 g; busto "en alto relieve y de mayor tamaño que en emisiones anteriores del mismo tipo". 10 c cuproníquel canto estriado: 1951: 98.521.000; 1952: 67.328.000; 3 g, 19 mm, 1,5 mm, Baiardi, KM 47, Schön 50. 5 c busto pequeño 1954–1956: CJ 249 (1954) 50.640.000; CJ 250 (1955) 42.200.000; CJ 251 (1956) 36.870.000; "cabeza más pequeña" (dice que mira a la izquierda, probable error). 20 c no magnético 1951–1952: busto a la derecha, sin sombrero, con corbata, grabador Baiardi. En resultados: "20 Centavos magnetic; larger head; smooth edge 1952–1953" (también coin-identifier 1479) y "5 centavos larger head smooth edge 1953" (1512866580).
+- Usada en: serie 15
+
+### F-0561
+- Título: Hobby of Kings — "Argentina 50 centavos coin José San Martín 1952–1956"
+- Autor / institución: Hobby of Kings (comercio)
+- URL: https://www.hobbyofkings.eu/products/argentina-50-centavos-coin-jose-san-martin-1952-1956
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 3; por resumen)
+- Cita clave (paráfrasis): se vende con año al azar, 8,95 €, estados "Good a Very fine"; advierte que puede tener rayas, suciedad u "oxidation damage"; acero niquelado, 23 mm, 1,8 mm, 5 g, canto liso; desmonetizada 1/1/1970 (dato de comercio).
+- Usada en: serie 15
+
+### F-0562
+- Título: coin-brothers — ficha coin5762 (50 c 1952–1956, foto de NumisCorner)
+- Autor / institución: coin-brothers (catálogo y mercado)
+- URL: https://coin-brothers.com/catalog/coin5762
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (SOLO PISTA)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 3; por resumen)
+- Cita clave: retrato atribuido a Mario Baiardi; acero revestido de níquel, 5 g, 23 mm, 1,8 mm; KM 49, CJ 223–227, sin explicar variantes.
+- Usada en: serie 15
+
+### F-0563
+- Título: Fitzwilliam Museum — "10 centavos", 1950, CM.438-1997 (objeto 270090)
+- Autor / institución: Fitzwilliam Museum, Universidad de Cambridge
+- URL: https://data.fitzmuseum.cam.ac.uk/id/object/270090
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (registro de museo)
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 1; versión txt, solo título, fecha y número)
+- Cita clave: "10 centavos", "1950", CM.438-1997; sin peso ni metal en la versión leída. (CM.436-1997, 20 c de 1949, ya figura descartado en otra ficha del mismo museo.)
+- Usada en: serie 15
+
+### F-0564
+- Título: eBay.de, ítem 225815528158 — lote de tres 50 c 1954–1955, "1 MAY HAVE A ERROR"
+- Autor / institución: eBay (vendedor particular)
+- URL: https://www.ebay.de/itm/225815528158
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 3; por resumen)
+- Cita clave: tres 50 c de 1954–1955, "Fine a VF", sin graduar, USD 1,92; no describe el error.
+- Usada en: serie 15
+
+### F-0565
+- Título: BCRA — "150th Anniversary of General San Martín's Death" (moneda de 2000)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/en/150th-anniversary-coin-death-of-general-saint-martin/ ; https://www.bcra.gob.ar/150-aniversario-fallecimiento-gral-san-martin/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-29 (agente de la ronda 1, nivel 1; lectura directa)
+- Cita clave: 50 c de 2000, Cu 92 / Al 8, 5,80 g, 25,2 mm, 1.000.000 acuñadas, 17/08/2000; anverso San Martín de frente con "1850" y "2000". No menciona las monedas de 1950. (La página "Piezas destacadas: El Libertador" tampoco trae nada de 1950–1956.)
+- Usada en: serie 15
+
+### F-0566
+- Título: IFINRA — "Monedas no emitidas" (2013)
+- Autor / institución: Instituto Federal de Investigadores Numismáticos (IFINRA)
+- URL: https://ifinra.org/wp-content/uploads/2022/05/monedas-no-emitidas-2013-publicar8802-pdf.io_.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-11-29 (agente de la ronda 2; por resumen)
+- Cita clave: constancia negativa: trata solo de 25 y 50 c fechados 2013 (acero revestido de cuproníquel) y 2 pesos 2017; nada de 1950–1956 ni del boceto de Evita.
+- Usada en: serie 15 (constancia)
