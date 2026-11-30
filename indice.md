@@ -33,7 +33,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 | 13 | 2 y 1 centavo bronce / cobre | 1939–1950 | 174–195 | 1i+1r | 1i+1r | completa | monedas/1-peso-moneda-nacional/13-2-y-1-centavo-bronce-1939-1950.md |
 | 14 | 20, 10 y 5 centavos bronce de aluminio | 1942–1950 | 196–222 | 2i+1r | 2i+1r | completa | monedas/1-peso-moneda-nacional/14-20-10-5-centavos-bronce-aluminio-1942-1950.md |
 | 15 | 50, 20, 10 y 5 centavos San Martín (cuproníquel y acero enchapado; Año del Libertador) | 1950–1956 | 223–251 | 2i+1r | 2i+1r | completa | monedas/1-peso-moneda-nacional/15-san-martin-50-a-5-centavos-1950-1956.md |
-| 16 | 1 peso a 5 centavos "Libertad" acero enchapado | 1957–1962 | 252–273 | 2i+1r | 1i | en investigación | monedas/1-peso-moneda-nacional/16-libertad-1-peso-a-5-centavos-1957-1962.md |
+| 16 | 1 peso a 5 centavos "Libertad" acero enchapado | 1957–1962 | 252–273 | 2i+1r | 2i | a revisar | monedas/1-peso-moneda-nacional/16-libertad-1-peso-a-5-centavos-1957-1962.md |
 | 17 | 1 peso Sesquicentenario de la Revolución de Mayo | 1960 | 274 | 1i+1r | — | pendiente | monedas/1-peso-moneda-nacional/17-1-peso-25-de-mayo-1960.md |
 | 18 | 5 pesos Fragata Presidente Sarmiento | 1961–1968 | 289–295 | 1i+1r | — | pendiente | monedas/1-peso-moneda-nacional/18-5-pesos-fragata-sarmiento-1961-1968.md |
 | 19 | 10 pesos "El Resero" y 10 pesos Sesquicentenario de la Independencia (1966) | 1962–1968 | 281–288 | 1i+1r | — | pendiente | monedas/1-peso-moneda-nacional/19-10-pesos-resero-1962-1968.md |
