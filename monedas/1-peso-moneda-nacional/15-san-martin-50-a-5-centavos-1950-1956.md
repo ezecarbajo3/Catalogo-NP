@@ -5,16 +5,16 @@ sistema: "peso moneda nacional"
 anios: "1950–1956"
 denominaciones: ["50 centavos", "20 centavos", "10 centavos", "5 centavos"]
 metal: "cuproníquel (1950–1953) y acero revestido / enchapado (1952–1956), según catálogos; a confirmar con fuente oficial"
-km: ["KM 43", "KM 44", "KM 45", "KM 46", "KM 46a", "KM 47", "KM 48", "KM 48a", "KM 49", "KM 51", "KM 52"]
-estado: a revisar
-sesiones: [i1 2026-11-29, i2 2026-11-29]
-ultima_actualizacion: "2026-11-29"
+km: ["KM 43", "KM 44", "KM 45", "KM 46", "KM 46a", "KM 47", "KM 47a", "KM 48", "KM 48a", "KM 49", "KM 51", "KM 52"]
+estado: completa
+sesiones: [i1 2026-11-29, i2 2026-11-29, r 2026-11-30]
+ultima_actualizacion: "2026-11-30"
 ---
 
 # 50, 20, 10 y 5 centavos San Martín, 1950–1956
 
 ## Resumen
-Monedas subsidiarias del peso moneda nacional con el perfil de San Martín anciano, obra del grabador italiano Mario Baiardi. Empezaron en 1950, el "Año del Libertador General San Martín" (centenario de su muerte), como la primera moneda conmemorativa de la Casa de Moneda, y siguieron con el mismo retrato hasta 1956, la última fecha de los catálogos. Los catálogos describen dos metales que se superponen: cuproníquel (1950–1953) y acero revestido o enchapado, magnético (1952–1956), al que se sumó en 1952 un 50 c. Ninguna norma de creación, de cambio de metal ni tirada oficial apareció todavía: las tiradas son de catálogo (pista). La serie tiene variantes de canto (5 c 1950) y de tamaño del busto (acero 1952–1956) que esta base empieza a ordenar. Tras la investigación 2 la tabla de tiradas de catálogo queda casi completa, y la fecha de desmonetización de los catálogos (1/01/1970) coincide con el comienzo de la línea del peso ley 18.188 en las normas del BCRA.
+Monedas subsidiarias del peso moneda nacional con el perfil de San Martín anciano, obra del grabador italiano Mario Baiardi. Empezaron en 1950, el "Año del Libertador General San Martín" (centenario de su muerte), como la primera moneda conmemorativa de la Casa de Moneda, y siguieron con el mismo retrato hasta 1956, la última fecha de los catálogos. Los catálogos describen dos metales que se superponen: cuproníquel (1950–1953) y acero revestido o enchapado, magnético (1952–1956), al que se sumó en 1952 un 50 c. Ninguna norma de creación, de cambio de metal ni tirada oficial apareció todavía: las tiradas son de catálogo (pista). La serie tiene variantes de canto (5 c 1950) y de tamaño del busto (acero 1952–1956) que esta base empieza a ordenar. Tras la investigación 2 la tabla de tiradas de catálogo queda casi completa, y la fecha de desmonetización de los catálogos (1/01/1970) coincide con el comienzo de la línea del peso ley 18.188 en las normas del BCRA. La revisión sumó un estudio que fecha en 1953 el cambio de metal del 10 y el 20 c y hace del daguerrotipo de 1848 el antecedente del retrato, la primera fuente (un catálogo, pista) que separa el canto del 20 c de 1951, contramarcas "PV" documentadas sobre piezas de 1954 y fechas de cese de catálogo iguales a las de la tabla del BCRA.
 
 ---
 
@@ -24,17 +24,19 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 
 ## Normativa
 - **Norma de creación de las monedas de 1950:** no se encontró. Se buscó en InfoLEG, argentina.gob.ar/normativa, SAIJ, Boletín Oficial y BCRA (investigación 1). En los resultados aparece un "Decreto 21256 / 1950" (normas 190147 y 190144 de argentina.gob.ar) que dio server_error dos veces; no se sabe qué regula [pendientes-chrome #149] · a confirmar. Investigación 2: la ficha 190147 volvió a dar server_error (dos agentes); SAIJ y el Boletín Oficial histórico no aparecieron en resultados y la ficha 190144 tampoco · constancia.
-- **Ley del "Año del Libertador General San Martín":** no se encontró su número ni su texto. La pista "Ley 13.661" no apareció en ningún resultado (ni confirmada ni descartada), tampoco en la investigación 2 (dos búsquedas más). La fórmula se usaba oficialmente en las leyes de 1950: la Ley 13.922 (presupuesto 1951–1952), sancionada el 4/08/1950 y publicada en el BO el 22/08/1950, cierra "a 4 de agosto del Año del Libertador General San Martín, 1950" [F-0556] · confirmado (uso oficial de la leyenda; la ley no trata de monedas).
-- **Cambio al acero (1952) y 50 c de acero:** no se encontró la norma. IFINRA (Rey) dice que el 50 c de níquel de 1941 "fue reemplazado en 1952" por piezas del mismo valor "de acero enchapado en cuproníquel" con el perfil de San Martín anciano [F-0232] · probable.
+- **Ley del "Año del Libertador General San Martín":** no se encontró su número ni su texto. La pista "Ley 13.661" no apareció en ningún resultado (ni confirmada ni descartada), tampoco en la investigación 2 (dos búsquedas más). La fórmula se usaba oficialmente en las leyes de 1950: la Ley 13.922 (presupuesto 1951–1952), sancionada el 4/08/1950 y publicada en el BO el 22/08/1950, cierra "a 4 de agosto del Año del Libertador General San Martín, 1950" [F-0556] · confirmado (uso oficial de la leyenda; la ley no trata de monedas). Revisión: otra búsqueda ("ley 13.661 declara", Año del Libertador 1950) devolvió solo resultados genéricos (Memorias de Cancillería 1949–1951, sin leer) · constancia.
+- **Cambio al acero (1952) y 50 c de acero:** no se encontró la norma. IFINRA (Rey) dice que el 50 c de níquel de 1941 "fue reemplazado en 1952" por piezas del mismo valor "de acero enchapado en cuproníquel" con el perfil de San Martín anciano [F-0232] · probable (releído por resumen en la revisión: sin motivo del cambio, tiradas ni Baiardi). Un artículo de *El Reverso* da el 50 c "en acero recubierto de cuproníquel" desde 1952 y dice que "en 1953 se cambia de aleación también" el 10 y el 20 c [F-0577] · a confirmar (por resumen; contradice a los catálogos, que ya dan acero en 1952; ver Discrepancias).
 - **Marco legal del período:** la Ley 13.571 (sancionada el 23/09/1949, BO 10/10/1949) hizo al BCRA "encargado exclusivo de la emisión de billetes y monedas metálicas" [F-0549, F-0453] · probable (fechas de la ficha oficial, leída por resumen; la frase, de F-0453 p. 64, también por resumen). El Decreto-Ley 13.126/57 (BO 29/10/1957) dejó al Directorio del BCRA la fijación de valores y características de "billetes y monedas subsidiarias" [F-0453] · probable (leído por resumen; contexto del fin de la serie).
 - **Fin de la serie:** la última fecha en los catálogos es 1956 [F-0558, F-0560] · pista. Para 1957, IFINRA da un 50 c "con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" [F-0232] · probable. Norma no encontrada. Ver supuesto sobre la serie 16.
-- **Cese de curso legal y desmonetización:** sin fuente oficial propia. Los catálogos y un comercio dan desmonetización el 1/01/1970 [F-0558, F-0561] · a confirmar (pista). La tabla del BCRA tiene una sola fila de 50 c ("1941", cese 31/01/1969, desmonetización 29/03/1978) y filas de 5, 10 y 20 c fechadas "1896" (cese 31/01/1965, 21/01/1966 y 31/01/1967; desmonetización 01/07/1965, 01/07/1966 y 01/04/1967) [F-0257; F-0453 para las filas de 5, 10 y 20 c] · confirmado (lo que dice la tabla); a qué monedas alcanzan esas filas, ver Supuestos. Blanco y Nazarala dan un cuadro de desmonetización (del Boletín Estadístico del BCRA de diciembre de 1967, vía Madonna) que, según la lectura por resumen, incluye el cuproníquel 1896–1942 y el bronce de aluminio 1942–1950, pero **no** esta serie [F-0553] · a confirmar (una segunda lectura por resumen, de la copia de monedasuruguay.com, dice lo mismo).
+- **Cese de curso legal y desmonetización:** sin fuente oficial propia. Los catálogos y un comercio dan desmonetización el 1/01/1970 [F-0558, F-0561] · a confirmar (pista). La tabla del BCRA tiene una sola fila de 50 c ("1941", cese 31/01/1969, desmonetización 29/03/1978) y filas de 5, 10 y 20 c fechadas "1896" (cese 31/01/1965, 21/01/1966 y 31/01/1967; desmonetización 01/07/1965, 01/07/1966 y 01/04/1967) [F-0257; F-0453 para las filas de 5, 10 y 20 c] · confirmado (lo que dice la tabla); a qué monedas alcanzan esas filas, ver Supuestos. El catálogo de Aguirre Horn da para esta serie esas mismas fechas de cese (5 c 31/01/1965, 10 c 21/01/1966, 20 c 31/01/1967, 50 c 31/01/1969) [F-0240] · pista (no se vio de dónde las toma). Blanco y Nazarala dan un cuadro de desmonetización (del Boletín Estadístico del BCRA de diciembre de 1967, vía Madonna) que, según la lectura por resumen, incluye el cuproníquel 1896–1942 y el bronce de aluminio 1942–1950, pero **no** esta serie [F-0553] · a confirmar (una segunda lectura por resumen, de la copia de monedasuruguay.com, dice lo mismo).
 - **El 1/01/1970 en las normas del BCRA:** las Comunicaciones "A" 2 (1/07/1980) y "A" 20 (22/04/1981), del texto ordenado de circulación monetaria, dicen que "a partir del 1° de enero de 1970" el BCRA emite la línea monetaria "cuya unidad es el peso" (Ley 18.188 y Decreto Reglamentario 7.250/69); no mencionan "moneda nacional", centavos, cese ni desmonetización [F-0567, F-0568] · confirmado. La "A" 2 ordena retirar y canjear las "monedas alteradas" (II.2) [F-0568] · confirmado (norma general, sin referencia a esta serie). La "A" 71 (25/11/1981) trata del billete de $ 1.000.000 [F-0569] · constancia. Ver supuesto sobre la fecha de los catálogos.
+- **Revisión (2026-11-30):** sin norma de creación, del acero, del fin ni del cese por caminos nuevos (Anales de Legislación, Boletín Oficial histórico, Comunicaciones "B" de 1969); el índice de Memorias del BCRA lista los años 1950 a 1957, pero los PDF no aparecieron [F-0541] · constancia.
 
 ## Contexto histórico y económico
 - Antes de la serie: desde 1942 los 5, 10 y 20 c se acuñaban en bronce de aluminio con la Libertad de Bazor, por la imposibilidad de obtener cospeles en el exterior [F-0024] · probable (serie 14); el 50 c de níquel de 1941 fue reemplazado por el billete, que volvió el 19/05/1942 [F-0232] · probable (series 12 y 14). Antonio García Morales dirigió la Casa de Moneda hasta junio de 1946 [F-0006] · probable; una ponencia da "entre 1935 y 1946" [F-0575] · a confirmar (ver Discrepancias). Su sucesor sigue sin identificar.
 - 1950 fue el "Año del Libertador General San Martín", fórmula usada en las leyes de ese año [F-0556] · confirmado; San Martín murió en 1850 [F-0565] · confirmado (el BCRA fecha el 150.º aniversario con "1850" y "2000"); el centenario sale de la cuenta.
 - La Casa de Moneda enmarca sus cambios de 1948 en el Primer Plan Quinquenal [F-0519] · confirmado.
+- En 1950, por el centenario, el Instituto Nacional Sanmartiniano definió cinco retratos para los que San Martín habría posado, uno solo fotográfico (el daguerrotipo del Museo Histórico Nacional) [F-0580] · probable (por resumen); Perfil dice que ese año el Instituto "se vio en la necesidad de dar a conocer los retratos" auténticos [F-0579] · probable (por resumen). Ninguna de las dos notas menciona monedas.
 - En 1946 la Casa de Moneda contrató técnicos y artistas europeos "para que formen escuela" y la independicen de establecimientos extranjeros: Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi [F-0519] · confirmado (lo que dice la Casa; el año está en discusión, ver Discrepancias).
 - 1950: la Casa imprimió en huecograbado su primer billete propio, el de 50 c conmemorativo de la Constitución de 1949; "ese mismo año" acuñó la primera moneda conmemorativa, de Baiardi, con San Martín anciano [F-0519] · confirmado.
 - 1952: la Casa hizo por primera vez el proceso completo de un billete (1 peso m$n, circuló desde 1952) [F-0519] · confirmado. 1954: incorporó una guillocheadora alemana "KAEMPF" modelo "NOVA" [F-0519] · confirmado (billetes, no monedas).
@@ -44,10 +46,10 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 
 ## Diseño y grabadores
 - **Grabador:** Mario Baiardi, autor de la moneda conmemorativa de 1950 "que porta la figura de San Martín anciano, de perfil y vistiendo levita" [F-0519] · confirmado (para 1950). Los catálogos atribuyen a Baiardi también los tipos de 1951–1956 (20 c 1950, 20 c 1951–1952, 10 c 1951–1952, 20 c y 50 c de acero) [F-0558, F-0560, F-0562] · pista.
-- **Retrato:** perfil a la derecha, sin sombrero, con corbata [F-0560] · pista; "de perfil y vistiendo levita" [F-0519] · confirmado. No se encontró de qué retrato o escultura sale la efigie; en la investigación 2 aparecieron notas sobre el daguerrotipo de San Martín tomado en París en sus últimos años (Billiken, La Nación, Perfil, La Gaceta), no leídas y sin vínculo con Baiardi · pista.
+- **Retrato:** perfil a la derecha, sin sombrero, con corbata [F-0560] · pista; "de perfil y vistiendo levita" [F-0519] · confirmado. Un artículo sin firma de *El Reverso* n.º 5 (2010) dice que el anverso muestra al Libertador anciano, de perfil derecho y de civil, y que su "antecedente iconográfico evidente es el daguerrotipo de 1848"; cita a Teobaldo Catena, *Historia numismática sanmartiniana* [F-0577] · probable (por resumen; no nombra a Baiardi). El daguerrotipo, de París (1848), es el único retrato fotográfico de San Martín y está en el Museo Histórico Nacional [F-0581, F-0580] · probable (por resumen). Las notas de La Nación, Perfil y Billiken leídas en la revisión no mencionan monedas ni a Baiardi [F-0579, F-0580, F-0581] · constancia.
 - **Leyenda de 1950:** en el 5 c, "AÑO DEL LIBERTADOR / GENERAL SAN MARTIN 1950" (Numista 4834, verificado por el auditor en la web) [F-0558] · pista.
-- **Anverso y reverso:** Numista pone el retrato como reverso en el 20 c de 1950 y la leyenda del Año del Libertador en el reverso del 5 c de 1950, de lo que se deduce que en el 5 c el retrato es anverso [F-0558] · pista (inconsistencia del catálogo; la segunda parte es deducción). El trabajo de Madonna sobre los anversos se publicó en el *Jornario* de las XXXVII Jornadas Nacionales de Numismática y Medallística (San Francisco, 2018, pp. 108–120); Pezzano, que lo cita, sostiene que para las monedas sanmartinianas de 1978–1981 la documentación del BCRA hace anverso a la cara del retrato [F-0572] · probable (por resumen; no trata esta serie y el texto de Madonna no se leyó).
-- **Busto grande y busto pequeño:** en las piezas de acero, los catálogos titulan "larger head" el 10 c 1952–1953, el 20 c 1952–1953 y el 5 c 1953, y "smaller head" el 5 c 1954–1956 [F-0559, F-0560] · pista; también hay fichas de un 20 c "smaller head, smooth edge" 1954–1956 [F-0571] · pista (títulos y una ficha por resumen). numisquare describe el busto grande "en alto relieve y de mayor tamaño que en emisiones anteriores del mismo tipo" [F-0560] · pista.
+- **Anverso y reverso:** Numista pone el retrato como reverso en el 20 c de 1950 y la leyenda del Año del Libertador en el reverso del 5 c de 1950, de lo que se deduce que en el 5 c el retrato es anverso [F-0558] · pista (inconsistencia del catálogo; la segunda parte es deducción). El trabajo de Madonna sobre los anversos se publicó en el *Jornario* de las XXXVII Jornadas Nacionales de Numismática y Medallística (San Francisco, 2018, pp. 108–120); Pezzano, que lo cita, sostiene que para las monedas sanmartinianas de 1978–1981 la documentación del BCRA hace anverso a la cara del retrato [F-0572] · probable (por resumen; no trata esta serie y el texto de Madonna no se leyó). La reseña de las XXXVII Jornadas en un número especial de *El Reverso* las fecha el 19 y 20 de agosto de 2017 y titula el trabajo "Novedades en amonedaciones en pesos moneda nacional y pesos ley 18.188": estudia 1950–1981, parte de un criterio jurídico de "anverso", señala la dificultad de conseguir documentación oficial y reconstruye datos con "otras fuentes del BCRA"; no dice qué cara es anverso en 1950–1956 [F-0578] · probable (por resumen; ver Discrepancias). *El Reverso* n.º 5 llama anverso a la cara del retrato [F-0577] · probable.
+- **Busto grande y busto pequeño:** en las piezas de acero, los catálogos titulan "larger head" el 10 c 1952–1953, el 20 c 1952–1953 y el 5 c 1953, y "smaller head" el 5 c 1954–1956 [F-0559, F-0560] · pista; también hay fichas de un 20 c "smaller head, smooth edge" 1954–1956 [F-0571] · pista (títulos y una ficha por resumen). numisquare describe el busto grande "en alto relieve y de mayor tamaño que en emisiones anteriores del mismo tipo" [F-0560] · pista. El catálogo de Aguirre Horn y la página de Billetes Argentinos no registran variantes de busto [F-0240, F-0222] · constancia (pista); tampoco aparecieron en foros (revisión).
 - **Baiardi** trabajó en el país "hasta 1953, año en que regresó a Italia" [F-0552] · confirmado. Ver supuesto sobre el busto pequeño.
 
 ## Ficha técnica
@@ -63,21 +65,23 @@ Todos los valores son de catálogo (pista) salvo los de museo, que son de un eje
 | 20 c 1951–1952 (KM 48) | cuproníquel, no magnético, canto estriado | [F-0560, F-0570] | pista |
 | 5 c 1953–1956 (KM 46a) | acero revestido de cuproníquel, 2 g, 17 mm, 1,35 mm (lastdodo), canto liso, magnético | [F-0559, F-0560] | pista |
 | 5 c 1954 (Yale) | acero revestido de cuproníquel, 2,01 g, 17,25 mm | [F-0499] | probable (un ejemplar; ficha leída por resumen) |
-| 10 c 1952–1953 | acero niquelado, 3 g, 19 mm, canto liso, magnético | [F-0559, F-0560] | pista |
+| 10 c 1952–1953 (KM 47a) | acero niquelado, 3 g, 19 mm (19,3 en coinvarieties; 1,9 cm en dos fichas de museo), canto liso, magnético | [F-0559, F-0560, F-0583, F-0582] | pista (KM 47a: coinvarieties y museo) |
 | 10 c 1953 (Aberdeen) | "Nickel / steel", 3,05 g, 19 × 1,2 mm | [F-0485] | probable (un ejemplar; ficha 88020 leída por resumen en la serie 10, no releída) |
 | 20 c 1952–1953 (KM 48a) | acero revestido de níquel, 4 g, 21 mm, 1,6 mm, canto estriado (atribuido a Numista, sin respaldo en la cita registrada) o liso (títulos "smooth edge"; coinscatalog), magnético | [F-0558, F-0560, F-0570] | pista |
 | 10 c 1954–1956 (KM 51) | acero niquelado, 3 g, 19 mm, canto liso | [F-0570] | pista |
 | 20 c 1954–1956 (KM 52) | acero niquelado, busto pequeño, 4 g, 21 mm, canto liso | [F-0571] | pista |
 | 50 c 1952–1956 (KM 49) | acero revestido de níquel (Numista) / de cuproníquel (IFINRA), 5 g, 23 mm, 1,8 mm, canto liso o moleteado | [F-0558, F-0561, F-0562, F-0232] | pista / probable (metal del 50 c de 1952 según IFINRA) |
+| Canto (catálogo Aguirre Horn) | cuproníquel: 21 estrías/cm (el 20 c 1950, 15; el 5 c 1950 y el 20 c 1951, 15 o 21); acero: liso; 50 c: liso | [F-0240] | pista |
+| Canto y medidas (Billetes Argentinos) | todas "estriado"; 5 c 2 g y 17 mm; 10 c 3 g y 19 mm; 20 c 4 g y 21 mm; 50 c 5 g y 23 mm | [F-0222] | pista (sin distinguir metales) |
 | Ceca | Casa de Moneda, Buenos Aires | [F-0519] (1950); [F-0558] (resto) | confirmado (1950) / pista |
 | Grabador | Mario Baiardi | [F-0519] | confirmado (1950); pista (resto) |
 | Eje | "Coin ↑↓" (alineación de moneda: una cara invertida respecto de la otra) en las fichas del 10 c 1950, 20 c 1950, 20 c 1952–1953 y 10 c de acero 1954–1956 (no consta para el 20 c de 1951–1952) | [F-0570] | pista (sin otra fuente) |
 
-- Referencias cruzadas (pista): 5 c 1950 KM 43, CJ 244 (244.1 y 244.2); 10 c 1950 KM 44 [F-0545]; 20 c 1950 KM 45, CJ 228, Schön 48; 5 c KM 46 (cuproníquel, CJ 245–247) y 46a (acero, Schön 49a.1; CJ 249–251 para 1954–1956); 10 c KM 47 (Schön 50); 20 c KM 48 (cuproníquel 1951–1952) y KM 48a (acero); 10 c de acero 1954–1956 KM 51 [F-0570]; 20 c de acero 1954–1956 KM 52 [F-0571]; 50 c KM 49, CJ 223–227, Schön 52 [F-0558, F-0559, F-0560]. Toda la serie: CJ 223–251 [F-0553] · pista.
+- Referencias cruzadas (pista): 5 c 1950 KM 43, CJ 244 (244.1 y 244.2); 10 c 1950 KM 44 [F-0545]; 20 c 1950 KM 45, CJ 228, Schön 48; 5 c KM 46 (cuproníquel, CJ 245–247) y 46a (acero, Schön 49a.1; CJ 249–251 para 1954–1956); 10 c KM 47 (Schön 50) y KM 47a (acero 1952–1953) [F-0583, F-0582]; 20 c KM 48 (cuproníquel 1951–1952) y KM 48a (acero); 10 c de acero 1954–1956 KM 51 [F-0570]; 20 c de acero 1954–1956 KM 52 [F-0571]; 50 c KM 49, CJ 223–227, Schön 52 [F-0558, F-0559, F-0560]. Toda la serie: CJ 223–251 [F-0553] · pista.
 - Ver también `temas/casa-de-moneda.md` (maestros italianos, 1946–1953).
 
 ## Acuñación y tiradas
-**No hay ninguna tirada oficial.** Todas las cifras son de catálogo (pista). En la investigación 2 se volvió a buscar copias de los informes de la Casa de Moneda de EE. UU. fuera de FRASER (HathiTrust, Google Books, Internet Archive, sitios .gov) y Memorias y boletines del BCRA de 1950–1957 en texto: sin resultados (FRASER 1953 dio client_error otra vez; solo aparecieron boletines de 1958). La Memoria del BCRA de 1951 es un PDF escaneado sin texto [pendientes-chrome #147]; las de 1950 y 1952–1956 no aparecieron en resultados (#137); los informes de la Casa de Moneda de EE. UU. dan client_error (#135).
+**No hay ninguna tirada oficial.** Todas las cifras son de catálogo (pista). En la investigación 2 se volvió a buscar copias de los informes de la Casa de Moneda de EE. UU. fuera de FRASER (HathiTrust, Google Books, Internet Archive, sitios .gov) y Memorias y boletines del BCRA de 1950–1957 en texto: sin resultados (FRASER 1953 dio client_error otra vez; solo aparecieron boletines de 1958). La Memoria del BCRA de 1951 es un PDF escaneado sin texto [pendientes-chrome #147]; las de 1950 y 1952–1956 no aparecieron en resultados (#137); los informes de la Casa de Moneda de EE. UU. dan client_error (#135). Revisión: el índice de Memorias del BCRA lista 1950–1957 [F-0541], sin PDF en resultados; el Boletín Estadístico de agosto de 1958 es un PDF escaneado sin texto (#156); HathiTrust e Internet Archive tampoco devolvieron los informes de EE. UU. El catálogo de Aguirre Horn coincide con las cifras de la tabla donde se cotejó (10 c 1952, 20 c 1952 de acero, 5 c 1953 de acero, 50 c 1952–1956) y da cifras sin redondear en dos casos [F-0240] · pista.
 
 | Año | Denominación y metal | Tirada | Fuente | Confianza | Nota |
 |---|---|---|---|---|---|
@@ -88,39 +92,40 @@ Todos los valores son de catálogo (pista) salvo los de museo, que son de un eje
 | 1951 | 10 c cuproníquel | 98.521.000 | [F-0560] | pista | |
 | 1951 | 20 c cuproníquel | 85.780.000 | [F-0570] | pista | coinscatalog (KM 48), por resumen |
 | 1952 | 5 c cuproníquel | 33.110.000 | [F-0558] | pista | |
-| 1952 | 10 c cuproníquel | 67.328.000 | [F-0560] | pista | |
-| 1952 | 10 c acero | 33.240.000 | [F-0559, F-0560] | pista | dos metales el mismo año |
-| 1952 | 20 c cuproníquel | 69.800.000 | [F-0570] | pista | coinscatalog (KM 48), por resumen |
-| 1952 | 20 c acero | 12.862.500 | [F-0558, F-0570] | pista | 12.860.000 en coinscatalog |
-| 1952 | 50 c acero | 29.736.000 | [F-0558] | pista | |
-| 1953 | 5 c cuproníquel | 20.129.000 | [F-0558] | pista | |
-| 1953 | 5 c acero | 36.300.000 | [F-0559] | pista | foronum y lastdodo |
+| 1952 | 10 c cuproníquel | 67.328.000 | [F-0560, F-0240, F-0583] | pista | |
+| 1952 | 10 c acero | 33.240.000 | [F-0559, F-0560, F-0240, F-0583] | pista | dos metales el mismo año; KM 47a |
+| 1952 | 20 c cuproníquel | 69.796.200 | [F-0240, F-0570] | pista | Aguirre Horn; 69.800.000 en coinscatalog (KM 48), por resumen |
+| 1952 | 20 c acero | 12.862.500 | [F-0558, F-0240, F-0570] | pista | 12.860.000 en coinscatalog |
+| 1952 | 50 c acero | 29.736.000 | [F-0558, F-0240] | pista | |
+| 1953 | 5 c cuproníquel | 20.128.604 | [F-0240, F-0558] | pista | Aguirre Horn; 20.129.000 en Numista |
+| 1953 | 5 c acero | 36.300.000 | [F-0559, F-0240] | pista | foronum, lastdodo y Aguirre Horn |
 | 1953 | 10 c acero | 106.685.000 | [F-0559, F-0560] | pista | |
 | 1953 | 20 c acero | 36.892.679 | [F-0558, F-0570] | pista | 36.890.000 en coinscatalog |
-| 1953 | 50 c acero | 62.814.000 | [F-0558] | pista | |
+| 1953 | 50 c acero | 62.814.000 | [F-0558, F-0240] | pista | |
 | 1954 | 5 c acero | 50.640.000 | [F-0560] | pista | busto pequeño |
 | 1954 | 10 c acero | 117.200.000 | [F-0570] | pista | KM 51 |
 | 1954 | 20 c acero | 52.563.000 | [F-0571] | pista | busto pequeño; 52.560.000 en coinscatalog |
-| 1954 | 50 c acero | 132.224.000 | [F-0558] | pista | la mayor de la serie en catálogos |
+| 1954 | 50 c acero | 132.224.000 | [F-0558, F-0240] | pista | la mayor de la serie en catálogos |
 | 1955 | 5 c acero | 42.200.000 | [F-0560] | pista | |
 | 1955 | 10 c acero | 97.050.000 | [F-0570] | pista | |
 | 1955 | 20 c acero | 46.952.000 | [F-0571] | pista | 46.950.000 en coinscatalog |
-| 1955 | 50 c acero | 75.490.000 | [F-0558] | pista | |
+| 1955 | 50 c acero | 75.490.000 | [F-0558, F-0240] | pista | |
 | 1956 | 5 c acero | 36.870.000 | [F-0560] | pista | |
 | 1956 | 10 c acero | 122.600.000 | [F-0570] | pista | |
 | 1956 | 20 c acero | 35.995.000 | [F-0571] | pista | 36.000.000 en coinscatalog |
-| 1956 | 50 c acero | 19.120.000 | [F-0558] | pista | la menor del 50 c en catálogos |
+| 1956 | 50 c acero | 19.120.000 | [F-0558, F-0240] | pista | la menor del 50 c en catálogos |
 
 - Presentaciones: solo sueltas de circulación; no se encontraron estuches, pruebas ni ensayos (inventario de Ensayos del Museo Janson: sin ensayos de 1950–1957 de 5 a 50 c en el tramo leído; fichas 71 y 72 son 50 c de aluminio de 1958) [F-0231] · constancia.
 
 ## Circulación, retiro, desmonetización y fundiciones
-- Blanco y Nazarala ven contramarcas peronistas en monedas posteriores a 1955, más profusas "entre 1969 y 1971", y cuentan la serie San Martín entre las más contramarcadas; las marcas "PV" las asocian sobre todo con la "Serie Libertad" [F-0553] · a confirmar. Ver supuesto sobre la circulación tardía.
+- Blanco y Nazarala ven contramarcas peronistas en monedas posteriores a 1955, más profusas "entre 1969 y 1971", y cuentan la serie San Martín entre las más contramarcadas; las marcas "PV" las asocian sobre todo con la "Serie Libertad" [F-0553] · a confirmar. Un blog de coleccionistas (CoNuVi, 2013) muestra "PV" ("Perón vuelve") sobre un 50 c y un 10 c de 1954 de esta serie; en los comentarios se lee "VP" (Viva Perón), se dice que circularon hasta 1970, que el Decreto 4161 de 1956 prohibió los símbolos peronistas y que un lector vio de chico a obreros pintar la consigna en Tres Arroyos [F-0576] · a confirmar (nivel 4; comentarios anónimos). Ver supuesto sobre la circulación tardía.
 - Cese y desmonetización: ver Normativa (1/01/1970 de catálogo; filas del BCRA de alcance dudoso).
 - Fundiciones, retiros o exportaciones: sin datos.
 
 ## Rareza real y supervivencia
 - Ninguna fuente de mercado señala una fecha escasa. Por tiradas de catálogo, las menores serían el 5 c 1950 (3,46 millones, cifra dudosa), el 20 c acero 1952 (12,9 millones), el 10 c 1950 (17,5 millones) y el 50 c 1956 (19,1 millones) [F-0558, F-0570] · pista.
 - coinvarieties dice "common in all grades" en una ficha que mezcla el 5 c 1950 (KM 43, 17 mm, 3.460.000) con un "50 centavos" inexistente [F-0573] · pista (ficha poco fiable).
+- El catálogo de Aguirre Horn da R2 a las piezas de 15 estrías/cm (5 c 1950, 20 c 1951) y R1 a las de 21 [F-0240] · pista. coinvarieties llama "essentially worthless in all grades" al 10 c 1952 de los dos metales [F-0583] · pista. Según los comentarios de CoNuVi, las piezas con "PV" son comunes y valen poco más que las sin marca [F-0576] · a confirmar.
 - Numista llama "rara" al 5 c 1950 de 15 estrías/cm y "común" al de 21, pero las frecuencias que registran sus usuarios son las inversas (99 % y 1,4 %) [F-0558] · pista (contradicción interna).
 
 ## Por año
@@ -131,7 +136,7 @@ Todos los valores son de catálogo (pista) salvo los de museo, que son de un eje
 ### 1951
 - Solo cuproníquel según catálogos: 5, 10 y 20 c con San Martín, sin la leyenda conmemorativa [F-0558, F-0560] · pista.
 ### 1952
-- Aparece el 50 c de acero con San Martín anciano [F-0232] · probable; los catálogos registran el mismo año 10 y 20 c en cuproníquel y en acero [F-0558, F-0560, F-0570] · pista (el 20 c: 69.800.000 de cuproníquel y 12,86 millones de acero).
+- Aparece el 50 c de acero con San Martín anciano [F-0232] · probable; los catálogos registran el mismo año 10 y 20 c en cuproníquel y en acero [F-0558, F-0560, F-0570] · pista (el 20 c: 69,8 millones de cuproníquel y 12,86 millones de acero). El 10 c de acero de 1952 (KM 47a) está en el Museo Nacional Benjamín Vicuña Mackenna de Santiago de Chile (registro 9-1314; 1,9 cm); otra ficha del mismo museo (9-1316) titula "10 centavos 1955" una pieza que describe con fecha 1952 [F-0582] · confirmado (existencia; año de la segunda, a confirmar). *El Reverso* fecha en 1953, no en 1952, el cambio de aleación del 10 y el 20 c [F-0577] · a confirmar.
 ### 1953
 - 5 c en dos metales (cuproníquel 20.129.000 y acero 36.300.000 en catálogos) [F-0558, F-0559] · pista. Baiardi vuelve a Italia [F-0552] · confirmado.
 - Ejemplar de museo: Aberdeen, 10 c de 1953, "Nickel / steel" [F-0485] · probable.
@@ -141,23 +146,25 @@ Todos los valores son de catálogo (pista) salvo los de museo, que son de un eje
 ## Variantes y errores
 | Variante | Cómo se identifica | Documentada por | Estado |
 |---|---|---|---|
-| 5 c 1950 canto de 15 estrías/cm (CJ 244.1) | contar las estrías en 1 cm de canto | Numista (cita la numeración CJ) [F-0558] | a confirmar |
-| 5 c 1950 canto de 21 estrías/cm (CJ 244.2) | ídem | Numista [F-0558] | a confirmar |
-| 20 c 1950–1951 canto grueso / fino / irregular | — | pista del dueño (CONTEXTO.md, sin fuente registrada); las fichas de Numista y foronum del 20 c 1950 no la listan [F-0558, F-0559] | a revisar |
-| Cuproníquel / acero (mismo año: 10 y 20 c 1952; 5 c 1953) | el acero es magnético (un imán lo atrae); el cuproníquel no; canto estriado en el 10 c de cuproníquel, liso en el 5 y 10 c de acero | foronum, numisquare, lastdodo [F-0559, F-0560] | a confirmar |
+| 5 c 1950 canto de 15 estrías/cm (CJ 244.1) | contar las estrías en 1 cm de canto | Numista (cita la numeración CJ) [F-0558]; Aguirre Horn, R2 [F-0240] | a confirmar |
+| 5 c 1950 canto de 21 estrías/cm (CJ 244.2) | ídem | Numista [F-0558]; Aguirre Horn ("1950 Inc."), R1 [F-0240] | a confirmar |
+| 20 c 1951 canto de 15 estrías/cm (grueso) y de 21 (fino) | contar las estrías en 1 cm de canto | Aguirre Horn: 15 e/cm R2 y "1951 Inc." 21 e/cm R1; da el 20 c 1950 solo con 15 [F-0240]; el catálogo de referencia las daría para 1950–1951 con una tercera, "irregular" (CONTEXTO.md, sin fuente registrada); Numista y foronum del 20 c 1950 no las listan [F-0558, F-0559] | a confirmar (1951); a revisar (1950 e irregular) |
+| Cuproníquel / acero (mismo año: 10 y 20 c 1952; 5 c 1953) | el acero es magnético (un imán lo atrae); el cuproníquel no; canto estriado en el 10 c de cuproníquel, liso en el 5 y 10 c de acero | foronum, numisquare, lastdodo [F-0559, F-0560]; canto 21 e/cm el cuproníquel y liso el acero en Aguirre Horn [F-0240]; KM 47 / 47a en coinvarieties [F-0583] | a confirmar |
 | Busto grande (acero 1952–1953) / busto pequeño (5 c y 20 c 1954–1956) | tamaño y relieve del busto | numisquare, foronum, worldcoinscatalog, coin-identifier [F-0559, F-0560, F-0571] | a confirmar |
 | Brockage 10 c 1950 | — | eBay.de 236358260241, solo título (no leído, #107) [F-0574] | a confirmar |
 | Contramarcas "PERON" (50 c 1953, fig. 12) | punzón rudimentario en el anverso | Blanco y Nazarala [F-0553] | a confirmar (no es variante de ceca) |
+| Contramarca "PV" (50 c y 10 c 1954) | letras estampadas a mano | CoNuVi y comentarios [F-0576] | a confirmar (no es variante de ceca) |
 | Lote de 50 c 1954–1955 "may have a error" | no descripto | eBay.de 225815528158 [F-0564] | a confirmar (sin valor) |
 
 ## Falsificaciones conocidas
-- Sin datos. Blanco y Nazarala advertirían que es difícil distinguir contramarcas de época de las posteriores, por ser punzones simples [F-0553] · a confirmar (del resumen de la investigación 1; la cita registrada solo dice que son marcas rudimentarias hechas con punzones).
+- Sin datos. Blanco y Nazarala advertirían que es difícil distinguir contramarcas de época de las posteriores, por ser punzones simples [F-0553] · a confirmar (del resumen de la investigación 1; la cita registrada solo dice que son marcas rudimentarias hechas con punzones). El autor de CoNuVi advierte que la marca "PV" "podría reproducirse" a gusto y que la pátina en los surcos ayuda a estimar su antigüedad [F-0576] · a confirmar. Sin falsificaciones de las monedas mismas.
 
 ## Personajes
 - **Mario Baiardi** (Valenza, 1909 – Italia, 1972), escultor y grabador; ingresó en la Casa de Moneda en 1948 y trabajó en el país hasta 1953 [F-0552] · confirmado; "maestro de grabadores" [F-0552]; autor de la conmemorativa de 1950 [F-0519] y de los cuños de Evita no usados [F-0552] · confirmado. Según un blog: nacido el 19/08/1909, estudió en Turín y Roma, grabó en 1938 un sello aéreo del Vaticano, estuvo "cuatro años" en la Argentina y en 1952 el Banco de Italia le ofreció el puesto de grabador jefe [F-0554] · a confirmar.
 - **Pietro Nicastro**, maestro italiano del contingente de 1948 [F-0552] · confirmado; consideraba a Baiardi "un fenómeno" [F-0554] · a confirmar. Su hijo **Jorge Nicastro** llegó a Gerente Técnico de la Casa y actualizó los cuños de Evita de los años cincuenta [F-0552] · confirmado.
 - **Volumnio Cerichelli** y **Renato Garrasi**, maestros contratados [F-0519] · confirmado. Garrasi hizo un boceto de Evita para 5 pesos (1952–1953), volvió a Italia y diseñó sellos y monedas de 10 y 30 liras [F-0555] · a confirmar.
 - **César Ceccoli**: presentó otros cuatro bocetos de Evita, rechazados [F-0555] · a confirmar.
+- **Teobaldo Catena**, autor de *Historia numismática sanmartiniana*, citada por *El Reverso* n.º 5 [F-0577] · pista (obra no leída). **Jorge Madonna**, autor del estudio sobre los anversos de 1950–1981 [F-0572, F-0578] · probable.
 - **Juan D. Perón**, presidente, derrocado en 1955 [F-0552] · confirmado. **Eva Perón**, fallecida en 1952 [F-0552] · confirmado.
 - Director de la Casa de Moneda en 1950–1956: no identificado (Antonio García Morales lo fue hasta junio de 1946 [F-0006], desde 1927 según IFINRA y desde 1935 según una ponencia [F-0575]; la historia institucional de la Casa no nombra directores del período [F-0078 · probable, por resumen]); buscado otra vez en la investigación 2 sin resultado.
 - Actuales: **Juan Castillo**, jefe de grabado de la Casa, y **Mercedes Marcó del Pont**, presidenta del BCRA, citados en la nota de 2011 sobre el boceto de Garrasi [F-0555] · a confirmar.
@@ -173,62 +180,71 @@ Todos los valores son de catálogo (pista) salvo los de museo, que son de un eje
 ## Vida posterior (existencias guardadas, ventas oficiales, tesoros, colecciones célebres)
 - Contramarcas políticas sobre estas monedas, de la Revolución Libertadora y la Resistencia Peronista [F-0553] · a confirmar.
 - Los cuños de Evita de Baiardi, nunca usados, se rescataron y Jorge Nicastro los actualizó para una emisión posterior; en el borde inferior del retrato van en microletra la firma de Baiardi y las iniciales "J.N." [F-0552] · probable (de la lectura de la investigación 1; el rescate, la microletra y las iniciales no constan en la cita registrada de F-0552). El año de esa emisión (1997) es del resumen de un agente [F-0552] · a confirmar (no consta en la cita registrada). La prensa italiana habla de otra moneda, de 2004, con diseño de Garrasi y 5.000 ejemplares [F-0555] · a confirmar.
-- Museos: Fitzwilliam (10 c 1950) [F-0563] · confirmado; Aberdeen (10 c 1953) [F-0485] y Yale (5 c 1954) [F-0499] · probable.
+- Museos: Fitzwilliam (10 c 1950) [F-0563] · confirmado; Museo Nacional Benjamín Vicuña Mackenna, Chile (10 c 1952, KM 47a, y otro 10 c fichado "1955") [F-0582] · confirmado (existencia); Aberdeen (10 c 1953) [F-0485] y Yale (5 c 1954) [F-0499] · probable.
 
 ## Historias y curiosidades
 - La serie nació el mismo año que el primer billete diseñado en la Casa de Moneda (50 c de la Constitución de 1949) [F-0519] · confirmado.
 - En 2000 el BCRA emitió un 50 c por el 150.º aniversario de la muerte de San Martín (Cu 92 / Al 8, 5,80 g, 25,2 mm, 1.000.000, 17/08/2000, San Martín de frente) [F-0565] · confirmado; la página no menciona las monedas de 1950.
+- El grupo escultórico "El abuelo inmortal", de Ángel Ibarra García (Palermo), está "inspirado, sin dudas, en el daguerrotipo de 1848", según una publicación del AGN [F-0585] · probable (por resumen); muestra el mismo modelo que *El Reverso* asigna al retrato de la moneda [F-0577].
+- La página de piezas destacadas sanmartinianas del museo del BCRA no incluye las monedas de 1950–1956 (solo el oro de 2000, billetes y el 8 reales de 1822) [F-0584] · constancia.
 - La Ley 15.538 (1960) encargó al Instituto Nacional Sanmartiniano registros "numismáticos y filatélicos" y estudiar las "efigies" sanmartinianas [F-0557] · confirmado.
 
 ## Observaciones de mercado
 - 50 c 1952–1956 de año al azar, 8,95 €, estados "Good a Very fine", con aviso de posible daño por oxidación (Hobby of Kings) [F-0561] · probable.
 - Lote de tres 50 c 1954–1955, Fine a VF, ofrecido a USD 1,92 (eBay.de) [F-0564] · probable.
 - Anuncios de eBay vistos solo por título (sin precio ni estado verificados): juego de 5, 10, 20 y 50 c 1952–1956; un 50 c 1952 "unc"; un 20 c 1952 rotulado "KM52"; el brockage de 10 c 1950 [F-0574] · a confirmar (presencia en el mercado).
-- Sin resultados de subasta ni censos de PCGS o NGC (buscado en Heritage, Stack's Bowers, Spink, Künker, Vico, Áureo & Calicó, Cayón, Tauler & Fau, numisbids, acsearch; en la investigación 2 también PCGS CoinFacts, NGC, CoinArchives, sixbid, Catawiki, MA-Shops, Delcampe, VCoins, MercadoLibre y casas argentinas). La subasta 338 de Spink ("The Andean Collection", Nueva York) apareció en una búsqueda de Argentina, sin leer · pista.
+- Sin resultados de subasta ni censos de PCGS o NGC (buscado en Heritage, Stack's Bowers, Spink, Künker, Vico, Áureo & Calicó, Cayón, Tauler & Fau, numisbids, acsearch; en la investigación 2 también PCGS CoinFacts, NGC, CoinArchives, sixbid, Catawiki, MA-Shops, Delcampe, VCoins, MercadoLibre y casas argentinas). La subasta 338 de Spink ("The Andean Collection", Nueva York): los lotes 91 y 95 leídos en la revisión son billetes, como los 90 y 92 ya registrados; descartada para esta serie [F-0242] · constancia. Revisión: sin resultados realizados, censos ni piezas en estado alto en NumisCorner, Roldán, Gaspar, Jean Elsen, MDC, Stephen Album, Noble, Teutoburger, Rapp ni Heritage con términos exactos; solo sets armados por comercios (5–50 c 1954–1956), no presentaciones oficiales · constancia.
 
 ## Graduación: puntos de desgaste y problemas típicos
 - Problema típico del acero: oxidación, rayas y suciedad [F-0561] · probable.
-- Puntos de desgaste: sin fuente.
+- Puntos de desgaste: sin fuente (revisión: tampoco en foros, Reddit, YouTube ni descripciones de lotes).
 
 ## Discrepancias
 - **Metal de 1950–1951:** los catálogos dan cuproníquel macizo para 1950–1953 [F-0558, F-0559, F-0560]; Blanco y Nazarala dicen "acero enchapado entre 1950 y 1956" para toda la serie [F-0553 · lectura por resumen, a verificar, #153].
 - **Enchapado del acero:** de cuproníquel (IFINRA para el 50 c; Yale para el 5 c 1954) [F-0232, F-0499] / de níquel (Numista para el 20 y 50 c; Aberdeen "Nickel / steel" para el 10 c 1953) [F-0558, F-0485]; el cuadernillo del BCRA menciona "acero enchapado en níquel" y "cuproníquel" sin fechas [F-0435].
 - **Dirección de García Morales:** desde junio de 1927 (IFINRA) [F-0006] / desde 1935 (ponencia, por resumen) [F-0575]; ambas terminan en 1946.
 - **Tiradas del 20 c de acero 1952–1953:** 12.862.500 y 36.892.679 (Numista) / 12.860.000 y 36.890.000 (coinscatalog) [F-0558, F-0570]: probablemente redondeo.
+- **Año del cambio de metal del 10 y el 20 c:** 1952 (catálogos: los dos metales ese año) [F-0558, F-0559, F-0560, F-0240] / 1953 (*El Reverso* n.º 5, por resumen) [F-0577]. Las dos fichas de museo del 10 c de acero (KM 47a) dicen 1952 [F-0582].
+- **Tiradas por redondeo:** 20 c 1952 de cuproníquel, 69.796.200 (Aguirre Horn) / 69.800.000 (coinscatalog); 5 c 1953 de cuproníquel, 20.128.604 / 20.129.000 (Numista) [F-0240, F-0570, F-0558].
+- **Trabajo de Madonna:** XXXVII Jornadas del 19–20/08/2017 y título "Novedades en amonedaciones en pesos moneda nacional…" (reseña) [F-0578] / *Jornario* de 2018 y título "Novedades sobre los anversos…" (Pezzano) [F-0572]: puede ser solo la diferencia entre las Jornadas y la publicación.
 - **Llegada de los maestros italianos:** 1946 (Casa de Moneda) [F-0519] / 1948 (BCRA, para Baiardi y Nicastro; prensa italiana para Garrasi; blog) [F-0552, F-0555, F-0554].
 - **Estadía de Baiardi:** hasta 1953 [F-0552] / "cuatro años" desde 1948 [F-0554].
 - **5 c 1953:** 20.129.000 (cuproníquel, Numista) / 36.300.000 (acero, foronum y lastdodo) [F-0558, F-0559]: probablemente dos tipos.
-- **Canto del 50 c:** liso / moleteado (en la misma ficha de Numista) [F-0558]; liso (comercio) [F-0561]. **Canto del 20 c acero:** estriado (atribuido a Numista; no consta en la cita registrada de F-0558, a confirmar) / liso ("smooth edge" en títulos de numisquare y coin-identifier; liso en coinscatalog) [F-0558, F-0560, F-0570].
-- **Variantes de canto:** el catálogo de referencia las da para 20 y 5 c 1950–1951; Numista solo para el 5 c 1950, y con rareza contraria a las frecuencias de sus usuarios [F-0558].
+- **Canto del 50 c:** liso / moleteado (en la misma ficha de Numista) [F-0558]; liso (comercio; Aguirre Horn) [F-0561, F-0240]; "estriado" (Billetes Argentinos, para todos los valores) [F-0222]. **Canto del 20 c acero:** estriado (atribuido a Numista; no consta en la cita registrada de F-0558, a confirmar) / liso ("smooth edge" en títulos de numisquare y coin-identifier; liso en coinscatalog y en Aguirre Horn) [F-0558, F-0560, F-0570, F-0240].
+- **Variantes de canto:** el catálogo de referencia las da para 20 y 5 c 1950–1951 (con una "irregular"); Numista solo para el 5 c 1950, y con rareza contraria a las frecuencias de sus usuarios [F-0558]; Aguirre Horn para el 5 c 1950 y el 20 c 1951, no para el 20 c 1950 (solo 15 e/cm), y sin "irregular"; su rareza (R2 la de 15, R1 la de 21) coincide con la de Numista y no con las frecuencias de sus usuarios [F-0240].
 - **Anverso:** retrato como anverso (5 c 1950) o como reverso (20 c 1950) en Numista [F-0558].
-- **Diámetro, peso y espesor:** 20 c 1950, 21 / 21,30 / 21,4 mm y 4 / 4,02 g [F-0558, F-0559, F-0570]; 5 c 1954 de Yale, 17,25 mm frente a 17 mm de catálogo [F-0499, F-0559].
+- **Diámetro, peso y espesor:** 20 c 1950, 21 / 21,30 / 21,4 mm y 4 / 4,02 g [F-0558, F-0559, F-0570]; 5 c 1954 de Yale, 17,25 mm frente a 17 mm de catálogo [F-0499, F-0559]; 10 c de acero, 19 / 19,3 mm [F-0559, F-0583].
+- **Año del 10 c del registro 9-1316 (museo chileno):** título "1955" / descripción y fecha de creación 1952 [F-0582].
 - **Monedas posteriores con diseños de los cincuenta:** no es una contradicción sobre un mismo hecho sino dos monedas posibles: la de los cuños de Baiardi actualizados por Jorge Nicastro, fechada en 1997 por un resumen [F-0552 · a confirmar], y una de 2004 con diseño de Garrasi según la prensa italiana [F-0555 · a confirmar]. Falta saber si son la misma emisión o dos distintas.
 
 ## Pistas para la próxima sesión
-Estado tras la investigación 2 (2026-11-29). Lo ya intentado dos veces se marca así.
-- **Decreto 21256/1950** (#149): server_error en las dos investigaciones; SAIJ y Boletín Oficial no aparecieron. Solo queda Chrome.
-- Ley del Año del Libertador (¿13.661?): sin resultados en dos investigaciones. Probar el Diario de Sesiones de 1949 y el *Anuario de Legislación* (Anales de Legislación Argentina, 1949–1950).
-- Norma del paso al acero (1952) y del 50 c; norma del cese o del canje de 1969–1970 (ver supuesto del 1/01/1970). Comunicaciones del BCRA A 0002, A 0020 y A 0071: leídas, no la contienen [F-0567–F-0569]. Queda el resto de t-cirmo3.pdf (#105).
-- Tiradas oficiales: informes de la Casa de Moneda de EE. UU. 1951–1957 (#135; FRASER 1953, 1954, 1956 y 1959 aparecen en resultados pero dan client_error); Memorias del BCRA 1950–1956 (#137, #147 escaneada); Boletines Estadísticos del BCRA de 1958 (febrero y agosto aparecieron en resultados, sin leer: podrían traer series de moneda acuñada).
-- Tiradas de catálogo por confirmar (pista): ficha KM 51 de coinscatalog (10 c de acero 1954–1956; título no visto); foronum n-1519 (20 c 1951), n-1518 (20 c 1954–1956), n-1520 (20 c 1953); uCoin tid 23529, 21570, 21574 (client_error), 21364, 23527, 21586; numisquare 2316341630 (10 c 1950), 9781422390 (20 c 1950).
-- Madonna, J. (2018), *Jornario* de las XXXVII Jornadas Nacionales (San Francisco), pp. 108–120 [F-0572]: buscar el *Jornario* en PDF; *El Reverso* n.º 81 y 82 (monedasuruguay.com) por si siguen el tema.
-- Blanco y Nazarala en literal (#153): las dos copias se leyeron solo por resumen. Verificar también la advertencia sobre contramarcas de época y modernas.
-- F-0552 (museo del BCRA, 2006): releer para registrar en literal el rescate de los cuños de Evita, la microletra, las iniciales "J.N." y el año 1997 (no constan en la cita registrada; el auditor de la i2 los bajó de rótulo).
-- Canto del 20 c de acero en Numista (ficha 8092): releer; la cita registrada no lo trae.
-- Retrato: notas sobre el daguerrotipo de París (Billiken, La Nación "Los rostros del Libertador de América", Perfil, La Gaceta) para ver si alguna vincula la efigie de Baiardi.
-- Casa de Moneda: argentina.gob.ar node/92566, node/92749, "antigua-casa-de-moneda" y la folletería corporativa 2022 (aparecieron, sin leer); casademoneda.com.ar (#152). Director de 1946–1956: aacademica 000-008/150 y 000-108/510 (sin leer).
-- Mercado: Spink, subasta 338 "The Andean Collection" (lotes 338000090–95); anuncios de eBay de F-0574 y #150; ejemplos vendidos de Numista 3258 (pista).
-- Otras (sin intentar todavía): Dabbah y revistas uruguayas (rev070); FIDEM, conferencia de Villani; moviarg, *Medallistas Argentinos*; SNI, boletines de 1946–1947; Cancillería, Memorias 1949–1951 (memoriamrec_1950-1951.pdf apareció en resultados); Celis (UNC); BCRA "50.º aniversario Ley 13.010" y moneda de 2002 de Eva Perón; Fitzwilliam 270090 en HTML; Aberdeen 95370; SURDOC 9-1314 y 9-1316; *Time*, "The big nickel shortage"; "La propaganda peronista, 1943-1955" (Internet Archive, apareció en resultados).
-- Prensa de 1950 y 1952 en hemeroteca (Biblioteca Nacional, AGN): presentación de las monedas, apodos, quejas por el óxido.
+Estado tras la revisión (2026-11-30), consolidado para una r2. Lo intentado en tres sesiones se marca así.
+- **Decreto 21256/1950** (#149): server_error en las dos investigaciones; no se volvió a abrir. Solo queda Chrome.
+- Ley del Año del Libertador (¿13.661?): sin resultados en tres sesiones. Quedan las Memorias de Cancillería 1949–1950 y 1950–1951 (aparecieron en resultados, sin leer) y el Diario de Sesiones de 1949 en hemeroteca.
+- Norma del paso al acero (1952–1953) y del 50 c; norma del cese o del canje de 1969–1970: sin resultados en tres sesiones. Queda t-cirmo3.pdf desde el carácter 100.000 (#105) y la norma 190299 de argentina.gob.ar (apareció en una búsqueda sobre la Casa de Moneda, contenido desconocido).
+- Tiradas oficiales: Memorias del BCRA 1950–1957 (el índice las lista [F-0541]; buscar cada página "annual-report-195X" con site:bcra.gob.ar para que aparezcan como resultado; #137, #147); Boletín Estadístico de agosto de 1958 escaneado (#156); informes de la Casa de Moneda de EE. UU. (#135).
+- Año del cambio de metal (1952 / 1953): *El Reverso* n.º 5 en literal [F-0577] y la obra que cita, Teobaldo Catena, *Historia numismática sanmartiniana*.
+- Catálogo de Aguirre Horn [F-0240]: qué significa "Inc.", de dónde toma las fechas de cese y las cifras sin redondear; capítulo de defectos desde el carácter 100.000. Gancedo 2005 (#46, robots) para variantes de canto y busto.
+- Madonna, *Jornario* de las XXXVII Jornadas (2017/2018) [F-0572, F-0578]: no está en monedasuruguay.com como Jornario; probar el Centro Filatélico y Numismático de San Francisco o FENyMA.
+- Blanco y Nazarala en literal (#153); F-0552 en literal (rescate de los cuños de Evita, microletra, "J.N.", 1997).
+- Retrato: ninguna fuente une todavía el daguerrotipo con Baiardi; queda la obra de Catena y la nota de La Gaceta "Los retratos de José de San Martín" (sin leer).
+- Museos: museo de la Cámara de Diputados, "Monedas homenaje a José de San Martín 5, 10 y 50 centavos" (apareció en una búsqueda de la ronda 1 y no volvió a aparecer); Aberdeen 95370; legado12.pdf del AGN desde el carácter 100.000 [F-0585].
+- Blogs que aparecieron y no se pudieron abrir: historiaymonedas.blogspot.com ("metales y aleaciones", 2011) y lionsalchemists.blogspot.com ("50 centavos cono monetario", 2012); periciascaligraficas.com, variantes de fabricación (#157).
+- Director de la Casa de Moneda 1946–1956: aacademica 000-008/150 (no volvió a aparecer); casademoneda.com.ar/en/history (apareció, sin leer).
+- Mercado: fichas de NumisCorner (coin-brothers coin5732, coin5746, coin5757) y stashofcoins 93444 y 93375 (aparecieron, sin leer); eBay (#107, #150). Spink 338: descartada.
+- Otras (sin intentar todavía): Dabbah y revistas uruguayas (rev070); FIDEM; *Medallistas Argentinos*; Celis (UNC); BCRA "50.º aniversario Ley 13.010" (la página no trae datos de 1950–1956, por resumen de la ronda 1) y moneda de 2002 de Eva Perón; "La propaganda peronista, 1943-1955"; CEHEAL cap. 65 y UdeSA doc68 (contexto económico de 1952).
+- Prensa de 1950 y 1952–1953 en hemeroteca (Biblioteca Nacional, AGN): presentación de las monedas, apodos, quejas por el óxido.
 
 ## Supuestos
-- Las filas de 5, 10, 20 y 50 c de la tabla del BCRA (fechadas "1896" y "1941") cubrirían también las monedas de San Martín, cuyo cese sería entonces el 31/01/1965 (5 c), 21/01/1966 (10 c), 31/01/1967 (20 c) y 31/01/1969 (50 c). Se apoya en: la tabla no tiene otras filas para esas denominaciones del peso moneda nacional [F-0257, F-0453] (mismo supuesto que en la serie 12 para el 50 c). Lo contradice la fecha de 1/01/1970 de los catálogos [F-0558] y que Blanco y Nazarala no incluyan esta serie en su cuadro [F-0553]. · supuesto
+- Las filas de 5, 10, 20 y 50 c de la tabla del BCRA (fechadas "1896" y "1941") cubrirían también las monedas de San Martín, cuyo cese sería entonces el 31/01/1965 (5 c), 21/01/1966 (10 c), 31/01/1967 (20 c) y 31/01/1969 (50 c). Se apoya en: la tabla no tiene otras filas para esas denominaciones del peso moneda nacional [F-0257, F-0453] (mismo supuesto que en la serie 12 para el 50 c), y un catálogo da esas mismas fechas para esta serie [F-0240 · pista]. Lo contradice la fecha de 1/01/1970 de los catálogos [F-0558] y que Blanco y Nazarala no incluyan esta serie en su cuadro [F-0553]. · supuesto
 - El busto pequeño de 1954–1956 (5 y 20 c) podría ser un retoque del retrato hecho después de la partida de Baiardi. Se apoya en: Baiardi volvió a Italia en 1953 [F-0552] y los catálogos fechan el busto pequeño desde 1954 [F-0560, F-0571]. Habría que ver si el busto pequeño conserva su firma. · supuesto
 - El paso al acero en 1952–1953 habría sido gradual, con cospeles de los dos metales usados a la vez. Se apoya en: los catálogos registran 10 y 20 c de 1952 y 5 c de 1953 en los dos metales [F-0558, F-0559, F-0560]. · supuesto
 - Los cuños de Evita rescatados serían los de la moneda de 1997 por el 50.º aniversario de la Ley 13.010 (voto femenino). Se apoya en: el BCRA fecha en 1997 la emisión con los cuños de Baiardi (según el resumen del agente) [F-0552] y en los resultados aparece una moneda del BCRA "50.º aniversario Ley N.º 13.010" (no leída). · supuesto
 - La serie habría terminado en 1956 y la habría sucedido en 1957 la Libertad de acero (serie 16). Se apoya en: 1956 es la última fecha de los catálogos [F-0558, F-0560] y IFINRA da para 1957 un 50 c de acero enchapado en níquel con diseño parecido al de 1941 [F-0232]. · supuesto
 - La fecha de desmonetización "1/01/1970" de los catálogos podría no venir de una norma propia de esta serie sino del comienzo de la línea del peso ley 18.188. Se apoya en: las Comunicaciones "A" 2 y "A" 20 del BCRA fechan en "1° de enero de 1970" el inicio de esa línea, sin mencionar el retiro de las monedas de moneda nacional [F-0567, F-0568], y ninguna norma de cese de la serie apareció. Para confirmarlo o descartarlo hay que encontrar la norma de canje de 1969–1970. · supuesto
 - Las monedas seguirían circulando a fines de los años sesenta. Se apoya en: las contramarcas sobre monedas en uso abundan entre 1969 y 1971 y la serie está entre las más marcadas [F-0553]. · supuesto
+- El retrato de Baiardi podría haberse tomado del daguerrotipo de 1848 en el marco del trabajo que el Instituto Nacional Sanmartiniano hizo ese mismo año sobre los retratos auténticos. Se apoya en: *El Reverso* da el daguerrotipo como antecedente evidente [F-0577] y en 1950 el Instituto fijó cinco retratos originales, el único fotográfico entre ellos [F-0580, F-0579]. Ninguna fuente une al Instituto con la Casa de Moneda. · supuesto
+- Las fechas de 1952 y 1953 para el cambio de metal del 10 y el 20 c podrían ser las dos correctas: piezas de acero acuñadas con fecha 1952 y entregadas en 1953, o un cambio anunciado en 1953 para un acero que ya había empezado. Se apoya en: los catálogos y dos fichas de museo dan acero en 1952 [F-0558, F-0582] y *El Reverso* fecha el cambio en 1953 [F-0577]. · supuesto
 - La rareza real de la serie estaría más en el estado que en la fecha (piezas de acero sin óxido). Se apoya en: el aviso de daño por oxidación [F-0561] y que ninguna fuente marca una fecha escasa. · supuesto
 - En el acero revestido, el desgaste dejaría a la vista el acero en los puntos altos y con él la oxidación. Se apoya en: el acero va recubierto por otra aleación [F-0232, F-0499, F-0558] y el comercio advierte daño por oxidación [F-0561]. · supuesto
 

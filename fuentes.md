@@ -2393,6 +2393,7 @@ Formato de cada entrada:
 - Usada también en serie 10 (cospeles de Alemania y EE. UU.; fecha errónea de la ley).
 - Usada también en serie 11.
 - Usada también en serie 14 (2026-11-28).
+- Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 1, nivel 4, página Moneda Nacional por resumen): para la serie San Martín da 5 c 2 g y 17 mm, 10 c 3 g y 19 mm, 20 c 4 g y 21 mm, 50 c 5 g y 23 mm, todas con canto "Estriado"; sin variantes de busto. Solo pista. Usada también en serie 15.
 
 ### F-0223
 - Título: Wikisource, "Ley 974 (no promulgada ni vetada) sobre acuñación de moneda" (título visto en resultado de búsqueda; página no abierta: url_not_found)
@@ -2530,6 +2531,7 @@ Formato de cada entrada:
 - Revisión 2026-11-27 (serie 13, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, literal): "Por requerimiento al Banco Central de varias entidades comerciales e industriales, en 1939 se acuñaron nuevas monedas de cobre de 1 y 2 centavos, de 2 y 3 gramos de peso respectivamente"; licitación del 3/05/1939 "entre empresas argentinas y europeas para la provisión de cospeles de cobre, para las monedas de 1 y 2 centavos"; "En 1940 se remitieron los cospeles de cobre y de níquel puro para acuñar las monedas de 1, 2 y 50 centavos." No dice quién ganó la licitación del cobre ni da cantidades de 1 y 2 c; no menciona el Decreto 29.159. Otras citas literales de la misma lectura: "En 1896 habían comenzado a circular monedas de cuproníquel de 5, 10 y 20 centavos, pero dejaron de acuñarse las piezas de cobre de 1 y 2 centavos"; "tuvo que prescindir en septiembre de 1939 de las importaciones de metal de Alemania y reemplazarlas hasta principios de 1942, por las provisiones de níquel y cobre de los Estados Unidos"; "emitiendo en 1942 nuevas piezas de bronce y aluminio, con la provisión de los cospeles en fundiciones y fábricas de nuestro país". Usada también en serie 13.
 - Revisión 2026-11-28 (serie 14, investigación 1; agente de la ronda 1, nivel 2, citas breves sin página): tras la noticia del hundimiento del "Texan", "la gente acaparó las monedas para prevenir el faltante de cambio"; epílogo: "monedas de bronce y aluminio, fabricadas con cospeles de industria argentina"; "Luciano Bazor, de la Monnaie de París"; no nombra fundiciones ni da tiradas del bronce de aluminio; cita la Memoria del Departamento de Hacienda 1942, t. III, pp. 270, 287 y 291, para sus cifras de 1942 (del 50 c). Usada también en serie 14.
 - Revisión 2026-11-29 (serie 15, investigación 1; agentes de la ronda 1 y 2, por resumen): epílogo: el 50 c de níquel "fue reemplazado en 1952, por la emisión de las piezas del mismo valor de acero enchapado en cuproníquel", con el perfil de San Martín anciano; para 1957, "con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" (texto verificado en la web por el auditor). No nombra la serie Libertad ni dice cuándo terminó la de San Martín. Sin norma, tiradas ni cese. Usada también en serie 15.
+- Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 2, por resumen): autor Daniel A. Rey, subdirector del Museo Janson del BCRA, julio de 2019; confirma el reemplazo de 1952 por piezas "de acero enchapado en cuproníquel, con el perfil de San Martín anciano"; no da motivo del cambio, tiradas, Baiardi ni directores.
 
 ### F-0233
 - Título: "La Compañía Sudamericana de Billetes de Banco" y "Cartas de lectores"; reseña de *Cartas E. Oudiné* — Cuadernos de Numismática y Ciencias Históricas, t. XXIX, n.º 125 (diciembre de 2009)
@@ -2618,6 +2620,7 @@ Formato de cada entrada:
 - Usada en: serie 04 (pista)
 - Revisión 2026-11-11 (serie 05): ficha "20 CENTAVOS (1881 – 1883) [Serie del Patacón]" (p. 20): "CESE CURSO LEGAL 31/01/1967", "DESMONETIZACIÓN 01/04/1967" (iguales a su ficha del 20 c de cuproníquel, pp. 24–25), "CANTO 14 e/cm.", 5 g, 23 mm, alineación moneda; rareza 1881 R4, 1882 R2, 1883 R2. Solo pista.
 - Usada también en serie 09 (pista: cese 31/01/1967 y desmonetización 01/04/1967 en la ficha del 20 c de cuproníquel, pp. 24–25).
+- Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 1, nivel 4, caracteres 0–100.000 por resumen): capítulo de la moneda nacional 1950–1956. Canto: 5 c 1950 "15 e/cm" R2 y "1950 Inc." 21 e/cm R1; 20 c 1950 solo 15 e/cm; 20 c 1951 15 e/cm R2 y "1951 Inc." 21 e/cm R1; 10 c 1950 21 e/cm; cuproníquel 21 e/cm, acero enchapado liso; 50 c solo acero, liso. Tiradas: 10 c 1952 67.328.000 (cuproníquel) y 33.240.000 (acero); 20 c 1952 69.796.200 y 12.862.500; 5 c 1953 20.128.604 y 36.300.000; 50 c 29.736.000 / 62.814.000 / 132.224.000 / 75.490.000 / 19.120.000 (1952–1956). Cese: 5 c 31/01/1965, 10 c 21/01/1966, 20 c 31/01/1967, 50 c 31/01/1969. Sin variantes de busto. Solo pista. Usada también en serie 15.
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -2638,6 +2641,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-09 (agentes de la ronda 1)
 - Cita clave: billetes de 5, 10, 20 y 50 c "L.1883 (second issue)", Pick 5–8, con 6 de 50 c; vendido en USD 850.
 - Usada en: serie 04
+- Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 1, nivel 3): los lotes 338000091 (20 c L.1883, Pick 3, USD 150) y 338000095 (grupo 1895, Pick 228–230, USD 250) también son billetes; la subasta no trae monedas de 1950–1956. Usada también en serie 15 (constancia).
 
 ### F-0243
 - Título: Billetes de 50 centavos del 1/01/1884 (Banco Nacional, "Ley de 4 de Octubre de 1883"): Numista N# 391889 y 393221; Numisquare 7131967360 y 4598434260; RealBanknotes p4; Greysheet gsid 85532
@@ -5715,6 +5719,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-28 (agentes de la ronda 1, nivel 1, y de la ronda 2; lectura directa de las páginas, no de los PDF)
 - Cita clave: la página de 1943 (fechada 3/01/1944) enlaza el PDF …/PublicacionesEstadisticas/Memorias/mem1943.pdf; la de 1944 anuncia "Annual Report, 1944 (PDF)" sin que el lector devolviera la URL; el índice lista las Memorias de 1942–1950. Los PDF no aparecieron en resultados de búsqueda y no se abrieron.
 - Usada en: serie 14
+- Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 2, índice por resumen): el índice "Annual Report" lista una entrada por año de 1950 a 1957 ("1957 | Annual Report 1957"); el lector no devolvió los enlaces PDF de esos años. Usada también en serie 15.
 
 ### F-0542
 - Título: "El empeño de producir aluminio" (documento de trabajo del CEEED)
@@ -6030,6 +6035,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 2; por resumen de la herramienta, no literal)
 - Cita clave: datos de publicación del trabajo de Madonna (nota 11 de Pezzano); según Pezzano, la documentación del BCRA muestra que el anverso de las monedas sanmartinianas de 1978–1981 es la cara del retrato. No trata la serie de 1950–1956. El texto de Madonna no se leyó.
 - Usada en: serie 15
+- Revisión 2026-11-30 (serie 15, revisión): una reseña de las XXXVII Jornadas las fecha el 19–20/08/2017 y da otro título al trabajo de Madonna; ver F-0578.
 
 ### F-0573
 - Título: coinvarieties — "Argentina 1950 50 centavos KM 43"
@@ -6059,4 +6065,104 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 2; por resumen)
 - Cita clave: García Morales fue director de la Casa de Moneda "entre 1935 y 1946" (resumen). No nombra a su sucesor.
+- Usada en: serie 15
+
+### F-0576
+- Título: "Rareza? 'Perón vuelve' en serie San Martín Anciano" (12/02/2013), con comentarios de lectores
+- Autor / institución: Juan Rivarola — CoNuVi (blog de numismática)
+- URL: https://conuvi.net/2013/02/12/rareza-peron-vuelve-en-serie-san-martin-anciano/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 4; lectura por resumen)
+- Cita clave: muestra "PV" sobre un 50 c y un 10 c de 1954; la marca "podría reproducirse" a gusto y la pátina en los surcos permite estimar su edad. Comentarios: piezas comunes, valen poco más que las sin marca (jgervasoni); de época, USD 15–20 (neracingfana); "VP" = Viva Perón, circularon hasta 1970, un abuelo vio obreros pintarlo en Tres Arroyos (Luciano Trujillo); Decreto 4161 (1956) prohibió símbolos peronistas (old40oso); origen en el grafiti "Cristo Vence" (Sergio).
+- Usada en: serie 15
+
+### F-0577
+- Título: "El Libertador en las monedas", *El Reverso* n.º 5 (agosto de 2010), p. 3
+- Autor / institución: sin firma; boletín editado por Luciano Pezzano (Centro Filatélico y Numismático de San Francisco); cita como fuente a Teobaldo Catena, *Historia numismática sanmartiniana*
+- URL: https://www.monedasuruguay.com/bib/rev/rev005.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-11-30 (agentes de las rondas 1 y 2; lectura por resumen)
+- Cita clave (por resumen): 1950, 5, 10 y 20 c "empleándose aleación de cuproníquel"; el Libertador anciano, de perfil derecho y de civil, cuyo "antecedente iconográfico evidente es el daguerrotipo de 1848"; 1952, 50 c "en acero recubierto de cuproníquel"; "en 1953 se cambia de aleación también para los valores de 10 y 20 centavos"; sobre el 5 c el texto es ambiguo.
+- Usada en: serie 15
+
+### F-0578
+- Título: *El Reverso — Otra cara de la numismática*, especial XXXVII Jornadas Nacionales de Numismática y Medallística (reseña de las Jornadas)
+- Autor / institución: Centro Filatélico y Numismático de San Francisco (Córdoba)
+- URL: https://monedasuruguay.com/bib/rev/revj37.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-11-30 (agente de la ronda 2; lectura por resumen)
+- Cita clave (por resumen): Jornadas del 19 y 20 de agosto de 2017; reseña del trabajo de J. Madonna "Novedades en amonedaciones en pesos moneda nacional y pesos ley 18.188" (emisiones 1950–1981): criterio jurídico de "anverso", dificultad para obtener documentación oficial, datos reconstruidos "a partir de otras fuentes del BCRA". No es el *Jornario*.
+- Usada en: serie 15
+
+### F-0579
+- Título: "Historia del último retrato de San Martín" (30/10/2020)
+- Autor / institución: Carlos G. Vertanessian (con Adriana Lorusso en los metadatos) — revista Noticias / Perfil
+- URL: https://noticias.perfil.com/noticias/cultura/historia-del-ultimo-retrato-de-san-martin.phtml
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación histórica)
+- Consultada: 2026-11-30 (agente de la ronda 2; lectura por resumen)
+- Cita clave (por resumen): en el centenario de 1950 el Instituto Nacional Sanmartiniano "se vio en la necesidad de dar a conocer los retratos" auténticos; el daguerrotipo fue modelo de un grabado de un obituario francés (1850) y de la "Galería de Celebridades" (1857). No menciona monedas ni a Baiardi.
+- Usada en: serie 15
+
+### F-0580
+- Título: "La desconocida historia de la única fotografía existente de San Martín" (5/11/2023)
+- Autor / institución: Mariana Turiaci — Billiken
+- URL: https://billiken.lat/interesante/la-desconocida-historia-de-la-unica-fotografia-existente-de-san-martin/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación)
+- Consultada: 2026-11-30 (agente de la ronda 2; lectura por resumen)
+- Cita clave (por resumen): en 1950 el Instituto Nacional Sanmartiniano definió cinco retratos originales para los que San Martín habría posado; uno solo es fotográfico, el daguerrotipo del Museo Histórico Nacional; menciona el sello de 15 c de 1867. No menciona monedas.
+- Usada en: serie 15
+
+### F-0581
+- Título: "Los rostros del Libertador de América"
+- Autor / institución: La Nación (sección Cultura)
+- URL: https://www.lanacion.com.ar/cultura/los-rostros-del-libertador-de-america-nid1295030
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 2; lectura por resumen)
+- Cita clave (por resumen): el daguerrotipo de 1848 (Museo Histórico Nacional) es el único retrato fotográfico de San Martín anciano; "Se cree que fue su propia hija la que insistió". No menciona monedas.
+- Usada en: serie 15
+
+### F-0582
+- Título: SURDOC, registros 9-1314 ("10 centavos 1952", inv. 0243) y 9-1316 ("10 centavos 1955", inv. 0242)
+- Autor / institución: Museo Nacional Benjamín Vicuña Mackenna (Santiago de Chile) — SURDOC
+- URL: https://surdoc.cl/registro/9-1314/pdf ; https://surdoc.cl/registro/9-1316/pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (registro de museo)
+- Consultada: 2026-11-30 (lectura web-fetch pedida por la sesión principal desde su propia búsqueda; texto literal)
+- Cita clave: "Moneda de circulación Argentina. Numero Krause KM# 47a"; diámetro 1.9 cm; material "Acuñación - Metal"; anverso "figura de rostro masculino "José de San Martin""; reverso "Republica Argentina centavos 1952". En 9-1316 el título dice 1955 y la descripción y la fecha de creación, 1952.
+- Usada en: serie 15
+
+### F-0583
+- Título: coinvarieties — "Argentina 1952 10 centavos"
+- Autor / institución: coinvarieties (wiki de variedades)
+- URL: https://coinvarieties.com/index.php/Argentina_1952_10_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 — catálogo, SOLO PISTA
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 3; lectura por resumen)
+- Cita clave: KM 47 (cuproníquel, canto estriado, 1951–1952) 67.328.000; KM 47a (acero niquelado, canto liso, 1952–1953) 33.240.000; 3 g, 19,3 mm; "essentially worthless in all grades".
+- Usada en: serie 15 (pista)
+
+### F-0584
+- Título: "Colección | Piezas destacadas: El Libertador José de San Martín"
+- Autor / institución: Banco Central de la República Argentina, Museo Histórico y Numismático
+- URL: https://www.bcra.gob.ar/piezas-destacadas-el-libertador-jose-de-san-martin/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (constancia)
+- Consultada: 2026-11-30 (lectura web-fetch pedida por la sesión principal desde su propia búsqueda; texto literal)
+- Cita clave: solo la moneda de oro proof de 2000 ("conmemora el 150° aniversario del fallecimiento"), billetes de 5 pesos (1992, 1998, 2015) y de 50 pesos m$n (1966), y piezas de la colección sanmartiniana adquirida en 2015 (8 reales de 1822, medallas, órdenes). No incluye las monedas de 1950–1956.
+- Usada en: serie 15 (constancia)
+
+### F-0585
+- Título: Archivo General de la Nación, *Legado*, publicación digital n.º 12 (agosto de 2018), nota "Un espacio en Palermo en torno a la figura de José de San Martín"
+- Autor / institución: Nicolás Gutiérrez — AGN
+- URL: https://www.argentina.gob.ar/sites/default/files/legado12.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-11-30 (agente de la ronda 2; caracteres 0–100.000 de ≈250.000, por resumen)
+- Cita clave: el grupo "El abuelo inmortal" de Ángel Ibarra García fue "Inspirado, sin dudas, en el daguerrotipo de 1848". Sin monedas en el tramo leído.
 - Usada en: serie 15
