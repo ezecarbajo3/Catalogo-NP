@@ -14,7 +14,7 @@ ultima_actualizacion: "2026-11-30"
 # 1 peso, 50, 20, 10 y 5 centavos "Libertad" de acero enchapado (1957–1962)
 
 ## Resumen
-Última serie de monedas de uso diario del peso moneda nacional antes de las piezas de 5, 10 y 25 pesos de los años sesenta. Cinco valores de acero enchapado, todos con la cabeza de la Libertad con gorro frigio y el valor entre ramas: el 5 y el 10 centavos se fechan de 1957 a 1959, el 20 y el 50 centavos de 1957 a 1961 y el 1 peso de 1957 a 1962. El 1 peso es la pieza central: según la tabla oficial del Banco Central se emitió en 1957 y tuvo curso legal hasta el 1.º de octubre de 1974, ya en tiempos del peso ley 18.188. No se encontró la norma que la creó ni ninguna tirada oficial; las cifras de los catálogos (pista) dan para el 1 peso de 1959 más de 237 millones de piezas y para el 20 centavos de 1961 apenas 2 millones. La autoría del diseño está en discusión: los catálogos y un registro de museo hablan de la Libertad de Oudiné, la de los níqueles de 1896; un estudio del Museo del BCRA compara el 50 centavos con el de 1941.
+Serie de monedas de acero enchapado del peso moneda nacional que siguió a la de San Martín. Cinco valores, todos con la cabeza de la Libertad con gorro frigio y el valor entre ramas: el 5 y el 10 centavos se fechan de 1957 a 1959, el 20 y el 50 centavos de 1957 a 1961 y el 1 peso de 1957 a 1962. El 1 peso es la pieza central: la tabla oficial del Banco Central tiene una fila de 1 m$n emitida en 1957 con curso legal hasta el 1.º de octubre de 1974, ya en tiempos del peso ley 18.188 (que corresponda a esta moneda es un supuesto). No se encontró la norma que la creó ni ninguna tirada oficial; las cifras de los catálogos (pista) dan para el 1 peso de 1959 más de 237 millones de piezas y para el 20 centavos de 1961 apenas 2 millones. La autoría del diseño está en discusión: los catálogos y un registro de museo hablan de la Libertad de Oudiné, la de los níqueles de 1896; un estudio del Museo del BCRA compara el 50 centavos con el de 1941. Blanco y Nazarala señalan que las contramarcas peronistas "PV" son frecuentes en esta serie.
 
 ---
 
@@ -27,12 +27,13 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Marco legal del período:** el Decreto-Ley 13.126/57 (BO 29/10/1957) dejó al Directorio del BCRA la fijación de valores y características de "billetes y monedas subsidiarias" [F-0453] · probable (leído por resumen; ya registrado en las series 13 y 15). En 1958 se dictó el Decreto-Ley 4.611 (14/04/1958), "relativo a las funciones del BCRA"; la misma memoria trata en un cuadro "las nuevas regulaciones del sistema financiero de 1957" (p. 68) [F-0453] · probable (por resumen; contexto, no habla de monedas).
 - **Emisión, cese y desmonetización del 1 peso:** la tabla oficial del BCRA trae la fila "1 m$n | 1957 | 01/10/1974 | 29/03/1978" (emisión, cese de curso legal, desmonetización) [F-0257] · confirmado (lectura literal, página modificada el 24/11/2026). La tabla no dice metal ni diseño; que la fila corresponda a esta moneda se deduce de que es la única de 1 m$n con emisión 1957 (ver Supuestos).
 - **Centavos:** la misma tabla no tiene filas propias para los 5, 10, 20 y 50 c de 1957; solo "5 centavos 1896" (cese 31/01/1965, desmonetización 01/07/1965), "10 centavos 1896" (21/01/1966; 01/07/1966), "20 centavos 1896" (31/01/1967; 01/04/1967) y "50 centavos 1941" (31/01/1969; 29/03/1978) [F-0257] · confirmado (lo que dice la tabla); su alcance para esta serie, ver Supuestos.
-- **Ley 20.539 (1973):** facultó al BCRA a "disponer la desmonetización de los billetes y monedas en circulación y fijar los plazos" del canje [F-0453] · probable (por resumen; no prueba que se aplicara a esta serie).
+- **Ley 20.539 (11/09/1973):** derogó el Decreto-Ley 13.126/57 [F-0453] · probable; facultó al BCRA a "disponer la desmonetización de los billetes y monedas en circulación y fijar los plazos" del canje [F-0453] · probable (por resumen; no prueba que se aplicara a esta serie).
 - Un catálogo da para el 50 c la desmonetización el 1/01/1970 [F-0587] · pista (ver Discrepancias).
 - No se encontraron la norma del cese del 1 peso (01/10/1974) ni la de la desmonetización de 1978 · constancia.
+- Tabla del BCRA: tiene también filas "5 m$n | 1961 | 12/04/1976", "10 m$n | 1962 | 12/07/1976" y "25 m$n | 1964 | 12/07/1976", todas con desmonetización 29/03/1978 [F-0257] · confirmado (contexto: las monedas de pesos que siguieron, series 18–20).
 
 ## Contexto histórico y económico
-- Antes de la serie: desde 1950 circulaban los 5, 10, 20 y 50 c con San Martín, que desde 1952 pasaron al acero enchapado; la última fecha de esa serie es 1956 (serie 15) [F-0232] · probable.
+- Antes de la serie: los 5, 10, 20 y 50 c con San Martín, "acuñadas en acero enchapado entre 1950 y 1956" según Blanco y Nazarala [F-0553] · probable (serie 15, donde el metal de 1950–1951 es discrepancia); el 50 c de níquel de 1941 fue reemplazado en 1952 por piezas de acero enchapado con San Martín [F-0232] · probable.
 - Para 1957, un estudio del Museo del BCRA registra un 50 c "con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" [F-0232] · probable.
 - En 1952 la Casa de Moneda hizo por primera vez íntegro un billete, el de 1 peso m$n [F-0519] · confirmado (contexto: el valor de 1 peso existía como billete antes de esta moneda).
 - No se encontraron fuentes sobre el motivo de la emisión (inflación, reemplazo del billete de 1 peso, costo del metal) ni prensa de época · constancia (se buscó en IFINRA, Cuadernos de Numismática, Jornadas, Dialnet, SciELO y hemerotecas indexadas).
@@ -50,9 +51,9 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 
 | Atributo | 5 c | 10 c | 20 c | 50 c | 1 peso | Fuente | Confianza |
 |---|---|---|---|---|---|---|---|
-| Años | 1957–1959 | 1957–1959 | 1957–1961 | 1957–1961 | 1957–1962 | F-0586, F-0587, F-0240 | pista (coinciden) |
-| Peso | 2 g | 3 g | 4 g | 5 g | 6,41 g / 6,5 g | F-0240, F-0586, F-0587; 6,5 g también F-0589 | pista (ver Discrepancias) |
-| Diámetro | 17 mm | 19 mm | 21 mm | 23,2 mm / 23 mm | 25,5 mm / 26 mm | F-0586, F-0587, F-0240, F-0589 | pista |
+| Años | 1957–1959 | 1957–1959 | 1957–1961 | 1957–1961 | 1957–1962 | F-0586 (5, 10, 20 c y 1 peso), F-0587 (50 c), F-0240 | pista (coinciden) |
+| Peso | 2 g | 3 g | 4 g | 5 g | 6,41 g / 6,5 g | F-0240 (todos), F-0586 (10, 20 c y 1 peso), F-0587 (50 c); 6,5 g también F-0589 | pista (ver Discrepancias) |
+| Diámetro | 17 mm | 19 mm | 21 mm | 23,2 mm / 23 mm | 25,5 mm / 26 mm | F-0240 (todos), F-0586 (10, 20 c y 1 peso), F-0587 (50 c), F-0589 (26 mm) | pista |
 | Espesor | — | 1,5 mm | 1,7 mm | 1,9 mm | 1,5 mm | F-0586, F-0587 | pista |
 | Canto | liso | liso | liso | liso | liso | F-0240, F-0586, F-0587 | pista (coinciden) |
 | Eje | — | — | — | — | "Coin ↑↓" (moneda) | F-0586 | pista |
@@ -61,7 +62,7 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 | Diseño | Oudiné / similar al de 1941 | | | | | F-0240, F-0587, F-0231 / F-0232 | a confirmar |
 
 ## Acuñación y tiradas
-**No hay ninguna tirada oficial.** Todas las cifras son de catálogo (pista). Se buscaron las Memorias anuales del BCRA de 1957 a 1962 (solo apareció la página de la de 1961, "publicada el 10/01/1962", sin datos de monedas y con el PDF enlazado desde dentro [F-0541]), los boletines estadísticos (aparecieron en resultados las páginas de marzo de 1961 y septiembre de 1962, no abiertas) y los informes de la Casa de Moneda de EE. UU. (FRASER, 1959: client_error) · constancia. Los dos catálogos cotejados coinciden salvo redondeos; Aguirre Horn da cifras sin redondear [F-0240] y coinscatalog/Numista, redondeadas [F-0586, F-0587].
+**No hay ninguna tirada oficial.** Todas las cifras son de catálogo (pista). Se buscaron las Memorias anuales del BCRA de 1957 a 1962 (solo apareció la página de la de 1961, "publicada el 10/01/1962", sin datos de monedas y con el PDF enlazado desde dentro [F-0541]), los boletines estadísticos (aparecieron en resultados las páginas de marzo de 1961 y septiembre de 1962, no abiertas; el de agosto de 1958, visto en la serie 15, es un escaneo sin texto, pendientes-chrome #156) y los informes de la Casa de Moneda de EE. UU. (FRASER, 1959: client_error) · constancia. Los dos catálogos cotejados coinciden salvo redondeos; Aguirre Horn da cifras sin redondear [F-0240] y coinscatalog/Numista, redondeadas [F-0586, F-0587].
 
 | Año | Valor | Tirada (coinscatalog / Numista) | Tirada (Aguirre Horn) | Fuente | Confianza | Nota |
 |---|---|---|---|---|---|---|
@@ -82,7 +83,7 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 | 1960 | 50 c | 26.038.000 | 26.038.409 | F-0587, F-0240 | pista | |
 | 1961 | 50 c | 11.106.000 | 11.106.471 | F-0587, F-0240 | pista | R2 en F-0240 |
 | 1957 | 1 peso | 118.100.000 | 118.118.300 | F-0586, F-0240 | pista | |
-| 1958 | 1 peso | 118.200.000 | 118.150.663 | F-0586, F-0240 | pista | el redondeo no cuadra (ver Discrepancias) |
+| 1958 | 1 peso | 118.200.000 | 118.150.663 | F-0586, F-0240 | pista | coinscatalog redondea el 1 peso a 100.000 |
 | 1959 | 1 peso | 237.700.000 | 237.732.544 | F-0586, F-0240 | pista | la mayor de la serie |
 | 1960 | 1 peso | 75.050.000 | 75.047.690 | F-0586, F-0240 | pista | |
 | 1961 | 1 peso | 76.900.000 | 76.897.448 | F-0586, F-0240 | pista | |
@@ -92,7 +93,7 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 - Presentaciones: solo sueltas de circulación; no se encontraron estuches ni series oficiales. Ensayos: ver Fabricación · constancia.
 
 ## Circulación, retiro, desmonetización y fundiciones
-- 1 peso: emisión 1957, cese de curso legal 01/10/1974, desmonetización 29/03/1978 [F-0257] · confirmado (tabla oficial).
+- Fila "1 m$n" de la tabla del BCRA: emisión 1957, cese de curso legal 01/10/1974, desmonetización 29/03/1978 [F-0257] · confirmado (lo que dice la tabla; que corresponda a esta moneda, ver Supuestos).
 - Una nota de prensa actual dice que el 1 peso "entró en circulación en 1956" y circuló "hasta 1969" [F-0589] · a confirmar (contradice la tabla oficial; ver Discrepancias).
 - Centavos: sin fecha propia; ver Normativa y Supuestos.
 - No se encontraron datos de retiros, canjes ni fundiciones del acero · constancia.
@@ -100,13 +101,13 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 ## Rareza real y supervivencia
 - El catálogo de Aguirre Horn da R1 a todas las fechas salvo el 20 c de 1961 y el 50 c de 1961, R2, ambos con un asterisco que remite a un capítulo de defectos "Próximamente" [F-0240] · pista.
 - Por tirada, la fecha más baja es el 20 c de 1961 (≈2,08 millones), seguida por el 50 c de 1961 (≈11,1 millones) y el 5 c de 1958 (≈13,1 millones) [F-0586, F-0587, F-0240] · pista.
-- No se encontraron censos de graduadoras (la página de NGC no cargó datos), resultados de subasta ni testimonios sobre supervivencia · constancia.
+- No se encontraron censos de graduadoras (la página de NGC no cargó datos, pendientes-chrome #162), resultados de subasta ni testimonios sobre supervivencia · constancia.
 
 ## Por año
 ### 1957
-- Primer año de los cinco valores [F-0586, F-0587, F-0240] · pista; emisión del 1 peso según la tabla del BCRA [F-0257] · confirmado. El 29/10/1957 se publicó el Decreto-Ley 13.126/57 [F-0453] · probable.
+- Primer año de los cinco valores [F-0586, F-0587, F-0240] · pista; año de emisión de la fila "1 m$n" de la tabla del BCRA [F-0257] · confirmado (alcance: ver Supuestos). El 29/10/1957 se publicó el Decreto-Ley 13.126/57 [F-0453] · probable.
 ### 1958
-- Ensayos de aluminio de 10, 20 y 50 c con la misma Libertad, en el museo del BCRA (ver Fabricación) [F-0231] · probable. Decreto-Ley 4.611 (14/04/1958) sobre funciones del BCRA [F-0453] · probable.
+- Ensayos de aluminio de 10, 20 y 50 c en el museo del BCRA; las fichas del 10 y el 20 c nombran la Libertad de Oudiné (ver Fabricación) [F-0231] · probable. Decreto-Ley 4.611 (14/04/1958) sobre funciones del BCRA [F-0453] · probable.
 ### 1959
 - Año de mayor acuñación del 1 peso (≈237,7 millones) y último del 5 y el 10 c [F-0586, F-0240] · pista. Fecha del 1 peso con contramarca "PV" ilustrado por Blanco y Nazarala [F-0553] · probable.
 ### 1960–1961
@@ -117,7 +118,7 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 ## Variantes y errores
 | Variante | Cómo se identifica | Documentada por | Estado |
 |---|---|---|---|
-| 1 peso 1957 "brotes largos / brotes cortos" | no se encontró ninguna descripción | caso de prueba de `CONTEXTO.md`; ninguna fuente leída la menciona (catálogos, foros, wiki de variedades, Aguirre Horn) | a confirmar |
+| 1 peso 1957 "brotes largos / brotes cortos" | no se encontró ninguna descripción | la separa el catálogo de referencia del mercado y es caso de prueba de `CONTEXTO.md`; ninguna fuente leída la menciona (catálogos, foros, wiki de variedades, Aguirre Horn) | a confirmar |
 | 5, 10, 20 y 50 c "con punto" (1957–1961, según el nombre del archivo) | no se pudo leer (el sitio bloquea la lectura automática) | título de un artículo de CEFYNAG: "Moneda con Punto - 5/10/20/50 centavos 1957 / 1951 - Moneda Nacional - Variantes y Errores" [F-0591] | a confirmar |
 | Defectos del 20 c y el 50 c de 1961 | asterisco que remite a un capítulo de defectos no publicado | Aguirre Horn [F-0240] | a confirmar |
 
@@ -125,10 +126,10 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 
 ## Falsificaciones conocidas
 - No se encontraron falsificaciones de época ni modernas · constancia.
-- Contramarcas: Blanco y Nazarala advierten que es "prácticamente imposible" distinguir las marcas de época de las recientes [F-0553] · probable (por resumen). Ver Historias.
+- Contramarcas: Blanco y Nazarala advierten que es prácticamente imposible distinguir las marcas de época de las recientes [F-0553] · probable (por resumen).
 
 ## Personajes
-- **Eugène-André Oudiné:** autor de la Libertad de 1881 y de los níqueles de 1896 [F-0024] · probable; los catálogos le atribuyen el diseño de esta serie [F-0240, F-0587] · pista.
+- **Eugène-André Oudiné:** grabador francés, autor de la Libertad de las monedas de 1881 (series 01–06) y de la de los níqueles de 1896 [F-0024] · probable; los catálogos le atribuyen el diseño de esta serie [F-0240, F-0587] · pista.
 - **Lucien Bazor:** autor de la Libertad del 50 c de 1941 y de los 5, 10 y 20 c de 1942 [F-0024] · probable; a su diseño se parecería el 50 c de 1957 según F-0232 · probable.
 - No se identificaron el director de la Casa de Moneda, el grabador de los cuños, los presidentes del BCRA ni los ministros que intervinieron · constancia.
 
@@ -149,13 +150,13 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 - Sin otros datos · constancia.
 
 ## Historias y curiosidades
-- **Contramarcas "PV":** "Las rústicas marcas PV, también son frecuentes de encontrarlas estampadas sobre las monedas integrantes de la «Serie Libertad»", producidas en Casa de Moneda en acero enchapado entre 1957 y 1962 [F-0553] · probable. El artículo enumera las denominaciones de la serie (5, 10, 20 y 50 c y 1 peso) e ilustra solo un 1 peso de 1959 con "PV" ("Perón Vuelve") en el reverso (Fig. 13) [F-0553] · probable. Dice que no son raras [F-0553] · probable (por resumen).
+- **Contramarcas "PV":** "Las rústicas marcas PV, también son frecuentes de encontrarlas estampadas sobre las monedas integrantes de la «Serie Libertad»", producidas en Casa de Moneda en acero enchapado entre 1957 y 1962 [F-0553] · probable. El artículo enumera las denominaciones de la serie (5, 10, 20 y 50 c y 1 peso) e ilustra solo un 1 peso de 1959 con "PV" ("Perón Vuelve") en el reverso (Fig. 13) [F-0553] · probable. Dice que no son raras [F-0553] · probable (por resumen). El mismo estudio ve contramarcas peronistas en monedas posteriores a 1955, más profusas "entre 1969 y 1971" [F-0553] · probable (por resumen).
 - En la serie 15 se recogieron testimonios de lectores de un blog sobre "PV" en monedas de 1954 y su circulación hasta 1970 [F-0576] · a confirmar (contexto).
 
 ## Observaciones de mercado
-- Solo presencia comercial, por títulos de resultados: Numiscorner ofrece un 1 peso 1959 "MS(60-62)" y un 50 c 1958 "VF(30-35)"; eBay, Etsy, todocoleccion y MercadoLibre, piezas sueltas y lotes usados de 1957–1960 [F-0590] · probable (presencia; sin precios leídos).
+- Solo presencia comercial, por títulos de resultados (páginas no abiertas): el comercio europeo Numiscorner ofrece un 1 peso 1959 descripto por el vendedor como "MS(60-62)" y un 50 c 1958 como "VF(30-35)"; eBay, Etsy, todocoleccion y MercadoLibre, piezas sueltas y lotes usados de 1957–1960 [F-0590] · probable (solo que hay oferta; los grados son del vendedor; sin precios leídos).
 - Una nota de prensa sobre un 1 peso 1957 publicado en MercadoLibre a un precio muy superior a su valor dice que la pieza "no es coleccionable" [F-0589] · a confirmar.
-- No se encontraron resultados de subasta (CoinArchives: 100 de 294 lotes de "argentin peso" revisados, ninguno de la serie), censos ni precios realizados · constancia.
+- No se encontraron resultados de subasta (CoinArchives, sin código de fuente por no aportar datos: 100 de 294 lotes de "argentin peso" revisados, ninguno de la serie), censos ni precios realizados · constancia.
 
 ## Graduación: puntos de desgaste y problemas típicos
 - Ninguna fuente describe los puntos de desgaste ni los problemas del acero enchapado de esta serie · constancia. Ver Supuestos.
@@ -166,7 +167,8 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 - **1 peso, peso y diámetro:** 6,41 g y 25,5 mm [F-0586]; 6,5 g y 25,5 mm [F-0240]; 6,5 g y 26 mm [F-0589]. **50 c:** 23,2 mm [F-0587] / 23 mm [F-0240].
 - **1 peso, años de circulación:** emisión 1957 y cese 01/10/1974 [F-0257] frente a "1956 hasta 1969" [F-0589].
 - **Desmonetización del 50 c:** 1/01/1970 [F-0587, pista] frente a la fila "50 centavos 1941" de la tabla del BCRA (cese 31/01/1969, desmonetización 29/03/1978) [F-0257], de alcance dudoso.
-- **Tirada del 1 peso 1958:** 118.200.000 [F-0586] frente a 118.150.663 [F-0240]; el redondeo no cuadra como en las demás cifras.
+- ~~Tirada del 1 peso 1958~~: no es discrepancia (corrección del auditor, 2026-11-30): coinscatalog redondea el 1 peso a 100.000 y 118.150.663 da 118.200.000.
+- **Antecedente (serie 15):** acero enchapado desde 1950 para toda la serie de San Martín [F-0553] frente a 1952 para el 50 c [F-0232]; la discrepancia se trata en la serie 15.
 - **Años del 5 y el 10 c:** 1957–1959 en los catálogos [F-0586, F-0240]; el artículo de CEFYNAG agrupa los cuatro valores de centavos bajo "1957_a_1961" (nombre del archivo; el título transcripto dice "1957 / 1951") [F-0591].
 
 ## Pistas para la próxima sesión
@@ -178,9 +180,10 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 - Para la serie 17: Aguirre Horn registra el 1 peso 1960 del Sesquicentenario con 98.751.080 piezas y canto de 22 estrías/cm [F-0240] · pista (por resumen).
 
 ## Supuestos
-- La fila "1 m$n | 1957" de la tabla del BCRA corresponde a esta moneda. Se apoya en: es la única fila de 1 m$n y su año de emisión coincide con el primer año de la serie en todos los catálogos [F-0257, F-0586, F-0240]. Haría falta la norma de 1957. · supuesto
+- La fila "1 m$n | 1957" de la tabla del BCRA corresponde a esta moneda. Se apoya en: es la única fila de 1 m$n y su año de emisión coincide con el primer año de la serie en todos los catálogos [F-0257, F-0586, F-0240]. La misma fila podría cubrir también el 1 peso del Sesquicentenario de 1960 (serie 17), que es otro 1 m$n, o tratar las dos monedas juntas. Haría falta la norma de 1957. · supuesto
 - Después del 1/01/1970, el 1 peso de esta serie habría seguido circulando con el valor de 1 centavo del peso ley 18.188 hasta su cese el 01/10/1974. Se apoya en: la tabla del BCRA da ese cese, posterior al comienzo de la línea del peso ley el 1/01/1970 [F-0257; F-0567, F-0568], y la misma página asocia la Ley 18.188 a la equivalencia de 1 peso ley por 100 m$n [F-0257, por resumen de un lector]. Haría falta la comunicación del cese. · supuesto
-- Las filas de 5, 10, 20 y 50 c de la tabla del BCRA (fechadas "1896" y "1941") cubrirían también estos centavos, con cese entre 1965 y 1969. Se apoya en: la tabla no tiene otras filas de esos valores [F-0257] (mismo supuesto que en las series 12 y 15). Lo contradice la fecha de 1/01/1970 de un catálogo para el 50 c [F-0587]. · supuesto
+- Las filas de 5, 10, 20 y 50 c de la tabla del BCRA (fechadas "1896" y "1941") cubrirían también estos centavos, con cese entre 1965 y 1969. Se apoya en: la tabla no tiene otras filas de esos valores [F-0257] (mismo supuesto que en las series 12 y 15). Lo contradicen la fecha de 1/01/1970 de un catálogo para el 50 c [F-0587] y que el cuadro de desmonetización del Boletín Estadístico del BCRA de diciembre de 1967 que reproducen Blanco y Nazarala traiga solo el cuproníquel 1896–1942 y el bronce de aluminio 1942–1950 [F-0553, por resumen]. · supuesto
+- El cese del 01/10/1974 haría del 1 peso la última pieza de la serie en perder curso legal. Depende de los dos supuestos sobre las filas de la tabla del BCRA [F-0257]. · supuesto
 - El 1 peso sería la primera moneda de ese valor desde el patacón de plata de 1881–1883. Se apoya en: el índice de series de la base no tiene ninguna moneda de 1 peso entre la serie 03 (1881–1883) y esta (`indice.md`), y desde 1952 el valor circulaba como billete hecho en la Casa de Moneda [F-0519]. · supuesto
 - El diseño retomaría la Libertad de Oudiné de los níqueles de 1896–1942, adaptada en la Casa de Moneda. Se apoya en: tres catálogos o wikis (pista) y el registro del museo de los ensayos de 1958 [F-0240, F-0587, F-0588, F-0231]; lo contradice F-0232. · supuesto
 - Los ensayos de aluminio de 1958 mostrarían que la Casa de Moneda probó el aluminio como reemplazo del acero enchapado para los centavos. Se apoya en: mismos diámetros y mismo dibujo que las piezas de circulación [F-0231, F-0586]; ninguna fuente dice para qué se hicieron. · supuesto
@@ -195,9 +198,9 @@ Todas las medidas son de catálogo (pista) salvo indicación. No hay ficha ofici
 
 ## 1. Antes de la moneda
 
-A mediados de la década de 1950, las monedas chicas de la Argentina llevaban el perfil de San Martín. Desde 1950 se acuñaban los 5, 10, 20 y 50 centavos con el Libertador, y a partir de 1952 esas piezas habían dejado el cuproníquel macizo para pasar a un alma de acero revestida (serie 15). La última fecha de esa serie en los catálogos es 1956, y un estudio del Museo del Banco Central registra para 1957 un cincuenta centavos nuevo, de nuevo de acero enchapado en níquel [F-0232 · probable].
+A mediados de la década de 1950, las monedas chicas de la Argentina llevaban el perfil de San Martín. Blanco y Nazarala describen esa serie de 5, 10, 20 y 50 centavos como acuñada en acero enchapado entre 1950 y 1956 [F-0553 · probable] (serie 15, donde el metal de los primeros años sigue en discusión); para el cincuenta centavos, un estudio del Museo del Banco Central fecha en 1952 el paso a las piezas de acero enchapado con San Martín [F-0232 · probable]. El mismo estudio registra para 1957 un cincuenta centavos nuevo, otra vez de acero enchapado, en níquel [F-0232 · probable].
 
-El peso, en cambio, no era una moneda sino un billete. En 1952 la Casa de Moneda había hecho por primera vez, de punta a punta, un billete completo, y fue justamente el de 1 peso moneda nacional [F-0519]. Ese papel era el que pasaba de mano en mano para las compras de todos los días cuando apareció esta serie.
+El valor de 1 peso, en esos años, existía como billete: en 1952 la Casa de Moneda había hecho por primera vez, de punta a punta, un billete completo, y fue justamente el de 1 peso moneda nacional [F-0519]. Qué pasó con ese billete cuando llegó la moneda no se sabe.
 
 > **Supuesto.** El 1 peso de 1957 habría sido la primera moneda de ese valor desde el patacón de plata de 1881–1883. Se apoya en que la base no tiene ninguna moneda de 1 peso entre la serie 03 y esta (`indice.md`) y en que, desde 1952, el valor circulaba como billete hecho en la Casa de Moneda [F-0519]. Para confirmarlo haría falta una fuente que lo diga y, sobre todo, la norma que creó la moneda.
 
@@ -205,11 +208,11 @@ Por qué se decidió en 1957 convertir el peso en moneda y renovar los centavos 
 
 ## 2. El nacimiento
 
-Tampoco se encontró la norma que las creó. Lo que sí está documentado es el marco legal en el que nacieron. El Decreto-Ley 13.126/57, publicado en el Boletín Oficial el 29 de octubre de 1957, dejó en manos del Directorio del Banco Central la fijación de los valores y las características de los "billetes y monedas subsidiarias" [F-0453 · probable]. La memoria institucional del Banco dedica un cuadro a las nuevas regulaciones del sistema financiero de 1957 y registra al año siguiente el Decreto-Ley 4.611, del 14 de abril de 1958, sobre las funciones del Banco Central [F-0453 · probable]. Ninguno de esos tramos menciona las monedas de acero ni el 1 peso.
+Tampoco se encontró la norma que las creó. Lo que sí está documentado es el marco legal en el que nacieron. El Decreto-Ley 13.126/57, publicado en el Boletín Oficial el 29 de octubre de 1957, dejó en manos del Directorio del Banco Central la fijación de los valores y las características de los "billetes y monedas subsidiarias" [F-0453 · probable]. La memoria institucional del Banco dedica un cuadro a las nuevas regulaciones del sistema financiero de 1957 y registra al año siguiente el Decreto-Ley 4.611, del 14 de abril de 1958, sobre las funciones del Banco Central [F-0453 · probable]. En el tramo leído, por resumen, no hay datos de las monedas de 1957–1962.
 
-El dato oficial más firme es el año de emisión. La tabla de monedas del peso moneda nacional que publica el Banco Central tiene una fila "1 m$n" con emisión en 1957 [F-0257]. La tabla no dice de qué metal ni con qué diseño, pero es la única fila de 1 peso de esa moneda.
+El dato oficial más cercano es un año de emisión. La tabla de monedas del peso moneda nacional que publica el Banco Central tiene una fila "1 m$n" con emisión en 1957 [F-0257]. La tabla no dice de qué metal ni con qué diseño, y es la única fila de 1 peso de esa moneda. Le siguen, en la misma tabla, las de 5 pesos (1961), 10 pesos (1962) y 25 pesos (1964), las monedas de las series 18 a 20 [F-0257].
 
-> **Supuesto.** La fila "1 m$n | 1957" de la tabla del Banco Central corresponde a esta moneda. Se apoya en que es la única fila de 1 peso moneda nacional y en que su año de emisión coincide con el primer año de la serie en todos los catálogos [F-0257, F-0586, F-0240 · pista]. Haría falta la norma o la memoria de 1957 para confirmarlo.
+> **Supuesto.** La fila "1 m$n | 1957" de la tabla del Banco Central corresponde a esta moneda. Se apoya en que es la única fila de 1 peso moneda nacional y en que su año de emisión coincide con el primer año de la serie en todos los catálogos [F-0257, F-0586, F-0240 · pista]. Pero el 1 peso del Sesquicentenario de 1960 (serie 17) también es una moneda de 1 m$n, y la fila podría cubrir las dos o tratarlas juntas. Haría falta la norma o la memoria de 1957 para confirmarlo.
 
 Las Memorias anuales del Banco Central de 1957 a 1962, donde podría estar la resolución del Directorio y el relato del lanzamiento, no aparecieron en los buscadores. De la de 1961 solo se encontró la página que la presenta, publicada el 10 de enero de 1962, con el archivo enlazado desde adentro y sin una palabra sobre monedas [F-0541]; las otras no salieron en ningún resultado.
 
@@ -217,7 +220,7 @@ Las Memorias anuales del Banco Central de 1957 a 1962, donde podría estar la re
 
 Las cinco monedas comparten un mismo dibujo. De un lado, la cabeza de la Libertad con gorro frigio, rodeada por "REPUBLICA ARGENTINA"; del otro, el valor entre ramas y la fecha. En el cincuenta centavos, la palabra "LIBERTAD" aparece entre dos estrellas [F-0587 · pista]. Qué cara es el anverso, es decir, el lado principal de la moneda, no está unificado: los catálogos ponen la Libertad en el anverso, y una nota de prensa actual llama "reverso" a esa misma cara [F-0589 · a confirmar], un desacuerdo de convención que ya aparecía en la serie de San Martín.
 
-Quién la diseñó es una pregunta con dos respuestas. La más repetida dice que es la Libertad de Eugène-André Oudiné, el grabador francés de las primeras monedas de 1881 (series 01 a 06). El catálogo de Aguirre Horn pone "Diseño Eugène Oudiné" en los cinco valores [F-0240 · pista], Numista lo da como grabador del cincuenta centavos [F-0587 · pista] y un wiki de variedades dice del cinco centavos de 1958 que lleva el retrato de la Libertad de Oudiné usado por primera vez en el cinco centavos de 1896 [F-0588 · pista]. Esa es la cabeza que tuvieron los "níqueles" de 5, 10 y 20 centavos durante más de cuatro décadas, hasta que en 1942 la reemplazó la Libertad del francés Lucien Bazor (series 09 a 11 y 14) [F-0024 · probable]. Más peso que los catálogos tiene un registro de museo: el inventario de ensayos del Museo del Banco Central describe las piezas de prueba de 1958 de esta línea con "la Libertad de Oudiné" [F-0231 · probable: leído por resumen].
+Quién la diseñó es una pregunta con dos respuestas. La más repetida dice que es la Libertad de Eugène-André Oudiné, el grabador francés de la Libertad de las monedas de 1881 (series 01 a 06) [F-0024 · probable]. El catálogo de Aguirre Horn pone "Diseño Eugène Oudiné" en los cinco valores [F-0240 · pista], Numista lo da como grabador del cincuenta centavos [F-0587 · pista] y un wiki de variedades dice del cinco centavos de 1958 que lleva el retrato de la Libertad de Oudiné usado por primera vez en el cinco centavos de 1896 [F-0588 · pista]. Esa es la cabeza que tuvieron los "níqueles" de 5, 10 y 20 centavos durante más de cuatro décadas, hasta que en 1942 la reemplazó la Libertad del francés Lucien Bazor (series 09 a 11 y 14) [F-0024 · probable]. Más peso que los catálogos tiene un registro de museo: en el inventario de ensayos del Museo del Banco Central, las fichas de un 10 y un 20 centavos de aluminio de 1958 de esta línea nombran la Libertad de Oudiné [F-0231 · probable: leído por resumen].
 
 La otra respuesta viene de un estudio del mismo museo. Daniel Rey, al contar la historia del cincuenta centavos de níquel de 1941, dice que en 1957 volvió un cincuenta centavos "con un diseño similar al de 1941", ya en acero enchapado en níquel [F-0232 · probable]. El de 1941 llevaba la Libertad de Bazor, no la de Oudiné (serie 12). El texto no da más detalle, y no se sabe si compara el dibujo completo o solo la idea de una Libertad en el lugar que antes ocupaba San Martín.
 
@@ -227,28 +230,28 @@ El estudio "Dos libertades, un mismo anhelo", que cuenta la historia de las Libe
 
 ## 4. La fabricación y la acuñación, año por año
 
-**El metal y la ficha.** Las cinco piezas son de acero con un baño de otro metal, pero las fuentes no se ponen de acuerdo sobre cuál. El estudio del museo del Banco Central y Numista hablan de acero enchapado en níquel [F-0232 · probable; F-0587 · pista]; coinscatalog dice acero niquelado para el 10, el 20 y el 1 peso y acero con chapa de cuproníquel para el 5 [F-0586 · pista]; Aguirre Horn dice cuproníquel para todos [F-0240 · pista]. La misma duda quedó abierta en la serie de San Martín. Según los catálogos, todas tienen canto liso [F-0240, F-0586, F-0587 · pista] y crecen de a 2 milímetros y 1 gramo: el 5 centavos pesa 2 gramos y mide 17 mm; el 10, 3 gramos y 19 mm, con 1,5 mm de espesor; el 20, 4 gramos y 21 mm, con 1,7 mm; el 50, 5 gramos y 23 mm (23,2 mm en Numista), con 1,9 mm [F-0240, F-0586, F-0587 · pista]. Para el 1 peso hay tres versiones: 6,41 gramos y 25,5 mm en coinscatalog, 6,5 gramos y 25,5 mm en Aguirre Horn y 6,5 gramos y 26 mm en una nota de prensa [F-0586, F-0240 · pista; F-0589 · a confirmar], con 1,5 mm de espesor y eje de moneda, es decir, con el reverso invertido respecto del anverso al girarla de arriba abajo [F-0586 · pista]. Ninguna ficha oficial respalda estas medidas.
+**El metal y la ficha.** Las cinco piezas son de acero con un baño de otro metal, pero las fuentes no se ponen de acuerdo sobre cuál. El estudio del museo del Banco Central y Numista hablan de acero enchapado en níquel [F-0232 · probable; F-0587 · pista]; coinscatalog dice acero niquelado para el 10, el 20 y el 1 peso y acero con chapa de cuproníquel para el 5 [F-0586 · pista]; Aguirre Horn dice cuproníquel para todos [F-0240 · pista]. La misma duda quedó abierta en la serie de San Martín. Según los catálogos, todas tienen canto liso [F-0240, F-0586, F-0587 · pista], y los centavos crecen de a 2 milímetros y 1 gramo: el 5 centavos pesa 2 gramos y mide 17 mm [F-0240 · pista]; el 10, 3 gramos y 19 mm, con 1,5 mm de espesor; el 20, 4 gramos y 21 mm, con 1,7 mm [F-0240, F-0586 · pista]; el 50, 5 gramos y 23 mm (23,2 mm en Numista), con 1,9 mm [F-0240, F-0587 · pista]. Para el 1 peso hay tres versiones: 6,41 gramos y 25,5 mm en coinscatalog, 6,5 gramos y 25,5 mm en Aguirre Horn y 6,5 gramos y 26 mm en una nota de prensa [F-0586, F-0240 · pista; F-0589 · a confirmar], con 1,5 mm de espesor y un eje que coinscatalog anota como "Coin ↑↓", el llamado eje de moneda [F-0586 · pista]. Ninguna ficha oficial respalda estas medidas.
 
 **La ceca.** Blanco y Nazarala describen la "Serie Libertad" como producida en la Casa de Moneda, también en acero enchapado, entre 1957 y 1962 [F-0553 · probable]. De dónde venían los cospeles de acero, quién los enchapaba y si hubo problemas de producción, no se sabe.
 
-**Los ensayos de aluminio de 1958.** El rastro más concreto de la fabricación está en el museo del Banco Central, que guarda piezas de prueba de esta misma línea hechas en aluminio y fechadas en 1958 [F-0231 · probable: inventario leído por resumen]. Hay un 20 centavos de 1,3 gramos y 21 mm, con la Libertad de Oudiné, el valor entre ramas de laurel y el año en el exergo (la franja inferior del campo), descripto como ensayo o muestra para la línea del peso moneda nacional (ficha 40); un 10 centavos de 1 gramo y 19 mm, con la Libertad, la palabra "LIBERTAD" y "10 / CENTAVOS" entre laureles, que la ficha no llama ensayo (ficha 56); y dos cincuenta centavos de 1,8 gramos y 23 mm, con "REPÚBLICA ARGENTINA / LIBERTAD" de un lado y "50 / CENTAVOS" entre laureles con la fecha del otro, canto liso y gráfila de puntos, ingresados el 1.º de enero de 1999 y guardados en la bóveda (fichas 71 y 72). El resumen de la lectura menciona un reverso "dodecagonal" en el cincuenta centavos, dato que habrá que verificar en el original [F-0231 · a confirmar]. Los módulos coinciden con los de las piezas de acero: 19, 21 y 23 mm.
+**Los ensayos de aluminio de 1958.** El rastro más concreto de la fabricación está en el museo del Banco Central, que guarda piezas de prueba de esta misma línea hechas en aluminio y fechadas en 1958 [F-0231 · probable: inventario leído por resumen]. Hay un 20 centavos de 1,3 gramos y 21 mm, con la Libertad de Oudiné, el valor entre ramas de laurel y el año en el exergo (la franja inferior del campo), descripto como ensayo o muestra para la línea del peso moneda nacional (ficha 40); un 10 centavos de 1 gramo y 19 mm, con la Libertad, la palabra "LIBERTAD" y "10 / CENTAVOS" entre laureles, que la ficha no llama ensayo (ficha 56); y dos cincuenta centavos de 1,8 gramos y 23 mm, con "REPÚBLICA ARGENTINA / LIBERTAD" de un lado y "50 / CENTAVOS" entre laureles con la fecha del otro, canto liso y gráfila de puntos, ingresados el 1.º de enero de 1999 y guardados en la bóveda (fichas 71 y 72). El resumen de la lectura menciona un reverso "dodecagonal" en el cincuenta centavos, dato que habrá que verificar en el original [F-0231 · a confirmar]. Los diámetros coinciden con los de las piezas de acero: 19, 21 y 23 mm.
 
 > **Supuesto.** Los ensayos de 1958 mostrarían que la Casa de Moneda probó el aluminio como reemplazo del acero enchapado para los centavos. Se apoya en que tienen los mismos diámetros y el mismo dibujo que las piezas de circulación [F-0231, F-0586]. No hay fuente que diga para qué se hicieron.
 
 En la parte leída del inventario no hay ensayos de 1 peso ni de 5 centavos de esos años, y el tramo final, revisado en una serie anterior, trata ya de la reforma de 1969 [F-0231].
 
-**Las tiradas.** No se encontró ninguna tirada oficial. Las Memorias del Banco Central de 1957 a 1962 no aparecieron en los buscadores, los boletines estadísticos de 1961 y 1962 aparecieron pero no se pudieron revisar (el de 1958, visto en la serie anterior, es un escaneo sin texto), y el informe de 1959 de la Casa de Moneda de los Estados Unidos, que trae estadísticas de acuñación de otros países, rechazó la lectura automática [pendientes-chrome #159, #135]. Todas las cifras que siguen son de dos catálogos, que sirven solo como pista: coinscatalog y Numista dan cifras redondeadas [F-0586, F-0587] y Aguirre Horn, cifras al detalle [F-0240]. Coinciden en todos los casos salvo uno.
+**Las tiradas.** No se encontró ninguna tirada oficial. Las Memorias del Banco Central de 1957 a 1962 no aparecieron en los buscadores, las páginas de los boletines estadísticos de marzo de 1961 y septiembre de 1962 aparecieron pero no se abrieron (el de agosto de 1958, visto en la serie anterior, es un escaneo sin texto [pendientes-chrome #156]), y el informe de 1959 de la Casa de Moneda de los Estados Unidos, que trae estadísticas de acuñación de otros países, rechazó la lectura automática [pendientes-chrome #159, #135]. Todas las cifras que siguen son de dos catálogos, que sirven solo como pista: coinscatalog y Numista dan cifras redondeadas [F-0586, F-0587] y Aguirre Horn, cifras al detalle [F-0240]. Coinciden en todos los casos, salvo por el redondeo.
 
 El 5 y el 10 centavos se acuñaron solo tres años. El cinco centavos tuvo unas 26,93 millones de piezas en 1957, 13,11 millones en 1958 y 14,97 millones en 1959 [F-0586, F-0240 · pista]; el wiki de variedades, que da 13.108.000 para 1958, dice que en 1959 se suspendió la acuñación de ese valor [F-0588 · pista]. El diez centavos bajó año a año: 52,81 millones en 1957, 41,92 millones en 1958 y 29,18 millones en 1959 [F-0586, F-0240 · pista].
 
 El 20 y el 50 centavos siguieron hasta 1961. El veinte centavos empezó con 89,37 millones en 1957, siguió con 52,71 y 56,59 millones en 1958 y 1959, cayó a 21,25 millones en 1960 y terminó con apenas 2,08 millones en 1961, la tirada más baja de toda la serie [F-0586, F-0240 · pista]. El cincuenta centavos tuvo 18,14 millones en 1957, su máximo de 51,75 millones en 1958, 14,00 millones en 1959, 26,04 millones en 1960 y 11,11 millones en 1961 [F-0587, F-0240 · pista]; Numista suma una fila de cantidad "indeterminada", sin cifra [F-0587 · pista].
 
-El 1 peso fue la pieza de las grandes cifras. Se acuñaron unos 118,1 millones en 1957 y otros tantos en 1958, 237,7 millones en 1959, el pico de la serie, 75,05 millones en 1960, 76,90 millones en 1961 y 30,01 millones en 1962, el último año [F-0586, F-0240 · pista]. La única diferencia entre los catálogos está en 1958: coinscatalog da 118.200.000 y Aguirre Horn 118.150.663, una distancia que no se explica por el redondeo como en las demás cifras [F-0586 frente a F-0240].
+El 1 peso fue la pieza de las grandes cifras. Se acuñaron unos 118,1 millones en 1957 y otros 118,2 millones en 1958, 237,7 millones en 1959, el pico de la serie, 75,05 millones en 1960, 76,90 millones en 1961 y 30,01 millones en 1962, el último año [F-0586, F-0240 · pista]. Coinscatalog redondea las cifras del 1 peso a la centena de mil; por eso da 118.200.000 para 1958, donde Aguirre Horn da 118.150.663 [F-0586, F-0240 · pista].
 
 | Año | 5 c | 10 c | 20 c | 50 c | 1 peso |
 |---|---|---|---|---|---|
 | 1957 | 26.930.300 | 52.810.300 | 89.365.300 | 18.138.600 | 118.118.300 |
-| 1958 | 13.108.018 | 41.916.467 | 52.709.703 | 51.749.648 | 118.150.663 (118.200.000 en F-0586) |
+| 1958 | 13.108.018 | 41.916.467 | 52.709.703 | 51.749.648 | 118.150.663 |
 | 1959 | 14.970.914 | 29.183.452 | 56.585.424 | 13.996.527 | 237.732.544 |
 | 1960 | — | — | 21.254.156 | 26.038.409 | 75.047.690 |
 | 1961 | — | — | 2.082.803 | 11.106.471 | 76.897.448 |
@@ -262,19 +265,19 @@ Leídas juntas, las tiradas cuentan una historia: los valores chicos se apagan p
 
 ## 5. La moneda en la calle
 
-No se encontró ningún testimonio de época: ni notas de diarios, ni avisos, ni debates, ni apodos. Lo que sí quedó es una huella política. Blanco y Nazarala, en su estudio sobre los testimonios numismáticos de la Revolución Libertadora y la Resistencia Peronista, escriben que "las rústicas marcas PV" son frecuentes sobre las monedas de la "Serie Libertad", producida en la Casa de Moneda en acero enchapado entre 1957 y 1962 [F-0553 · probable]. Las letras se leen "Perón Vuelve", y el estudio las cuenta entre los testimonios de la Resistencia Peronista. El artículo enumera los cinco valores de la serie, pero ilustra uno solo: un 1 peso de 1959 con la contramarca en el reverso (figura 13) [F-0553 · probable]. Según la lectura por resumen del mismo trabajo, estas marcas no son raras y es "prácticamente imposible" distinguir las de época de las hechas después [F-0553 · probable]. En la serie de San Martín se recogieron, en un blog de coleccionistas, recuerdos de lectores sobre las "PV" y sobre monedas que seguían circulando hacia 1970 [F-0576 · a confirmar].
+No se encontró ningún testimonio de época: ni notas de diarios, ni avisos, ni debates, ni apodos. Lo que sí quedó es una huella política. Blanco y Nazarala, en su estudio sobre los testimonios numismáticos de la Revolución Libertadora y la Resistencia Peronista, escriben que "las rústicas marcas PV" son frecuentes sobre las monedas de la "Serie Libertad", producida en la Casa de Moneda en acero enchapado entre 1957 y 1962 [F-0553 · probable]. Las letras se leen "Perón Vuelve", y el estudio las cuenta entre los testimonios de la Resistencia Peronista; según su lectura por resumen, las contramarcas peronistas aparecen en monedas posteriores a 1955 y son más profusas entre 1969 y 1971 [F-0553 · probable]. El artículo enumera los cinco valores de la serie, pero ilustra uno solo: un 1 peso de 1959 con la contramarca en el reverso (figura 13) [F-0553 · probable]. Según la lectura por resumen del mismo trabajo, estas marcas no son raras y es prácticamente imposible distinguir las de época de las hechas después [F-0553 · probable]. En la serie de San Martín se recogieron, en un blog de coleccionistas, recuerdos de lectores sobre las "PV" y sobre monedas que seguían circulando hacia 1970 [F-0576 · a confirmar].
 
 ## 6. El destino
 
-El 1 peso tuvo una vida legal larga. Según la tabla del Banco Central, dejó de tener curso legal el 1.º de octubre de 1974 y fue desmonetizado el 29 de marzo de 1978 [F-0257]. Eso significa que sobrevivió cinco años a la reforma monetaria: desde el 1.º de enero de 1970 el Banco Central emitía ya la línea del peso de la Ley 18.188 [F-0567, F-0568]. Una nota de prensa actual dice, en cambio, que el peso de esta serie entró en circulación en 1956 y circuló hasta 1969 [F-0589 · a confirmar: contradice la tabla oficial].
+El 1 peso habría tenido una vida legal larga. La fila "1 m$n" de la tabla del Banco Central fija el cese de curso legal el 1.º de octubre de 1974 y la desmonetización el 29 de marzo de 1978 [F-0257]. Si esa fila es la de esta moneda, sobrevivió casi cinco años a la reforma monetaria: desde el 1.º de enero de 1970 el Banco Central emitía ya la línea del peso de la Ley 18.188 [F-0567, F-0568]. Una nota de prensa actual dice, en cambio, que el peso de esta serie entró en circulación en 1956 y circuló hasta 1969 [F-0589 · a confirmar: contradice la tabla oficial].
 
 > **Supuesto.** Después del 1.º de enero de 1970, el 1 peso de esta serie habría seguido en los bolsillos con el valor de 1 centavo del peso ley hasta su cese en 1974. Se apoya en que la tabla del Banco Central fija ese cese después de la reforma [F-0257; F-0567, F-0568] y en que, según un lector, la misma página asocia la Ley 18.188 a la equivalencia de 1 peso ley por 100 pesos moneda nacional [F-0257 · por resumen]. Haría falta la comunicación del cese de 1974.
 
 Para los centavos no hay fecha propia. La tabla del Banco Central no tiene filas para las piezas de 1957; solo las de "5 centavos 1896" (cese el 31/01/1965, desmonetización el 01/07/1965), "10 centavos 1896" (21/01/1966 y 01/07/1966), "20 centavos 1896" (31/01/1967 y 01/04/1967) y "50 centavos 1941" (31/01/1969 y 29/03/1978) [F-0257]. Numista, por su parte, da para el cincuenta centavos la desmonetización el 1.º de enero de 1970 [F-0587 · pista].
 
-> **Supuesto.** Las filas de 5, 10, 20 y 50 centavos de la tabla del Banco Central, fechadas en 1896 y 1941, cubrirían también estas monedas, que habrían perdido el curso legal entre 1965 y 1969. Se apoya en que la tabla no tiene otras filas de esos valores [F-0257] (el mismo supuesto se hizo en las series 12 y 15). Lo contradice la fecha de 1970 de Numista [F-0587]. Haría falta la norma de cada cese.
+> **Supuesto.** Las filas de 5, 10, 20 y 50 centavos de la tabla del Banco Central, fechadas en 1896 y 1941, cubrirían también estas monedas, que habrían perdido el curso legal entre 1965 y 1969. Se apoya en que la tabla no tiene otras filas de esos valores [F-0257] (el mismo supuesto se hizo en las series 12 y 15). Lo contradice la fecha de 1970 de Numista [F-0587]. Lo contradice también, aunque por resumen, el cuadro de desmonetización del Boletín Estadístico del Banco Central de diciembre de 1967 que reproducen Blanco y Nazarala, que solo trae el cuproníquel de 1896–1942 y el bronce de aluminio de 1942–1950 [F-0553 · probable]: si las filas de 1965–1967 hubieran alcanzado a estos centavos, se esperaría verlos ahí. Haría falta la norma de cada cese.
 
-Ninguna de las fechas de cese tiene su norma a la vista. En 1973 la Ley 20.539 facultó al Banco Central a disponer la desmonetización de billetes y monedas y fijar los plazos del canje [F-0453 · probable], pero no se encontró la resolución que se aplicó a estas piezas. Tampoco hay datos de retiros, canjes o fundiciones del acero.
+Ninguna de las fechas de cese tiene su norma a la vista. La Ley 20.539, del 11 de septiembre de 1973, derogó el Decreto-Ley 13.126/57 y facultó al Banco Central a disponer la desmonetización de billetes y monedas y fijar los plazos del canje [F-0453 · probable], pero no se encontró la resolución que se aplicó a estas piezas. Tampoco hay datos de retiros, canjes o fundiciones del acero.
 
 ## 7. La vida posterior
 
@@ -282,7 +285,7 @@ Lo único documentado de la vida posterior de esta línea son los ensayos de alu
 
 ## 8. La moneda hoy
 
-Estas monedas siguen apareciendo en el comercio como piezas sueltas y en lotes de usadas. Un comercio europeo ofrece un 1 peso de 1959 en estado sin circular (MS 60–62) y un cincuenta centavos de 1958 muy circulado (VF 30–35); en eBay, Etsy, todocoleccion y MercadoLibre hay piezas sueltas y juegos de 1957–1960 [F-0590 · probable: solo títulos, sin precios]. Una nota de prensa sobre un 1 peso de 1957 publicado en MercadoLibre a un precio muy superior a su valor aclara que la pieza "no es coleccionable" [F-0589 · a confirmar]. No se encontró ningún resultado de subasta: de los 294 lotes de "peso" argentino de CoinArchives se revisaron 100 y ninguno era de esta serie; tampoco hubo censos de graduadoras (la página de NGC no cargó los datos) ni precios realizados.
+Estas monedas siguen apareciendo en el comercio como piezas sueltas y en lotes de usadas. El comercio europeo Numiscorner ofrece un 1 peso de 1959 que el vendedor describe como sin circular (MS 60–62) y un cincuenta centavos de 1958 que describe como muy circulado (VF 30–35); en eBay, Etsy, todocoleccion y MercadoLibre hay piezas sueltas y juegos de 1957–1960 [F-0590 · probable: solo que hay oferta; títulos de buscador, sin precios]. Una nota de prensa sobre un 1 peso de 1957 publicado en MercadoLibre a un precio muy superior a su valor aclara que la pieza "no es coleccionable" [F-0589 · a confirmar]. No se encontró ningún resultado de subasta: de los 294 lotes de "peso" argentino de CoinArchives se revisaron 100 y ninguno era de esta serie; tampoco hubo censos de graduadoras (la página de NGC no cargó los datos) ni precios realizados.
 
 La rareza, por ahora, solo se puede inferir de los catálogos. Aguirre Horn califica todas las fechas como R1, salvo el 20 y el 50 centavos de 1961, R2, ambos con un asterisco que remite a un capítulo de defectos todavía no publicado [F-0240 · pista]. Por tirada, la fecha clave es el 20 centavos de 1961, con unos 2,08 millones; le siguen el 50 centavos de 1961, con unos 11,1 millones, y el 5 centavos de 1958, con unos 13,1 millones [F-0586, F-0587, F-0240 · pista]. No hay ningún dato sobre supervivencia, es decir, sobre cuántas quedaron.
 
@@ -302,32 +305,40 @@ Ninguna fuente describe los puntos de desgaste de esta serie ni los problemas pr
 
 ## 11. Curiosidades
 
-La serie tiene una curiosidad de calendario: su moneda más abundante, el 1 peso, fue la última en irse. Nacida en 1957, sobrevivió al peso moneda nacional como unidad y siguió teniendo curso legal hasta octubre de 1974, casi cinco años después de que el Banco Central empezara a emitir el peso de la Ley 18.188 [F-0257; F-0567, F-0568]. La otra es política: según Blanco y Nazarala, sobre estas Libertades de acero se estamparon con frecuencia las letras "PV" de la Resistencia Peronista [F-0553 · probable]. Y la tercera es iconográfica: si los catálogos y el registro del museo tienen razón, en 1957 volvió a las monedas la Libertad de Oudiné, que había desaparecido de los centavos en 1942 [F-0240, F-0587, F-0588 · pista; F-0231 · probable; F-0024 · probable].
+La serie tendría una curiosidad de calendario: si la fila "1 m$n" de la tabla del Banco Central es la de esta moneda, su pieza más abundante, el 1 peso, siguió teniendo curso legal hasta octubre de 1974, casi cinco años después de que el Banco Central empezara a emitir el peso de la Ley 18.188 [F-0257; F-0567, F-0568].
+
+> **Supuesto.** El 1 peso habría sido la última pieza de la serie en perder el curso legal. Depende de los dos supuestos sobre las filas de la tabla del Banco Central [F-0257]: que la de 1 m$n sea esta moneda y que las de los centavos los alcancen.
+
+La otra curiosidad es política: según Blanco y Nazarala, sobre estas Libertades de acero se estamparon con frecuencia las letras "PV" de la Resistencia Peronista [F-0553 · probable]. Y la tercera es iconográfica: si los catálogos y el registro del museo tienen razón, en 1957 volvió a las monedas la Libertad de Oudiné, que había desaparecido de los centavos en 1942 [F-0240, F-0587, F-0588 · pista; F-0231 · probable; F-0024 · probable].
 
 ## 12. Lo que todavía no sabemos
 
 Casi todo lo oficial. Falta la norma que creó las cinco monedas y fijó sus características, que debería ser una resolución del Directorio del Banco Central dictada bajo el Decreto-Ley 13.126/57; faltan las del cese del 1 peso en 1974, la de la desmonetización de 1978 y las de los centavos. Faltan todas las tiradas oficiales, que deberían estar en las Memorias del Banco Central de 1957 a 1962 [pendientes-chrome #159] o en los informes de la Casa de Moneda de los Estados Unidos [#135]. Falta saber por qué se emitió el peso como moneda, qué pasó con el billete de 1 peso, de dónde salió el acero y quién dirigía la Casa de Moneda. No se encontró una sola nota de prensa de la época.
 
-Quedan abiertas varias discrepancias: si el diseño es la Libertad de Oudiné [F-0240, F-0587, F-0588, F-0231] o algo similar al cincuenta centavos de 1941 [F-0232]; si el baño es de níquel [F-0232, F-0586, F-0587] o de cuproníquel [F-0240; F-0586 para el 5 c]; el peso y el diámetro del 1 peso (6,41 o 6,5 gramos; 25,5 o 26 mm) y el diámetro del 50 centavos (23 o 23,2 mm); los años del 1 peso (1957–1974 en la tabla oficial, 1956–1969 en la prensa) [F-0257 frente a F-0589]; la desmonetización del 50 centavos (1970 en Numista, fila de alcance dudoso del Banco Central) [F-0587 frente a F-0257]; la tirada del 1 peso de 1958 [F-0586 frente a F-0240]; y las fechas de la variante "con punto" [F-0591].
+Quedan abiertas varias discrepancias: si el diseño es la Libertad de Oudiné [F-0240, F-0587, F-0588, F-0231] o algo similar al cincuenta centavos de 1941 [F-0232]; si el baño es de níquel [F-0232, F-0586, F-0587] o de cuproníquel [F-0240; F-0586 para el 5 c]; el peso y el diámetro del 1 peso (6,41 o 6,5 gramos; 25,5 o 26 mm) y el diámetro del 50 centavos (23 o 23,2 mm); los años del 1 peso (1957–1974 en la tabla oficial, 1956–1969 en la prensa) [F-0257 frente a F-0589]; la desmonetización del 50 centavos (1970 en Numista, fila de alcance dudoso del Banco Central) [F-0587 frente a F-0257]; y las fechas de la variante "con punto" [F-0591]. La aparente diferencia en la tirada del 1 peso de 1958 resultó ser un redondeo.
 
-Siguen sin verificar ocho supuestos: que la fila de 1957 del Banco Central sea esta moneda, que el 1 peso circulara como centavo del peso ley hasta 1974, el alcance de las filas de los centavos, que fuera el primer 1 peso desde el patacón, que el diseño retome la Libertad de Oudiné, que los ensayos de aluminio fueran una prueba de reemplazo del acero, que la caída de las tiradas reflejara el desuso de los centavos y la guía de desgaste del acero. Y las dos variantes, "brotes largos y cortos" en el 1 peso de 1957 y "con punto" en los centavos, siguen sin descripción.
+Siguen sin verificar nueve supuestos: que la fila de 1957 del Banco Central sea esta moneda, que el 1 peso fuera la última pieza en perder el curso legal, que el 1 peso circulara como centavo del peso ley hasta 1974, el alcance de las filas de los centavos, que fuera el primer 1 peso desde el patacón, que el diseño retome la Libertad de Oudiné, que los ensayos de aluminio fueran una prueba de reemplazo del acero, que la caída de las tiradas reflejara el desuso de los centavos y la guía de desgaste del acero. Y las dos variantes, "brotes largos y cortos" en el 1 peso de 1957 y "con punto" en los centavos, siguen sin descripción.
 
 ## 13. Cronología
-- 1896 · Primer uso de la Libertad de Oudiné en el 5 centavos, según un wiki de variedades [F-0588 · pista]
+- 1881 · Libertad de Oudiné en las primeras monedas del peso moneda nacional [F-0024 · probable]
+- 1896 · La Libertad de Oudiné pasa a los níqueles de 5, 10 y 20 c [F-0024 · probable; F-0588 · pista para el 5 c]
 - 1942 · La Libertad de Bazor reemplaza a la de Oudiné en los centavos [F-0024 · probable]
-- 1952 · La Casa de Moneda hace por primera vez íntegro el billete de 1 peso m$n [F-0519]
-- 1957 · Emisión del 1 m$n según la tabla del BCRA [F-0257]; primer año de los cinco valores [F-0586, F-0587, F-0240 · pista]; 50 c de acero enchapado en níquel "similar al de 1941" [F-0232 · probable]
+- 1950–1956 · Serie de San Martín de 5 a 50 c, en acero enchapado según Blanco y Nazarala [F-0553 · probable]
+- 1952 · La Casa de Moneda hace por primera vez íntegro el billete de 1 peso m$n [F-0519]; el 50 c pasa al acero enchapado con San Martín [F-0232 · probable]
+- 1957 · Emisión de la fila "1 m$n" de la tabla del BCRA [F-0257]; primer año de los cinco valores [F-0586, F-0587, F-0240 · pista]; 50 c de acero enchapado en níquel "similar al de 1941" [F-0232 · probable]
 - 1957-10-29 · Decreto-Ley 13.126/57 en el Boletín Oficial: el Directorio del BCRA fija las características de la moneda subsidiaria [F-0453 · probable]
-- 1958 · Ensayos de aluminio de 10, 20 y 50 c con la Libertad [F-0231 · probable]; mayor tirada del 50 c [F-0587, F-0240 · pista]
+- 1958 · Ensayos de aluminio de 10, 20 y 50 c; las fichas del 10 y el 20 c nombran la Libertad de Oudiné [F-0231 · probable]; mayor tirada del 50 c [F-0587, F-0240 · pista]
 - 1958-04-14 · Decreto-Ley 4.611 sobre funciones del BCRA [F-0453 · probable]
 - 1959 · Pico del 1 peso (≈237,7 millones) y último año del 5 y el 10 c [F-0586, F-0240 · pista]; 1 peso de 1959 con contramarca "PV" ilustrado por Blanco y Nazarala [F-0553 · probable]
 - 1960 · 1 peso del Sesquicentenario de la Revolución de Mayo, otra moneda (serie 17) [F-0240 · pista]
 - 1961 · Último año del 20 y el 50 c; 20 c con ≈2,08 millones, la menor tirada de la serie [F-0586, F-0587, F-0240 · pista]
-- 1962-01-10 · Publicación de la Memoria del BCRA de 1961 [F-0541]
+- 1962-01-10 · Publicación de la Memoria del BCRA de 1961 (contexto documental; no se pudo leer) [F-0541]
 - 1962 · Último año del 1 peso (≈30 millones) [F-0586, F-0240 · pista]
 - 1965–1969 · Ceses de las filas de 5, 10, 20 y 50 c de la tabla del BCRA, de alcance dudoso para esta serie [F-0257]
+- 1967-12 · Cuadro de desmonetización del Boletín Estadístico del BCRA, sin esta serie (vía Blanco y Nazarala) [F-0553 · probable]
+- 1969–1971 · Años de mayor profusión de las contramarcas peronistas, según Blanco y Nazarala [F-0553 · probable]
 - 1970-01-01 · Comienza la línea del peso ley 18.188 [F-0567, F-0568]; desmonetización del 50 c según Numista [F-0587 · pista]
-- 1973 · Ley 20.539: el BCRA puede disponer desmonetizaciones y plazos de canje [F-0453 · probable]
-- 1974-10-01 · Cese de curso legal del 1 m$n [F-0257]
-- 1978-03-29 · Desmonetización del 1 m$n (y del 50 c de la fila "1941") [F-0257]
+- 1973-09-11 · Ley 20.539: deroga el Decreto-Ley 13.126/57; el BCRA puede disponer desmonetizaciones y plazos de canje [F-0453 · probable]
+- 1974-10-01 · Cese de curso legal de la fila "1 m$n" [F-0257]
+- 1978-03-29 · Desmonetización de la fila "1 m$n" (y del 50 c de la fila "1941") [F-0257]
 - 1999-01-01 · Ingreso al museo del BCRA de los ensayos de 50 c de aluminio de 1958 [F-0231 · probable]
