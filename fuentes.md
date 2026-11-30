@@ -1455,7 +1455,8 @@ Formato de cada entrada:
 - Nivel: 2 (como transcripción del texto legal; sus tiradas y precios son de catálogo y solo valen como pista)
 - Consultada: 2026-11-06 (releído por la sesión principal)
 - Cita clave: tabla del art. 2 (OCR): "Título Peso Diámetro / Justo / Tolerancia en más o menos / … Milésimos Gramos Milésimos Milímetros / Argentino ½ Argentino Oro 5 2 ½ 900 y 100 m/n 900 de cobre 1 80.645 40.322 2 22 19"; art. 4: "La acuñación de monedas de oro es ilimitada"; "Sanción: 5 de noviembre de 1881. Promulgación: 9 de noviembre de 1881." Ficha del ½ Argentino (p. 14): 4 g, 19 mm, espesor 0,989 mm (el Argentino, 1,418 mm, según el agente de nivel 1), canto estriado; anverso con el escudo, siete banderas y un cañón a cada lado, en círculo de perlas, "República Argentina" en semicírculo, fecha en el exergo entre estrellas, gráfila de puntos; reverso con la Libertad de Oudiné, "Libertad" arriba, "2 ½ Pesos" a la izquierda, "½ Argentino" abajo, "9 D Fino" a la derecha; 1881 "Ensayo, se acuñaron 9 piezas", valuado MB U$S 4.000 y SC 6.500; 1884: 421, valuado B 1.600, MB 2.500, SC 4.000 (lectura de la sesión principal).
-- Usada en: serie 02, serie 03, serie 04
+- 2026-11-30 (tarde, serie 16): ROBOTS_UNREACHABLE otra vez (agente de la ronda 2); no se leyó la parte de 1957–1962.
+- Usada en: serie 02, serie 03, serie 04, serie 16
 - Revisión 2026-11-07 (serie 03): tabla del art. 2 para la plata (pp. 15–16): peso 25,000 g, 900, 37 mm; 50 c 12,5 g 30 mm; 20 c 5 g 23 mm; 10 c 2,5 g 18 mm; 5 c 1,5 g 16 mm; tolerancias 2-3-5-5-5 y 3-5-5-7-10 sin rótulo. Ficha del peso (pp. 17–18): "Peso 25 gr.", "Espesor 2,475 a 2,480 mm", "Módulo 35 mm" (errata frente a la ley), canto "IGUALDAD* ANTE* LA * LEY*****"; tiradas 62.026 / 413.711 / 98.000 (pista); precios 2005 MB/EXC/SC: 1881 170/250/350, 1882 130/230/300, 1883 250/350/450; variantes 1881 A–E y 1882 A–I sin descripción legible.
 - Revisión 2026-11-11 (serie 05; lectura de agente): ficha del 20 c (p. 21): "Peso 5 gr. Módulo 23 mm. Canto estriado. Espesor 1,314 mm."; variantes de cuño con letra (p. 22): 1881 A–E, 1882 A–Q, 1883 A–O (clave no leída); precios U$S MB/EXC/SC: 1881 700/1.000/1.500, 1882 25/60/80, 1883 30/65/90. No da fecha de retiro para la plata. Catálogo: solo pista.
 - Revisión 2026-11-13 (serie 05, revisión; agente de nivel 2, caracteres 0–200.000): ficha del 20 c ("1/5 de Patacón"): "Peso 5 gr. Módulo 23 mm. Canto estriado. Espesor 1,314 mm.", Libertad "diseño de Oudiné"; emisiones 2.018 / 762.027 / 1.510.950. Las letras A–E, A–Q y A–O solo aparecen como epígrafes de fotos ("20 C 881 'A'"…): no hay texto que explique cada variante; el "Método de Clasificación" del índice no está en el texto extraíble.
@@ -1928,7 +1929,8 @@ Formato de cada entrada:
 - Nivel: 3
 - Consultada: 2026-11-07 (agentes de las rondas 1 y 2)
 - Cita clave: totales 1881 = 18, 1882 = 81, 1883 = 14; "1880 ARGENTINA PESO SILVER PATTERN UNOFFICIAL RESTRIKE … 22"; "1880 ARGENTINA PESO F-1226 GOLD PATTERN" 1; "1879 Buenos Aires Pattern, Silver" PF 1; "1879 … Silvered-Copper" PF 1; "1876 Silver Pattern, Fabricio Zuccotti" 2; total de la denominación 208 (MS), PF 2, PFUC 1. Celdas con piezas (sin grado asignable): 1881 1-3-4-6-1-2-1; 1882 2-2-3-4-16-18-1-10-18-6-1; 1883 3-9-1-1.
-- Usada en: serie 03
+- Revisión 2026-11-30 (tarde, serie 16; agente de la ronda 1, nivel 3, por resumen del lector, sin cita literal): filas del 1 peso de acero: 1957 = 3, 1958 = 6, 1959 = 4, 1961 = 1, 1962 = 2, más una fila "1960 Liberty Head Left" = 1; total 1957–1962 = 21 piezas, todas en la columna MS sin grado numérico visible; la página no da números KM.
+- Usada en: serie 03, serie 16
 
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
@@ -2476,7 +2478,8 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-11-09 (agente de la ronda 2; releído por la sesión principal)
 - Cita clave: "REPÚBLICA ARGENTINA LEY 1130 DE 1881": 1881, N.º 13 "Cincuenta centavos"; 1882 (dos ejemplares, numeración incierta por OCR) y 1883 (N.º 26–27); "ENSAYOS Y PRUEBAS DE MONEDAS ARGENTINAS": 1881, N.º 33 "50 centavos. Plata." sin más datos.
-- Usada en: serie 04
+- 2026-11-30 (tarde, serie 16; agente de la ronda 1, nivel 2): cubre solo hasta 1942 aproximadamente; nada de 1957–1962 (constancia).
+- Usada en: serie 04, serie 16
 - Revisión 2026-11-10 (serie 04, revisión; lectura de agente): p. 89, "ENSAYOS Y PRUEBAS DE MONEDAS ARGENTINAS": "33 – 1881 – 50 centavos. Plata.", sin peso, diámetro ni procedencia; vecinos: N.º 31 (1880, 1 centavo cobre), N.º 32 (s/f, "1 Peso. Níquel. Oudiné. Carece de anverso."), N.º 34 (s/f, "1/2 argentino. Cobre. Oudiné."). p. 83: moneda corriente 1881 (N.º 13).
 - Revisión 2026-11-11 (serie 05): p. 83: N.º 14 (1881, "Veinte centavos"), N.º 21 y 22 (1882), N.º 28 y 29 (1883); el 10 c 1881 N.º 15 figura como "Flor de cuño". Lectura de agente.
 - Revisión 2026-11-21 (serie 08, investigación 1; dos lecturas de agente por resumen, coincidentes): p. 84, entradas 46–59 "Un centavo" de la Ley 1130: 1882, 83, 84, 85, 86, 88, 89, 90, 91, 92, 93, 94, 95 y 96; no figura 1887. Ensayos (p. 89, numeración no segura por OCR): de 1892, "1 Centavo. Níquel. Canto liso.", variantes en aluminio y cobre, y una "No tiene corona de laureles. 'Un' en vez de 1." (OCR dudoso). Una entrada de 1887 es de 20 centavos en "metal argentino". Usada también en serie 08.
@@ -2519,7 +2522,8 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-11-09 (agente de la ronda 1, nivel 2)
 - Cita clave: Decreto 45.560 (27/10/1939); "La nueva moneda de 50 centavos reemplazaba al billete del mismo valor"; canje desde el 23/03/1941; 11.044.714 acuñadas (Casa de Moneda); fundidas 2.365.000 en 1944; el billete de 50 c volvió el 19/05/1942. No menciona el 50 c de plata de 1881–1883.
-- Usada en: serie 04, serie 08
+- Revisión 2026-11-30 (tarde, serie 16; agente de la ronda 1, nivel 1, por resumen de WebFetch): "en 1957, con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel"; no da norma, tirada, peso ni fecha para 1957–1961; remite a los catálogos de Cunietti y Janson.
+- Usada en: serie 04, serie 08, serie 16
 
 - Revisión 2026-11-16 (serie 05, cierre de la revisión): (agente de nivel 1 y relectura de la sesión principal) "el Decreto N° 76.714 de fecha 12 de noviembre de 1940, del Vicepresidente Ramón S. Castillo"; anverso con "el busto de la Libertad tradicional"; el Banco Central había objetado los cuños dibujados en el extranjero y pidió adaptar los diseños de las monedas de 5, 10 y 20 centavos (de cuproníquel). Fuente del autor: Memoria de Hacienda 1940, t. II, pp. 97–98. No menciona el 20 c de plata ni las dimensiones del busto. Usada también en serie 05.
 - Revisión 2026-11-20 (serie 07, agente de nivel 2 y lectura de verificación de la sesión): "En 1896 habían comenzado a circular monedas de cuproníquel de 5, 10 y 20 centavos, pero dejaron de acuñarse las piezas de cobre de 1 y 2 centavos, porque el valor del metal era superior al valor facial de circulación." (sin nota ni fuente); "en 1939 se acuñaron nuevas monedas de cobre de 1 y 2 centavos, de 2 y 3 gramos de peso respectivamente"; licitación privada de cospeles de cobre abierta el 3/05/1939 entre empresas argentinas y europeas. Bibliografía: Cunietti-Ferrando, *La amonedación nacional 1881–1964* (1964); Janson (1998 y 2015). Usada también en serie 07.
@@ -2798,7 +2802,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-11-10 (agente de la ronda 1 y sesión principal)
 - Cita clave: "Mediante la sanción de la Ley 1130, modificada por la Ley 3871 del 4 de noviembre de 1899 se establece como unidad monetaria argentina el PESO MONEDA NACIONAL (m$n)." Tabla de monedas del peso moneda nacional: 1 y 2 c (1882), 5, 10 y 20 c (1896), 50 c (emisión 1941; cese 31/01/1969; desmonetización 29/03/1978), 1, 5, 10 y 25 m$n. No incluye el oro ni la plata de 1881–1883.
-- Usada en: serie 04, serie 09
+- Revisión 2026-11-30 (tarde, serie 16): releída en literal por una lectura web-fetch pedida por la sesión principal. Subsección "Billetes" del peso moneda nacional: "1 m$n (1) | 1935 | 31/12/1960 | 29/12/1962" y "1 m$n (2) | 29/3/1952 | 31/12/1960 | 29/12/1962" ("(1) Primer diseño", "(2) Segundo diseño"); "50 centavos (1) | 19/5/1942 | 31/12/1960 | 31/12/1962" y "50 centavos (2) | 27/2/1950 | 31/12/1960 | 29/12/1962". Monedas: encabezado "Denominación | Emisión | Cese curso legal | Desmonetización", sin columna de norma ni de metal; filas de 1 y 2 centavos "1882 | 21/04/1959 | 02/01/1960" y las de 5–50 c y 1–25 m$n ya registradas. La página hermana https://www.bcra.gob.ar/emisiones-anteriores-de-billetes-y-monedas/ es un índice ("Peso Moneda Nacional | Ley Nro.1130, modificada por Ley Nro.3871 | 05/11/1881"; "No se encontraron emisiones para la categoría monedas-anteriores"). Ambas con fecha de modificación 24/11/2026.
+- Usada en: serie 04, serie 09, serie 16
 - Revisión 2026-11-11 (serie 05): fila "20 centavos | 1896 | 31/01/1967 | 01/04/1967" (emisión, cese de curso legal, desmonetización); 10 c (1896) 21/01/1966 y 01/07/1966. No hay fila para el 20 c de plata. Lectura de agente.
 - Revisión 2026-11-19 (serie 07; lectura de agente por resumen): filas separadas "1 centavo | 1882 | 21/04/1959 | 02/01/1960" y "2 centavos | 1882 | 21/04/1959 | 02/01/1960" (emisión, cese de curso legal, desmonetización). Usada también en serie 07.
 - Revisión 2026-11-19 (serie 07, auditor): verificado en la página el texto "2 centavos | 1882 | 21/04/1959 | 02/01/1960"; la cita clave original ("1 y 2 c (1882)" en una fila) queda superada por esta lectura.
@@ -5500,7 +5505,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-11-27 (lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda; literal)
 - Cita clave: 1969: "El 1° de enero cambia el signo monetario a Peso Ley 18.188." No tiene entradas entre 1927 y 1942; no menciona el níquel de 1941, los 50 c ni la desmonetización de 1978. 1944: "El 27 de diciembre se inaugura el actual edificio de Casa de Moneda Argentina."
-- Usada en: serie 12
+- 2026-11-30 (tarde, serie 16; agente de la ronda 1, nivel 2): la línea de tiempo salta de 1954 (guillochadora Kaempf "Nova") a 1968 (máquina Goebel); nada de 1955–1962 (constancia).
+- Usada en: serie 12, serie 16
 - Revisión 2026-11-28 (serie 14, investigación 1; agentes de la ronda 1, niveles 1 y 2): 1942: "La Casa incorpora a sus talleres las primeras máquinas calcográficas" (billetes); 1944: "El 27 de diciembre se inaugura el actual edificio de Casa de Moneda Argentina"; 1950: se acuña la primera moneda conmemorativa, obra de Mario Baiardi (paráfrasis). No nombra directores ni el bronce de aluminio. Usada también en serie 14.
 - Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, paráfrasis con citas parciales): sin entradas de 1940 ni 1941; 1942, máquinas calcográficas y billetes grabados en acero, fabricados en Inglaterra, a un color; 1944, edificio en terrenos fiscales de Puerto Nuevo (hoy Retiro); 1946, contrata técnicos y artistas europeos para formar personal y lograr independencia de establecimientos extranjeros: "Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi"; 1948, Primer Plan Quinquenal, "se cambia el sistema de impresión calcográfica húmeda por seca"; 1949, "La Casa imprime los primeros sellos postales calcográficos"; 1950, "Se imprime en huecograbado el primer billete diseñado en Casa de Moneda" (50 centavos, alusivo a la Constitución de 1949, verificado por el auditor) y Baiardi diseña una moneda conmemorativa con San Martín anciano; 1952, primer billete de 1 peso diseñado e impreso íntegramente en la Casa. No menciona Bazor ni el bronce de aluminio. Usada también en serie 14.
 - Revisión 2026-11-29 (serie 15, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, literal): 1950: "Ese mismo año se acuña la primera moneda conmemorativa confeccionada por Mario Baiardi que porta la figura de San Martín anciano, de perfil y vistiendo levita."; 1952: primer billete hecho íntegramente en la Casa (1 peso m$n, "circuló a partir de 1952"); 1954: máquina guillocheadora "KAEMPF" modelo "NOVA", alemana. Sin entradas de 1947, 1951, 1953, 1955, 1956 ni 1957; no menciona monedas de acero. Usada también en serie 15.
@@ -5837,7 +5843,8 @@ Formato de cada entrada:
 - Nivel: 1 (publicación institucional del museo del BCRA)
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 2, por resumen; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, citas literales)
 - Cita clave: nota 12 (p. 22): "El escultor y grabador italiano Mario Baiardi nació en Valenza en 1909. Ingresó en la Casa de Moneda Argentina en 1948"; "Trabajó en nuestro país hasta 1953, año en que regresó a Italia, donde falleció en 1972." p. 15: tras la muerte de Eva Perón en 1952 la Casa de Moneda diseñó cuños con su rostro, "que no llegaron a utilizarse" por el derrocamiento de 1955; los cuños eran del "maestro de grabadores Mario Baiardi". Nota 13: Pietro Nicastro vino en el contingente de 1948; su hijo Jorge Nicastro llegó a Gerente Técnico de la Casa de Moneda. No menciona las monedas de San Martín de 1950–1956, el "Año del Libertador" ni a Cerichelli o Garrasi.
-- Usada en: serie 15
+- Revisión 2026-11-30 (tarde, serie 16): releída entera por una lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda (citas literales en fragmentos). p. 12: "En 1960, la línea Pesos Moneda Nacional emitió monedas de valor de 1 Peso en adelante," "complementando las monedas expresadas en centavos que ya venían circulando." "También se agregaron los billetes de 5.000 y 10.000 Pesos Moneda Nacional," "para agilizar la demanda de circulante de mayor valor por la incipiente inflación económica." pp. 12–13: "Hacia 1962 comenzó a emitirse la moneda de 10 Pesos m/n, acuñada en cospeles de acero enchapados en níquel," con El Resero de Emilio J. Sarniguet. p. 13: "El billete de 5.000 Pesos m/n se emitió desde octubre de 1962,". p. 19: "la alegoría de la Libertad de Oudiné, reutilizada casi constantemente en la historia de nuestro circulante." No menciona monedas de 1957, 1958, 1959 ni 1961, ni una Libertad posterior a 1942.
+- Usada en: serie 15, serie 16
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6083,7 +6090,8 @@ Formato de cada entrada:
 - Nivel: 4
 - Consultada: 2026-11-30 (agente de la ronda 1, nivel 4; lectura por resumen)
 - Cita clave: muestra "PV" sobre un 50 c y un 10 c de 1954; la marca "podría reproducirse" a gusto y la pátina en los surcos permite estimar su edad. Comentarios: piezas comunes, valen poco más que las sin marca (jgervasoni); de época, USD 15–20 (neracingfana); "VP" = Viva Perón, circularon hasta 1970, un abuelo vio obreros pintarlo en Tres Arroyos (Luciano Trujillo); Decreto 4161 (1956) prohibió símbolos peronistas (old40oso); origen en el grafiti "Cristo Vence" (Sergio).
-- Usada en: serie 15
+- Revisión 2026-11-30 (tarde, serie 16; agente de la ronda 1, nivel 4): un comentario de 2016 (EDGA) recuerda una moneda de 1 peso con "VP", sin año ni metal, que el abuelo le pidió "pasar" por ser una señal peligrosa; otro comentarista: "sinónimo de Perón Vuelve o Viva Perón"; otro: los sellados se daban "como recuerdo"; otro cita el Decreto 4161/1956.
+- Usada en: serie 15, serie 16
 
 ### F-0577
 - Título: "El Libertador en las monedas", *El Reverso* n.º 5 (agosto de 2010), p. 3
@@ -6233,4 +6241,54 @@ Formato de cada entrada:
 - Nivel: 4 (publicación de coleccionistas; solo título leído)
 - Consultada: 2026-11-30 (agente de la ronda 1, nivel 3; la página dio ROBOTS_UNREACHABLE)
 - Cita clave: título "Moneda con Punto - 5/10/20/50 centavos 1957 / 1951" (así lo transcribió el agente; el nombre del archivo dice "1957_a_1961", lo que sugiere un error de tipeo en el título). Contenido no leído (pendientes-chrome).
+- Usada en: serie 16
+
+### F-0592
+- Título: "Argentine 5 coin set 5, 10, 20, 50 centavos, 1 peso Marianne Phrygian cap 1957–1962"
+- Autor / institución: Hobby of Kings (comercio)
+- URL: https://www.hobbyofkings.com/products/argentine-5-coin-set-5-10-20-50-centavos-1-peso-marianne-phrygian-cap-1957-1962
+- Archivo (Internet Archive): no corresponde
+- Nivel: 3 (oferta comercial; precio pedido, no realizado)
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 3, lectura a fondo)
+- Cita clave: juego de los cinco valores, circulados, fechas variables, USD 15,95; "may have scratches, dirt, or damage from oxidation".
+- Usada en: serie 16
+
+### F-0593
+- Título: coinvarieties.com, "Argentina 1962 peso"
+- Autor / institución: wiki de variedades (comunidad)
+- URL: https://coinvarieties.com/index.php/Argentina_1962_peso
+- Archivo (Internet Archive): a buscar
+- Nivel: pista (wiki de catálogo)
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 3, lectura a fondo)
+- Cita clave: "All dates are common."; tirada 30.006.000 para 1962; dice "struck 1957-59", incoherente con el rango 1957–1962.
+- Usada en: serie 16
+
+### F-0594
+- Título: todocoleccion, lote "moneda argentina 1959 20 centavos con punto"
+- Autor / institución: vendedor particular (todocoleccion)
+- URL: https://www.todocoleccion.net/monedas-antiguas-america/moneda-argentina-1959-20-centavos-punto~x404292529
+- Archivo (Internet Archive): no corresponde
+- Nivel: 3 (oferta comercial; descripción del vendedor)
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 4, lectura a fondo)
+- Cita clave: título "moneda argentina 1959 20 centavos con punto"; la ficha no dice dónde está el punto.
+- Usada en: serie 16
+
+### F-0595
+- Título: Ley 22.707 (BO 11/01/1983), texto en argentina.gob.ar/normativa (norma 266066)
+- Autor / institución: Presidencia de la Nación (Información Legislativa)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-266066/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 1, lectura a fondo)
+- Cita clave: "un (1) 'peso argentino' equivalente a diez mil (10.000) pesos (ley 18.188)"; art. 4: curso legal de billetes y monedas anteriores hasta el canje que disponga el BCRA; art. 5: deroga la Ley 18.188. Corrige la pista de la i1, que suponía en esa URL el texto de la Ley 18.188.
+- Usada en: serie 16 (contexto)
+
+### F-0596
+- Título: stashofcoins.com, "Argentina 1 peso 1957" (ficha con tiradas 1957–1962)
+- Autor / institución: stashofcoins (catálogo en línea)
+- URL: https://www.stashofcoins.com/coin/39499-argentina-1-peso-1957
+- Archivo (Internet Archive): no corresponde
+- Nivel: pista (catálogo)
+- Consultada: 2026-11-30 (agente de la ronda 1, nivel 3, lectura a fondo)
+- Cita clave: tiradas del 1 peso: 1957 118.118.000; 1958 118.151.000; 1959 237.733.000; 1960 75.048.000; 1961 76.897.000; 1962 30.006.000. Sin subastas ni grados.
 - Usada en: serie 16
