@@ -1931,6 +1931,7 @@ Formato de cada entrada:
 - Cita clave: totales 1881 = 18, 1882 = 81, 1883 = 14; "1880 ARGENTINA PESO SILVER PATTERN UNOFFICIAL RESTRIKE … 22"; "1880 ARGENTINA PESO F-1226 GOLD PATTERN" 1; "1879 Buenos Aires Pattern, Silver" PF 1; "1879 … Silvered-Copper" PF 1; "1876 Silver Pattern, Fabricio Zuccotti" 2; total de la denominación 208 (MS), PF 2, PFUC 1. Celdas con piezas (sin grado asignable): 1881 1-3-4-6-1-2-1; 1882 2-2-3-4-16-18-1-10-18-6-1; 1883 3-9-1-1.
 - Revisión 2026-11-30 (tarde, serie 16; agente de la ronda 1, nivel 3, por resumen del lector, sin cita literal): filas del 1 peso de acero: 1957 = 3, 1958 = 6, 1959 = 4, 1961 = 1, 1962 = 2, más una fila "1960 Liberty Head Left" = 1; total 1957–1962 = 21 piezas, todas en la columna MS sin grado numérico visible; la página no da números KM.
 - Usada en: serie 03, serie 16
+- Revisión 2026-12-15 (serie 16, agente de la ronda 2, por resumen): 1957 = 3, 1958 = 6, 1959 = 4, 1960 "LIBERTY HEAD LEFT" = 1 y "VICEROY REMOVAL ANNIV." = 4 (serie 17), 1961 = 1, 1962 = 2; los 21 de la lectura anterior son 17 + 4. Sin filas de centavos.
 
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
@@ -4622,6 +4623,7 @@ Formato de cada entrada:
 - Usada también en serie 13 (p. 35: "En el año 1939 se agregaron centavos de cobre en los valores de 1 y 2").
 - Revisión 2026-11-28 (serie 13, revisión; agente de nivel 2, lectura por resumen con cita devuelta por el lector): sección "Pesos moneda nacional: nuevos diseños", p. 34 según el lector (la nota anterior decía p. 35): "En el año 1939 se agregaron centavos de cobre en los valores de 1 y 2, con el diseño del escudo nacional en su anverso." También: "La Casa de Moneda de la Nación inauguró una nueva planta de producción en 1944". Contenidos del personal del Museo, supervisión de Daniel A. Rey, revisión histórica de Andrés Musacchio (según el lector).
 - Revisión 2026-11-28 (serie 14, investigación 1; agentes de la ronda 1 y de la ronda 2, lectura directa): p. 34: "Se acuñaron piezas en bronce de aluminio, en acero enchapado en níquel y en cuproníquel" (sin fechas ni normas); "En 1942, la Casa de Moneda adquirió nuevas maquinarias con tecnología de impresión calcográfica" (billetes); "El nuevo diseño, con la imagen del general José de San Martín, fue supliendo gradualmente a la Alegoría del Progreso" (billetes). Usada también en serie 14.
+- Revisión 2026-12-15 (serie 16, agente de nivel 1, por resumen): sin referencias a monedas de 1957 ni 1958; la frase de la p. 34 sobre el acero enchapado no lleva años. Usada también en serie 16.
 
 ### F-0436
 - Título: Annual Report of the Secretary of the Treasury, 1885–1889 (FRASER, PDF 60689), con el informe del Director de la Casa de Moneda del año fiscal 1886 (apéndice, pp. 232–334)
@@ -6291,4 +6293,144 @@ Formato de cada entrada:
 - Nivel: pista (catálogo)
 - Consultada: 2026-11-30 (agente de la ronda 1, nivel 3, lectura a fondo)
 - Cita clave: tiradas del 1 peso: 1957 118.118.000; 1958 118.151.000; 1959 237.733.000; 1960 75.048.000; 1961 76.897.000; 1962 30.006.000. Sin subastas ni grados.
+- Usada en: serie 16
+
+### F-0597
+- Título: Ley 18.188 (15/04/1969; BO 22/04/1969, n.º 21667, p. 2), "Nueva denominación del peso moneda nacional", texto original
+- Autor / institución: Presidencia de la Nación (argentina.gob.ar/normativa, norma 266068)
+- URL: https://www.argentina.gob.ar/normativa/nacional/ley-18188-266068/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (agente de la ronda 2 y sesión principal; citas parciales, el resto en paráfrasis del lector)
+- Cita clave: art. 1: "A partir de una fecha que se fijará por decreto, y a más tardar el 1 de enero de 1970"; pesos equivalentes a cien pesos moneda nacional; centavo = centésima parte. Art. 4: billetes y monedas en circulación "mantendrán curso legal en todo el país por su equivalente en 'pesos' y 'centavos'", hasta que el BCRA disponga el canje. Firman Onganía y Krieger Vasena.
+- Usada en: serie 16, temas/ley-1130-unificacion-monetaria.md
+
+### F-0598
+- Título: Decreto-Ley 14.719/1957 (06/11/1957; BO 13/11/1957, n.º 18522, p. 1)
+- Autor / institución: Presidencia de la Nación (argentina.gob.ar/normativa, norma 233171)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-233171/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 1, y sesión principal)
+- Cita clave: "El Banco Central Representará a la Nación en los Juicios por Cobro de Gravámenes"; no trata de monedas.
+- Usada en: serie 16 (descarte)
+
+### F-0599
+- Título: Decreto-Ley 4028/1958 (01/04/1958; BO 23/05/1958, n.º 18651, p. 8)
+- Autor / institución: Presidencia de la Nación (argentina.gob.ar/normativa, norma 270468)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-270468/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: Carta Orgánica del Banco Municipal de la Ciudad de Buenos Aires; no trata de monedas.
+- Usada en: serie 16 (descarte)
+
+### F-0600
+- Título: El arte de hacer dinero (PDF)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/ArteHacerDinero.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (publicación institucional de divulgación)
+- Consultada: 2026-12-15 (agentes de las rondas 1 y 2)
+- Cita clave: p. 14: "Debemos esperar hasta 1951, para individualizar el primer billete íntegramente realizado en el país, gracias a la incorporación de técnicos italianos a la Casa de Moneda argentina". No trata las monedas de 1957–1962.
+- Usada en: serie 16
+
+### F-0601
+- Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
+- Autor / institución: Eprime Eshag y Rosemary Thorp (traducción del ILPES del Bulletin of the Oxford University Institute of Economics and Statistics, 27, febrero de 1965); repositorio de la CEPAL
+- URL: https://repositorio.cepal.org/bitstreams/55c91e0b-b5b1-44ed-82e1-205620994984/download
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen; caracteres 0–100.000 de 147.299)
+- Cita clave: costo de la vida, promedio anual: 1958 = 186 (1955 = 100); 1959 = 214 y 1960 = 272 (1958 = 100); "el costo medio de la vida en 1959 más que duplicó el de 1958"; diciembre 1959–diciembre 1960, 12 %, "frente a una alza de alrededor de 100 %" en los doce meses anteriores.
+- Usada en: serie 16
+
+### F-0602
+- Título: Doscientos años en la historia de los precios, Indicadores de Actividad Económica n.º 110
+- Autor / institución: CREEBBA (Centro Regional de Estudios Económicos de Bahía Blanca)
+- URL: https://m.creebba.org.ar/iae/iae110/Doscientos_anos_en_la_historia_de_los_precios_IAE_110.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: "llevándola a tasas superiores al 100% en 1959"; cuadro 2: 1951–1960, acumulado 1064 %, promedio anual 30,6 %. Fuentes que cita: Ferreres, INDEC.
+- Usada en: serie 16
+
+### F-0603
+- Título: Argentina: Austerity for Dinner (22/06/1959)
+- Autor / institución: TIME
+- URL: https://time.com/archive/6870879/argentina-austerity-for-dinner
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 2, por resumen; partes confusas)
+- Cita clave: "Since January the Buenos Aires' cost-of-living index has soared from 1,610 to 2,665". No habla de monedas.
+- Usada en: serie 16
+
+### F-0604
+- Título: "Hay que pasar el invierno": la crisis económica de 1959 (13/05/2020)
+- Autor / institución: La Nación (podcast)
+- URL: https://www.lanacion.com.ar/economia/hay-pasar-invierno-crisis-economica-1959-cuando-nid2364982/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa de divulgación)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: "la inflación anual toca el 130%". No dice qué mide ni habla de monedas.
+- Usada en: serie 16
+
+### F-0605
+- Título: 1 Peso, 1957, Argentina (objeto 174.32.32000)
+- Autor / institución: Hood Museum of Art, Dartmouth (donación de Clark Blyth, 1974)
+- URL: https://hoodmuseum.dartmouth.edu/objects/174.32.32000
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (registro de museo extranjero)
+- Consultada: 2026-12-15 (agentes de las rondas 1 y 2)
+- Cita clave: "Diameter: 1 in. (25.6 mm)"; "Weight: 6.36 g"; "Silver metal" (no corresponde a esta moneda); "Unknown Argentinian"; sin fotografía ni descripción del diseño.
+- Usada en: serie 16
+
+### F-0606
+- Título: Foronum, catálogo: 1 peso (n-1507; tipo y página de 1957) y 20 centavos 1960 (n-1517)
+- Autor / institución: foronum.com (catálogo en línea)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1507-1-peso ; https://en.foronum.com/coins-catalog/argentina/n-1507-1-peso/1957 ; https://en.foronum.com/coins-catalog/argentina/n-1517-20-centavos/1960
+- Archivo (Internet Archive): no corresponde
+- Nivel: pista (catálogo)
+- Consultada: 2026-12-15 (agentes de la ronda 1, nivel 4, y de la ronda 2)
+- Cita clave: 1 peso 1957: "Brotes de Laureles CORTOS", en la única ficha del año, sin explicación; tiradas del 1 peso 118.118.300; 118.151.000; 237.773.000; 75.048.000; 76.897.000; 30.006.000; 1961 "Escasa", 1962 "Media", resto "Muy común"; acero niquelado, 6,41 g, 25,50 mm. 20 c 1960: 21.254.156; 4 g; 21 mm; sin nota de punto.
+- Usada en: serie 16
+
+### F-0607
+- Título: coinvarieties.com, "Argentina 1960 20 centavos"
+- Autor / institución: wiki de variedades (comunidad)
+- URL: https://coinvarieties.com/index.php/Argentina_1960_20_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: pista (wiki de catálogo)
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: retrato de la Libertad de Oudiné, "first used on the silver peso of 1881-83"; acuñación suspendida en 1961; 21.254.000; 4 g; 19,59 mm; sin variantes.
+- Usada en: serie 16
+
+### F-0608
+- Título: eBay: 1 peso 1957 "Uncirculated" y otros avisos de 1 peso 1958–1962
+- Autor / institución: vendedores particulares (eBay)
+- URL: https://www.ebay.com/itm/116291269153 ; solo por el título: https://www.ebay.de/itm/406265956870 ; https://www.ebay.ca/itm/198536920342 ; https://www.ebay.de/itm/326492056543
+- Archivo (Internet Archive): no corresponde
+- Nivel: 3 (oferta comercial; precios pedidos)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 3; abierto solo el primero)
+- Cita clave: 1957: "Uncirculated", "Ungraded", USD 13,95, "Copper-Nickel", página actualizada el 02/06/2026. Títulos: 1958 "vernickelt-Stahl Bildnis der Freiheit magnetisch"; 1961 "Nickel Clad Steel, EF"; "1958-1962 16x 1 PESO".
+- Usada en: serie 16
+
+### F-0609
+- Título: Hobby of Kings (Australia), 20 centavos 1957–1961
+- Autor / institución: comercio en línea
+- URL: https://hobbyofking.com/es-au/products/argentina-20-centavos-coin-oudine-phrygian-cap-km55-1957-1961
+- Archivo (Internet Archive): no corresponde
+- Nivel: 3 (oferta comercial; precio pedido)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: USD 7,00 (habitual 13,00); "Various grades from Good to Very fine"; "Nickel plated steel"; advierte rayas, suciedad u oxidación.
+- Usada en: serie 16
+
+### F-0610
+- Título: Trabajo n.º 4767 de la Reunión Anual 2024 (dinámica de precios en la Argentina)
+- Autor / institución: Asociación Argentina de Economía Política (AAEP); autor sin anotar
+- URL: https://aaep.org.ar/works/works2024/4767.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen; caracteres 0–100.000 de 120.672)
+- Cita clave: "Estas modificaciones iniciales influyeron en el fogonazo inflacionario observado en 1959"; menciona la liberación cambiaria de enero de 1959.
 - Usada en: serie 16
