@@ -6635,7 +6635,7 @@ Formato de cada entrada:
 - URL: https://monedasuruguay.com/bib/rev/rev074.pdf
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (boletín de centro numismático; cita actas del Directorio del BCRA, que no se vieron)
-- Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda; seis lecturas, citas literales en fragmentos y el resto por resumen)
+- Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda; siete lecturas, más una del auditor, citas literales en fragmentos y el resto por resumen)
 - Cita clave: BCRA, Acta n.º 56 (14/12/1959, pp. 10–11): "Emitir una serie de monedas de m$n 1.- como participación del Banco Central en los actos conmemorativos"; reverso previsto con "la pica rematada en el gorro de la Libertad". Acta n.º 60 (4/1/1960, pp. 6–7), dibujos de la Casa de Moneda: "Edificio del Cabildo –de frente– con cortes en ambos lados para dejar entender que el edificio continúa" "sobre rayos de sol flamígeros y rectos alternados"; "Gráfila formada por hojas de laurel estilizadas."; "Reverso: en el centro: Escudo Nacional.". Iniciativa de la Asociación Numismática Argentina (congreso de octubre de 1958; nota de mayo de 1959 al ministro del Interior). "las monedas finalmente se emitieron a tiempo para los festejos del Sesquicentenario". Ficha sin fuente: acero enchapado en CuNi, canto estriado, 6,5 g, 25,5 mm, 98.751.080. Suplemento del Boletín Estadístico del BCRA n.º 12 (dic. 1967), p. 3: escudo en el anverso. Cunietti-Ferrando, *La Amonedación Nacional* (ANA, 1964), p. 45: "tal vez el más hermoso de la amonedación nacional". Dos blísteres, dato de Diego Tamagnini. Actas obtenidas por Leandro García Quattraro. No menciona variantes ni nombra dibujante.
 - Usada en: serie 17
 
@@ -6656,7 +6656,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
 - Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda, por resumen)
-- Cita clave: p. 9: "se emitieron desde el 23 de mayo de 1960 hasta 1962", "reemplazados por la moneda del mismo valor". Por resumen: 72.680.000 billetes; anverso con San Martín según la litografía de Madou, diseño de Renato Garrasi (cita a Bottero); filigrana con Belgrano; proyecto de 1959 (Memoria de la Casa de Moneda 1958–59, p. 249); reverso del óleo de Ceferino Carnacini "El pueblo quiere saber de qué se trata" (1938), casi idéntico a una muestra de 1 peso de 1941 no emitida; el reverso no se preparó para el Sesquicentenario.
+- Cita clave: p. 9: "se emitieron desde el 23 de mayo de 1960 hasta 1962", "reemplazados por la moneda del mismo valor". Por resumen: 72.680.000 billetes; anverso con San Martín según la litografía de Madou, grabado de Renato Garrasi (cita a Bottero, *Billetes de la República Argentina*, BCRA, 2001, p. 207); filigrana con Belgrano; proyecto de 1959 (Memoria de la Casa de Moneda 1958–59, p. 249); reverso del óleo de Ceferino Carnacini "El pueblo quiere saber de qué se trata" (1938), casi idéntico a una muestra de 1 peso de 1941 no emitida; el reverso no se preparó para el Sesquicentenario.
 - Usada en: serie 17 (útil para la serie 18)
 
 ### F-0632
