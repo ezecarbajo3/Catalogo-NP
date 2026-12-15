@@ -4822,6 +4822,7 @@ Formato de cada entrada:
 - Revisión 2026-11-28 (serie 14, investigación 1; agentes de la ronda 1 —caracteres 0–100.000— y de la ronda 2 —caracteres 100.000–≈290.000—, por resumen): p. 46, nota: "Mediante el Decreto 15.026/46, se ampliaron los límites de emisión de las denominadas monedas subsidiarias por habitante"; p. 29: el tope de la Ley 12.155 "en ningún caso podía exceder de 20 pesos moneda nacional por habitante"; p. 64 (Ley 13.571): el BCRA "era el encargado exclusivo de la emisión de billetes y monedas metálicas de la Nación Argentina". Constancia: esos tramos no mencionan el Decreto 119.976, 1942, el aluminio, el bronce, los cospeles, 1950 ni la norma del cese de los 5, 10 y 20 c. Usada también en serie 14.
 - Revisión 2026-11-29 (serie 14, revisión; lectura web-fetch pedida por la sesión principal desde su propia búsqueda; pp. 33–53 y 196–221 en literal, citas de hasta 125 caracteres): p. 207, tabla de monedas m$n igual a F-0257 (5 c "1896 31/01/65 01/07/65"; 10 c "1896 21/01/66 01/07/66"; 20 c "1896 31/01/67 01/04/67"), sin columna de metal; p. 208, billetes: "50 centavos (1) 19/05/42 31/12/60 31/12/62" y "50 centavos (2) 27/02/50 31/12/60 29/12/62", notas "(1) Primer diseño", "(2) Segundo diseño"; pp. 202–221 sin "aluminio"; p. 41, "Decreto Ley 14.957/46, ratificado por la Ley 12.962", "fue emitido el 24/05/46 y publicado en el Boletín Oficial el 30/07/46", cap. VI "Emisión de moneda y garantías metálicas" (arts. 22 a 30); p. 46, "el BCRA tenía a su cargo también los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor (monedas subsidiarias)19"; nota 19, Decreto 15.026/46, "se ampliaron los límites de emisión de las denominadas monedas subsidiarias por habitante", "quedando sin efecto la limitación que regía en la Ley 12.155" (literal, verificado por el auditor en la web el 2026-11-29, que ubica la fecha y el BO del Decreto-Ley 14.957 en la p. 42).
 - Revisión 2026-11-30 (serie 16, investigación 1; agente de la ronda 2, caracteres 0–220.000 por resumen): "En 1958, se dictó el Decreto Ley 4.611 (14/04/58), relativo a las funciones del BCRA"; cuadro "Las nuevas regulaciones del sistema financiero de 1957" (p. 68); p. 93: el BCRA, "encargado exclusivo de la emisión de billetes y monedas subsidiarias"; p. 129 (Ley 20.539, 1973): "Disponer la desmonetización de los billetes y monedas en circulación y fijar los plazos en que se producirá su canje". Sin datos de las monedas de 1957–1962 en ese tramo. Usada también en serie 16.
+- Usada también en serie 17 (2026-12-15).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5851,6 +5852,7 @@ Formato de cada entrada:
 - Cita clave: nota 12 (p. 22): "El escultor y grabador italiano Mario Baiardi nació en Valenza en 1909. Ingresó en la Casa de Moneda Argentina en 1948"; "Trabajó en nuestro país hasta 1953, año en que regresó a Italia, donde falleció en 1972." p. 15: tras la muerte de Eva Perón en 1952 la Casa de Moneda diseñó cuños con su rostro, "que no llegaron a utilizarse" por el derrocamiento de 1955; los cuños eran del "maestro de grabadores Mario Baiardi". Nota 13: Pietro Nicastro vino en el contingente de 1948; su hijo Jorge Nicastro llegó a Gerente Técnico de la Casa de Moneda. No menciona las monedas de San Martín de 1950–1956, el "Año del Libertador" ni a Cerichelli o Garrasi.
 - Revisión 2026-11-30 (tarde, serie 16): releída entera por una lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda (citas literales en fragmentos). p. 12: "En 1960, la línea Pesos Moneda Nacional emitió monedas de valor de 1 Peso en adelante," "complementando las monedas expresadas en centavos que ya venían circulando." "También se agregaron los billetes de 5.000 y 10.000 Pesos Moneda Nacional," "para agilizar la demanda de circulante de mayor valor por la incipiente inflación económica." pp. 12–13: "Hacia 1962 comenzó a emitirse la moneda de 10 Pesos m/n, acuñada en cospeles de acero enchapados en níquel," con El Resero de Emilio J. Sarniguet. p. 13: "El billete de 5.000 Pesos m/n se emitió desde octubre de 1962,". p. 19: "la alegoría de la Libertad de Oudiné, reutilizada casi constantemente en la historia de nuestro circulante." No menciona monedas de 1957, 1958, 1959 ni 1961, ni una Libertad posterior a 1942. Por resumen de WebFetch del agente de la ronda 2 (misma sesión): nota 10, p. 13, reverso del billete de 5.000 m$n de 1962 "realizado por el artista Carlos A. Sánchez de la Casa de Moneda de la Nación".
 - Usada en: serie 15, serie 16
+- Usada también en serie 17 (2026-12-15).
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6024,6 +6026,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 2, normas; por resumen con citas)
 - Cita clave: constancia negativa: "este Banco ha puesto en circulación, en la fecha, el billete de $ 1,0 millón"; no trata retiro, cese ni canje de monedas de centavos.
 - Usada en: serie 15 (constancia)
+- Usada también en serie 17 (2026-12-15).
 
 ### F-0570
 - Título: coinscatalog.net — fichas "10 Centavos Jose de San Martin KM# 44" (1950), "20 Centavos General San Martin KM# 45" (1950), "20 Centavos General San Martin Republic KM# 48" (1951–1952), "20 Centavos Republic General San Martin KM# 48a" (1952–1953) y "10 Centavos Jose de San Martin KM# 51" (acero, 1954–1956)
@@ -6258,6 +6261,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-30 (agente de la ronda 1, nivel 3, lectura a fondo)
 - Cita clave: juego de los cinco valores, circulados, fechas variables, USD 15,95; "may have scratches, dirt, or damage from oxidation".
 - Usada en: serie 16
+- Usada también en serie 17 (2026-12-15).
 
 ### F-0593
 - Título: coinvarieties.com, "Argentina 1962 peso"
@@ -6308,6 +6312,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (agente de la ronda 2 y sesión principal; citas parciales, el resto en paráfrasis del lector)
 - Cita clave: art. 1: "A partir de una fecha que se fijará por decreto, y a más tardar el 1 de enero de 1970"; pesos equivalentes a cien pesos moneda nacional; centavo = centésima parte. Art. 4: billetes y monedas en circulación "mantendrán curso legal en todo el país por su equivalente en 'pesos' y 'centavos'", hasta que el BCRA disponga el canje. Firman Onganía y Krieger Vasena.
 - Usada en: serie 16, temas/ley-1130-unificacion-monetaria.md
+- Usada también en serie 17 (2026-12-15).
 
 ### F-0598
 - Título: Decreto-Ley 14.719/1957 (06/11/1957; BO 13/11/1957, n.º 18522, p. 1)
@@ -6348,6 +6353,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (agente de la ronda 2, por resumen; caracteres 0–100.000 de 147.299)
 - Cita clave: costo de la vida, promedio anual: 1958 = 186 (1955 = 100); 1959 = 214 y 1960 = 272 (1958 = 100); el costo medio de 1959, más del doble que el de 1958 (la frase exacta no está verificada: dos lecturas la devolvieron distinta); diciembre 1959–diciembre 1960, 12 %, "frente a una alza de alrededor de 100 %" en los doce meses anteriores.
 - Usada en: serie 16
+- Usada también en serie 17 (2026-12-15).
 
 ### F-0602
 - Título: Doscientos años en la historia de los precios, Indicadores de Actividad Económica n.º 110
@@ -6428,6 +6434,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (agente de la ronda 1, nivel 3, por resumen)
 - Cita clave: USD 7,00 (habitual 13,00); "Various grades from Good to Very fine"; "Nickel plated steel"; advierte rayas, suciedad u oxidación.
 - Usada en: serie 16
+- Usada también en serie 17 (2026-12-15).
 
 ### F-0610
 - Título: Trabajo n.º 4767 de la Reunión Anual 2024 (dinámica de precios en la Argentina)
@@ -6446,7 +6453,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-15 (sesión principal, desde su propia búsqueda, y tres agentes)
-- Cita clave: "El motivo del cabildo porteño fue retomado en 1960, al conmemorarse los 150 años de la Revolución del 25 de Mayo" "en la moneda de 1 peso m/n y en el reverso del billete de 5 pesos m/n." (p. 5, citas en fragmentos); epígrafe: "Anverso de la moneda de 1 peso m/n, de 1960." Por resumen: Cabildo en el billete de 100 pesos de Buenos Aires de 1841 (grabado por Francisco Vincent sobre modelos de Richard Adams y Carlos Enrique Pellegrini), reedición de 1845 remodelada por John Alais, billete de 1.000.000 de pesos ley (1981–1985), 5 pesos argentinos de 1984, 1 austral de 1989 y 25 centavos; proyecto del siglo XVIII con torre central; torre reconstruida en la restauración de 1940. No da grabador, tirada, norma ni metal, ni describe el sol.
+- Cita clave: "El motivo del cabildo porteño fue retomado en 1960, al conmemorarse los 150 años de la Revolución del 25 de Mayo" "en la moneda de 1 peso m/n y en el reverso del billete de 5 pesos m/n." (p. 5, citas en fragmentos); epígrafe: "Anverso de la moneda de 1 peso m/n, de 1960." Por resumen: Cabildo en el billete de 100 pesos de Buenos Aires de 1841 (grabado por Francisco Vincent sobre modelos de Richard Adams y Carlos Enrique Pellegrini), reedición de 1845 remodelada por John Alais, billete de 1.000.000 de pesos ley (1981–1985), 5 pesos argentinos de 1984, 1 austral de 1989 y 25 centavos; proyecto del siglo XVIII con torre central; torre reconstruida en la restauración de 1940. Auditor: proyecto atribuido a Blanqui, con torre central y dos plantas de arquería. No da grabador, tirada, norma ni metal, ni describe el sol.
 - Usada en: serie 17
 
 ### F-0612
@@ -6456,7 +6463,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
 - Consultada: 2026-12-15 (sesión principal, desde su propia búsqueda, y agente de la ronda 2)
-- Cita clave: p. 5: "se acuñaron nuevas monedas de un peso y nuevos billetes de cinco pesos." (sin nota al pie propia); p. 3: "desde la Nacional Ejecutiva (CNEHSRM), presidida por el ministro del Interior, Alfredo R. Vítolo"; p. 7: "el comienzo oficial de los festejos fue el domingo 22 cuando el presidente habló desde el balcón del Cabildo"; pp. 5–6: obras de "restauración e iluminación" "especial en el Cabildo de Buenos Aires". Por resumen: programa del 19 al 30 de mayo (cita *La Nación*, 7/5/1960), desfile del 25 con "más de 15.000 efectivos", invitados, subcomisión de historiadores, Efimayo 1960, adhesión "de más de sesenta países".
+- Cita clave: p. 5: "se acuñaron nuevas monedas de un peso y nuevos billetes de cinco pesos." (sin nota al pie propia); p. 3: "desde la Nacional Ejecutiva (CNEHSRM), presidida por el ministro del Interior, Alfredo R. Vítolo"; p. 7: "el comienzo oficial de los festejos fue el domingo 22 cuando el presidente habló desde el balcón del Cabildo"; pp. 5–6: obras de "restauración e iluminación" "especial en el Cabildo de Buenos Aires". Por resumen: programa del 19 al 30 de mayo (cita *La Nación*, 7/5/1960), desfile del 25 con "más de 15.000 efectivos", invitados, subcomisión de historiadores, Efimayo 1960, adhesión "de más de sesenta países". Auditor (2026-12-15): Vítolo, p. 4, sobre "actos fastuosos" que la situación económica no permitía (paráfrasis del resto).
 - Usada en: serie 17
 
 ### F-0613
@@ -6526,7 +6533,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 (catálogo; solo pista)
 - Consultada: 2026-12-15 (agentes de la ronda 1, niveles 3 y 4)
-- Cita clave: "With One line above the clock in the tower" (variante 1) y "With Two lines above the clock in the tower" (variante 2); 98 751 080 piezas en la fila de la primera, sin cifra en la segunda; 6,5 g, 25,5 mm, 2 mm, "Nickel clad steel", canto "Reeded", "Coin alignment ↑↓"; leyendas "REPUBLICA ARGENTINA * UN PESO *" y "25 DE MAYO 1810-1960"; escudo como anverso; sol naciente dentro de una corona; desmonetizada el 1/1/1970; sin grabador. Entre usuarios, 69 % declara la primera y 34 % la segunda. Un ejemplar con foto: "2 lines version".
+- Cita clave: "With One line above the clock in the tower" (CJ# 274.1) y "With Two lines above the clock in the tower" (CJ# 274.2); 98 751 080 piezas en la fila de la primera, sin cifra en la segunda; 6,5 g, 25,5 mm, 2 mm, "Nickel clad steel", canto "Reeded", "Coin alignment ↑↓"; leyendas "REPUBLICA ARGENTINA * UN PESO *" y "25 DE MAYO 1810-1960"; escudo como anverso; sol naciente dentro de una corona; desmonetizada el 1/1/1970; sin grabador. Entre usuarios, 69 % declara la primera y 34 % la segunda. Un ejemplar con foto: "2 lines version".
 - Usada en: serie 17
 
 ### F-0620
@@ -6556,7 +6563,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 (catálogo; solo pista)
 - Consultada: 2026-12-15 (agente de la ronda 2)
-- Cita clave: "A total of 98.751.000 units were minted at the Buenos Aires mint."; "Its rarity is catalogued as very common."; nota: "Dos lineas sobre el reloj en la Torre", sin explicación; 6,50 g, 25,50 mm, acero niquelado.
+- Cita clave: "A total of 98.751.000 units were minted at the Buenos Aires mint."; "Its rarity is catalogued as very common."; nota: "Dos lineas sobre el reloj en la Torre", sin explicación; anverso "REPÚBLICA ARGENTINA * UN PESO", reverso "25 DE MAYO * 1810-1960"; 6,50 g, 25,50 mm, acero niquelado.
 - Usada en: serie 17
 
 ### F-0623
@@ -6586,7 +6593,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 3 (oferta comercial)
 - Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
-- Cita clave: "the Cabildo (National Hall), with a sunrise"; "25 DE MAYO 1810-1960"; 6,5 g, 25,5 mm, 2 mm, acero niquelado, canto estriado.
+- Cita clave: reverso: "the Cabildo (National Hall), with a sunrise" y "25 DE MAYO 1810-1960"; anverso: "REPUBLICA ARGENTINA * UN PESO *"; 6,5 g, 25,5 mm, 2 mm, acero niquelado, canto estriado.
 - Usada en: serie 17
 
 ### F-0626
