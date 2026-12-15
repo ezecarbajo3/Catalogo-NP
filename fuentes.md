@@ -4823,6 +4823,7 @@ Formato de cada entrada:
 - Revisión 2026-11-29 (serie 14, revisión; lectura web-fetch pedida por la sesión principal desde su propia búsqueda; pp. 33–53 y 196–221 en literal, citas de hasta 125 caracteres): p. 207, tabla de monedas m$n igual a F-0257 (5 c "1896 31/01/65 01/07/65"; 10 c "1896 21/01/66 01/07/66"; 20 c "1896 31/01/67 01/04/67"), sin columna de metal; p. 208, billetes: "50 centavos (1) 19/05/42 31/12/60 31/12/62" y "50 centavos (2) 27/02/50 31/12/60 29/12/62", notas "(1) Primer diseño", "(2) Segundo diseño"; pp. 202–221 sin "aluminio"; p. 41, "Decreto Ley 14.957/46, ratificado por la Ley 12.962", "fue emitido el 24/05/46 y publicado en el Boletín Oficial el 30/07/46", cap. VI "Emisión de moneda y garantías metálicas" (arts. 22 a 30); p. 46, "el BCRA tenía a su cargo también los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor (monedas subsidiarias)19"; nota 19, Decreto 15.026/46, "se ampliaron los límites de emisión de las denominadas monedas subsidiarias por habitante", "quedando sin efecto la limitación que regía en la Ley 12.155" (literal, verificado por el auditor en la web el 2026-11-29, que ubica la fecha y el BO del Decreto-Ley 14.957 en la p. 42).
 - Revisión 2026-11-30 (serie 16, investigación 1; agente de la ronda 2, caracteres 0–220.000 por resumen): "En 1958, se dictó el Decreto Ley 4.611 (14/04/58), relativo a las funciones del BCRA"; cuadro "Las nuevas regulaciones del sistema financiero de 1957" (p. 68); p. 93: el BCRA, "encargado exclusivo de la emisión de billetes y monedas subsidiarias"; p. 129 (Ley 20.539, 1973): "Disponer la desmonetización de los billetes y monedas en circulación y fijar los plazos en que se producirá su canje". Sin datos de las monedas de 1957–1962 en ese tramo. Usada también en serie 16.
 - Usada también en serie 17 (2026-12-15).
+- Revisión 2026-12-15 (serie 17, sesión principal, por resumen): pp. 73–74, notas 38 y 39: "Desde el 03/08/59 hasta el 28/01/60, Eusebio Campos asumió como Presidente del BCRA"; Eustaquio A. Méndez Delfino, desde el 28/01/60 hasta el 31/05/62. P. 90: el Directorio fija los valores y características de billetes y monedas subsidiarias (D-L 13.126/57). Usada también en serie 17.
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -6343,6 +6344,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (agentes de las rondas 1 y 2)
 - Cita clave: p. 14: "Debemos esperar hasta 1951, para individualizar el primer billete íntegramente realizado en el país, gracias a la incorporación de técnicos italianos a la Casa de Moneda argentina". No trata las monedas de 1957–1962.
 - Usada en: serie 16
+- Revisión 2026-12-15 (serie 17, agente, por resumen): no menciona el 1 peso ni el 5 pesos de 1960, ni grabadores de esos años (constancia).
 
 ### F-0601
 - Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
@@ -6475,6 +6477,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (agente de la ronda 1, nivel 2, por resumen)
 - Cita clave: "pronunciado en los balcones del Cabildo de Buenos Aires, el 22 de mayo de 1960". El PDF del texto no se abrió.
 - Usada en: serie 17
+- Revisión 2026-12-15 (serie 17): leído el texto completo por resumen (agente; https://sedici.unlp.edu.ar/bitstream/handle/10915/21484/Documento_completo.pdf?sequence=1). p. 131: "Desde las venerables salas del Cabildo de Buenos Aires, donde se oyó hace siglo y medio la voz"; p. 133: "El bronce de las campanas del Viejo Cabildo nos convoca". No menciona moneda ni billete.
 
 ### F-0614
 - Título: Feria del Sesquicentenario (*Sesquicentennial Fair*)
@@ -6624,4 +6627,104 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
 - Cita clave: Moneda de 1 peso argentino desde el 6/7/1984; no menciona el cese de las monedas de 1 m$n (constancia).
+- Usada en: serie 17
+
+### F-0629
+- Título: "La primera moneda con el modelo oficial del Escudo Nacional", *El Reverso* n.º 74 (febrero de 2022), pp. 5–7
+- Autor / institución: Luciano Pezzano; Centro Filatélico y Numismático San Francisco (Córdoba)
+- URL: https://monedasuruguay.com/bib/rev/rev074.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (boletín de centro numismático; cita actas del Directorio del BCRA, que no se vieron)
+- Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda; seis lecturas, citas literales en fragmentos y el resto por resumen)
+- Cita clave: BCRA, Acta n.º 56 (14/12/1959, pp. 10–11): "Emitir una serie de monedas de m$n 1.- como participación del Banco Central en los actos conmemorativos"; reverso previsto con "la pica rematada en el gorro de la Libertad". Acta n.º 60 (4/1/1960, pp. 6–7), dibujos de la Casa de Moneda: "Edificio del Cabildo –de frente– con cortes en ambos lados para dejar entender que el edificio continúa" "sobre rayos de sol flamígeros y rectos alternados"; "Gráfila formada por hojas de laurel estilizadas."; "Reverso: en el centro: Escudo Nacional.". Iniciativa de la Asociación Numismática Argentina (congreso de octubre de 1958; nota de mayo de 1959 al ministro del Interior). "las monedas finalmente se emitieron a tiempo para los festejos del Sesquicentenario". Ficha sin fuente: acero enchapado en CuNi, canto estriado, 6,5 g, 25,5 mm, 98.751.080. Suplemento del Boletín Estadístico del BCRA n.º 12 (dic. 1967), p. 3: escudo en el anverso. Cunietti-Ferrando, *La Amonedación Nacional* (ANA, 1964), p. 45: "tal vez el más hermoso de la amonedación nacional". Dos blísteres, dato de Diego Tamagnini. Actas obtenidas por Leandro García Quattraro. No menciona variantes ni nombra dibujante.
+- Usada en: serie 17
+
+### F-0630
+- Título: *El Reverso*, Especial Bicentenario (mayo de 2010), sección sobre el Cabildo en la numismática, pp. 11–14
+- Autor / institución: Centro Filatélico y Numismático San Francisco; editor responsable Luciano Pezzano (sección sin firma)
+- URL: https://monedasuruguay.com/bib/rev/revb10.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda y dos agentes)
+- Cita clave: p. 12: 1 peso de 1960 "acuñada en acero enchapado en cuproníquel en la Casa de Moneda de la Nación"; pp. 12–13: la fachada "se aprecia en su forma histórica", "como era en 1810", con arcadas que "se esfuman hacia el reborde de la pieza, debido a la limitada extensión del campo". 5 pesos argentinos de 1984 y 1 austral de 1989: la reconstrucción de Buschiazzo, "dos pares de arcadas a cada lado". Billetes de 100 pesos de 1841 (Wilsons & Sons, Londres) y 1845 (Perkins, Bacon & Petch). 25 centavos: cinco diseños según ceca y torre ("torre angosta", "torre ancha").
+- Usada en: serie 17 (útil para las series 25, 27 y 31)
+
+### F-0631
+- Título: "El largo periplo del billete de 5 pesos moneda nacional", *El Reverso* n.º 70 (junio de 2021), pp. 3–9
+- Autor / institución: Luciano Pezzano; Centro Filatélico y Numismático San Francisco
+- URL: https://monedasuruguay.com/bib/rev/rev070.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda, por resumen)
+- Cita clave: p. 9: "se emitieron desde el 23 de mayo de 1960 hasta 1962", "reemplazados por la moneda del mismo valor". Por resumen: 72.680.000 billetes; anverso con San Martín según la litografía de Madou, diseño de Renato Garrasi (cita a Bottero); filigrana con Belgrano; proyecto de 1959 (Memoria de la Casa de Moneda 1958–59, p. 249); reverso del óleo de Ceferino Carnacini "El pueblo quiere saber de qué se trata" (1938), casi idéntico a una muestra de 1 peso de 1941 no emitida; el reverso no se preparó para el Sesquicentenario.
+- Usada en: serie 17 (útil para la serie 18)
+
+### F-0632
+- Título: "El Sesquicentenario de las Primeras Monedas Patrias y las monedas de 25 pesos", *El Reverso* n.º 69 (abril de 2021), pp. 4–7
+- Autor / institución: Luciano Pezzano; Centro Filatélico y Numismático San Francisco
+- URL: https://www.monedasuruguay.com/bib/rev/rev069.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda, por resumen)
+- Cita clave: p. 5: en la Argentina las conmemorativas "únicamente se habían acuñado en dos oportunidades (1950 y 1960)"; BCRA, Acta n.º 155 (22/11/1962): "no se juzga conveniente incorporar nuevas monedas a la línea actualmente en circulación"; p. 6: cospeles de los 25 pesos "de monedas de 1 peso (de las acuñadas entre 1957 y 1962)".
+- Usada en: serie 17, temas/casa-de-moneda.md (clave para la serie 20)
+
+### F-0633
+- Título: "El Sesquicentenario de Mayo, la memoria y la acción editorial", *Anuario del Instituto de Historia Argentina* n.º 10 (2010), pp. 137–163
+- Autor / institución: Isabel Paredes; UNLP
+- URL: https://anuarioiha.fahce.unlp.edu.ar/article/download/AHn10a06/pdf/4293
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (revisión, dos agentes y sesión principal, por resumen)
+- Cita clave: p. 143: "En junio de 1958 un grupo de diputados presentó un proyecto de ley" (fundamentos de Isaac Breyter; "hasta cincuenta millones de pesos"); p. 144: "por medio de la ley 14.587 se fijó el período de conmemoración entre el 20 de mayo y el 31 de diciembre de 1960"; Comisión Nacional Ejecutiva: Vítolo (presidente), Etchepareborda (vicepresidente 1.º), Caillet Bois, Houssay y Larreta (directores); adelanto de "hasta trescientos millones de pesos, con cargo de reintegro". No menciona la moneda ni el billete.
+- Usada en: serie 17
+
+### F-0634
+- Título: *Catálogo de las colecciones medallísticas de la Academia Nacional de la Historia*, tomo 2, fascículo I
+- Autor / institución: Academia Nacional de la Historia
+- URL: https://repositorio.anh.org.ar/bitstream/anh/379/1/BaANH50351%20Catalogo%20de%20las%20colecciones%20medallisticas%20de%20la%20ANH%20%28Tomo%202%20-%20Fasciculo%20I%29.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (revisión, dos agentes, por resumen)
+- Cita clave: n.º 2926 (p. 10): "Sesquicentenario de la Revolución de Mayo 1910-1960. Homenaje de la Comisión Nacional Ejecutiva." (plata dorada, 60 mm; "1910" así en el catálogo); n.º 3024 (p. 26): "Aquino. Piaña Bs. As.", bronce florentino, 84 mm, monograma ANA, 1810–1960, sol de la Asamblea del año XIII y Pirámide de Mayo.
+- Usada en: serie 17
+
+### F-0635
+- Título: "Restauración arquitectónica. Debates y tensiones del campo en la etapa fundacional"
+- Autor / institución: Carola Herr; IAA-FADU-UBA
+- URL: https://publicacionescientificas.fadu.uba.ar/index.php/actas/article/download/594/930
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (revisión, agente de la ronda 1, por resumen)
+- Cita clave: tras las obras de Benoit (1879–1881), "se demolió la torre y casi un tercio del edificio para concretar el proyecto urbano de la Avenida de Mayo"; la ley de 1933 mandaba "restaurar las partes subsistentes del Cabildo de Buenos Aires de 1810".
+- Usada en: serie 17
+
+### F-0636
+- Título: "Demoler, recortar, reconstruir: cómo cambió el Cabildo de 1810 a hoy"
+- Autor / institución: C5N
+- URL: https://www.c5n.com/sociedad/demoler-recortar-reconstruir-como-cambio-el-cabildo-1810-hoy-n238603
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual de divulgación)
+- Consultada: 2026-12-15 (revisión, agente de la ronda 2, por resumen)
+- Cita clave: daguerrotipo de 1852: "Se cuentan cinco arcos a cada lado del eje central"; "la alta torre se reveló demasiado pesada para la estructura"; Buschiazzo la rehízo "más pequeña para que no quedara desproporcionada con los lados más cortos"; hoy cinco arcadas frente a once; reloj reemplazado en 1860 por uno de Thwaites & Reed.
+- Usada en: serie 17
+
+### F-0637
+- Título: Decretos 9.506/1959, 16.666/1959, 17.265/1959 y 12.925/1960 (constancia: ninguno trata de monedas ni del Sesquicentenario)
+- Autor / institución: Presidencia de la Nación (argentina.gob.ar/normativa)
+- URL: https://www.argentina.gob.ar/normativa/nacional/decreto-9506-1959-195020/texto ; https://www.argentina.gob.ar/normativa/nacional/decreto-16666-1959-203614/texto ; https://www.argentina.gob.ar/normativa/nacional/norma-322166/texto ; https://www.argentina.gob.ar/normativa/nacional/norma-196760/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (revisión, agente de la ronda 1, por resumen)
+- Cita clave: 9.506/59 promulga la Ley 14.814 (circulación por carreteras); 16.666/59, la Ley 14.932 (tratados); 17.265/59 reglamenta la Ley 15.262 (simultaneidad de elecciones); 12.925/60 promulga la Ley 15.554 (Parque Nacional Tierra del Fuego).
+- Usada en: serie 17
+
+### F-0638
+- Título: Trabajo de Spinelli sobre los festejos de Mayo de 1960 (PDF de historiapolitica.com; título completo no obtenido)
+- Autor / institución: Spinelli; historiapolitica.com
+- URL: https://historiapolitica.com/datos/biblioteca/vj_spinelli.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (revisión, agente de la ronda 2, por resumen)
+- Cita clave: p. 16: "desde los balcones del cabildo, ante efectivos militares de 12 delegaciones extranjeras y 50.000 escolares". No menciona la moneda ni el billete.
 - Usada en: serie 17
