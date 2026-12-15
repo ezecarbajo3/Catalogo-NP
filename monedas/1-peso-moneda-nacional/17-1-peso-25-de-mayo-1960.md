@@ -161,4 +161,153 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Las cifras de tirada de los catálogos vendrían de una misma fuente. Se apoya en: coinciden hasta la unidad o son su redondeo [F-0240, F-0619, F-0622]. No cuentan como confirmaciones independientes. · supuesto
 - Los 99.751.000 de Last Dodo serían un error de tipeo. Se apoya en: la otra ficha del mismo sitio da 98.751.000 para una edición que llama conjunta [F-0620]. · supuesto
 - Las dos variantes vendrían de cuños abiertos o retocados por separado. Se apoya en: la diferencia está en un detalle fijo del edificio y las dos llevan la misma fecha [F-0619]. Haría falta comparar piezas. · supuesto
-- El Cabildo de la moneda muestra el edificio con torre y reloj: el colonial o el reconstruido en 1940, no el mutilado de 1889–1940. Se apoya en: las variantes se describen por el reloj de la torre [F-0619, F-0622] y la torre faltó hasta 1940 [F-0617]. Contar los arcos de una pieza ayudaría a distinguirlos. · supuesto
+- El Cabildo de la moneda muestra el edificio con torre y reloj: el colonial o el reconstruido en 1940, no el que había perdido la torre antes de 1931. Se apoya en: las variantes se describen por el reloj de la torre [F-0619, F-0622] y la torre, demolida antes de 1931, se rehízo en 1940 [F-0617]. Contar los arcos de una pieza ayudaría a distinguirlos. · supuesto
+
+---
+
+# Parte 2 · Historia completa
+
+Cómo leer las marcas: un código solo, `[F-####]`, indica un dato confirmado; "probable" y "a confirmar" avisan de una confianza menor; "pista" quiere decir que el dato sale únicamente de otros catálogos. Los párrafos que empiezan con "Supuesto" son deducciones de esta investigación.
+
+## 1. Antes de la moneda
+
+El edificio que aparece en esta moneda tenía, en 1960, una historia accidentada. El Cabildo de Buenos Aires se construyó entre 1725 y 1765 según los planos del jesuita Andrea Bianchi [F-0616 · probable]. Una nota de divulgación agrega que el reloj llegó de Cádiz en 1765, que la torre es de 1773 y que era más alta que la actual [F-0618 · a confirmar]. La misma nota cuenta que en 1810 la fachada tenía cinco arcos a cada lado de la torre [F-0618 · a confirmar].
+
+Durante el siglo siguiente el edificio fue perdiendo partes. En 1879 Pedro Benoit le cambió el estilo [F-0618 · a confirmar]. En 1889 la apertura de la Avenida de Mayo se llevó tres arcos del lado norte, y en 1931 la Diagonal Sur suprimió otros tres del lado sur, donde quedó una esquina en ochava [F-0617]. El reloj y las campanas habían pasado en 1889 a la iglesia de San Ignacio [F-0618 · a confirmar]. También desapareció la torre, aunque las dos páginas oficiales consultadas no coinciden en el motivo: una lo atribuye a la apertura de las avenidas [F-0616 · probable] y la otra, a problemas estructurales [F-0617 · probable]. Hacia 1936 quedaba un Cabildo sin torre y con dos arcos por lado [F-0618 · a confirmar].
+
+La recuperación empezó en 1933, cuando fue declarado monumento histórico nacional [F-0616], por la Ley 11.688 [F-0617 · probable]. En 1940 el arquitecto Mario Buschiazzo lo restauró y volvió a levantar la torre [F-0616, F-0617]. Se guió por documentos, fotos y acuarelas que Carlos Enrique Pellegrini había pintado en 1829 [F-0616 · probable]. La torre nueva es de hormigón armado, con un revestimiento que imita la cerámica francesa del Pas de Calais [F-0616 · probable].
+
+El Cabildo también tenía antecedentes en el dinero argentino. El museo del Banco Central ubica la primera aparición en el billete de 100 pesos de Buenos Aires de 1841, que grabó Francisco Vincent sobre modelos de Richard Adams y del mismo Pellegrini; en 1845 hubo una reedición remodelada por John Alais [F-0611 · probable]. Por eso el museo escribe que en 1960 el motivo "fue retomado" [F-0611]. No era una imagen nueva, aunque hacía más de un siglo de aquellos billetes.
+
+Faltaba la ocasión, y la dio el calendario: el 25 de mayo de 1960 se cumplían 150 años de la Revolución. El país llegaba a la fecha con los precios muy alterados. El costo de vida promedio de 1959 había sido más del doble que el de 1958, y recién a lo largo de 1960 la suba se moderó, con un 12 % entre diciembre y diciembre [F-0601 · probable]. El peso era todavía un valor de uso corriente, con dos soportes a la vez: los billetes de 1 peso, de los diseños de 1935 y de 1952, y una moneda de acero con la cabeza de la Libertad, fechada desde 1957 (es la serie 16 de esta base) [F-0257; para los años de la moneda, F-0240 · pista].
+
+## 2. El nacimiento
+
+El gobierno de Arturo Frondizi armó para el aniversario una Comisión Nacional Ejecutiva, que presidía el ministro del Interior, Alfredo R. Vítolo [F-0612 · probable]. Tenía subcomisiones: en la de asuntos historiográficos y folklóricos estaban Roberto Etchepareborda, Ricardo R. Caillet-Bois y Carlos Alberto Pueyrredón [F-0612 · probable]. La historiadora María Elena García Moral, que estudió aquellos festejos, describe comisiones, muestras, exposiciones y concursos que se multiplicaban. En ese contexto deja la única frase académica conocida sobre la moneda: "se acuñaron nuevas monedas de un peso y nuevos billetes de cinco pesos" [F-0612 · probable]. No aclara quién las encargó ni de dónde tomó el dato.
+
+El Banco Central confirma lo esencial. Un cuadernillo de su museo, publicado en julio de 2006, explica que el motivo del Cabildo se retomó en 1960, al conmemorarse los 150 años de la Revolución, en dos piezas: la moneda de 1 peso y el reverso del billete de 5 pesos [F-0611]. El homenaje, entonces, fue doble.
+
+Del billete se conoce la fecha. El segundo diseño del 5 pesos se emitió el 23 de mayo de 1960 [F-0257], un lunes, dos días antes del aniversario. Un catálogo dice que el reverso reproduce una pintura de Ceferino Carnacini sobre la escena del 25 de mayo de 1810 frente al Cabildo, y que el anverso lleva a Belgrano [F-0627 · pista]. De la moneda no se encontró el día de salida.
+
+> **Supuesto.** La moneda habría salido en mayo de 1960 o muy cerca de esa fecha. Se apoya en que lleva inscripto el aniversario, en que García Moral la menciona junto con el billete de 5 pesos entre las medidas de los festejos [F-0612] y en que ese billete se emitió el 23 de mayo [F-0257]. Para confirmarlo haría falta la Memoria del Banco Central de 1960 o un aviso en la prensa de esos días.
+
+Tampoco apareció la norma que la creó. Se buscó una ley, un decreto o una resolución en los repositorios oficiales, sin resultado. Se sabe cuál era el marco: desde 1957, el Decreto-Ley 13.126 dejaba en manos del Directorio del Banco Central la fijación de los valores y las características de los billetes y las monedas subsidiarias [F-0453 · probable]. Es posible, por lo tanto, que no haya existido una ley específica, pero el documento que lo aclare sigue pendiente.
+
+La Semana de Mayo fue larga. El programa, que *La Nación* publicó el 7 de mayo, iba del jueves 19 al lunes 30: presentación de credenciales el sábado 21, apertura en el Cabildo el domingo 22, los actos centrales el miércoles 25 y la despedida de las delegaciones el 30 [F-0612 · probable]. Para entonces se habían hecho obras de restauración y una iluminación especial en el Cabildo [F-0612 · probable]. El 22, Frondizi abrió oficialmente los festejos con un discurso desde el balcón del edificio [F-0612, F-0613], en el que pidió "Que este sea el año de la unión de los argentinos" [F-0612 · probable]. El presidente habló así desde el mismo lugar que muestra la moneda.
+
+El 25 hubo tedeum, gala en el Teatro Colón y un desfile de más de 15.000 efectivos por la avenida del Libertador, entre Coronel Díaz y Juramento, con tropas argentinas, de otros países americanos y de España [F-0612 · probable]. *Clarín* contó al día siguiente que "una multitud colmó la Gran Avenida" [F-0612 · probable]. Entre los invitados estuvieron Osvaldo Dorticós, de Cuba; Benito Nardone, de Uruguay; Manuel Prado, de Perú; el príncipe Bernardo de los Países Bajos y el enviado británico Charles Hill [F-0612 · probable]. Más de sesenta países adhirieron a los homenajes [F-0612 · probable]. En esa misma semana se inauguró el Teatro Municipal General San Martín [F-0612, F-0615 · probable].
+
+El llamado a la unión tenía un fondo tenso. Desde marzo de 1960 regía el Plan Conintes, que había puesto la represión en manos de las Fuerzas Armadas [F-0615 · probable]. La celebración también se discutía en la prensa opositora: el semanario *Azul y Blanco*, con unos 100.000 ejemplares por número, le dedicó su propia mirada [F-0615 · probable].
+
+## 3. El diseño
+
+Una cara muestra el Cabildo con su torre y su reloj, y las leyendas "25 DE MAYO" y "1810-1960" [F-0619, F-0621 · pista]. Los catálogos describen además un sol naciente dentro de una corona [F-0619 · pista], y un comercio también menciona el sol [F-0625 · a confirmar]. La otra cara lleva el escudo nacional, coronado por el Sol de Mayo, con "REPUBLICA ARGENTINA" y el valor, "UN PESO", entre dos estrellas [F-0619, F-0621 · pista]. La moneda no tiene una fecha separada: el año de emisión es el segundo término de "1810-1960".
+
+¿Cuál es el anverso? El epígrafe del museo del Banco Central llama así a la cara del Cabildo [F-0611], y Last Dodo ordena del mismo modo una de sus fichas [F-0620 · pista]. Numista, Foronum y el comercio Hobby of Kings hacen lo contrario y ponen el escudo como anverso [F-0619, F-0622 · pista; F-0625 · a confirmar]. Conviene tenerlo presente al leer una descripción de venta, porque "el reverso" puede ser cualquiera de las dos caras. Esta base sigue el criterio del Banco Central.
+
+No se sabe quién la dibujó ni quién abrió los cuños. Ninguna fuente consultada nombra a un grabador, y los catálogos dejan ese campo vacío. Tampoco se encontraron ensayos: el inventario de pruebas del museo del Banco Central se leyó completo, por resumen, y no registra ninguna de 1959 o 1960 ni ninguna con el Cabildo [F-0231 · probable].
+
+> **Supuesto.** El edificio de la moneda es el Cabildo con torre y reloj, es decir, el colonial o el que Buschiazzo reconstruyó en 1940, y no el que había perdido la torre. Se apoya en que los catálogos describen las variantes a partir del reloj de la torre [F-0619, F-0622 · pista] y en que la torre, demolida antes de 1931, se rehízo en 1940 [F-0617]. Para saber cuál de los dos es habría que contar los arcos en una pieza bien conservada: las demoliciones sacaron tres por lado [F-0617], de modo que la fachada de 1810 y la moderna no tienen la misma cantidad.
+
+## 4. La fabricación y la acuñación
+
+Los catálogos coinciden en que se hizo en la Casa de Moneda de Buenos Aires [F-0619, F-0621, F-0622 · pista]. Sobre la fabricación no se encontró nada más: ni el origen de los cospeles (los discos de metal sin acuñar), ni las máquinas, ni la cantidad de cuños, ni quién dirigía la Casa.
+
+Es una moneda de acero enchapado: un núcleo de acero con una capa fina de otro metal. Cuál es esa capa está en duda. Numista, Foronum, NumisCorner y Hobby of Kings dicen níquel [F-0619, F-0622, F-0623, F-0625 · a confirmar]; el catálogo de Aguirre Horn, cuproníquel [F-0240 · pista]. La misma discusión existe para el peso de la Libertad, y en ninguno de los dos casos apareció el dato oficial.
+
+Las medidas también dependen de catálogos y comercios. La mayoría da 6,5 gramos, 25,5 milímetros de diámetro [F-0240, F-0619, F-0621, F-0622 · a confirmar] y 2 milímetros de espesor [F-0619, F-0620, F-0621, F-0625 · a confirmar]. Last Dodo anota 6,6 gramos y 25,9 milímetros [F-0620 · pista]. NumisCorner registró 6,59 gramos para una pieza que tuvo en venta [F-0623 · probable]. El canto es estriado [F-0619, F-0620, F-0623, F-0625 · a confirmar], con 22 estrías por centímetro según Aguirre Horn [F-0240 · pista]. Es una diferencia fácil de notar con el peso de la Libertad, que tiene el canto liso [F-0240 · pista]. Los ejes están en posición "moneda": al girarla de arriba hacia abajo, la otra cara queda derecha [F-0619, F-0621 · pista].
+
+La tirada que circula es de 98.751.080 piezas [F-0240, F-0619 · pista]. Foronum la redondea a 98.751.000 [F-0622 · pista]. Last Dodo usa ese mismo redondeo en una de sus fichas, pero en la otra escribe 99.751.000 [F-0620 · pista]. No se encontró ninguna cifra del Banco Central ni de la Casa de Moneda que respalde estos números; las Memorias y los boletines de esos años no pudieron leerse.
+
+> **Supuesto.** Todas estas cifras vendrían de una misma fuente, porque coinciden hasta la unidad o son su redondeo [F-0240, F-0619, F-0622 · pista]. Que varios catálogos las repitan no las confirma. Los 99.751.000 de Last Dodo serían un error de tipeo, ya que el mismo sitio da 98.751.000 para el otro tipo y habla de una edición conjunta [F-0620 · pista]. La Memoria del Banco Central de 1960 resolvería las dos cuestiones.
+
+Si la cifra es correcta, no fue una moneda de recuerdo. El mismo catálogo da 75.047.690 pesos de la Libertad con fecha 1960 [F-0240 · pista]. Sumadas, las dos monedas llegan a 173.798.770 piezas de 1 peso con fecha de ese año, y el 57 % lleva el Cabildo. A 6,5 gramos cada una, la emisión conmemorativa habría usado unas 642 toneladas de cospeles.
+
+> **Supuesto.** Tanta cantidad respondería a una necesidad de circulación y no solo al homenaje: el peso de metal tenía que ocupar el lugar del billete. Se apoya en que los dos billetes de 1 peso perdieron el curso legal el 31 de diciembre de ese mismo año [F-0257] y en el volumen de monedas que los catálogos asignan a 1960 [F-0240 · pista]. Ninguna fuente lo afirma; haría falta la Memoria del Banco Central de 1960.
+
+## 5. La moneda en la calle
+
+No apareció ningún testimonio directo. Ni los diarios argentinos ni las revistas numismáticas de Estados Unidos que se buscaron devolvieron una nota de 1960 sobre la pieza, y tampoco se encontraron recuerdos de quienes la usaron.
+
+Lo que sí se puede reconstruir es su lugar entre las demás. Convivió con el peso de la Libertad, cuya acuñación siguió hasta 1962 [F-0240 · pista], y con los billetes de 1 peso, pero con estos solo unos meses: los de 1935 y de 1952 dejaron de tener curso legal al terminar 1960 y se desmonetizaron el 29 de diciembre de 1962 [F-0257]. Desde el 1.º de enero de 1961, entonces, el peso suelto era una moneda.
+
+Hay un texto oficial que confunde un poco esta cronología. Otro cuadernillo del museo del Banco Central, dedicado a la escultura, dice que "En 1960, la línea Pesos Moneda Nacional emitió monedas de valor de 1 Peso en adelante" [F-0552]. La tabla del propio Banco fecha en 1957 la emisión de la moneda de 1 peso [F-0257].
+
+> **Supuesto.** Ese "1960" se referiría a la moneda del Cabildo, la más llamativa del año, o sería una imprecisión. El cuadernillo no describe ningún diseño [F-0552], así que no alcanza para decidir.
+
+## 6. El destino
+
+La tabla oficial del Banco Central tiene una sola fila para las monedas de 1 peso moneda nacional: emisión en 1957, fin del curso legal el 1.º de octubre de 1974 y desmonetización el 29 de marzo de 1978 [F-0257]. No menciona el peso de 1960.
+
+> **Supuesto.** Esa fila cubriría también a la moneda del Cabildo. Se apoya en que es la única de ese valor [F-0257] y en que el catálogo de Aguirre Horn le aplica las mismas dos fechas [F-0240 · pista]. Para confirmarlo haría falta la norma que dispuso el cese de 1974, que no se encontró; las Comunicaciones "A" 71 y "A" 507 del Banco Central, que se revisaron, no tratan el tema [F-0569, F-0628].
+
+Numista, en cambio, la da por desmonetizada el 1.º de enero de 1970 [F-0619 · pista]. Ese día es el plazo máximo que la Ley 18.188 había fijado para el comienzo del nuevo peso, pero la ley no sacó monedas de circulación: dispuso que las existentes conservaran el curso legal por su equivalente hasta que el Banco Central ordenara el canje [F-0597]. Como el peso nuevo valía cien de los viejos [F-0597], la moneda del Cabildo pasó a equivaler a un centavo.
+
+Sobre lo que ocurrió después con el metal no hay datos: no se encontraron fundiciones, retiros ni canjes referidos a esta pieza.
+
+## 7. La vida posterior
+
+El Cabildo siguió apareciendo en el dinero argentino. Estuvo en el reverso del billete de 1.000.000 de pesos ley, entre 1981 y 1985; en los 5 pesos argentinos de 1984; en el austral de 1989, y en la moneda de 25 centavos del sistema actual [F-0611 · probable]. El peso de 1960 es la primera moneda de la lista que arma el museo: lo anterior son billetes.
+
+No se encontraron noticias de existencias guardadas, ventas oficiales ni ejemplares de colecciones célebres. Tampoco de estuches, bolsas u otras presentaciones de la época.
+
+## 8. La moneda hoy
+
+Es una moneda común. Foronum la clasifica como muy común [F-0622 · pista] y Aguirre Horn le da el grado más bajo de rareza, R1 [F-0240 · pista]. Los pocos precios localizados son pedidos, no ventas: una pieza en calidad AU 55-58, es decir, casi sin circular, a 11,95 euros en NumisCorner, que ya no figura disponible [F-0623 · probable], y una circulada y sin graduar a 4 dólares en eBay de Alemania, en una ficha actualizada en mayo de 2026 [F-0624 · probable]. No se encontró ninguna venta en las casas de subastas.
+
+El censo de NGC, una de las grandes empresas de graduación, registra cuatro ejemplares, todos sin circular [F-0179 · probable]. La cantidad es parecida a la de los pesos de la Libertad de aquellos años: el mismo censo tiene cuatro de 1959 y seis de 1958 [F-0179 · probable]. Un censo así mide cuántas piezas mandó alguien a graduar, no cuántas sobreviven, y con una moneda barata pocos se toman ese trabajo. De PCGS, la otra empresa, no apareció ningún registro.
+
+## 9. Variantes, errores, pruebas y falsificaciones
+
+Los catálogos separan dos variantes y la diferencia está en la torre del Cabildo. Numista las define por la cantidad de líneas que se ven encima del reloj: una o dos [F-0619 · pista]. Last Dodo las llama tipo 1 y tipo 2, sin decir en qué cambian [F-0620 · pista]. Foronum anota "Dos lineas sobre el reloj en la Torre" como observación, también sin explicarla [F-0622 · pista]. En Numista hay un ejemplar de colección privada presentado como "2 lines version" [F-0619 · pista].
+
+Para reconocerlas, lo único que las fuentes permiten decir es esto: mirar con lupa la torre, ubicar el reloj y contar las líneas que hay justo arriba. No se encontró una comparación con fotos, ni una explicación de qué parte del edificio representan, ni el nombre de quien las describió primero.
+
+Tampoco se sabe cuál es más escasa. Numista pone la tirada completa en la fila de la variante de una línea y deja la otra sin cifra [F-0619 · pista], lo que no significa que se conozca el reparto; Last Dodo habla de una edición conjunta [F-0620 · pista]. Entre los usuarios de Numista que tienen la moneda, el 69 % declara la de una línea y el 34 % la de dos [F-0619 · pista]. Los porcentajes suman más de cien porque hay quien tiene ambas. El dato sugiere que las dos son accesibles, pero depende de que cada coleccionista haya mirado la torre.
+
+> **Supuesto.** Las variantes vendrían de cuños abiertos o retocados por separado. Se apoya en que la diferencia está en un detalle fijo del edificio y en que las dos llevan la misma fecha [F-0619 · pista]. Para confirmarlo hay que comparar piezas lado a lado y descartar que una línea falte por desgaste o por un cuño tapado.
+
+De errores de acuñación, pruebas en otros metales, falsificaciones o contramarcas no apareció ningún caso. Eso indica lo que muestran las búsquedas en línea, no que no existan.
+
+## 10. Cómo se gasta: guía de graduación
+
+Ninguna fuente describe cómo se desgasta este diseño. El problema esperable es el del metal: en el peso de la Libertad, que también es de acero enchapado, los comercios advierten rayas, suciedad y daño por oxidación [F-0592, F-0609 · a confirmar]. Al evaluar una pieza conviene separar el desgaste del relieve de las manchas de óxido. Cuáles son los puntos que se borran primero en la torre, los arcos y el escudo queda por establecer con ejemplares a la vista. Importa en especial la zona del reloj, porque de ella depende la variante.
+
+## 11. Curiosidades
+
+El mercado de habla inglesa le puso un nombre propio. NGC la lista como "Viceroy Removal Anniv." [F-0179 · probable] y NumisCorner explica que recuerda la destitución del virrey español [F-0623 · probable]. Es el mismo hecho, la Revolución de Mayo, pero buscarla con el nombre local puede no dar resultado en esos sitios.
+
+Los festejos siguieron hasta fin de año. En noviembre de 1960 se abrió la Feria Exposición Nacional del Sesquicentenario, en un terreno entre las vías del ferrocarril y la Facultad de Derecho, con un proyecto que dirigió César Jannello junto a Silvio Grichener, Eduardo Joselevich y Gonzalo Arias [F-0614 · probable]. El pabellón de los bancos tenía un "Monumento al Dinero" de 12 metros de alto, con cuatro monedas gigantes sostenidas por tensores [F-0614 · a confirmar]. La fuente no dice qué monedas eran.
+
+El aniversario tuvo además su capítulo filatélico. Se le encargó a la Federación Argentina de Entidades Filatélicas una exposición interamericana, Efimayo 1960 [F-0612 · probable]. Y un catálogo registra cuatro sellos con los hombres de la Primera Junta, del 28 de mayo; el de 1 peso combina a Saavedra con un edificio que la ficha, en inglés, llama "Chapter Hall" [F-0626 · pista], seguramente el Cabildo.
+
+## 12. Lo que todavía no sabemos
+
+Las preguntas principales dependen de documentos oficiales que no se pudieron leer. La Memoria del Banco Central de 1960 o sus boletines estadísticos deberían dar la tirada, la fecha de salida y la resolución que dispuso la emisión. Sin ellos, los 98.751.080 son un número de catálogo.
+
+Falta el autor: ni el modelo ni el grabado tienen nombre. Falta una descripción ilustrada de las dos variantes y algún indicio serio sobre cuál abunda menos. Queda abierto el metal del enchapado, níquel o cuproníquel, y faltan medidas oficiales de peso, diámetro y canto. Tampoco se encontraron las normas del cese de 1974 y de la desmonetización de 1978, que dirían si alcanzaron a esta moneda de manera expresa. Y no hay todavía ninguna voz de la época que cuente cómo la recibió la gente.
+
+## 13. Cronología
+- 1725–1765 · Construcción del Cabildo de Buenos Aires [F-0616 · probable]
+- 1841 · El Cabildo aparece en el billete de 100 pesos de Buenos Aires; reedición en 1845 [F-0611 · probable]
+- 1889 · La Avenida de Mayo suprime tres arcos del lado norte [F-0617]
+- 1931 · La Diagonal Sur suprime tres arcos del lado sur [F-0617]
+- 1933 · El Cabildo es declarado monumento histórico nacional [F-0616]
+- 1940 · Mario Buschiazzo lo restaura y rehace la torre [F-0616, F-0617]
+- 1957 · Año de emisión de la moneda de 1 m$n en la tabla del BCRA [F-0257]
+- 1960-03 · Plan Conintes [F-0615 · probable]
+- 1960-05-19 a 1960-05-30 · Semana de Mayo del Sesquicentenario [F-0612 · probable]
+- 1960-05-22 · Frondizi abre los festejos desde el balcón del Cabildo [F-0612, F-0613]
+- 1960-05-23 · Se emite el segundo diseño del billete de 5 pesos [F-0257], con el Cabildo en el reverso [F-0611]
+- 1960-05-25 · Actos centrales y desfile por los 150 años [F-0612 · probable]
+- 1960 · Moneda de 1 peso con el Cabildo; día de salida desconocido [F-0611]; 98.751.080 piezas [F-0240, F-0619 · pista]
+- 1960-05-28 · Sellos del aniversario [F-0626 · pista]
+- 1960-11 · Feria Exposición Nacional del Sesquicentenario [F-0614 · probable]
+- 1960-12-31 · Los billetes de 1 peso pierden el curso legal [F-0257]
+- 1962-12-29 · Se desmonetizan los billetes de 1 peso [F-0257]
+- 1965-01-31 · El billete de 5 pesos de 1960 pierde el curso legal [F-0257]
+- 1969-04-15 · Ley 18.188: 1 peso nuevo equivale a 100 pesos moneda nacional [F-0597]
+- 1974-10-01 · Fin del curso legal de la moneda de 1 m$n, según la fila única de la tabla del BCRA [F-0257]
+- 1975-01-31 · Se desmonetiza el billete de 5 pesos de 1960 [F-0257]
+- 1978-03-29 · Desmonetización de la moneda de 1 m$n, según la misma fila [F-0257]
+- 2006-07 · El museo del BCRA publica el cuadernillo que vincula la moneda con los 150 años de Mayo [F-0611]
