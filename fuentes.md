@@ -1932,6 +1932,7 @@ Formato de cada entrada:
 - Revisión 2026-11-30 (tarde, serie 16; agente de la ronda 1, nivel 3, por resumen del lector, sin cita literal): filas del 1 peso de acero: 1957 = 3, 1958 = 6, 1959 = 4, 1961 = 1, 1962 = 2, más una fila "1960 Liberty Head Left" = 1; total 1957–1962 = 21 piezas, todas en la columna MS sin grado numérico visible; la página no da números KM.
 - Usada en: serie 03, serie 16
 - Revisión 2026-12-15 (serie 16, agente de la ronda 2, por resumen): 1957 = 3, 1958 = 6, 1959 = 4, 1960 "LIBERTY HEAD LEFT" = 1 y "VICEROY REMOVAL ANNIV." = 4 (serie 17), 1961 = 1, 1962 = 2; los 21 de la lectura anterior son 17 + 4. Sin filas de centavos.
+- Revisión 2026-12-15 (serie 17, agente de la ronda 1, por resumen): "1960 VICEROY REMOVAL ANNIV. ... PESO | MS | 4"; sin grados asignables. Usada también en serie 17.
 
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
@@ -2514,6 +2515,7 @@ Formato de cada entrada:
 - Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, tramos 300.000–400.000 y 400.000–500.000 por resumen): el tramo final trata de la reforma de 1969 (Ley 18.188) y fichas de ≈1970–1975 (ej. 1 peso Ley 18.188 de 1975, bronce, 5,1 g, 22,3 mm); ninguna ficha de 1939–1952, de bronce de aluminio ni con "Bazor". Inventario leído completo.
 - Revisión 2026-11-29 (serie 15, investigación 1; agente de la ronda 1, nivel 1, tramo 200.000–300.000 por resumen): sin ensayos de 1950–1957 de 5, 10, 20 o 50 c en ese tramo; fichas 71 y 72, 50 c de aluminio de 1958 (1,8 g, 23 mm; reverso "50 / CENTAVOS"). Constancia para la serie 15.
 - Revisión 2026-11-30 (serie 16, investigación 1; agentes de la ronda 1, niveles 1 y 2, caracteres 0–300.000 por resumen): ficha 40, 20 c 1958 de aluminio, 1,3 g, 21 mm, Libertad de Oudiné, valor entre ramas de laurel, año en el exergo, ensayo o muestra para la línea "Peso Moneda Nacional"; ficha 56, 10 c 1958 de aluminio, 1 g, 19 mm, Libertad de Oudiné y "LIBERTAD", reverso "10 / CENTAVOS" entre laureles (no la llama ensayo); fichas 71 y 72, 50 c 1958 de aluminio, 1,8 g, 23 mm, "REPÚBLICA ARGENTINA / LIBERTAD", reverso "50 / CENTAVOS" entre laureles, canto liso, gráfila de puntos, alta 01/01/1999, bóveda (el resumen menciona un reverso "dodecagonal", a confirmar). Sin ensayos de 1 peso ni de 5 c de 1956–1963 en ese tramo. Usada también en serie 16.
+- Revisión 2026-12-15 (serie 17; dos agentes, entre ambos los 500.000 caracteres, por resumen): ningún ensayo de 1959–1960 ni con el Cabildo, "25 de Mayo" o "1810-1960"; lo más cercano, los de 1958 (fichas 40 y 56). Constancia para la serie 17.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2630,6 +2632,7 @@ Formato de cada entrada:
 - Usada también en serie 09 (pista: cese 31/01/1967 y desmonetización 01/04/1967 en la ficha del 20 c de cuproníquel, pp. 24–25).
 - Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 1, nivel 4, caracteres 0–100.000 por resumen): capítulo de la moneda nacional 1950–1956. Canto: 5 c 1950 "15 e/cm" R2 y "1950 Inc." 21 e/cm R1; 20 c 1950 solo 15 e/cm; 20 c 1951 15 e/cm R2 y "1951 Inc." 21 e/cm R1; 10 c 1950 21 e/cm; cuproníquel 21 e/cm, acero enchapado liso; 50 c solo acero, liso. Tiradas: 10 c 1952 67.328.000 (cuproníquel) y 33.240.000 (acero); 20 c 1952 69.796.200 y 12.862.500; 5 c 1953 20.128.604 y 36.300.000; 50 c 29.736.000 / 62.814.000 / 132.224.000 / 75.490.000 / 19.120.000 (1952–1956). Cese: 5 c 31/01/1965, 10 c 21/01/1966, 20 c 31/01/1967, 50 c 31/01/1969. Sin variantes de busto. Solo pista. Usada también en serie 15.
 - Revisión 2026-11-30 (serie 16, investigación 1; agente de la ronda 2, caracteres 0–100.000 de 106.203 por resumen, no literal): capítulo de la Libertad de acero 1957–1962: "DISEÑO Eugène Oudiné" en los cinco valores; "Efigie de la Libertad"; "Acero enchapado en cuproníquel"; canto liso; 5 c 2 g 17 mm; 10 c 3 g 19 mm; 20 c 4 g 21 mm; 50 c 5 g 23 mm; 1 peso 6,5 g 25,5 mm. Tiradas: 5 c 26.930.300 / 13.108.018 / 14.970.914 (1957–1959); 10 c 52.810.300 / 41.916.467 / 29.183.452 (1957–1959); 20 c 89.365.300 / 52.709.703 / 56.585.424 / 21.254.156 / 2.082.803 (1957–1961); 50 c 18.138.600 / 51.749.648 / 13.996.527 / 26.038.409 / 11.106.471 (1957–1961); 1 peso 118.118.300 / 118.150.663 / 237.732.544 / 75.047.690 / 76.897.448 / 30.006.498 (1957–1962). Rareza R1 salvo 20 c 1961 y 50 c 1961, R2 con asterisco "(*)" que remite al capítulo III de defectos ("Próximamente"). Sin "Inc." ni variantes de brotes o "con punto". Registra además el 1 peso 1960 del 150.º aniversario de la Revolución de Mayo con 98.751.080 piezas y canto de 22 estrías/cm (serie 17; a verificar). Usada también en serie 16 (pista).
+- Revisión 2026-12-15 (serie 17, agente de la ronda 1, por resumen, caracteres 0–100.000): 1 peso 1960 del 150.º aniversario, "AH# MN 1P 7B": "Acero enchapado en cuproníquel", canto "22 e/cm.", 6,5 g, 25,5 mm, 98.751.080 piezas, R1, cese 01/10/1974, desmonetización 29/03/1978; sin variantes. Usada también en serie 17 (pista).
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -2823,6 +2826,7 @@ Formato de cada entrada:
 - Usada también en serie 14 (2026-11-28).
 - Revisión 2026-11-29 (serie 15, investigación 1; agente de la ronda 2, por resumen): el resumen no trajo filas propias de las monedas de 1950–1956; según lecturas anteriores, la tabla solo tiene la fila de 50 c "1941" y las de 5, 10 y 20 c "1896" (ver supuesto en la serie 12). Usada también en serie 15.
 - Revisión 2026-11-30 (serie 16, investigación 1; lectura web-fetch pedida por la sesión principal desde su propia búsqueda, literal; modified_time 2026-11-24T19:10:28-03:00): tabla de monedas del peso moneda nacional completa: "1 centavo | 1882 | 21/04/1959 | 02/01/1960"; "2 centavos | 1882 | 21/04/1959 | 02/01/1960"; "5 centavos | 1896 | 31/01/1965 | 01/07/1965"; "10 centavos | 1896 | 21/01/1966 | 01/07/1966"; "20 centavos | 1896 | 31/01/1967 | 01/04/1967"; "50 centavos | 1941 | 31/01/1969 | 29/03/1978"; "1 m$n | 1957 | 01/10/1974 | 29/03/1978"; "5 m$n | 1961 | 12/04/1976 | 29/03/1978"; "10 m$n | 1962 | 12/07/1976 | 29/03/1978"; "25 m$n | 1964 | 12/07/1976 | 29/03/1978". Sin notas propias de la tabla de monedas; la nota "(**)" del texto introductorio solo está definida en la sección Austral. Un agente de la ronda 1 (por resumen) leyó que la página asocia la Ley 18.188 a la equivalencia de 1 peso ley por 100 m$n; el lector de la versión en inglés no vio la fila de 1 m$n (a verificar). Usada también en serie 16.
+- Revisión 2026-12-15 (serie 17, investigación 1; abierta por la sesión principal desde su propia búsqueda, transcripción en lista): sin cambios en la fila "1 m$n" (1957; 01/10/1974; 29/03/1978), única de monedas de 1 m$n. Billetes de 5 m$n: (1) emisión 28/11/1935, cese 31/1/1965, desmonetización 1/7/1965; (2) emisión 23/5/1960, cese 31/1/1965, desmonetización 31/1/1975. Usada también en serie 17.
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -6434,3 +6438,183 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (agente de la ronda 2, por resumen; caracteres 0–100.000 de 120.672)
 - Cita clave: "Estas modificaciones iniciales influyeron en el fogonazo inflacionario observado en 1959"; menciona la liberación cambiaria de enero de 1959.
 - Usada en: serie 16
+
+### F-0611
+- Título: La arquitectura argentina en la numismática (cuadernillo "BCRA y Vos", julio de 2006)
+- Autor / institución: Banco Central de la República Argentina, Museo Histórico y Numismático "Dr. José Evaristo Uriburu (h)"
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/BCRAyVos/2006_arquitectura.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (sesión principal, desde su propia búsqueda, y tres agentes)
+- Cita clave: "El motivo del cabildo porteño fue retomado en 1960, al conmemorarse los 150 años de la Revolución del 25 de Mayo" "en la moneda de 1 peso m/n y en el reverso del billete de 5 pesos m/n." (p. 5, citas en fragmentos); epígrafe: "Anverso de la moneda de 1 peso m/n, de 1960." Por resumen: Cabildo en el billete de 100 pesos de Buenos Aires de 1841 (grabado por Francisco Vincent sobre modelos de Richard Adams y Carlos Enrique Pellegrini), reedición de 1845 remodelada por John Alais, billete de 1.000.000 de pesos ley (1981–1985), 5 pesos argentinos de 1984, 1 austral de 1989 y 25 centavos; proyecto del siglo XVIII con torre central; torre reconstruida en la restauración de 1940. No da grabador, tirada, norma ni metal, ni describe el sol.
+- Usada en: serie 17
+
+### F-0612
+- Título: El sesquicentenario de Mayo: algunas miradas historiográficas (XI Jornadas Interescuelas/Departamentos de Historia, Tucumán, 2007)
+- Autor / institución: María Elena García Moral (UBA)
+- URL: https://cdsa.aacademica.org/000-108/175.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (sesión principal, desde su propia búsqueda, y agente de la ronda 2)
+- Cita clave: p. 5: "se acuñaron nuevas monedas de un peso y nuevos billetes de cinco pesos." (sin nota al pie propia); p. 3: "desde la Nacional Ejecutiva (CNEHSRM), presidida por el ministro del Interior, Alfredo R. Vítolo"; p. 7: "el comienzo oficial de los festejos fue el domingo 22 cuando el presidente habló desde el balcón del Cabildo"; pp. 5–6: obras de "restauración e iluminación" "especial en el Cabildo de Buenos Aires". Por resumen: programa del 19 al 30 de mayo (cita *La Nación*, 7/5/1960), desfile del 25 con "más de 15.000 efectivos", invitados, subcomisión de historiadores, Efimayo 1960, adhesión "de más de sesenta países".
+- Usada en: serie 17
+
+### F-0613
+- Título: El sesquicentenario de la Revolución de Mayo (discurso de Arturo Frondizi, 22/05/1960), *Anales de la Facultad de Ciencias Jurídicas y Sociales*, UNLP, año 7, n.º 40, pp. 131–133
+- Autor / institución: Arturo Frondizi; SEDICI (UNLP)
+- URL: https://sedici.unlp.edu.ar/handle/10915/21484
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (documento de época; leído solo el registro)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: "pronunciado en los balcones del Cabildo de Buenos Aires, el 22 de mayo de 1960". El PDF del texto no se abrió.
+- Usada en: serie 17
+
+### F-0614
+- Título: Feria del Sesquicentenario (*Sesquicentennial Fair*)
+- Autor / institución: Asociación Amigos del Museo Nacional de Bellas Artes
+- URL: https://amigosdelbellasartes.org.ar/?p=2978
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (divulgación de una asociación cultural)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: "In November 1960 the National Sesquicentennial Fair Exhibition was held"; predio entre las vías y la Facultad de Derecho; dirección de César Jannello, con Silvio Grichener, Eduardo Joselevich y Gonzalo Arias; pabellón de la Asociación de Bancos con un "Monumento al Dinero" de 12 metros y cuatro monedas gigantes sostenidas por tensores.
+- Usada en: serie 17
+
+### F-0615
+- Título: Imaginaciones periodísticas de lo nacional y católico: el Sesquicentenario, conmemorado en *Azul y Blanco* (XII Congreso, Mendoza, abril de 2010)
+- Autor / institución: Victoria García (UBA-CONICET)
+- URL: https://www.aacademica.org/victoria.garcia/16.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: Plan Conintes en ejecución desde marzo de 1960; inauguración del Teatro General San Martín en la semana de mayo; actos con los presidentes de Cuba, Uruguay y Perú; *Azul y Blanco*, unos 100.000 ejemplares. No menciona la moneda.
+- Usada en: serie 17
+
+### F-0616
+- Título: Cabildo de Buenos Aires (página institucional)
+- Autor / institución: argentina.gob.ar / Cultura de la Nación
+- URL: https://www.argentina.gob.ar/node/486676
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: "se construyó entre 1725 y 1765" (arquitecto jesuita Andrea Bianchi); "En 1933 fue declarado Monumento Histórico Nacional"; "en 1940 el Arq. Mario Buschiazzo llevó adelante su reconstrucción", con documentos, fotos y acuarelas de Carlos E. Pellegrini de 1829; torre de hormigón armado con revestimiento que imita la cerámica del Pas de Calais. Atribuye la demolición de la torre y de tres arcos de cada lado a la Avenida de Mayo y la Diagonal Sur.
+- Usada en: serie 17
+
+### F-0617
+- Título: Cabildo de la Ciudad de Buenos Aires (ficha de Monumentos)
+- Autor / institución: Comisión Nacional de Monumentos / Secretaría de Cultura, argentina.gob.ar
+- URL: https://www.argentina.gob.ar/capital-humano/cultura/monumentos/cabildo-de-la-ciudad-de-buenos-aires
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: "se demolieron tres arcos del sector norte" (1889, Avenida de Mayo); "la apertura de la Diagonal Sur suprimió tres arcos del sector sur, reemplazados por una esquina en ochava" (1931); torre demolida por "problemas estructurales" y reconstruida por Buschiazzo en 1940; Ley 11.688; la obra lo devolvió "al aspecto que ofrecía en la época colonial". No menciona el reloj.
+- Usada en: serie 17
+
+### F-0618
+- Título: El Cabildo no siempre fue así: los cambios que sufrió el emblema de la Revolución de Mayo (2021)
+- Autor / institución: Canal 26
+- URL: https://www.canal26.com/historia/el-cabildo-no-siempre-fue-asi-los-cambios-que-sufrio-el-emblema-de-la-revolucion-de-mayo--300753
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual de divulgación)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: Reloj traído de Cádiz en 1765 y torre de 1773, "más alta que la actual"; "cinco arcos de cada lado de la torre" en 1810; reforma de Pedro Benoit en 1879; en 1889 el reloj y las campanas pasaron a San Ignacio; hacia 1936, sin torre y con dos arcos por lado; restauración de Buschiazzo sobre la acuarela de Pellegrini de 1829.
+- Usada en: serie 17
+
+### F-0619
+- Título: Numista, ficha N# 3262, "1 Peso (May Revolution)" (KM 58); lista de ejemplares; espejo en numisquare
+- Autor / institución: Numista (catálogo colaborativo; solo pista)
+- URL: https://en.numista.com/catalogue/pieces3262.html ; https://pt.numista.com/catalogue/examples.php?id=3262 ; https://www.numisquare.com/1-peso-may-revolution-1960-1778792010.html?lang=pt
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-15 (agentes de la ronda 1, niveles 3 y 4)
+- Cita clave: "With One line above the clock in the tower" (variante 1) y "With Two lines above the clock in the tower" (variante 2); 98 751 080 piezas en la fila de la primera, sin cifra en la segunda; 6,5 g, 25,5 mm, 2 mm, "Nickel clad steel", canto "Reeded", "Coin alignment ↑↓"; leyendas "REPUBLICA ARGENTINA * UN PESO *" y "25 DE MAYO 1810-1960"; escudo como anverso; sol naciente dentro de una corona; desmonetizada el 1/1/1970; sin grabador. Entre usuarios, 69 % declara la primera y 34 % la segunda. Un ejemplar con foto: "2 lines version".
+- Usada en: serie 17
+
+### F-0620
+- Título: Last Dodo, fichas del 1 peso 1960, tipo 1 y tipo 2
+- Autor / institución: Last Dodo (catálogo de coleccionistas; solo pista)
+- URL: https://www.lastdodo.com/en/items/9440433-argentina-1-peso-1960-type-1-150th-anniversary-of-the-may-revolution ; https://www.lastdodo.com/en/items/1279635-argentina-1-peso-1960-type-2-150th-anniversary-of-the-may-revolution
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-15 (agentes de las rondas 1 y 2, por resumen)
+- Cita clave: "There are 2 variants: type 1 / type 2", "Joint edition"; tirada 99.751.000 en el tipo 1 y 98.751.000 en el tipo 2; 6,6 g, 25,9 mm, 2 mm, canto "Reeded". No explica la diferencia.
+- Usada en: serie 17
+
+### F-0621
+- Título: coin-brothers, ficha 5766, "1 Peso 1960"
+- Autor / institución: coin-brothers (catálogo; solo pista)
+- URL: https://coin-brothers.com/catalog/coin5766
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: 6,5 g, 25,5 mm, 2 mm; leyendas "REPUBLICA ARGENTINA", "⋆ UN PESO ⋆", "25 DE MAYO" y "1810-1960"; emblema del Sol de Mayo en el escudo; Casa de Moneda (Argentina); sin tirada ni grabador.
+- Usada en: serie 17
+
+### F-0622
+- Título: Foronum, ficha n-1508, "1 peso (150 Aniversario de la Revolución de Mayo de 1810)"
+- Autor / institución: Foronum (catálogo; solo pista)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1508-1-peso-150-aniversario-de-la-revolucion-de-mayo-de-1810
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-15 (agente de la ronda 2)
+- Cita clave: "A total of 98.751.000 units were minted at the Buenos Aires mint."; "Its rarity is catalogued as very common."; nota: "Dos lineas sobre el reloj en la Torre", sin explicación; 6,50 g, 25,50 mm, acero niquelado.
+- Usada en: serie 17
+
+### F-0623
+- Título: NumisCorner, 1 peso 1960, AU (55-58)
+- Autor / institución: NumisCorner (comercio)
+- URL: https://www.numiscorner.com/products/argentina-peso-1960-au55-58-nickel-clad-steel-km-58
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (oferta comercial; precio pedido)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: "Quality AU(55-58)", EUR 11,95, "no longer in stock"; "6.59 gr"; "Nickel Clad Steel"; canto "Reeded"; "150th Anniversary - Removal of Spanish Viceroy".
+- Usada en: serie 17
+
+### F-0624
+- Título: eBay.de, aviso 225576387844, 1 peso 1960 KM 58
+- Autor / institución: eBay (oferta comercial)
+- URL: https://www.ebay.de/itm/225576387844
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (precio pedido, no vendido)
+- Consultada: 2026-12-15 (agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: USD 4,00 o mejor oferta; "Sehr gut", "Circulated", "Ungraded"; "Nickel Clad Steel"; actualizado el 20/5/2026.
+- Usada en: serie 17
+
+### F-0625
+- Título: Hobby of Kings, 1 peso "May Revolution, Cabildo, sunrise" 1960
+- Autor / institución: Hobby of Kings (comercio)
+- URL: https://www.hobbyofkings.com/products/argentina-1-peso-coin-may-revolution-cabildo-sunrise-1960
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (oferta comercial)
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: "the Cabildo (National Hall), with a sunrise"; "25 DE MAYO 1810-1960"; 6,5 g, 25,5 mm, 2 mm, acero niquelado, canto estriado.
+- Usada en: serie 17
+
+### F-0626
+- Título: StampWorld, Argentina 1960, "150th Anniversary of the May Revolution" (n.º 748–751)
+- Autor / institución: StampWorld (catálogo filatélico; solo pista)
+- URL: https://stampworld.com/stamps/Argentina/Postage-stamps/g0748
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: 28 de mayo de 1960: 1 peso "Saavedra and Chapter Hall, Buenos Aires", 2 pesos Paso, 4,20 pesos Alberti y Azcuénaga, 10,70 pesos Larrea y Matheu; diseño "Miliavaca". Cifras de 5.000.000, 3.000.000, 2.000.000 y 2.000.000 sin rótulo.
+- Usada en: serie 17
+
+### F-0627
+- Título: Numisquare, billete de 5 pesos moneda nacional 1960–1962
+- Autor / institución: Numisquare (agregador; solo pista)
+- URL: https://www.numisquare.com/5-pesos-1960-1962-2823513820.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: Reverso según la pintura de Ceferino Carnacini sobre la escena del Cabildo del 25 de mayo de 1810; anverso con retrato de Belgrano; "CASA DE MONEDA DE LA NACION".
+- Usada en: serie 17
+
+### F-0628
+- Título: Comunicación "A" 507 (5/7/1984)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0507.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
+- Cita clave: Moneda de 1 peso argentino desde el 6/7/1984; no menciona el cese de las monedas de 1 m$n (constancia).
+- Usada en: serie 17
