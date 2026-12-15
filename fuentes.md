@@ -6342,7 +6342,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
 - Consultada: 2026-12-15 (agente de la ronda 2, por resumen; caracteres 0–100.000 de 147.299)
-- Cita clave: costo de la vida, promedio anual: 1958 = 186 (1955 = 100); 1959 = 214 y 1960 = 272 (1958 = 100); "el costo medio de la vida en 1959 más que duplicó el de 1958"; diciembre 1959–diciembre 1960, 12 %, "frente a una alza de alrededor de 100 %" en los doce meses anteriores.
+- Cita clave: costo de la vida, promedio anual: 1958 = 186 (1955 = 100); 1959 = 214 y 1960 = 272 (1958 = 100); el costo medio de 1959, más del doble que el de 1958 (la frase exacta no está verificada: dos lecturas la devolvieron distinta); diciembre 1959–diciembre 1960, 12 %, "frente a una alza de alrededor de 100 %" en los doce meses anteriores.
 - Usada en: serie 16
 
 ### F-0602
