@@ -2400,6 +2400,7 @@ Formato de cada entrada:
 - Usada también en serie 14 (2026-11-28).
 - Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 1, nivel 4, página Moneda Nacional por resumen): para la serie San Martín da 5 c 2 g y 17 mm, 10 c 3 g y 19 mm, 20 c 4 g y 21 mm, 50 c 5 g y 23 mm, todas con canto "Estriado"; sin variantes de busto. Solo pista. Usada también en serie 15.
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, dos lecturas, citas en fragmentos; Todo-Argentina cap. 12, sin autor ni bibliografía): "Utilizándose cospeles de las anteriores piezas de 20 y 50 centavos" "de acero enchapado en níquel, convertidos de circulares en dodecagonales," "aparecen en 1961 monedas de 5 pesos con la Fragata Sarmiento y en 1962" "de 10 pesos con la estatua El Resero"; lo atribuye a la desvalorización del peso, que llevó a interrumpir las monedas de baja denominación; 25 pesos en "cospeles dodecagonales". Usada también en serie 18 (clave para las series 19 y 20).
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0223
 - Título: Wikisource, "Ley 974 (no promulgada ni vetada) sobre acuñación de moneda" (título visto en resultado de búsqueda; página no abierta: url_not_found)
@@ -2520,6 +2521,7 @@ Formato de cada entrada:
 - Revisión 2026-12-15 (serie 17; dos agentes, entre ambos los 500.000 caracteres, por resumen): ningún ensayo de 1959–1960 ni con el Cabildo, "25 de Mayo" o "1810-1960"; lo más cercano, los de 1958 (fichas 40 y 56). Constancia para la serie 17.
 - Revisión 2026-12-16 (serie 18, investigación 1; agente de la ronda 2, caracteres 100.000–500.000, y lectura de la sesión principal, caracteres 200.000–300.000; por resumen): fichas n.º 73–78, seis piezas de 5 pesos moneda nacional fechadas 1968 en aluminio, 1,48–1,51 g, 20 mm, canto liso, "Acuñación", Casa de Moneda de la Nación, estado "Excelente"; anverso con la Fragata Sarmiento y "REPÚBLICA ARGENTINA" en arco; reverso "5 / PESOS" entre ramas de laurel, año debajo, campo dodecágono, gráfila de puntos; ingreso 01/01/1999. La ficha no dice "ensayo" ni explica por qué se hicieron. Además: n.º 69–70, 10 pesos 1968 en aluminio (2,04–2,05 g, 25 mm); n.º 79–88, 10 pesos 1968 en alpaca (5,14–5,29 g, 25 mm); n.º 49–50, 25 pesos 1968 Sarmiento en bronce y cobre dorado (útil para las series 19 y 20). Sin piezas de 5, 10 ni 25 pesos de 1960–1967. Usada también en serie 18.
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 200.000–400.000; agentes, 0–200.000; por resumen con fragmentos): las fichas 73–78 se releyeron y coinciden (1,51; 1,51; 1,50; 1,51; 1,48; 1,50 g); en las de 1968 (69–70, 73–78 y 79–88) no aparece la palabra "ensayo". Nuevo: los 10 pesos de 1968 en aluminio (69–70) y alpaca (79–88) llevan "la alegoría de la libertad de Oudiné", no El Resero; canto estriado recto. Las fichas 11–12 (25 pesos 1968, bronce) dicen "Ensayo presentado por Casa de Moneda de la Nación". Usada también en serie 18.
+- Revisión 2026-12-16 (serie 19, investigación 1; sesión principal, caracteres 200.000–500.000; un agente, 0–100.000; por resumen): 10 pesos de 1968: n.º 69 y 70, aluminio, 2,04 y 2,05 g; n.º 79–88, alpaca, 5,15 / 5,14 / 5,15 / 5,15 / 5,15 / 5,15 / 5,28 / 5,29 / 5,25 / 5,28 g; todas de 25 mm y canto estriado recto; anverso con la Libertad de Oudiné; reverso "10 / PESOS", rama de laurel y 1968, dodecágono. Ninguna dice "ensayo". Ninguna ficha leída muestra El Resero ni la Casa de Tucumán. El lector corta el texto en 500.000 caracteres: las fichas siguientes no se vieron. Usada también en serie 19.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2547,6 +2549,7 @@ Formato de cada entrada:
 - Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 2, por resumen): autor Daniel A. Rey, subdirector del Museo Janson del BCRA, julio de 2019; confirma el reemplazo de 1952 por piezas "de acero enchapado en cuproníquel, con el perfil de San Martín anciano"; no da motivo del cambio, tiradas, Baiardi ni directores.
 - Usada también en serie 16 (2026-11-30): el 50 c de 1957 "con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" (texto verificado en la web por el auditor de la serie 15).
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, citas en fragmentos): confirma "en 1957, con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" (50 c) y no menciona moneda de 5 pesos. Usada también en serie 18.
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0233
 - Título: "La Compañía Sudamericana de Billetes de Banco" y "Cartas de lectores"; reseña de *Cartas E. Oudiné* — Cuadernos de Numismática y Ciencias Históricas, t. XXIX, n.º 125 (diciembre de 2009)
@@ -2639,6 +2642,7 @@ Formato de cada entrada:
 - Revisión 2026-11-30 (serie 16, investigación 1; agente de la ronda 2, caracteres 0–100.000 de 106.203 por resumen, no literal): capítulo de la Libertad de acero 1957–1962: "DISEÑO Eugène Oudiné" en los cinco valores; "Efigie de la Libertad"; "Acero enchapado en cuproníquel"; canto liso; 5 c 2 g 17 mm; 10 c 3 g 19 mm; 20 c 4 g 21 mm; 50 c 5 g 23 mm; 1 peso 6,5 g 25,5 mm. Tiradas: 5 c 26.930.300 / 13.108.018 / 14.970.914 (1957–1959); 10 c 52.810.300 / 41.916.467 / 29.183.452 (1957–1959); 20 c 89.365.300 / 52.709.703 / 56.585.424 / 21.254.156 / 2.082.803 (1957–1961); 50 c 18.138.600 / 51.749.648 / 13.996.527 / 26.038.409 / 11.106.471 (1957–1961); 1 peso 118.118.300 / 118.150.663 / 237.732.544 / 75.047.690 / 76.897.448 / 30.006.498 (1957–1962). Rareza R1 salvo 20 c 1961 y 50 c 1961, R2 con asterisco "(*)" que remite al capítulo III de defectos ("Próximamente"). Sin "Inc." ni variantes de brotes o "con punto". Registra además el 1 peso 1960 del 150.º aniversario de la Revolución de Mayo con 98.751.080 piezas y canto de 22 estrías/cm (serie 17; a verificar). Usada también en serie 16 (pista).
 - Revisión 2026-12-15 (serie 17, agente de la ronda 1, por resumen, caracteres 0–100.000): 1 peso 1960 del 150.º aniversario, "AH# MN 1P 7B": "Acero enchapado en cuproníquel", canto "22 e/cm.", 6,5 g, 25,5 mm, 98.751.080 piezas, R1, cese 01/10/1974, desmonetización 29/03/1978; sin variantes. Usada también en serie 17 (pista).
 - Usada también en serie 18 (2026-12-16).
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -2834,6 +2838,7 @@ Formato de cada entrada:
 - Revisión 2026-11-30 (serie 16, investigación 1; lectura web-fetch pedida por la sesión principal desde su propia búsqueda, literal; modified_time 2026-11-24T19:10:28-03:00): tabla de monedas del peso moneda nacional completa: "1 centavo | 1882 | 21/04/1959 | 02/01/1960"; "2 centavos | 1882 | 21/04/1959 | 02/01/1960"; "5 centavos | 1896 | 31/01/1965 | 01/07/1965"; "10 centavos | 1896 | 21/01/1966 | 01/07/1966"; "20 centavos | 1896 | 31/01/1967 | 01/04/1967"; "50 centavos | 1941 | 31/01/1969 | 29/03/1978"; "1 m$n | 1957 | 01/10/1974 | 29/03/1978"; "5 m$n | 1961 | 12/04/1976 | 29/03/1978"; "10 m$n | 1962 | 12/07/1976 | 29/03/1978"; "25 m$n | 1964 | 12/07/1976 | 29/03/1978". Sin notas propias de la tabla de monedas; la nota "(**)" del texto introductorio solo está definida en la sección Austral. Un agente de la ronda 1 (por resumen) leyó que la página asocia la Ley 18.188 a la equivalencia de 1 peso ley por 100 m$n; el lector de la versión en inglés no vio la fila de 1 m$n (a verificar). Usada también en serie 16.
 - Revisión 2026-12-15 (serie 17, investigación 1; abierta por la sesión principal desde su propia búsqueda, transcripción en lista): sin cambios en la fila "1 m$n" (1957; 01/10/1974; 29/03/1978), única de monedas de 1 m$n. Billetes de 5 m$n: (1) emisión 28/11/1935, cese 31/1/1965, desmonetización 1/7/1965; (2) emisión 23/5/1960, cese 31/1/1965, desmonetización 31/1/1975. Usada también en serie 17.
 - Revisión 2026-12-16 (serie 18, investigación 1; lectura web-fetch pedida por la sesión principal desde su propia búsqueda, filas reordenadas por el lector): monedas "5 m$n | 1961 | 12/04/1976 | 29/03/1978"; "10 m$n | 1962 | 12/07/1976 | 29/03/1978"; "25 m$n | 1964 | 12/07/1976 | 29/03/1978". Billetes: 5 m$n (1) 28/11/1935, cese 31/01/1965, desmonetización 01/07/1965; 5 m$n (2) 23/05/1960, 31/01/1965, 31/01/1975; 1000 m$n 21/12/1944, 01/07/1975, 29/03/1978. Monedas de 5 centavos del peso ley: emisión 18/05/1970. Usada también en serie 18.
+- Revisión 2026-12-16 (serie 19, investigación 1; sesión principal, por resumen): una sola fila de monedas de 10 m$n (1962; 12/07/1976; 29/03/1978), sin fila para la de 1966. Billetes de 10 m$n: (1) emisión 17/3/1936, cese 31/1/1965, desmonetización 1/7/1965; (2) 2/1/1943, 31/1/1965, 31/1/1975. Usada también en serie 19.
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -4833,6 +4838,7 @@ Formato de cada entrada:
 - Revisión 2026-12-15 (serie 17, sesión principal, por resumen): pp. 73–74, notas 38 y 39: "Desde el 03/08/59 hasta el 28/01/60, Eusebio Campos asumió como Presidente del BCRA"; Eustaquio A. Méndez Delfino, desde el 28/01/60 hasta el 31/05/62. P. 90: el Directorio fija los valores y características de billetes y monedas subsidiarias (D-L 13.126/57). Usada también en serie 17.
 - Usada también en serie 18 (2026-12-16).
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 0–200.000, citas en fragmentos): p. 26, Ley 12.155: prohibido al BCRA "Emitir billetes de denominaciones de 5 pesos moneda nacional y menores (moneda a cargo del Estado Nacional)"; p. 46, D-L 14.957/46: pasan a su cargo "los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor"; p. 87, D-L 13.126/57 publicado en el Boletín Oficial el 29/10/57; p. 90, función del Directorio: "Fijar los valores y características de los billetes y monedas subsidiarias que emita". Presidentes: Méndez Delfino 28/01/60–31/05/62; Pasman 31/05/62–10/12/62; Otero Monsegur 10/12/62–17/10/63; Elizalde 17/10/63–30/06/66; Micele 30/06–26/07/66 y 03/11–15/12/66; Tami 26/07–03/11/66; Bianchi 15/12/66–04/01/67; Real 04/01/67–25/06/69 (pp. 73–81).
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5866,6 +5872,7 @@ Formato de cada entrada:
 - Usada también en serie 17 (2026-12-15).
 - Revisión 2026-12-16 (serie 18, investigación 1; sesión principal, por resumen con citas): no menciona la moneda de 5 pesos ni la fragata. P. 16: iniciales "J.N." "pertenecientes al grabador Jorge Nicastro"; nota 13 (p. 22): "recientemente jubilado de la Casa de Moneda de la Nación", "hijo del maestro italiano Pietro Nicastro". Usada también en serie 18.
 - Revisión 2026-12-16 (serie 18, revisión): la copia https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/LaEsculturaMonedasyBilletes.pdf es la misma edición de mayo de 2006; tampoco nombra la moneda de 5 pesos ni la fragata.
+- Revisión 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, por resumen): El Resero, en la plazoleta de Mataderos desde 1934, frente al antiguo Mercado de la Carne, como símbolo del gaucho trabajador rural que abastecía de ganado a la ciudad y a los frigoríficos; nota 9: Emilio Sarniguet (Buenos Aires, 1887–1943), escultor animalista, "amante de los temas netamente argentinos". No menciona la Casa de Tucumán. Usada también en serie 19.
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6225,6 +6232,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-30 (agentes de la ronda 1, nivel 4, y de la ronda 2; por resumen)
 - Cita clave: "Engraver: Eugène-André Oudiné"; "Nickel clad steel"; 5 g, 23,2 mm, 1,9 mm; canto "Plain"; leyendas "REPUBLICA ARGENTINA" / "* LIBERTAD *"; desmonetizada el 1/1/1970; tiradas 1957 18.139.000, 1958 51.750.000, 1959 13.997.000, 1960 26.038.000, 1961 11.106.000 y una fila "Undetermined" sin cifra.
 - Usada en: serie 16
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0588
 - Título: coinvarieties.com, "Argentina 1958 5 centavos"
@@ -6328,6 +6336,7 @@ Formato de cada entrada:
 - Usada en: serie 16, temas/ley-1130-unificacion-monetaria.md
 - Usada también en serie 17 (2026-12-15).
 - Usada también en serie 18 (2026-12-16).
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0598
 - Título: Decreto-Ley 14.719/1957 (06/11/1957; BO 13/11/1957, n.º 18522, p. 1)
@@ -6359,6 +6368,7 @@ Formato de cada entrada:
 - Cita clave: p. 14: "Debemos esperar hasta 1951, para individualizar el primer billete íntegramente realizado en el país, gracias a la incorporación de técnicos italianos a la Casa de Moneda argentina". No trata las monedas de 1957–1962.
 - Usada en: serie 16
 - Revisión 2026-12-15 (serie 17, agente, por resumen): no menciona el 1 peso ni el 5 pesos de 1960, ni grabadores de esos años (constancia).
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0601
 - Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
@@ -6472,6 +6482,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (sesión principal, desde su propia búsqueda, y tres agentes)
 - Cita clave: "El motivo del cabildo porteño fue retomado en 1960, al conmemorarse los 150 años de la Revolución del 25 de Mayo" "en la moneda de 1 peso m/n y en el reverso del billete de 5 pesos m/n." (p. 5, citas en fragmentos); epígrafe: "Anverso de la moneda de 1 peso m/n, de 1960." Por resumen: Cabildo en el billete de 100 pesos de Buenos Aires de 1841 (grabado por Francisco Vincent sobre modelos de Richard Adams y Carlos Enrique Pellegrini), reedición de 1845 remodelada por John Alais, billete de 1.000.000 de pesos ley (1981–1985), 5 pesos argentinos de 1984, 1 austral de 1989 y 25 centavos; proyecto del siglo XVIII con torre central; torre reconstruida en la restauración de 1940. Auditor: proyecto atribuido a Blanqui, con torre central y dos plantas de arquería. No da grabador, tirada, norma ni metal, ni describe el sol.
 - Usada en: serie 17
+- Revisión 2026-12-16 (serie 19, investigación 1; sesión principal y agente, por resumen): p. 7: la Casa, "en el reverso de la moneda de 10 pesos m/n, al cumplirse los 150 años de la Declaración"; 1984, 10 pesos argentinos; 1989, 5 australes; p. 8: 50 centavos desde 1992; billetes de 1888 (p. 6) y de 1 m$n (1951 según este texto). Casa de la década de 1760, dote de Francisca Bazán, casada con Miguel Laguna; en 1903 Roca dispuso el templete, "demoliendo el resto de la propiedad"; reconstrucción de Buschiazzo con "los antiguos planos" y el portón replicado de una foto. Usada también en serie 19 (clave para las series 25, 27 y 32).
 
 ### F-0612
 - Título: El sesquicentenario de Mayo: algunas miradas historiográficas (XI Jornadas Interescuelas/Departamentos de Historia, Tucumán, 2007)
@@ -6654,6 +6665,7 @@ Formato de cada entrada:
 - Cita clave: BCRA, Acta n.º 56 (14/12/1959, pp. 10–11): "Emitir una serie de monedas de m$n 1.- como participación del Banco Central en los actos conmemorativos"; reverso previsto con "la pica rematada en el gorro de la Libertad". Acta n.º 60 (4/1/1960, pp. 6–7), dibujos de la Casa de Moneda: "Edificio del Cabildo –de frente– con cortes en ambos lados para dejar entender que el edificio continúa" "sobre rayos de sol flamígeros y rectos alternados"; "Gráfila formada por hojas de laurel estilizadas."; "Reverso: en el centro: Escudo Nacional.". Iniciativa de la Asociación Numismática Argentina (congreso de octubre de 1958; nota de mayo de 1959 al ministro del Interior). "las monedas finalmente se emitieron a tiempo para los festejos del Sesquicentenario". Ficha sin fuente: acero enchapado en CuNi, canto estriado, 6,5 g, 25,5 mm, 98.751.080. Suplemento del Boletín Estadístico del BCRA n.º 12 (dic. 1967), p. 3: escudo en el anverso. Cunietti-Ferrando, *La Amonedación Nacional* (ANA, 1964), p. 45: "tal vez el más hermoso de la amonedación nacional". Dos blísteres, dato de Diego Tamagnini. Actas obtenidas por Leandro García Quattraro. No menciona variantes ni nombra dibujante.
 - Usada en: serie 17
 - Usada también en serie 18 (2026-12-16).
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0630
 - Título: *El Reverso*, Especial Bicentenario (mayo de 2010), sección sobre el Cabildo en la numismática, pp. 11–14
@@ -6686,6 +6698,7 @@ Formato de cada entrada:
 - Cita clave: p. 5: en la Argentina las conmemorativas "únicamente se habían acuñado en dos oportunidades (1950 y 1960)"; BCRA, Acta n.º 155 (22/11/1962): "no se juzga conveniente incorporar nuevas monedas a la línea actualmente en circulación"; p. 6: cospeles de los 25 pesos "de monedas de 1 peso (de las acuñadas entre 1957 y 1962)".
 - Usada en: serie 17, temas/casa-de-moneda.md (clave para la serie 20)
 - Usada también en serie 18 (2026-12-16).
+- Usada también en serie 19 (2026-12-16).
 
 ### F-0633
 - Título: "El Sesquicentenario de Mayo, la memoria y la acción editorial", *Anuario del Instituto de Historia Argentina* n.º 10 (2010), pp. 137–163
@@ -7016,3 +7029,213 @@ Formato de cada entrada:
 - Consultada: 2026-12-16 (revisión; agente de la ronda 1, nivel 3, por resumen)
 - Cita clave: Hobby of Kings: fecha al azar, USD 8,95, estado "Good to Very Fine", con "scratches, dirt, or oxidation damage"; foto con fecha 1963; medidas iguales a las de Numista. Aspatria: 1961, "Like new", USD 3 (5 en línea). eBay: 1962, "Ungraded", USD 2,49. Precios pedidos.
 - Usada en: serie 18
+
+### F-0666
+- Título: "La Casa de la Independencia en la Moneda", *El Reverso*, Especial Bicentenario (1816 – 9 de Julio – 2016), pp. 3–17
+- Autor / institución: Teobaldo Catena; boletín del Centro Filatélico y Numismático de San Francisco
+- URL: https://monedasuruguay.com/bib/rev/revb16.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-16 (serie 19, investigación 1; sesión principal, dos lecturas con citas en fragmentos; antes, un agente)
+- Cita clave: moneda de 10 pesos de 1966, primera aparición de la Casa en moneda metálica; "acero dulce enchapado en cuproníquel" (p. 4); "la puerta tiene cuatro paneles en lugar de los cinco debidos"; "las columnas helicoidales están retorcidas en sentido contrario"; variedad "escalón": "un resalto que se presenta pegado al cordón de la vereda", por "una falla del material del cuño". Nota de la redacción: emisión dispuesta "por resolución del Directorio del Banco Central de la República Argentina de 16 de diciembre de 1965" y emitida desde el 6 de julio de 1966, según la *Memoria anual. Trigésimo segundo ejercicio 1966* del BCRA, p. 94. Cita un trabajo suyo en el Boletín del Instituto de Numismática de San Nicolás n.º 158 (junio de 2000), p. 66. Sin peso, tirada ni grabador. Otras piezas con la Casa: 10 pesos argentinos 1984–1985, 5 australes 1989, 50 centavos 1992, billetes de 1888 y 1952 (clave para las series 25, 27 y 32). Billete de 10 m$n de 1942: en el reverso, la Jura de la Independencia.
+- Usada en: serie 19
+
+### F-0667
+- Título: "Historias de mi comuna: monumento El Resero" (16/01/2013)
+- Autor / institución: Gobierno de la Ciudad de Buenos Aires
+- URL: https://buenosaires.gob.ar/gcaba_historico/noticias/historias-de-mi-comuna-monumento-el-resero
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (nota oficial de divulgación)
+- Consultada: 2026-12-16 (serie 19, investigación 1; sesión principal y tres agentes, por resumen con fragmentos)
+- Cita clave: "En 1929 el intendente José Luis Cantilo le encargó al escultor Emilio Sarguinet una estatua ecuestre"; modelos: petizos criollos del haras de los Solanet, estancia El Cardal, Ayacucho; taller en Juncal y Uriburu; presentada el 21/09/1932 en el XXII Salón Nacional, primer premio, expuesta en la entrada de la calle Posadas; en Mataderos poco antes del 25/05/1934; crítica al paso y explicación del "pasuco"; elogio de Manuel Güiraldes; moneda de 10 pesos "entre 1963 y 1968"; plataforma elevada y reja en 1995. Escribe el apellido "Sarguinet" y una vez "Sarniguet".
+- Usada en: serie 19
+
+### F-0668
+- Título: "¿Sabías que…?" (El Resero) (2020)
+- Autor / institución: Gobierno de la Ciudad de Buenos Aires
+- URL: https://buenosaires.gob.ar/gcaba_historico/noticias/sabias-que-2
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (nota oficial de divulgación)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: Emilio Jacinto Sarniguet; terminada en 1932, en Mataderos desde 1934; Lisandro de la Torre 2300, frente a la avenida de los Corrales; el Museo de la Ciudad guarda el boceto; entre 1962 y 1968 las monedas de 10 pesos llevaron la obra.
+- Usada en: serie 19
+
+### F-0669
+- Título: "Collection | Featured pieces: July 9, Independence Day"
+- Autor / institución: BCRA, Museo Histórico y Numismático
+- URL: https://www.bcra.gob.ar/en/featured-pieces-july-9-independence-day/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-16 (serie 19, investigación 1; dos agentes de la ronda 1, por resumen)
+- Cita clave: "10 peso moneda nacional coin minted in 1966 to commemorate the 150th anniversary of the Independence". Sin norma, tirada ni ficha.
+- Usada en: serie 19
+
+### F-0670
+- Título: "10 pesos coin – Peso Moneda Nacional Line" (pieza de 1963)
+- Autor / institución: Museo Histórico y Numismático "Héctor Carlos Janson" del BCRA, en Google Arts & Culture
+- URL: https://artsandculture.google.com/asset/10-pesos-coin-peso-moneda-nacional-line-casa-de-moneda-de-la-nación/IAG67dx3ewVNlw?hl=en
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (ficha de museo)
+- Consultada: 2026-12-16 (serie 19, investigación 1; sesión principal, por resumen)
+- Cita clave: Casa de Moneda de la Nación, 1963, acero enchapado; en el anverso, la escultura "The Herdsman" de Emilio Sarniguet, del Mercado de Hacienda. Sin medidas.
+- Usada en: serie 19
+
+### F-0671
+- Título: "La conmemoración del Sesquicentenario de la Independencia: entre democracia, proscripción y dictadura", *Pasado Abierto* n.º 4 (julio–diciembre de 2016)
+- Autor / institución: Sandra G. Sauro; Universidad Nacional de Mar del Plata
+- URL: https://fh.mdp.edu.ar/revistas/index.php/pasadoabierto/article/download/1996/2103
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-16 (serie 19, investigación 1; sesión principal y agente de la ronda 2, por resumen con fragmentos)
+- Cita clave: Ley 16.464, "sancionada el 23 de julio y promulgada el 18 de septiembre de 1964" (p. 30), cuyo art. 2 llevaba a Tucumán la celebración del 9/07/1966 (p. 34); Decreto 7.362, "del 4 de febrero de 1965" (p. 31); período del 1/01/1966 al 31/01/1967; Comisión Nacional Ejecutiva y Consejo Asesor Honorario; golpe del 28/06/1966; acto de Tucumán: el nuncio (Humberto "Monssoni" en la lectura) leyó un mensaje de Paulo VI, habló Onganía y se firmó un acta. No menciona monedas, medallas ni sellos.
+- Usada en: serie 19
+
+### F-0672
+- Título: Numista, ficha N# 955, "10 Pesos 1962–1968" (KM 60)
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://pl.numista.com/955
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: tiradas 57.401.000 / 136.791.843 / 46.576.000 / 40.640.000 / 50.733.315 / 43.050.000 / 36.588.139; 4,9 g; 23 mm; 1,8 mm; canto liso; acero enchapado en níquel; dodecagonal; eje ↑↓; sin ceca ni grabador; un hilo de foro sobre una variante "imantada" de 1963.
+- Usada en: serie 19
+
+### F-0673
+- Título: coinscatalog.net, "10 Pesos Gaucho KM# 60" y "10 Pesos 150th Anniversary Declaration of Independence 1966 KM# 62"
+- Autor / institución: coinscatalog.net
+- URL: https://coinscatalog.net/argentina/coin-10-pesos-gaucho-km-60-republic-decimal-coinage ; https://coinscatalog.net/argentina/coin-10-pesos-150th-anniversary-declaration-of-independence-km-62-republic-decimal-coinage
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agentes de las rondas 1 y 2, por resumen)
+- Cita clave: KM 60: tiradas de Numista redondeadas; 5 g; 23,6 mm; 1,8 mm; canto liso; USD 0,15 (VF20) a 3,5 (MS65). KM 62: 29.340.000; 5 g; 23,2 mm; 1,8 mm; acero niquelado; "REPUBLICA ARGENTINA 10 PESOS", valor sobre dos ramas, círculo de perlas; edificio con "DECLARACION DE LA INDEPENDENCIA 1816-1966"; USD 0,15 (VF20) a 1,5 (MS65).
+- Usada en: serie 19
+
+### F-0674
+- Título: Foronum, catálogo, "10 pesos" (n-1510)
+- Autor / institución: Foronum
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1510-10-pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: mismas tiradas que Numista; 5 g; 23,6 mm; "Nickel plated steel"; Buenos Aires; 1962–1964 "Very common", 1965, 1967 y 1968 "Common", 1966 "Medium"; la da por redonda.
+- Usada en: serie 19
+
+### F-0675
+- Título: Numisquare, "10 pesos 1962–1968" y "10 pesos Declaration of Independence 1966"
+- Autor / institución: Numisquare
+- URL: https://www.numisquare.com/10-pesos-1962-1968-2845873410.html ; https://www.numisquare.com/10-pesos-declaration-of-independence-1966-5518102230.html?lang=en
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 2, y sesión principal, por resumen)
+- Cita clave: 1962–1968: mismas cifras y medidas que Numista; rama a la izquierda, "10 PESOS" y año. 1966: canto liso; frente de la Casa de Tucumán, "DECLARACION DE LA INDEPENDENCIA 1816-1966"; el resto exige registro.
+- Usada en: serie 19
+
+### F-0676
+- Título: coinvarieties, "Argentina 1966 10 pesos KM-62"
+- Autor / institución: coinvarieties.com (wiki)
+- URL: https://coinvarieties.com/index.php/Argentina_1966_10_pesos_KM-62
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: 29.336.000 piezas; 4,9 g; 23 mm; acero niquelado; cita a Janson (1998) y a Krause; sin variantes.
+- Usada en: serie 19
+
+### F-0677
+- Título: Hobby of Kings, ofertas "El Resero horse riding coin KM60" y "Casa de Tucumán KM62 1966"
+- Autor / institución: Hobby of Kings
+- URL: https://www.hobbyofkings.com/products/argentina-10-pesos-el-resero-horse-riding-coin-km60-1962-1968 ; https://www.hobbyofkings.com/products/argentina-10-pesos-coin-independence-declaration-casa-de-tucuman-km62-1966
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-16 (serie 19, investigación 1; sesión principal, por resumen)
+- Cita clave: KM 60: USD 8,95, fecha y estado al azar ("Good to Very fine"), 23 mm, 1,8 mm, 4,9 g. KM 62: USD 4,50, 23,6 mm, 1,9 mm, 5 g. Avisa de rayas, suciedad y óxido. Da por desmonetizadas las dos en 1970. Precios pedidos.
+- Usada en: serie 19
+
+### F-0678
+- Título: Notas de prensa sobre una moneda de 10 pesos de 1964 ofrecida a $48.000
+- Autor / institución: Diario Uno; Todo Jujuy (julio de 2025)
+- URL: https://www.diariouno.com.ar/sociedad/como-es-la-moneda-10-pesos-que-se-vende-48000-n1386858 ; https://www.todojujuy.com/pais/pagan-una-fortuna-una-moneda-10-n263194
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa viral)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: 10 pesos de 1964 con un gaucho a caballo, "bañada en oro de 24 kilates", hasta $48.000 en avisos de Mercado Libre. No explica la rareza.
+- Usada en: serie 19
+
+### F-0679
+- Título: "Recuerdos fotográficos: 1966. Medalla del Sesquicentenario" (12/10/2025; título abreviado según la URL)
+- Autor / institución: J. Olmos Sgrosso y R. Delgado, *La Gaceta* (Tucumán)
+- URL: https://www.lagaceta.com.ar/nota/1107398/opinion/recuerdos-fotograficos-1966-medalla-sesquicentenario.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: desfile multitudinario del 9/07/1966 con Onganía; aviso de ese día de una medalla-llavero con cupón, en la joyería Solmar (San Martín al 500), de León Solesky.
+- Usada en: serie 19
+
+### F-0680
+- Título: "15 respuestas para entender la historia de la Casa" (título abreviado)
+- Autor / institución: *La Gaceta* (Tucumán)
+- URL: https://www.lagaceta.com.ar/nota/951599/cultura/15-respuestas-para-entender-historia-casa.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "Fue él, en 1869, quien tomó la célebre foto del frente de la Casa Histórica" (Paganelli); demolición, salvo el Salón de la Jura, aprobada en 1902; Monumento Histórico Nacional el 12/08/1941; obras desde el 17/06/1942; inauguración el 24/09/1943, con dirección de Buschiazzo.
+- Usada en: serie 19
+
+### F-0681
+- Título: Museo Casa Histórica de la Independencia (ficha del museo)
+- Autor / institución: Presidencia de la Nación, argentina.gob.ar
+- URL: https://www.argentina.gob.ar/node/506983
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: en 1904 se demolió la mayor parte del edificio y quedó el salón de la Declaración, dentro de un templete; en 1943, "la reconstrucción integral del edificio bajo la supervisión del arquitecto Mario Buschiazzo"; Ley 12.665 y Decreto 98.076 (1941). No menciona la moneda.
+- Usada en: serie 19
+
+### F-0682
+- Título: Nota sobre la restauración de El Resero de Mataderos (31/07/2026; título según la URL: "Un viaje al pasado: así renuevan este lugar histórico de un icónico barrio porteño")
+- Autor / institución: *iProfesional*
+- URL: https://www.iprofesional.com/actualidad/440906-un-viaje-al-pasado-asi-renuevan-este-lugar-historico-de-un-iconico-barrio-porteno
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "una figura de bronce de un gaucho a caballo que se erige sobre una base de granito"; encargada en 1929, instalada en 1934; limpieza mecánica y química, retiro de vegetación y "una protección especial contra la corrosión", con supervisión de Monumentos y Obras de Arte (MOA). No nombra la moneda.
+- Usada en: serie 19
+
+### F-0683
+- Título: "De corazón ganadero a patrimonio: la nueva vida del Mercado de Hacienda de Liniers" (18/04/2026)
+- Autor / institución: *Infobae*
+- URL: https://www.infobae.com/cultura/2026/04/18/de-corazon-ganadero-a-patrimonio-la-nueva-vida-del-mercado-de-hacienda-de-liniers/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: edificio inaugurado en 1901; el mercado dejó de operar allí el 13/05/2022 y se mudó a Cañuelas; "declarado monumento nacional"; en restauración. No menciona El Resero.
+- Usada en: serie 19
+
+### F-0684
+- Título: StampWorld, "The 150th Anniversary of Independence – Coat of Arms and Maps" (1966)
+- Autor / institución: StampWorld
+- URL: https://stampworld.com/stamps/Argentina/Postage-stamps/g0934
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo filatélico (solo pista)
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: 25 sellos de 10 pesos (n.º 934–958), 30 de julio de 1966, con escudos y mapas.
+- Usada en: serie 19
+
+### F-0685
+- Título: NGC, censo mundial, Argentina, "Peso"
+- Autor / institución: Numismatic Guaranty Company
+- URL: https://ngccoin.com/census/world/argentina/sc-23/peso
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 3, por resumen (copia almacenada, sin fecha))
+- Cita clave: solo lista el valor "PESO" (dos piezas de 1962); sin entradas de 10 pesos.
+- Usada en: serie 19
+
+### F-0686
+- Título: Around Us, "El Resero"
+- Autor / institución: Around Us (agregador, sobre contenido de Wikimedia)
+- URL: https://aroundus.com/p/5332816-el-resero
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: encargada en 1929 y completada en 1932; caballo "pasuco", que "moves foreleg and hind leg on the same side"; Lisandro de la Torre y avenida de los Corrales; en las monedas de 10 pesos de 1962–1968.
+- Usada en: serie 19
