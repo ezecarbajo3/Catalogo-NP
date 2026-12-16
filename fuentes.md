@@ -6647,6 +6647,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (revisión, sesión principal desde su propia búsqueda; siete lecturas, más una del auditor, citas literales en fragmentos y el resto por resumen)
 - Cita clave: BCRA, Acta n.º 56 (14/12/1959, pp. 10–11): "Emitir una serie de monedas de m$n 1.- como participación del Banco Central en los actos conmemorativos"; reverso previsto con "la pica rematada en el gorro de la Libertad". Acta n.º 60 (4/1/1960, pp. 6–7), dibujos de la Casa de Moneda: "Edificio del Cabildo –de frente– con cortes en ambos lados para dejar entender que el edificio continúa" "sobre rayos de sol flamígeros y rectos alternados"; "Gráfila formada por hojas de laurel estilizadas."; "Reverso: en el centro: Escudo Nacional.". Iniciativa de la Asociación Numismática Argentina (congreso de octubre de 1958; nota de mayo de 1959 al ministro del Interior). "las monedas finalmente se emitieron a tiempo para los festejos del Sesquicentenario". Ficha sin fuente: acero enchapado en CuNi, canto estriado, 6,5 g, 25,5 mm, 98.751.080. Suplemento del Boletín Estadístico del BCRA n.º 12 (dic. 1967), p. 3: escudo en el anverso. Cunietti-Ferrando, *La Amonedación Nacional* (ANA, 1964), p. 45: "tal vez el más hermoso de la amonedación nacional". Dos blísteres, dato de Diego Tamagnini. Actas obtenidas por Leandro García Quattraro. No menciona variantes ni nombra dibujante.
 - Usada en: serie 17
+- Usada también en serie 18 (2026-12-16).
 
 ### F-0630
 - Título: *El Reverso*, Especial Bicentenario (mayo de 2010), sección sobre el Cabildo en la numismática, pp. 11–14
@@ -6747,7 +6748,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: catálogo (SOLO PISTA)
 - Consultada: 2026-12-16 (dos agentes de la ronda 1 y sesión principal, por resumen)
-- Cita clave: acero enchapado en níquel, 4 g, 21,1 mm, 1,9 mm, dodecagonal, canto liso; grabador Jorge Nicastro; KM 59, CJ 289–296, Schön 59; desmonetizada el 1/01/1970; 1961 37.423.464; 1962 42.361.657; 1963 71.769.406; 1964 12.302.000; 1965 19.450.000; 1966 17.259.472; 1967 17.806.000; 1968 12.633.567. Tipo A, fecha angosta, el "1" bajo la "E" (solo 1961); tipo B, fecha ancha, el "1" a la izquierda de la "E" (1962–1968); dos estilos de anverso por el grosor de letras y perlas. Frecuencia entre usuarios: 14 % (1968) a 45 % (1963); rareza 4/100.
+- Cita clave: acero enchapado en níquel, 4 g, 21,1 mm, 1,9 mm, dodecagonal, canto liso; grabador Jorge Nicastro; KM 59, CJ 289–296, Schön 59; desmonetizada el 1/01/1970; 1961 37.423.464; 1962 42.361.657; 1963 71.769.406; 1964 12.302.000; 1965 19.450.000; 1966 17.259.472; 1967 17.806.000; 1968 12.633.567. Tipo A, fecha angosta, el "1" bajo la "E" de "PESOS" (solo 1961); tipo B, fecha ancha, el "1" a la izquierda de la "E" (1962–1968); dos estilos de anverso por el grosor de letras y perlas. Frecuencia entre usuarios: 14 % (1968) a 45 % (1963); rareza 4/100.
 - Usada en: serie 18
 
 ### F-0640
@@ -6757,7 +6758,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: catálogo (SOLO PISTA)
 - Consultada: 2026-12-16 (agentes de la ronda 1, niveles 3 y 4, por resumen)
-- Cita clave: 21,5 mm; "Coin ↑↓"; fragata en un círculo de perlas, reverso con valor sobre la fecha entre ramas; tiradas 37.420.000 / 42.360.000 / 71.770.000 / 12.300.000 / 19.450.000 / 17.260.000 / 17.810.000 / 12.630.000 (1961–1968); precios de lista en USD: MS60 0,40–0,60, MS63 1, MS65 2,50–4, los más altos para 1964 y 1968.
+- Cita clave: 21,5 mm; "Coin ↑↓"; fragata en un círculo de perlas, reverso con valor sobre la fecha entre ramas; tiradas 37.420.000 / 42.360.000 / 71.770.000 / 12.300.000 / 19.450.000 / 17.260.000 / 17.810.000 / 12.630.000 (1961–1968); precios de lista en USD: VF20 0,15–0,20, XF40 0,25–0,35, MS60 0,40–0,60, MS63 1, MS65 2,50–4, los más altos para 1964 y 1968.
 - Usada en: serie 18
 
 ### F-0641
@@ -6787,7 +6788,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (copia no oficial de una norma)
 - Consultada: 2026-12-16 (dos agentes de la ronda 1, por resumen)
-- Cita clave: "Declárase monumento histórico nacional a la fragata-escuela" "Presidente Sarmiento"; art. 2, la Comisión Nacional de Museos y de Monumentos y Lugares Históricos acuerda la conservación con la Secretaría de Estado de Marina; firman Guido, José Luis Cantilo y Miguel Sussini (h.); considerandos: planos de Martín Rivadavia, zarpó de Liverpool en 1898, "39 viajes de circunvalación" hasta 1939, buque escuela hasta 1960. No menciona monedas.
+- Cita clave: "Declárase monumento histórico nacional a la fragata-escuela" "Presidente Sarmiento"; art. 2, la Comisión Nacional de Museos y de Monumentos y Lugares Históricos acuerda la conservación con la Secretaría de Estado de Marina; firman Guido, José Luis Cantilo y Miguel Sussini (h.); considerandos: planos de Martín Rivadavia, "zarpó de Liverpool el 14 de julio de 1898, al mando del Teniente de Navío Enrique Thorne"; llegó a Buenos Aires el 10/09/1898; el primer viaje finalizó el 30/09/1900 y "fue el primero de treinta y nueve más hasta su reemplazo por el crucero 'La Argentina' en 1939"; "hasta el año 1960 continuó sus actividades de buque escuela". No menciona monedas. (Releído por el auditor y por la sesión principal, con citas en fragmentos.)
 - Usada en: serie 18
 
 ### F-0644
