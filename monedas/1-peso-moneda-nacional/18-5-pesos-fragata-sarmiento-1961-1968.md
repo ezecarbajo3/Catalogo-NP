@@ -190,3 +190,156 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 
 ---
 
+# Parte 2 · Historia completa
+
+Cómo leer las marcas: un código solo, `[F-####]`, indica un dato confirmado; "probable" y "a confirmar" avisan de una confianza menor; "pista" quiere decir que el dato sale únicamente de otros catálogos. Los párrafos que empiezan con "Supuesto" son deducciones de esta investigación.
+
+## 1. Antes de la moneda
+
+Esta moneda junta dos historias que corrían por separado: la de un billete que duraba poco y la de un barco que ya no navegaba.
+
+La del barco empieza en Birkenhead, Inglaterra, donde fue botado el 31 de agosto de 1897 [F-0642]. Lo construyó entre 1896 y 1897 el astillero de los hermanos Laird, según planos del comodoro Martín Rivadavia [F-0644]. No era un buque de guerra adaptado: se lo había diseñado "desde la quilla para ser buque escuela" [F-0645 · probable]. Llevó el nombre de *Presidente Sarmiento* en homenaje a Domingo Faustino Sarmiento [F-0642], el sanjuanino nacido el 15 de febrero de 1811 que gobernó el país entre 1868 y 1874 [F-0657]. Medía 85,5 metros de eslora (el largo del casco) y 13,32 de manga (el ancho), con un puntal, la altura del casco, de 7,55 metros [F-0642]. Una página que copia un texto de la Armada agrega que sus tres palos sostenían treinta y cinco velas y que el mascarón de proa representaba a la República Argentina [F-0646 · a confirmar: copia no oficial].
+
+Zarpó de Liverpool en 1898, según los considerandos del decreto que años después lo protegió [F-0643 · probable]. El 12 de enero de 1899 empezó su primer viaje de instrucción, una vuelta al mundo de 49.000 millas, de las que 29.000 se hicieron a vela [F-0644]; habría terminado en septiembre de 1900 [F-0646 · a confirmar]. La Armada y el Centro Naval cuentan 37 viajes de instrucción de cadetes hasta 1938 [F-0642, F-0645]. Otros textos dan números distintos: el decreto habla de 39 viajes de circunvalación hasta 1939 [F-0643 · probable], y la ficha oficial de monumentos históricos, de 40 circunnavegaciones [F-0644]. El último viaje de aplicación salió de Buenos Aires el 18 de abril de 1938 y terminó en noviembre [F-0642].
+
+Después vino una vejez larga. Desde los años cincuenta la fragata solo navegaba por los ríos de la Plata, Paraná y Uruguay [F-0642]. La ficha de monumentos dice que funcionó como buque-escuela hasta 1960 [F-0644]; la Armada pone el fin del servicio como escuela en 1938 [F-0642]. Las dos cosas pueden ser ciertas, si una cuenta los grandes viajes y la otra todo el servicio. En lo que importa para la moneda no hay duda: hacia 1961 el barco estaba "ya retirada del servicio activo" y se estudiaba su conservación, su readecuación y dónde dejarlo [F-0642].
+
+La otra historia es la del billete de 5 pesos. Había uno de 1935 y, desde el 23 de mayo de 1960, un segundo diseño [F-0257], el de la escena del Cabildo, del que se imprimieron 72.680.000 ejemplares [F-0631 · probable]. Llegó en un mal momento para los valores chicos. El costo de vida promedio de 1959 había sido más del doble que el de 1958, y todavía subió un 12 % entre diciembre de 1959 y diciembre de 1960 [F-0601 · probable]. Los billetes de 1 peso perdieron el curso legal el último día de 1960 [F-0257], cuando ya existía una moneda de acero de ese valor, fechada desde 1957 (la serie 16 de esta base). El valor siguiente en la fila era el de 5.
+
+## 2. El nacimiento
+
+La tabla oficial del Banco Central registra la moneda de 5 pesos moneda nacional con emisión en 1961 [F-0257]. No da el día, y no apareció ninguna ley, decreto ni acta que la creara. Desde 1957 la decisión le correspondía al Directorio del Banco, al que el Decreto-Ley 13.126 le había dejado fijar los valores y las características de los billetes y de las monedas subsidiarias [F-0453 · probable]. En 1961 lo presidía Eustaquio A. Méndez Delfino, en el cargo desde el 28 de enero de 1960 hasta el 31 de mayo de 1962 [F-0453]. Es probable que exista un acta como las que el investigador Luciano Pezzano citó para el peso de 1960 y para los 25 pesos (series 17 y 20), pero nadie la publicó en lo que se pudo leer.
+
+El propósito práctico se conoce mejor. Pezzano cuenta que el segundo billete de 5 pesos se emitió solo hasta 1962 y que lo reemplazó la moneda del mismo valor, que se acuñaba desde el año anterior [F-0631 · probable]. Fue un escalón de una serie: 1 peso en 1957, 5 en 1961, 10 en 1962 y 25 en 1964 [F-0257]. Siete años bastaron para que cuatro valores tuvieran moneda. En el medio, el 22 de noviembre de 1962, el Directorio consideró que no convenía "incorporar nuevas monedas a la línea actualmente en circulación" [F-0632 · probable]. Para entonces el 5 y el 10 ya estaban en la calle [F-0257], y la resistencia alcanzaba a la de 25, que salió igual dos años más tarde.
+
+¿Por qué una fragata? Ninguna fuente leída lo explica, ni las oficiales ni las numismáticas. Tampoco las páginas oficiales dedicadas al barco mencionan que estuvo en una moneda [F-0642, F-0644]. Lo que se puede hacer es poner las fechas una al lado de la otra.
+
+> **Supuesto.** El barco se habría elegido porque era noticia: en el año de la primera moneda se discutía qué hacer con él. Se apoya solo en la coincidencia de fechas [F-0257, F-0642]. Para confirmarlo haría falta el acta del Directorio o la Memoria de la Casa de Moneda de 1961.
+
+> **Supuesto.** También pudo pesar el nombre. En febrero de 1961 se cumplían 150 años del nacimiento de Sarmiento [F-0657], y en 1968 otra moneda, la de 25 pesos, lo homenajeó de manera directa [F-0231]. Ninguna fuente relaciona la moneda de 5 pesos con ese aniversario.
+
+El destino del barco se resolvió con la moneda ya en la calle. El 18 de junio de 1962 el Decreto 5.589 lo declaró monumento histórico nacional [F-0642]. Lo firmaron el presidente José María Guido y los ministros José Luis Cantilo y Miguel Sussini hijo, y encargaba a la Comisión Nacional de Museos y de Monumentos acordar la conservación con la Marina [F-0643 · probable]. Una copia de otro texto fecha el decreto el 12 de junio [F-0646 · a confirmar], pero la Armada y la transcripción de la norma coinciden en el 18. Según el Centro Naval fue el primer monumento flotante [F-0645 · probable]. El 22 de mayo de 1964 abrió como buque museo [F-0642], y con la corbeta *Uruguay* integra hoy el Museo del Mar y de la Navegación [F-0644]. Está en el dique 3 de Puerto Madero [F-0642].
+
+## 3. El diseño
+
+De un lado está la fragata, con la leyenda "REPÚBLICA ARGENTINA" en arco sobre ella; del otro, el valor "5 PESOS" en dos líneas, entre ramas de laurel, con el año debajo. El campo de esta segunda cara es un dodecágono, una figura de doce lados, bordeado por una gráfila, es decir, un anillo de puntos junto al reborde. Esa descripción es del inventario del museo del Banco Central, que la hace sobre piezas de 1968 de las que se habla más adelante [F-0231]. Los catálogos cuentan lo mismo de la moneda común: la fragata dentro de un círculo de perlas y el valor sobre la fecha, entre ramas [F-0639, F-0640 · pista]. El museo llama anverso a la cara del barco [F-0231], y en eso los catálogos coinciden [F-0639, F-0640 · pista]; es menos discutido que en el peso de 1960, donde el propio Banco se contradice (serie 17).
+
+Es un diseño sin Libertad y, por lo que dicen todas las descripciones, sin escudo [F-0231, F-0639, F-0640 · probable]. El país aparece solo en la leyenda.
+
+Como grabador figura Jorge Nicastro, para las dos caras, en Numista y en la ficha de un comercio francés [F-0639, F-0641 · pista]. No se encontró ninguna fuente independiente que lo confirme. El nombre es verosímil: Nicastro fue grabador de la Casa de Moneda y llegó a gerente técnico; era hijo de Pietro Nicastro, uno de los maestros italianos llegados en 1948, y en 2006 el museo del Banco Central lo presentaba como recién jubilado [F-0552]. Es suyo el San Martín de las monedas del peso ley, con las iniciales "JN" bajo el cuello [F-0572 · probable]. Nadie dice quién dibujó el modelo, de qué foto o pintura salió, qué rumbo lleva el barco ni cuántas de sus velas se ven.
+
+La imagen, en cambio, no era nueva en el dinero argentino. El billete de 1.000 pesos moneda nacional, que la Casa de Moneda hizo en 1944 [F-0649] y el Banco emitió el 21 de diciembre de ese año [F-0257], tiene a San Martín en el anverso y a la *Presidente Sarmiento* en el reverso [F-0648, F-0646 · probable]. Dos catálogos precisan que el barco del billete sigue una pintura de Hugo Lebán [F-0648 · a confirmar]. Ese billete tuvo curso legal hasta el 1 de julio de 1975 [F-0257]. De modo que durante los años sesenta la misma fragata estaba en la moneda de 5 pesos y en un billete que valía doscientas veces más.
+
+> **Supuesto.** El antecedente del billete habría facilitado la elección: el Banco Central ya tenía al barco entre sus imágenes desde 1944 [F-0257, F-0648]. Ninguna fuente vincula los dos dibujos. Comparar uno con otro, vela por vela, sería una forma sencilla de empezar a responderlo.
+
+## 4. La fabricación y la acuñación, año por año
+
+Sobre la materia no hay todavía una fuente oficial. Los catálogos hablan de acero enchapado en níquel: un núcleo de acero, barato, cubierto por una capa fina de otro metal [F-0639, F-0641, F-0652 · pista]. Es lo mismo que el museo del Banco Central dice de la moneda de 10 pesos de 1962 [F-0552], lo que vuelve razonable el dato, pero no lo prueba para esta. Le dan 4 gramos, 1,9 milímetros de espesor, doce lados, canto liso y eje de moneda, es decir que hay que girarla de arriba abajo para ver derecha la otra cara [F-0639, F-0640, F-0652 · pista]. En el diámetro se dividen: 21,1 milímetros para Numista y coinvarieties [F-0639, F-0652 · pista], 21,5 para coinscatalog, Foronum y NumisCorner [F-0640, F-0641, F-0653 · pista]. Ninguno publica una pieza pesada y medida.
+
+> **Supuesto.** La diferencia podría venir de la forma. En una figura de doce lados no es lo mismo medir entre dos lados opuestos que entre dos vértices. La explicación alcanza a medias: en un dodecágono regular la distancia entre vértices es un 3,5 % mayor, y acá la diferencia es del 1,9 %. Se resuelve con un calibre y una moneda.
+
+> **Supuesto.** El disco de metal, o cospel, sería pariente del de 20 centavos de la Libertad, que pesaba 4 gramos, medía 21 milímetros y se acuñó hasta 1961 [F-0240 · pista]. El peso es el mismo y el diámetro, casi igual [F-0639 · pista]. Los doce lados habrían servido para que una moneda de 5 pesos no se confundiera con una de 20 centavos. Haría falta un pliego de compra de cospeles para saberlo.
+
+La acuñó la Casa de Moneda de la Nación, en Buenos Aires: el museo lo dice para 1968 [F-0231] y los catálogos para el resto [F-0653 · pista]. No se sabe quién proveyó los cospeles, con qué prensas se trabajó ni quién dirigía la Casa; su propia línea de tiempo salta de 1954 a 1968 [F-0519].
+
+Las tiradas que siguen salen solo de catálogos. Coinciden hasta la última unidad o son redondeos unas de otras, pero ninguna indica de dónde vienen [F-0639, F-0640, F-0641, F-0653 · pista].
+
+| Año | Piezas (pista) | Parte del total |
+|---|---|---|
+| 1961 | 37.423.464 | 16,2 % |
+| 1962 | 42.361.657 | 18,3 % |
+| 1963 | 71.769.406 | 31,1 % |
+| 1964 | 12.302.000 | 5,3 % |
+| 1965 | 19.450.000 | 8,4 % |
+| 1966 | 17.259.472 | 7,5 % |
+| 1967 | 17.806.000 | 7,7 % |
+| 1968 | 12.633.567 | 5,5 % |
+
+> **Supuesto.** Los catálogos habrían copiado una misma lista, quizá oficial, que todavía no apareció. Se apoya en esa coincidencia exacta. Por eso cuatro catálogos de acuerdo no valen como cuatro confirmaciones.
+
+Si las cifras son buenas, se hicieron 231.005.566 monedas, unas 924 toneladas de metal. La serie tiene dos tiempos. En los tres primeros años salieron dos de cada tres piezas, con un máximo de casi 72 millones en 1963. En 1964 la producción cayó a 12,3 millones, la cifra más baja, y después se quedó entre 17 y 19 millones hasta el cierre de 1968, con 12,6.
+
+> **Supuesto.** El pico de 1963 respondería al retiro del billete. El de 5 pesos se había dejado de emitir en 1962 [F-0631 · probable] y perdería el curso legal en enero de 1965 [F-0257]; alguien tenía que llenar ese hueco. Después alcanzaba con reponer. Las Memorias del Banco Central de esos años permitirían comprobarlo.
+
+De 1968 son también seis piezas que no encajan en lo anterior. El museo del Banco Central las tiene en su bóveda, con los números 73 a 78 del inventario: mismo motivo, mismo valor y misma fecha, pero de aluminio, con un peso de entre 1,48 y 1,51 gramos y 20 milímetros de diámetro. Están en estado excelente, ingresaron el 1 de enero de 1999 y la ficha las clasifica como "Acuñación" de la Casa de Moneda. No dice que sean ensayos ni para qué se hicieron [F-0231]. Al lado figuran piezas de 10 pesos del mismo año en otros metales: dos de aluminio y diez de alpaca, una aleación de cobre, níquel y cinc [F-0231]. Ningún catálogo leído las menciona.
+
+> **Supuesto.** Serían pruebas de un metal más barato. Se apoya en que el mismo año se probaron otros metales en el 10 pesos [F-0231], en que la reforma que creó el peso ley se sancionó en abril de 1969 [F-0597] y en que ninguna fuente registra una emisión de aluminio para circular. Como la ficha calla, también podrían ser otra cosa. La Memoria de la Casa de Moneda de 1968 sería el lugar para buscarlo.
+
+## 5. La moneda en la calle
+
+De la recepción del público no quedó nada a la vista. No se encontró una nota de prensa de 1961 sobre la moneda, ni un recuerdo de uso, ni un apodo documentado. Lo que se puede reconstruir es con qué convivió, y eso sale de la tabla del Banco Central.
+
+Durante casi cuatro años hubo 5 pesos de papel y de metal a la vez. Los dos diseños del billete, el de 1935 y el de 1960, tuvieron curso legal hasta el 31 de enero de 1965, el mismo día en que cesaron los dos de 10 pesos [F-0257]. Desde entonces, 5 y 10 pesos fueron solo monedas. El canje del papel tuvo suertes distintas: el billete viejo se desmonetizó el 1 de julio de 1965 y el del Cabildo recién el 31 de enero de 1975 [F-0257].
+
+En 1970 cambió el nombre de lo que la moneda valía. La Ley 18.188, de abril de 1969, creó un peso equivalente a cien de los anteriores y mantuvo el curso legal de las monedas en circulación por su equivalente en la nueva unidad [F-0597]. Los 5 pesos de la fragata pasaron a ser 5 centavos. La pieza nueva de ese valor se emitió el 18 de mayo de 1970 [F-0257], y las dos circularon juntas otros seis años.
+
+## 6. El destino
+
+El curso legal de la moneda terminó el 12 de abril de 1976. El peso de acero había cesado antes, el 1 de octubre de 1974; los de 10 y 25 lo hicieron tres meses después, el 12 de julio de 1976. Los cuatro valores se desmonetizaron juntos, el 29 de marzo de 1978 [F-0257]. La diferencia entre las dos fechas importa: la primera es el día en que una moneda deja de ser obligatoria como pago; la segunda, aquel en que ya no conserva ningún valor oficial. No se encontró la norma que dispuso ninguna de las dos.
+
+Numista la da por desmonetizada el 1 de enero de 1970 [F-0639 · pista]. Es la fecha en que empezó a correr el peso ley, y la propia ley dice que las monedas anteriores seguían valiendo [F-0597]. Entre un catálogo y la tabla del Banco, acá se sigue la tabla, aunque la contradicción queda anotada.
+
+Qué se hizo con el metal no se sabe. No apareció registro de fundiciones ni de cospeles aprovechados para otra moneda, como sí ocurrió con los pesos de 1957 a 1962, que se usaron para acuñar los 25 pesos [F-0632 · probable].
+
+## 7. La vida posterior
+
+Fuera de las seis piezas de aluminio del museo [F-0231], la moneda no dejó rastros de existencias guardadas, ventas oficiales ni colecciones célebres. Tampoco se encontraron sellos ni medallas del barco que se relacionen con ella. El barco tuvo mejor posteridad: se lo visita en Puerto Madero [F-0642], aunque ni la página de su museo ni la de monumentos históricos recuerdan que viajó en los bolsillos de todo el país [F-0642, F-0644].
+
+## 8. La moneda hoy
+
+Es una pieza común y barata, y los indicios de mercado lo muestran de forma consistente. NumisCorner vendió una de 1962 en grado AU 55-58, casi sin desgaste, por 5 euros [F-0641 · probable]. En eBay de Alemania se ofrecía una de 1961 circulada por 6 dólares canadienses [F-0651 · probable]. El índice de rareza de Numista es de 4 sobre 100 [F-0639 · pista]. No se localizó ninguna subasta, ni censos de las empresas NGC o PCGS, que certifican el estado de las monedas.
+
+La diferencia entre fechas aparece recién en las piezas sin uso. La lista de Filatelia Kurchan, de Buenos Aires, pide lo mismo por cualquier año en estado excelente, 1500. En sin circular, en cambio, la de 1963 cuesta 3000; las de 1961 y 1962, 4500; y las de 1964, 1965, 1966 y 1968, 6000. Para 1967 no da precio en ese estado [F-0650 · probable: la parte leída no aclara la moneda de los precios]. El orden sigue a las tiradas: la más abundante es la más barata. Los precios de coinscatalog van en el mismo sentido, con 1964 y 1968 arriba y valores de entre 0,15 dólares en piezas gastadas y 4 en las mejores [F-0640 · pista].
+
+Cuál es la más difícil está en discusión, si es que hay una difícil. Por tirada sería la de 1964 [F-0639 · pista]. Entre los usuarios de Numista, la menos frecuente es la de 1968, que declara el 14 % de los que tienen el tipo, contra el 45 % de la de 1963 [F-0639 · pista]. Foronum llama a la de 1968 "Scarce", escasa, y en la misma página le asigna el rango de la más rara [F-0653 · pista]. Ninguno de esos indicadores mide cuántas sobrevivieron.
+
+## 9. Variantes, errores, pruebas y falsificaciones
+
+Numista es el único que describe variantes. Distingue dos reversos por el ancho de la fecha. En el tipo A, que existiría solo en 1961, los números están apretados y el "1" queda debajo de la "E". En el tipo B, de 1962 a 1968, la fecha es más ancha y el "1" cae a la izquierda de la "E" [F-0639 · a confirmar]. La "E" sería la de "PESOS", que está arriba de la fecha; esa precisión es lectura nuestra. Si la descripción es correcta, no son dos variantes de un mismo año, sino un cambio de cuño entre el primero y el segundo. El mismo catálogo señala estilos distintos en la cara del barco, con letras y perlas más gruesas o más finas, sin decir en qué años [F-0639 · a confirmar]. No se encontraron fotos comparadas.
+
+Como piezas fuera de lo común solo están las de aluminio de 1968, ya contadas [F-0231]. El inventario del museo no tiene ensayos de los años 1960 a 1967 en los tramos que se leyeron [F-0231]. No aparecieron errores de acuñación, como piezas hechas en un cospel ajeno o sin el baño de níquel, ni falsificaciones.
+
+## 10. Cómo se gasta: guía de graduación
+
+Ninguna fuente describe el desgaste de esta moneda. Por el metal se puede esperar lo mismo que en el peso de la Libertad, también de acero enchapado, en el que los comercios advierten rayas, suciedad y daño por oxidación [F-0592, F-0609 · a confirmar: es otra moneda]. La lista de Kurchan, con su salto de precio entre excelente y sin circular [F-0650 · probable], indica que las piezas sin uso son bastante menos frecuentes, pero no por qué. Esta guía está pendiente y necesita monedas en la mano: habría que ver qué parte del barco pierde primero el detalle y cómo se comportan los vértices de los doce lados.
+
+## 11. Curiosidades
+
+En los últimos tiempos la moneda tuvo su nota sensacionalista. *El Cronista* contó que una de 1961 se ofrecía a 150.000 pesos en Mercado Libre. La describió como una pieza octogonal, de níquel, con "una carabela" en el reverso [F-0654 · a confirmar]. Una carabela es un barco de los tiempos de Colón; la *Sarmiento* era una fragata de fines del siglo XIX. Y los lados, según los catálogos, son doce [F-0639 · pista]. El precio era un pedido, no una venta, y no guarda relación con ninguno de los otros que se encontraron.
+
+Las enciclopedias de variantes también tropiezan: una página de coinvarieties dedicada a 1962 le atribuye una tirada de 12.634.000, que es la de 1968 redondeada, y titula la imagen "2 pesos" [F-0652 · pista]. Es un buen recordatorio de por qué estas cifras no cuentan como fuente.
+
+## 12. Lo que todavía no sabemos
+
+Falta lo principal del nacimiento: el acta o la norma que creó la moneda, la fecha exacta de salida y el motivo por el que se eligió el barco. El camino más prometedor son las actas del Directorio del Banco Central de 1960 y 1961, del mismo fondo del que salieron las del peso de 1960.
+
+Falta una fuente oficial para la ficha y para las tiradas. Se sabe que el Banco publicó en diciembre de 1967, como suplemento de su Boletín Estadístico, una descripción de las monedas en circulación (la cita el estudio del peso de 1960; ver serie 17). La página de ese boletín existe en la web del Banco y ofrece un solo documento, que no se pudo abrir [F-0656]. Ahí podrían estar el metal, el peso y el diámetro.
+
+Faltan el dibujante del modelo y una confirmación de que el grabador fue Nicastro; una explicación de las piezas de aluminio; fotos de las dos fechas, angosta y ancha; y los proveedores, los retiros y las fundiciones. Quedan abiertas, además, las discrepancias sobre el diámetro (21,1 o 21,5 milímetros), la fecha más escasa (1964 o 1968) y los datos del barco: cuántos viajes hizo (37, 39 o 40), cuándo terminó su servicio y cuánto medía (85,5 metros según la Armada [F-0642], 85 según una copia [F-0646], 81 según Wikipedia [F-0655 · pista]). Hasta la numeración del catálogo de referencia está en duda: el índice de esta base le asigna del 289 al 295, y Numista, del 289 al 296 [F-0639 · pista]; para ocho fechas, lo natural serían ocho números.
+
+## 13. Cronología
+- 1811-02-15 · Nace en San Juan Domingo Faustino Sarmiento [F-0657]
+- 1897-08-31 · Botadura de la fragata en Birkenhead [F-0642]
+- 1898 · Zarpa de Liverpool [F-0643 · probable]
+- 1899-01-12 · Comienza el primer viaje de instrucción [F-0644]
+- 1938-04-18 · Sale el último viaje de aplicación, que termina en noviembre [F-0642]
+- 1944-12-21 · Se emite el billete de 1.000 m$n [F-0257], con la fragata en el reverso [F-0648, F-0646 · probable]
+- 1957 · Primera moneda de 1 m$n de acero [F-0257]; el Decreto-Ley 13.126 deja las características de las monedas en manos del Directorio del BCRA [F-0453 · probable]
+- 1960-01-28 · Méndez Delfino asume la presidencia del BCRA [F-0453]
+- 1960-05-23 · Segundo diseño del billete de 5 m$n [F-0257]
+- 1961 · Se emite la moneda de 5 m$n [F-0257]; la fragata, ya fuera de servicio, espera destino [F-0642]
+- 1962 · Últimos billetes de 5 m$n [F-0631 · probable]; moneda de 10 m$n [F-0257]
+- 1962-06-18 · Decreto 5.589: la fragata, monumento histórico nacional [F-0642]
+- 1962-11-22 · El Directorio del BCRA no considera conveniente sumar monedas a la línea [F-0632 · probable]
+- 1963 · Máxima tirada, 71.769.406 [F-0639 · pista]
+- 1964 · Mínima tirada, 12.302.000 [F-0639 · pista]; moneda de 25 m$n [F-0257]
+- 1964-05-22 · La fragata abre como buque museo [F-0642]
+- 1965-01-31 · Los billetes de 5 y de 10 m$n pierden el curso legal [F-0257]
+- 1968 · Última fecha, 12.633.567 [F-0639 · pista]; seis piezas de aluminio [F-0231]
+- 1969-04-15 · Ley 18.188, que crea el peso ley [F-0597]
+- 1970-01-01 · Fecha límite de la ley para empezar a usar el peso ley: 5 m$n equivalen a 5 centavos [F-0597]
+- 1970-05-18 · Se emite la moneda de 5 centavos del peso ley [F-0257]
+- 1974-10-01 · Cese de curso legal de la moneda de 1 m$n [F-0257]
+- 1976-04-12 · Cese de curso legal de la moneda de 5 m$n [F-0257]
+- 1978-03-29 · Desmonetización de las monedas de 1, 5, 10 y 25 m$n [F-0257]
+- 1999-01-01 · Ingresan al museo del BCRA las seis piezas de aluminio de 1968 [F-0231]
