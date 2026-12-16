@@ -2399,6 +2399,7 @@ Formato de cada entrada:
 - Usada también en serie 11.
 - Usada también en serie 14 (2026-11-28).
 - Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 1, nivel 4, página Moneda Nacional por resumen): para la serie San Martín da 5 c 2 g y 17 mm, 10 c 3 g y 19 mm, 20 c 4 g y 21 mm, 50 c 5 g y 23 mm, todas con canto "Estriado"; sin variantes de busto. Solo pista. Usada también en serie 15.
+- Revisión 2026-12-16 (serie 18, revisión; sesión principal, dos lecturas, citas en fragmentos; Todo-Argentina cap. 12, sin autor ni bibliografía): "Utilizándose cospeles de las anteriores piezas de 20 y 50 centavos" "de acero enchapado en níquel, convertidos de circulares en dodecagonales," "aparecen en 1961 monedas de 5 pesos con la Fragata Sarmiento y en 1962" "de 10 pesos con la estatua El Resero"; lo atribuye a la desvalorización del peso, que llevó a interrumpir las monedas de baja denominación; 25 pesos en "cospeles dodecagonales". Usada también en serie 18 (clave para las series 19 y 20).
 
 ### F-0223
 - Título: Wikisource, "Ley 974 (no promulgada ni vetada) sobre acuñación de moneda" (título visto en resultado de búsqueda; página no abierta: url_not_found)
@@ -2489,6 +2490,7 @@ Formato de cada entrada:
 - Revisión 2026-11-25 (serie 10, investigación 2; agente de nivel 2, lectura por resumen): bajo el encabezado de la Ley 1130 de 1881, entradas "Diez centavos" / "ídem" de cuproníquel numeradas 98–138, con fechas de 1896 a 1942 (aparece 1919); sin tiradas, cospeles ni mención de la Ley 3321. Usada también en serie 10.
 - Revisión 2026-11-26 (serie 11, revisión; lectura web-fetch pedida por la sesión principal desde su propia búsqueda, dos tramos, 0–39.897 y 39.000–48.601, literal de OCR): encabezado "MONEDAS DE CUPRONiQUEL. (NÍQUELES)" dentro de "REPÚBLICA ARGENTINA LEY 1130 DE 1881" (pp. 84–85 impresas). Columnas desordenadas por el OCR: 60–97 "Veinte centavos"; 98–138 diez centavos con los años 1896–1899, 1905–1916 y 1918–1942 (incluye 1932); la entrada 139 es 1896 y la columna termina con la etiqueta "cinco centavos" (asignación al 5 c por posición); p. 85: "Nº AÑO DESCRIPCIÓN", 140 1897, 141 1898, 142 1899, 143 1903 … 155 1915, 156 1916 … 171 1931, 172 1933 … 181 1942, todas con descripción "idem" (sin metal, estado ni variante). No figuran 1900, 1901, 1902 ni 1932 en el 5 c. p. 86: "Moneda de niquel puro", 182–183 (1941, cincuenta centavos). Usada también en serie 11.
 - Revisión 2026-11-27 (serie 13, investigación 1; agente de la ronda 2, lectura por resumen): lista "Monedas de cobre" de 1 y 2 c solo de 1882–1896, sin datos técnicos ni tiradas; registra ensayos "1/2 Centavos. Cobre. Esc. Nac." fechados "19.."; no trae las piezas de 1 y 2 c de 1939–1950. Usada también en serie 13.
+- Revisión 2026-12-16 (serie 18, revisión; agente de la ronda 2, por resumen): llega hasta cerca de 1942; nada de 1961–1968 (constancia). Usada también en serie 18.
 
 ### F-0231
 - Título: Museo Histórico y Numismático "Héctor C. Janson" (BCRA) — fichas de Ensayos (SENIP)
@@ -2517,6 +2519,7 @@ Formato de cada entrada:
 - Revisión 2026-11-30 (serie 16, investigación 1; agentes de la ronda 1, niveles 1 y 2, caracteres 0–300.000 por resumen): ficha 40, 20 c 1958 de aluminio, 1,3 g, 21 mm, Libertad de Oudiné, valor entre ramas de laurel, año en el exergo, ensayo o muestra para la línea "Peso Moneda Nacional"; ficha 56, 10 c 1958 de aluminio, 1 g, 19 mm, Libertad de Oudiné y "LIBERTAD", reverso "10 / CENTAVOS" entre laureles (no la llama ensayo); fichas 71 y 72, 50 c 1958 de aluminio, 1,8 g, 23 mm, "REPÚBLICA ARGENTINA / LIBERTAD", reverso "50 / CENTAVOS" entre laureles, canto liso, gráfila de puntos, alta 01/01/1999, bóveda (el resumen menciona un reverso "dodecagonal", a confirmar). Sin ensayos de 1 peso ni de 5 c de 1956–1963 en ese tramo. Usada también en serie 16.
 - Revisión 2026-12-15 (serie 17; dos agentes, entre ambos los 500.000 caracteres, por resumen): ningún ensayo de 1959–1960 ni con el Cabildo, "25 de Mayo" o "1810-1960"; lo más cercano, los de 1958 (fichas 40 y 56). Constancia para la serie 17.
 - Revisión 2026-12-16 (serie 18, investigación 1; agente de la ronda 2, caracteres 100.000–500.000, y lectura de la sesión principal, caracteres 200.000–300.000; por resumen): fichas n.º 73–78, seis piezas de 5 pesos moneda nacional fechadas 1968 en aluminio, 1,48–1,51 g, 20 mm, canto liso, "Acuñación", Casa de Moneda de la Nación, estado "Excelente"; anverso con la Fragata Sarmiento y "REPÚBLICA ARGENTINA" en arco; reverso "5 / PESOS" entre ramas de laurel, año debajo, campo dodecágono, gráfila de puntos; ingreso 01/01/1999. La ficha no dice "ensayo" ni explica por qué se hicieron. Además: n.º 69–70, 10 pesos 1968 en aluminio (2,04–2,05 g, 25 mm); n.º 79–88, 10 pesos 1968 en alpaca (5,14–5,29 g, 25 mm); n.º 49–50, 25 pesos 1968 Sarmiento en bronce y cobre dorado (útil para las series 19 y 20). Sin piezas de 5, 10 ni 25 pesos de 1960–1967. Usada también en serie 18.
+- Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 200.000–400.000; agentes, 0–200.000; por resumen con fragmentos): las fichas 73–78 se releyeron y coinciden (1,51; 1,51; 1,50; 1,51; 1,48; 1,50 g); en las de 1968 (69–70, 73–78 y 79–88) no aparece la palabra "ensayo". Nuevo: los 10 pesos de 1968 en aluminio (69–70) y alpaca (79–88) llevan "la alegoría de la libertad de Oudiné", no El Resero; canto estriado recto. Las fichas 11–12 (25 pesos 1968, bronce) dicen "Ensayo presentado por Casa de Moneda de la Nación". Usada también en serie 18.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2543,6 +2546,7 @@ Formato de cada entrada:
 - Revisión 2026-11-29 (serie 15, investigación 1; agentes de la ronda 1 y 2, por resumen): epílogo: el 50 c de níquel "fue reemplazado en 1952, por la emisión de las piezas del mismo valor de acero enchapado en cuproníquel", con el perfil de San Martín anciano; para 1957, "con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" (texto verificado en la web por el auditor). No nombra la serie Libertad ni dice cuándo terminó la de San Martín. Sin norma, tiradas ni cese. Usada también en serie 15.
 - Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 2, por resumen): autor Daniel A. Rey, subdirector del Museo Janson del BCRA, julio de 2019; confirma el reemplazo de 1952 por piezas "de acero enchapado en cuproníquel, con el perfil de San Martín anciano"; no da motivo del cambio, tiradas, Baiardi ni directores.
 - Usada también en serie 16 (2026-11-30): el 50 c de 1957 "con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" (texto verificado en la web por el auditor de la serie 15).
+- Revisión 2026-12-16 (serie 18, revisión; sesión principal, citas en fragmentos): confirma "en 1957, con un diseño similar al de 1941, pero acuñadas en acero enchapado en níquel" (50 c) y no menciona moneda de 5 pesos. Usada también en serie 18.
 
 ### F-0233
 - Título: "La Compañía Sudamericana de Billetes de Banco" y "Cartas de lectores"; reseña de *Cartas E. Oudiné* — Cuadernos de Numismática y Ciencias Históricas, t. XXIX, n.º 125 (diciembre de 2009)
@@ -4828,6 +4832,7 @@ Formato de cada entrada:
 - Usada también en serie 17 (2026-12-15).
 - Revisión 2026-12-15 (serie 17, sesión principal, por resumen): pp. 73–74, notas 38 y 39: "Desde el 03/08/59 hasta el 28/01/60, Eusebio Campos asumió como Presidente del BCRA"; Eustaquio A. Méndez Delfino, desde el 28/01/60 hasta el 31/05/62. P. 90: el Directorio fija los valores y características de billetes y monedas subsidiarias (D-L 13.126/57). Usada también en serie 17.
 - Usada también en serie 18 (2026-12-16).
+- Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 0–200.000, citas en fragmentos): p. 26, Ley 12.155: prohibido al BCRA "Emitir billetes de denominaciones de 5 pesos moneda nacional y menores (moneda a cargo del Estado Nacional)"; p. 46, D-L 14.957/46: pasan a su cargo "los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor"; p. 87, D-L 13.126/57 publicado en el Boletín Oficial el 29/10/57; p. 90, función del Directorio: "Fijar los valores y características de los billetes y monedas subsidiarias que emita". Presidentes: Méndez Delfino 28/01/60–31/05/62; Pasman 31/05/62–10/12/62; Otero Monsegur 10/12/62–17/10/63; Elizalde 17/10/63–30/06/66; Micele 30/06–26/07/66 y 03/11–15/12/66; Tami 26/07–03/11/66; Bianchi 15/12/66–04/01/67; Real 04/01/67–25/06/69 (pp. 73–81).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5860,6 +5865,7 @@ Formato de cada entrada:
 - Usada en: serie 15, serie 16
 - Usada también en serie 17 (2026-12-15).
 - Revisión 2026-12-16 (serie 18, investigación 1; sesión principal, por resumen con citas): no menciona la moneda de 5 pesos ni la fragata. P. 16: iniciales "J.N." "pertenecientes al grabador Jorge Nicastro"; nota 13 (p. 22): "recientemente jubilado de la Casa de Moneda de la Nación", "hijo del maestro italiano Pietro Nicastro". Usada también en serie 18.
+- Revisión 2026-12-16 (serie 18, revisión): la copia https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/LaEsculturaMonedasyBilletes.pdf es la misma edición de mayo de 2006; tampoco nombra la moneda de 5 pesos ni la fragata.
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6929,4 +6935,84 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-16 (sesión principal desde su propia búsqueda, por resumen)
 - Cita clave: "Sarmiento was President of the Nation between 1868 and 1874"; nació el 15/02/1811 en San Juan.
+- Usada en: serie 18
+
+### F-0658
+- Título: Comisión de Finanzas, Orden del Día n.º 2074 (Cámara de Diputados, período 123), expediente 7.923-D.-2004: billete o moneda con la fragata *Libertad*
+- Autor / institución: Cámara de Diputados de la Nación; proyecto de Rodolfo A. Frigeri y otros; dictamen del 15/03/2005, impreso el 21/03/2005
+- URL: https://www4.hcdn.gob.ar/dependencias/dcomisiones/periodo-123/123-2074.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (documento parlamentario; para la historia del billete es una fuente secundaria, sin cita de origen)
+- Consultada: 2026-12-16 (revisión; agente de la ronda 1 y sesión principal desde su propia búsqueda, citas en fragmentos)
+- Cita clave: fundamentos: el Banco Central "emitió un billete de 1.000 pesos moneda nacional con la imagen de la fragata ARA 'Sarmiento'", "conmemorando los cincuenta años de su botadura el 31 de agosto de 1897"; la imagen era "una réplica de la misma del óleo sobre tela pintado por el capitán de fragata don Hugo Leban en 1939". No menciona ninguna moneda con la *Sarmiento*. Ojo: en 1944, año del billete según F-0257, la botadura cumplía 47 años.
+- Usada en: serie 18
+
+### F-0659
+- Título: Sello argentino de 1939 "Last Trip of the Schoolship Presidente Sarmiento": StampWorld (n.º 443), eBay.de y foro ShipStamps
+- Autor / institución: StampWorld (catálogo filatélico); vendedor de eBay.de; ShipStamps.co.uk (foro)
+- URL: https://stampworld.com/en/stamps/Argentina/Postage stamps/?year=1939 ; https://www.ebay.de/itm/388678359637 ; https://shipstamps.co.uk/forum/viewtopic.php?p=8367
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (filatelia; StampWorld es catálogo)
+- Consultada: 2026-12-16 (revisión; sesión principal (StampWorld) y agente de la ronda 2, por resumen)
+- Cita clave: StampWorld: 16/03/1939, 5 centavos, verde azulado. eBay.de: "letzte Reise 'Presidente Sarmiento'", 1939. ShipStamps: otros sellos con el buque (Argentina 1979; Isla de Man 2000) y datos del barco que contradicen a la Armada ("25 viajes"), no usados.
+- Usada en: serie 18
+
+### F-0660
+- Título: Ley 24.966, "Día de la Fragata Presidente Sarmiento"
+- Autor / institución: Congreso de la Nación (InfoLEG / argentina.gob.ar)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-51396/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-16 (revisión; agente de la ronda 2 y sesión principal, por resumen)
+- Cita clave: sanción 20/05/1998; promulgada por el Decreto 714/98 (17/06/1998); Boletín Oficial n.º 28.921, 22/06/1998. Art. 1: instituye el 31 de agosto, por la botadura de 1897. Arts. 2 a 6: distinción anual a tres guardiamarinas, con medallas de acero y diplomas que llevan la figura de la fragata en el anverso. La fecha de sanción figura también en las efemérides navales de agosto (https://www.argentina.gob.ar/armada/efemerides-navales/agosto).
+- Usada en: serie 18
+
+### F-0661
+- Título: Efemérides navales, junio
+- Autor / institución: Armada Argentina (argentina.gob.ar)
+- URL: https://www.argentina.gob.ar/armada/efemerides-navales/junio
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-16 (revisión; agente de la ronda 1 y sesión principal, citas en fragmentos y el resto por resumen)
+- Cita clave: "18 DE JUNIO DE 1962 - LA FRAGATA ARA 'PRESIDENTE SARMIENTO' ES DECLARADA MONUMENTO HISTÓRICO NACIONAL". Arribo el 18/09/1898 al mando de Enrique Thorne; treinta y nueve viajes de instrucción; buque museo "en 1961", por el sesquicentenario de la campaña naval de 1814 (el aniversario da 1964). 30/06/1898: afirmación del pabellón. No da el número del decreto.
+- Usada en: serie 18
+
+### F-0662
+- Título: "Museografia do trabalho e ensino em um barco museu: o museu Fragata Presidente Sarmiento (Buenos Aires, Argentina)", *História e Cultura*, v. 12, n. 1 (julio de 2023), pp. 84–115
+- Autor / institución: Janaina Cardoso de Mello; UNESP (Franca, Brasil)
+- URL: https://ojs.franca.unesp.br/index.php/historiaecultura/article/view/3812/3273
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-16 (revisión; agente de la ronda 1 y sesión principal, por resumen con citas en fragmentos)
+- Cita clave: "No ano de 1961, foi aposentada"; "sendo musealizada em 1964 e atracada no Dique III"; Decreto 5.589/62, 18/06/1962; "realizando 39 viagens, com um percurso de 1.100.000 milhas", la última en 1939; primera vuelta de ≈49.500 millas; eslora 85,5 m, manga 13,32 m, puntal 7,55 m; 2.733 t; 13 nudos; Emblema Azul en 2016. No menciona la moneda.
+- Usada en: serie 18
+
+### F-0663
+- Título: A.R.A. Sarmiento Frigate museum ship
+- Autor / institución: Turismo de Buenos Aires, Gobierno de la Ciudad
+- URL: https://turismo.buenosaires.gob.ar/en/otros-establecimientos/ara-sarmiento-frigate-museum-ship
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial local, divulgación)
+- Consultada: 2026-12-16 (revisión; agente de la ronda 2 y sesión principal, citas en fragmentos)
+- Cita clave: "Between 1889 and 1938, it carried out 37 international trips" (1889, errata por 1899); "and later served as a practice ship in Argentine waters until 1960"; "Two years later, it was declared a National Historic Monument".
+- Usada en: serie 18
+
+### F-0664
+- Título: "Monedas: la fortuna… ejemplares de $5 se pueden vender a $150.000" (21/11/2023; título abreviado según la URL)
+- Autor / institución: Ámbito
+- URL: https://www.ambito.com/informacion-general/monedas-la-fortuna-ejemplares-5-se-pueden-vender-150000-n5876358
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa, sin verificación)
+- Consultada: 2026-12-16 (revisión; dos agentes de la ronda 1, por resumen con citas en fragmentos)
+- Cita clave: pieza de 1961, "octogonal", de "níquel", con una "carabela"; hasta $150.000 en Mercado Libre; "no tiene ninguna particularidad". Repite la descripción de F-0654: no es independiente.
+- Usada en: serie 18
+
+### F-0665
+- Título: Ofertas de comercios de la moneda de 5 pesos: Hobby of Kings, Aspatria y eBay
+- Autor / institución: Hobby of Kings (EE. UU.); Aspatria (Reino Unido); vendedor de eBay (Monrovia, California)
+- URL: https://www.hobbyofkings.com/products/argentina-5-pesos-sailing-ship-argentina-armada-coin-km59-1961-1968 ; https://www.aspatria-tc.gov.uk/products/argentina-5-pesos-1961-km-59/8519019/ ; https://www.ebay.com/itm/175222772712
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-16 (revisión; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: Hobby of Kings: fecha al azar, USD 8,95, estado "Good to Very Fine", con "scratches, dirt, or oxidation damage"; foto con fecha 1963; medidas iguales a las de Numista. Aspatria: 1961, "Like new", USD 3 (5 en línea). eBay: 1962, "Ungraded", USD 2,49. Precios pedidos.
 - Usada en: serie 18
