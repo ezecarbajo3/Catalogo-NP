@@ -7067,7 +7067,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-16 (serie 19, investigación 1; dos agentes de la ronda 1, por resumen)
-- Cita clave: "10 peso moneda nacional coin minted in 1966 to commemorate the 150th anniversary of the Independence". Sin norma, tirada ni ficha.
+- Cita clave: "10 peso moneda nacional coin minted in 1966 to commemorate the 150th anniversary of the Independence". Sin norma, tirada ni ficha, y sin nombrar la Casa; la misma página la muestra en el billete de 1 m$n de 1952.
 - Usada en: serie 19
 
 ### F-0670
@@ -7087,7 +7087,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
 - Consultada: 2026-12-16 (serie 19, investigación 1; sesión principal y agente de la ronda 2, por resumen con fragmentos)
-- Cita clave: Ley 16.464, "sancionada el 23 de julio y promulgada el 18 de septiembre de 1964" (p. 30), cuyo art. 2 llevaba a Tucumán la celebración del 9/07/1966 (p. 34); Decreto 7.362, "del 4 de febrero de 1965" (p. 31); período del 1/01/1966 al 31/01/1967; Comisión Nacional Ejecutiva y Consejo Asesor Honorario; golpe del 28/06/1966; acto de Tucumán: el nuncio (Humberto "Monssoni" en la lectura) leyó un mensaje de Paulo VI, habló Onganía y se firmó un acta. No menciona monedas, medallas ni sellos.
+- Cita clave: Ley 16.464, "sancionada el 23 de julio y promulgada el 18 de septiembre de 1964" (p. 30), cuyo art. 2 llevaba a Tucumán la celebración del 9/07/1966 (p. 34); Decreto 7.362, "del 4 de febrero de 1965" (p. 31); período del 1/01/1966 al 31/01/1967; Comisión Nacional Ejecutiva y Consejo Asesor Honorario; golpe del 28/06/1966; acto de Tucumán: el nuncio (Humberto "Monssoni" en la lectura) leyó un mensaje de Paulo VI, habló Onganía ("Venimos en representación de la Revolución Argentina", p. 34) y se firmó un acta; el nuevo gobierno "respetó el artículo 2 de la Ley 16.464" (p. 34). No menciona monedas, medallas ni sellos.
 - Usada en: serie 19
 
 ### F-0672
@@ -7097,7 +7097,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: catálogo (solo pista)
 - Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 3, por resumen)
-- Cita clave: tiradas 57.401.000 / 136.791.843 / 46.576.000 / 40.640.000 / 50.733.315 / 43.050.000 / 36.588.139; 4,9 g; 23 mm; 1,8 mm; canto liso; acero enchapado en níquel; dodecagonal; eje ↑↓; sin ceca ni grabador; un hilo de foro sobre una variante "imantada" de 1963.
+- Cita clave: tiradas 57.401.000 / 136.791.843 / 46.576.000 / 40.640.000 / 50.733.315 / 43.050.000 / 36.588.139; 4,9 g; 23 mm; 1,8 mm; canto liso; acero enchapado en níquel; dodecagonal; eje ↑↓; sin ceca ni grabador; un hilo de foro sobre una variante "imantada" de 1963. Auditor (misma sesión): la da por retirada el 1/01/1970.
 - Usada en: serie 19
 
 ### F-0673
@@ -7177,7 +7177,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
-- Cita clave: "Fue él, en 1869, quien tomó la célebre foto del frente de la Casa Histórica" (Paganelli); demolición, salvo el Salón de la Jura, aprobada en 1902; Monumento Histórico Nacional el 12/08/1941; obras desde el 17/06/1942; inauguración el 24/09/1943, con dirección de Buschiazzo.
+- Cita clave: "Fue él, en 1869, quien tomó la célebre foto del frente de la Casa Histórica" (Paganelli); demolición, salvo el Salón de la Jura, aprobada en 1902; Monumento Histórico Nacional el 12/08/1941; obras desde el 17/06/1942; inauguración el 24/09/1943, con dirección de Buschiazzo, la foto de Paganelli y planos de la Dirección Nacional de Arquitectura.
 - Usada en: serie 19
 
 ### F-0681
