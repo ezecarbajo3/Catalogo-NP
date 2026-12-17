@@ -68,6 +68,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-03
 - Cita clave: 29/09/1875 "creada por Ley Nº 733 Casa de Moneda de la Nación"; 14/02/1881 el Ing. Eduardo Castilla "inaugura la Ceca ubicada en las intersecciones de las calles México y Defensa".
 - Usada en: serie 01, temas/casa-de-moneda.md, serie 03, serie 04, serie 08, serie 09
+- Revisión 2026-12-17 (serie 20, revisión; un agente, por resumen): no menciona las monedas de 25 pesos de 1964 y 1968. Usada también en serie 20.
 
 - Revisión 2026-11-16 (serie 05, cierre de la revisión): (agente de nivel 1) la línea de tiempo menciona la "Ley Nº 1.130 de Unificación Monetaria" en la entrada de 1875 (error de la página); no menciona la plata ni su suspensión.
 - Revisión 2026-11-23 (serie 08, revisión; agente de la ronda 2): la línea de tiempo no tiene entradas para 1882, 1892, 1895 ni 1896, ni menciona la Ley 3321 · constancia.
@@ -2525,6 +2526,7 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 200.000–400.000; agentes, 0–200.000; por resumen con fragmentos): las fichas 73–78 se releyeron y coinciden (1,51; 1,51; 1,50; 1,51; 1,48; 1,50 g); en las de 1968 (69–70, 73–78 y 79–88) no aparece la palabra "ensayo". Nuevo: los 10 pesos de 1968 en aluminio (69–70) y alpaca (79–88) llevan "la alegoría de la libertad de Oudiné", no El Resero; canto estriado recto. Las fichas 11–12 (25 pesos 1968, bronce) dicen "Ensayo presentado por Casa de Moneda de la Nación". Usada también en serie 18.
 - Revisión 2026-12-16 (serie 19, investigación 1; sesión principal, caracteres 200.000–500.000; un agente, 0–100.000; por resumen): 10 pesos de 1968: n.º 69 y 70, aluminio, 2,04 y 2,05 g; n.º 79–88, alpaca, 5,15 / 5,14 / 5,15 / 5,15 / 5,15 / 5,15 / 5,28 / 5,29 / 5,25 / 5,28 g; todas de 25 mm y canto estriado recto; anverso con la Libertad de Oudiné; reverso "10 / PESOS", rama de laurel y 1968, dodecágono. Ninguna dice "ensayo". Ninguna ficha leída muestra El Resero ni la Casa de Tucumán. El lector corta el texto en 500.000 caracteres: las fichas siguientes no se vieron. Usada también en serie 19.
 - Revisión 2026-12-17 (serie 20, investigación 1; un agente, caracteres 0–300.000, y sesión principal, 300.000–400.000; por resumen): fichas 11–12 (25 pesos 1968, bronce, 6,2 g, 25,56 mm, "Muy Bueno", canto "dodecagonal liso" en la 12): "Ensayo presentado por Casa de Moneda de la Nación, como muestra para diseño de monedas de la línea Peso Moneda Nacional"; anverso con "25 / PESOS", "REPUBLICA ARGENTINA" y ramas de laurel con lazo; reverso con el perfil izquierdo de Sarmiento, "DOMINGO FAUSTINO SARMIENTO / * 1968 *" y gráfila de puntos. Fichas 49 (bronce) y 50 (cobre dorado): 6,2 g, 25,56 mm, "Excelente", clasificadas como acuñación; "la cabeza de perfil izquierdo de Sarmiento anciano". Sin grabador. Ninguna ficha de la Primera Moneda Patria de 1964–1968 en lo leído (caracteres 400.000–500.000 no releídos en esta sesión). Usada también en serie 20.
+- Revisión 2026-12-17 (serie 20, revisión; sesión principal, caracteres 0–100.000, dos lecturas; agentes, 100.000–500.000; por resumen): ninguna otra ficha de 25 pesos m$n además de las 11, 12, 49 y 50; el lector corta las 32–38. Ficha 12: "Canto dodecagonal liso. Reverso moneda."; en la 11 el texto se corta en el canto. Ficha 49: "Canto dodecagonal liso".
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -7542,4 +7544,104 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
 - Cita clave: piezas "acuñadas en 1813 y 1815 por las Provincias Unidas", del Museo Janson, en San Martín 216; sin cantidades.
+- Usada en: serie 20
+
+### F-0716
+- Título: "Los Presidentes Argentinos en la Moneda"
+- Autor / institución: Ricardo Méndez Barozzi / Centro Numismático Buenos Aires
+- URL: https://cnba.org.ar/wp-content/uploads/2023/07/Art25.pdf (captura del 14/07/2023; la página original, http://www.cnba.org.ar/los_presidentes_argentinos_en_la_moneda.html, da client_error)
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-17 (serie 20, revisión; sesión principal, dos lecturas con fragmentos literales)
+- Cita clave: "En 1968, al cumplirse el centenario de la asunción de Sarmiento como presidente, el Banco [Central]" ... "decidió homenajearlo con una moneda de 25 pesos de acero aliada con níquel", "con el canto dodecagonal liso"; "En una de sus caras aparece el retrato lateral de Sarmiento." Sin fecha de publicación; su bibliografía cita una consulta de 2016 y ningún documento del Banco. No nombra grabador ni tirada.
+- Usada en: serie 20
+
+### F-0717
+- Título: Boletín de la Academia Nacional de la Historia, vol. XLI (1968)
+- Autor / institución: Academia Nacional de la Historia
+- URL: https://repositorio.anh.org.ar/bitstream/anh/99/1/BaANH49339_Bolet%C3%ADn_de_la_Academia_Nacional_de_la_Historia_XLI_1968.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (publicación institucional de época)
+- Consultada: 2026-12-17 (serie 20, revisión; sesión principal y dos agentes; caracteres 0–100.000 de 500.000)
+- Cita clave: p. 41: "En la sesión N° 873 de 8 de octubre, fue recordado el centenario de la iniciación de la presidencia de Sarmiento"; conferencia del coronel Augusto G. Rodríguez. Nada sobre la moneda en el tramo leído.
+- Usada en: serie 20
+
+### F-0718
+- Título: "El salario mínimo vale 5 veces menos que hace 60 años..." (8/06/2026)
+- Autor / institución: Facundo Martín, MDZ Online
+- URL: https://www.mdzol.com/dinero/el-salario-minimo-vale-5-veces-menos-que-hace-60-anos-que-hoy-deberia-ser-18-millones-n1538979
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (divulgación; no es de época)
+- Consultada: 2026-12-17 (serie 20, revisión; sesión principal y dos agentes, con fragmentos literales)
+- Cita clave: "En 1964, el kilo de asado costaba 130 pesos"; "El boleto de colectivo valía 6 pesos"; "Aquel primer piso salarial era de 14.000 pesos moneda nacional." Alquiler de tres ambientes, unos 7.500. Atribuye el cálculo general al CEHEAL (UBA); los precios, sin fuente.
+- Usada en: serie 20
+
+### F-0719
+- Título: "Argentina: The Armor-Plated Hare" (18/11/1966)
+- Autor / institución: TIME
+- URL: https://time.com/archive/6624572/argentina-the-armor-plated-hare
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-17 (serie 20, revisión; sesión principal y un agente, por resumen)
+- Cita clave: "devalued the peso by 16% to about 250 for a U.S. dollar" (cita de un agente; la sesión principal leyó lo mismo en paráfrasis, con la devaluación en la semana anterior).
+- Usada en: serie 20
+
+### F-0720
+- Título: *Situación actual y perspectivas de la economía argentina*, n.º 11 (abril de 1968)
+- Autor / institución: IDES, Centro de Estudios de Coyuntura
+- URL: https://publicaciones.ides.org.ar/sites/default/files/docs/2020/situacionactual-11-1968.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (informe de época)
+- Consultada: 2026-12-17 (serie 20, revisión; un agente, por resumen; 100.000 de 121.569 caracteres)
+- Cita clave: costo de vida, +29,2 % en 1967 y casi +28 % entre febrero de 1967 y febrero de 1968 (pp. 45 y 48); pan y harina, +20 % al por menor; "el salario real se ha deteriorado 8 %" (p. 49). Páginas del OCR.
+- Usada en: serie 20
+
+### F-0721
+- Título: Informe de coyuntura n.º 12 (agosto de 1968)
+- Autor / institución: IDES, Centro de Estudios de Coyuntura
+- URL: https://static.ides.org.ar/archivo/www/2014/06/12coyuntura-12-agosto-1968.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (informe de época)
+- Consultada: 2026-12-17 (serie 20, revisión; un agente, por resumen; 100.000 de 113.723 caracteres; OCR defectuoso)
+- Cita clave: costo de vida "ha crecido 4 %" en el primer semestre de 1968 (p. 43); salario real del semestre, 5 % menor que el de un año antes (p. 46).
+- Usada en: serie 20
+
+### F-0722
+- Título: eBay.de, aviso 306079574394, "1965 Argentina 25 Pesos PCGS MS66 | PCGS Top Pop"
+- Autor / institución: eBay (vendedor sin identificar)
+- URL: https://www.ebay.de/itm/306079574394
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (aviso: precio pedido, no venta)
+- Consultada: 2026-12-17 (serie 20, revisión; un agente, por resumen)
+- Cita clave: "Graded - PCGS MS/PR 66"; certificado 51132277; US$ 86,39. "Top Pop" es dicho del vendedor; no hay cifras de censo.
+- Usada en: serie 20
+
+### F-0723
+- Título: collectorskey.com, "1968 25 pesos" (KM 63)
+- Autor / institución: collectorskey.com (agregador)
+- URL: https://collectorskey.com/world-coins/argentina/peso/peso-moneda-nacional/1968-25-pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, revisión; un agente, por resumen)
+- Cita clave: 15.806.358 piezas; "Nickel clad steel"; 6,5 g; 25,5 mm; eje "↑↓ Coin"; sin forma, grabador ni precio.
+- Usada en: serie 20
+
+### F-0724
+- Título: BCRA, índice de Memorias anuales y ficha de la *Memoria Anual, 1963*
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/publicaciones/memoria-anual-1963/ ; https://www.bcra.gob.ar/en/annual-report/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (índice; no es la Memoria)
+- Consultada: 2026-12-17 (serie 20, revisión; sesión principal (1963) y un agente (índice), por resumen)
+- Cita clave: la ficha de 1963 enlaza solo a https://www.bibliotecadigital.bcra.gob.ar/handle/bcra/6342 (no abierto); el índice nombra las de 1964 y 1968 sin enlace.
+- Usada en: serie 20
+
+### F-0725
+- Título: stashofcoins.com, "Argentina 25 pesos 1968"
+- Autor / institución: stashofcoins (catálogo en línea)
+- URL: https://www.stashofcoins.com/coin/81315-argentina-25-pesos-1968
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, revisión; un agente, por resumen)
+- Cita clave: 15.804.390 piezas; dodecagonal; "Nickel-clad Steel"; 6,5 g; 25,5 mm; 2 mm; sin grabador ni precio.
 - Usada en: serie 20
