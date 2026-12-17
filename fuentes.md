@@ -7048,6 +7048,7 @@ Formato de cada entrada:
 - Nivel: 1 (nota oficial de divulgación)
 - Consultada: 2026-12-16 (serie 19, investigación 1; sesión principal y tres agentes, por resumen con fragmentos)
 - Cita clave: "En 1929 el intendente José Luis Cantilo le encargó al escultor Emilio Sarguinet una estatua ecuestre"; modelos: petizos criollos del haras de los Solanet, estancia El Cardal, Ayacucho; taller en Juncal y Uriburu; presentada el 21/09/1932 en el XXII Salón Nacional, primer premio, expuesta en la entrada de la calle Posadas; en Mataderos poco antes del 25/05/1934; crítica al paso y explicación del "pasuco"; elogio de Manuel Güiraldes; moneda de 10 pesos "entre 1963 y 1968"; plataforma elevada y reja en 1995. Escribe el apellido "Sarguinet" y una vez "Sarniguet".
+- Revisión 2026-12-17 (serie 19, revisión; sesión principal, dos relecturas con citas en fragmentos): la popularidad, "entre 1963 y 1968", "cuando fue utilizado como grabado de la cara de las monedas de 10 pesos"; "La acuñación generó un debate"; "tanto las monedas como la escultura contenían un error"; "El escultor tuvo en cuenta que los reseros acostumbraban usar los pasucos"; llama "moro" al caballo. Un agente entendió que la polémica era de 1932–1934, pero la frase la ata a la acuñación.
 - Usada en: serie 19
 
 ### F-0668
@@ -7098,6 +7099,7 @@ Formato de cada entrada:
 - Nivel: catálogo (solo pista)
 - Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 3, por resumen)
 - Cita clave: tiradas 57.401.000 / 136.791.843 / 46.576.000 / 40.640.000 / 50.733.315 / 43.050.000 / 36.588.139; 4,9 g; 23 mm; 1,8 mm; canto liso; acero enchapado en níquel; dodecagonal; eje ↑↓; sin ceca ni grabador; un hilo de foro sobre una variante "imantada" de 1963. Auditor (misma sesión): la da por retirada el 1/01/1970.
+- Revisión 2026-12-17 (serie 19, revisión; agente de la ronda 2): releída, mismas cifras; el hilo enlazado se titula "10 pesos argentinos 1963 imantada valor?".
 - Usada en: serie 19
 
 ### F-0673
@@ -7158,6 +7160,7 @@ Formato de cada entrada:
 - Nivel: 4 (prensa viral)
 - Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 4, por resumen)
 - Cita clave: 10 pesos de 1964 con un gaucho a caballo, "bañada en oro de 24 kilates", hasta $48.000 en avisos de Mercado Libre. No explica la rareza.
+- Revisión 2026-12-17 (serie 19, revisión; sesión principal): la nota de *Diario Uno* es del 24/12/2024, no de julio de 2025; cita un aviso de Mercado Libre de una pieza de 1964 en "acero revestido en níquel", bañada en oro.
 - Usada en: serie 19
 
 ### F-0679
@@ -7188,6 +7191,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 1, por resumen)
 - Cita clave: en 1904 se demolió la mayor parte del edificio y quedó el salón de la Declaración, dentro de un templete; en 1943, "la reconstrucción integral del edificio bajo la supervisión del arquitecto Mario Buschiazzo"; Ley 12.665 y Decreto 98.076 (1941). No menciona la moneda.
+- Revisión 2026-12-17 (serie 19, revisión; sesión principal): página "La Casa Histórica de Tucumán, el escenario donde nació la independencia argentina", de la Comisión Nacional de Monumentos (9/07/2026): en 1874 el Estado compró la casa a los Zavalía y "se reemplazó el histórico portal colonial por un frente de inspiración clásica"; el resto se demolió en 1904.
 - Usada en: serie 19
 
 ### F-0682
@@ -7238,4 +7242,94 @@ Formato de cada entrada:
 - Nivel: 4
 - Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: encargada en 1929 y completada en 1932; caballo "pasuco", que "moves foreleg and hind leg on the same side"; Lisandro de la Torre y avenida de los Corrales; en las monedas de 10 pesos de 1962–1968.
+- Usada en: serie 19
+
+### F-0687
+- Título: "El resero y otros monumentos en honor al gaucho alrededor de Buenos Aires", *Legado* n.º 8 (diciembre de 2017)
+- Autor / institución: Nicolás Gutierrez; revista digital del Archivo General de la Nación
+- URL: https://www.argentina.gob.ar/sites/default/files/legado_8.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (artículo firmado en una publicación oficial)
+- Consultada: 2026-12-17 (serie 19, revisión; sesión principal, dos lecturas por resumen, y dos agentes; leída hasta el carácter 100.000 de 235.366)
+- Cita clave: ordenanza del 8/01/1929 y 20.000 pesos m/n; Resolución 4975/1933, del 3/11/1933; inauguración el 24/05/1934, con dos tandas de veintiuna salvas; fundición Radaelli y Gemelli; caballo moro de El Cardal, "pasuco" o "amblante", que dejaba "comer e, incluso, dormir sin riesgo a caerse"; marca de los Güiraldes en el anca; debate por la orientación; pedestal elevado 180 cm hacia 1945; moneda de 10 pesos de acero enchapado, 1962–1968, "emisión total" 411.780.297, sin citar la fuente; Sarniguet, 24/02/1888 – 18/02/1943. Sin notas al pie.
+- Usada en: serie 19
+
+### F-0688
+- Título: "El Resero, la historia de una estatua. El creador" (11/03/2020)
+- Autor / institución: Orlando W. Falco, de su libro homónimo (Editorial El Escriba, 2.ª ed., 2010); periódico *Aquí Mataderos*
+- URL: https://aquimataderosonline.com.ar/el-resero-la-historia-de-una-estatua-2/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-17 (serie 19, revisión; sesión principal y un agente, por resumen)
+- Cita clave: biografía de Sarniguet: nació el 24/02/1888, Sociedad Estímulo de Bellas Artes en 1904, beca del Jockey Club en 1907, Salón de los Artistas Franceses 1910–1913, regreso en 1914, premios en 1916, 1919 y 1924; murió el 28/02/1943, a los 55 años; monumento a Roca inaugurado el 14/01/1941, con el criollo "Olvido Cardal" de modelo; El Resero, en 1932, en la entrada del Palais de Glace (Posadas 1725). Cita el registro de inhumaciones de la Recoleta y datos de la familia. No habla de la moneda ni del jinete.
+- Usada en: serie 19
+
+### F-0689
+- Título: "Ángel González, el resero que derramará una lágrima por la mudanza de su querido Mercado de Liniers" (26/12/2019; título según la URL)
+- Autor / institución: *Bichos de Campo*
+- URL: https://bichosdecampo.com/angel-gonzalez-el-resero-que-derramara-una-lagrima-por-la-mudanza-de-su-querido-mercado-de-liniers
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-17 (serie 19, revisión; sesión principal y un agente, por resumen con citas)
+- Cita clave: el "Cuñao" Cabañas "trabajaba en una de las estancias de la familia Solanet, en Ayacucho" y "sirvió de modelo humano" para el Monumento al Resero. No dice de dónde sale el dato ni menciona la moneda.
+- Usada en: serie 19
+
+### F-0690
+- Título: "Casco histórico de Mataderos"
+- Autor / institución: Gobierno de la Ciudad de Buenos Aires
+- URL: https://buenosaires.gob.ar/espacio-publico/paisaje-urbano/casco-historico-de-mataderos
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-17 (serie 19, revisión; un agente de la ronda 1, por resumen)
+- Cita clave: encargo de Cantilo en 1929 a "Emilio Sarguinet" (sic); primer premio en el XXII Salón Nacional de 1932; en Mataderos "casi dos años" después, poco antes del 25/05/1934. Sin moneda, polémica, jinete ni declaratoria.
+- Usada en: serie 19
+
+### F-0691
+- Título: "La reconstrucción: segunda parte de la vida de la Casa Histórica" (12/05/2024)
+- Autor / institución: *La Gaceta* (Tucumán)
+- URL: https://www.lagaceta.com.ar/nota/1034566/sociedad/reconstruccion-segunda-parte-vida-casa-historica.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-17 (serie 19, revisión; un agente de la ronda 2, por resumen con citas)
+- Cita clave: en 1875, "primera modificación importante", con un frente nuevo "de aspecto solemne"; en 1902 Roca pidió un proyecto que "Consistía en la demolición de toda construcción que rodeara al Salón"; obras de Buschiazzo desde 1942.
+- Usada en: serie 19
+
+### F-0692
+- Título: "Casa Histórica de Tucumán: por qué se le dice casita, cuántas veces la demolieron y si quedó algo original" (06/12/2024; título según la URL)
+- Autor / institución: *La Nación*, revista *Lugares*
+- URL: https://www.lanacion.com.ar/revista-lugares/casa-historica-de-tucuman-porque-se-le-dice-casita-cuantas-veces-la-demolieron-y-quedo-algo-original-nid06122024/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-17 (serie 19, revisión; un agente de la ronda 2, por resumen con citas)
+- Cita clave: en 1876 "le derribaron el frente barroco con columnas torsas"; templete en 1904; Buschiazzo lo quitó y reconstruyó la casa en 1943; solo el Salón de la Jura es original.
+- Usada en: serie 19
+
+### F-0693
+- Título: NumisCorner, "Argentina, 10 Pesos, 1963, AU(55-58), Nickel Clad Steel, KM:60"
+- Autor / institución: NumisCorner
+- URL: https://www.numiscorner.com/products/argentina-10-pesos-1963-au55-58-nickel-clad-steel-km-60
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-17 (serie 19, revisión; un agente de la ronda 1, por resumen)
+- Cita clave: 11,95 euros (precio pedido); 5 g; 23,6 mm; canto liso; tirada 136.792.000; "designer: Jorge Nicastro", sin respaldo.
+- Usada en: serie 19
+
+### F-0694
+- Título: *Memoria anual. Trigésimo segundo ejercicio 1966*
+- Autor / institución: BCRA
+- URL: https://www.bcra.gob.ar/en/publicaciones/annual-report-1966/ ; PDF: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Memorias/mem1966.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (no leída)
+- Consultada: 2026-12-17 (serie 19, revisión; sesión principal y un agente)
+- Cita clave: el PDF abre, pero es un escaneo sin texto: "This PDF is empty or contains no machine-readable text". La página 94, que cita F-0666, queda para `pendientes-chrome.md` (#181).
+- Usada en: serie 19
+
+### F-0695
+- Título: coinvarieties, "Argentina 1966 10 pesos KM-60" y "Argentina 1968 10 pesos"
+- Autor / institución: coinvarieties.com (wiki)
+- URL: https://coinvarieties.com/index.php/Argentina_1966_10_pesos_KM-60 ; https://coinvarieties.com/index.php/Argentina_1968_10_pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 19, revisión; dos agentes de la ronda 1, por resumen)
+- Cita clave: 50.733.000 y 36.588.000 (redondeo de los demás catálogos); acero niquelado, 4,9 g, 23 mm; sin variantes.
 - Usada en: serie 19
