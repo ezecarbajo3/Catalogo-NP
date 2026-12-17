@@ -2368,6 +2368,7 @@ Formato de cada entrada:
 - Usada en: serie 03
 - Revisión 2026-11-10 (serie 04): la bibliografía de Cunietti-Ferrando incluye "La amonedación nacional. 1881-1964, Asociación Numismática Argentina, Buenos Aires, 1964"; se menciona también FERRARI, Jorge N.: *Bibliografía Numismática Argentina*, ANH, 1977. Usada en serie 04.
 - Revisión 2026-11-21 (serie 07, investigación 4; lectura de agente): la bibliografía incluye los títulos "La circulación de cobres argentinos en Europa" y "Las monedas de cobre de la Confederación Argentina" (sin fecha ni lugar en la lectura); el número no trata el 2 c de 1882–1896, el níquel ni la Ley 3321. Usada también en serie 07 (pista).
+- Revisión 2026-12-17 (serie 20; un agente de la ronda 2, por resumen): en 1968 un grupo se apartó de "la conducción unipersonal de la Asociación Numismática Argentina" y creó el Centro Numismático Buenos Aires; cita "La Ley de las Monedas Argentinas de 1813-1815", Boletín de la ANA n.º 42 (1964), p. 18, y la Revista Numismática Argentina n.º 43 (junio de 1964). Usada también en serie 20.
 
 ### F-0221
 - Título: Ley 3321 (2/12/1895), moneda de níquel
@@ -2401,6 +2402,7 @@ Formato de cada entrada:
 - Revisión 2026-11-30 (serie 15, revisión; agente de la ronda 1, nivel 4, página Moneda Nacional por resumen): para la serie San Martín da 5 c 2 g y 17 mm, 10 c 3 g y 19 mm, 20 c 4 g y 21 mm, 50 c 5 g y 23 mm, todas con canto "Estriado"; sin variantes de busto. Solo pista. Usada también en serie 15.
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, dos lecturas, citas en fragmentos; Todo-Argentina cap. 12, sin autor ni bibliografía): "Utilizándose cospeles de las anteriores piezas de 20 y 50 centavos" "de acero enchapado en níquel, convertidos de circulares en dodecagonales," "aparecen en 1961 monedas de 5 pesos con la Fragata Sarmiento y en 1962" "de 10 pesos con la estatua El Resero"; lo atribuye a la desvalorización del peso, que llevó a interrumpir las monedas de baja denominación; 25 pesos en "cospeles dodecagonales". Usada también en serie 18 (clave para las series 19 y 20).
 - Usada también en serie 19 (2026-12-16).
+- Usada también en serie 20 (2026-12-17).
 
 ### F-0223
 - Título: Wikisource, "Ley 974 (no promulgada ni vetada) sobre acuñación de moneda" (título visto en resultado de búsqueda; página no abierta: url_not_found)
@@ -2522,6 +2524,7 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 18, investigación 1; agente de la ronda 2, caracteres 100.000–500.000, y lectura de la sesión principal, caracteres 200.000–300.000; por resumen): fichas n.º 73–78, seis piezas de 5 pesos moneda nacional fechadas 1968 en aluminio, 1,48–1,51 g, 20 mm, canto liso, "Acuñación", Casa de Moneda de la Nación, estado "Excelente"; anverso con la Fragata Sarmiento y "REPÚBLICA ARGENTINA" en arco; reverso "5 / PESOS" entre ramas de laurel, año debajo, campo dodecágono, gráfila de puntos; ingreso 01/01/1999. La ficha no dice "ensayo" ni explica por qué se hicieron. Además: n.º 69–70, 10 pesos 1968 en aluminio (2,04–2,05 g, 25 mm); n.º 79–88, 10 pesos 1968 en alpaca (5,14–5,29 g, 25 mm); n.º 49–50, 25 pesos 1968 Sarmiento en bronce y cobre dorado (útil para las series 19 y 20). Sin piezas de 5, 10 ni 25 pesos de 1960–1967. Usada también en serie 18.
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 200.000–400.000; agentes, 0–200.000; por resumen con fragmentos): las fichas 73–78 se releyeron y coinciden (1,51; 1,51; 1,50; 1,51; 1,48; 1,50 g); en las de 1968 (69–70, 73–78 y 79–88) no aparece la palabra "ensayo". Nuevo: los 10 pesos de 1968 en aluminio (69–70) y alpaca (79–88) llevan "la alegoría de la libertad de Oudiné", no El Resero; canto estriado recto. Las fichas 11–12 (25 pesos 1968, bronce) dicen "Ensayo presentado por Casa de Moneda de la Nación". Usada también en serie 18.
 - Revisión 2026-12-16 (serie 19, investigación 1; sesión principal, caracteres 200.000–500.000; un agente, 0–100.000; por resumen): 10 pesos de 1968: n.º 69 y 70, aluminio, 2,04 y 2,05 g; n.º 79–88, alpaca, 5,15 / 5,14 / 5,15 / 5,15 / 5,15 / 5,15 / 5,28 / 5,29 / 5,25 / 5,28 g; todas de 25 mm y canto estriado recto; anverso con la Libertad de Oudiné; reverso "10 / PESOS", rama de laurel y 1968, dodecágono. Ninguna dice "ensayo". Ninguna ficha leída muestra El Resero ni la Casa de Tucumán. El lector corta el texto en 500.000 caracteres: las fichas siguientes no se vieron. Usada también en serie 19.
+- Revisión 2026-12-17 (serie 20, investigación 1; un agente, caracteres 0–300.000, y sesión principal, 300.000–400.000; por resumen): fichas 11–12 (25 pesos 1968, bronce, 6,2 g, 25,56 mm, "Muy Bueno", canto "dodecagonal liso" en la 12): "Ensayo presentado por Casa de Moneda de la Nación, como muestra para diseño de monedas de la línea Peso Moneda Nacional"; anverso con "25 / PESOS", "REPUBLICA ARGENTINA" y ramas de laurel con lazo; reverso con el perfil izquierdo de Sarmiento, "DOMINGO FAUSTINO SARMIENTO / * 1968 *" y gráfila de puntos. Fichas 49 (bronce) y 50 (cobre dorado): 6,2 g, 25,56 mm, "Excelente", clasificadas como acuñación; "la cabeza de perfil izquierdo de Sarmiento anciano". Sin grabador. Ninguna ficha de la Primera Moneda Patria de 1964–1968 en lo leído (caracteres 400.000–500.000 no releídos en esta sesión). Usada también en serie 20.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2643,6 +2646,7 @@ Formato de cada entrada:
 - Revisión 2026-12-15 (serie 17, agente de la ronda 1, por resumen, caracteres 0–100.000): 1 peso 1960 del 150.º aniversario, "AH# MN 1P 7B": "Acero enchapado en cuproníquel", canto "22 e/cm.", 6,5 g, 25,5 mm, 98.751.080 piezas, R1, cese 01/10/1974, desmonetización 29/03/1978; sin variantes. Usada también en serie 17 (pista).
 - Usada también en serie 18 (2026-12-16).
 - Usada también en serie 19 (2026-12-16).
+- Usada también en serie 20 (2026-12-17).
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -2839,6 +2843,7 @@ Formato de cada entrada:
 - Revisión 2026-12-15 (serie 17, investigación 1; abierta por la sesión principal desde su propia búsqueda, transcripción en lista): sin cambios en la fila "1 m$n" (1957; 01/10/1974; 29/03/1978), única de monedas de 1 m$n. Billetes de 5 m$n: (1) emisión 28/11/1935, cese 31/1/1965, desmonetización 1/7/1965; (2) emisión 23/5/1960, cese 31/1/1965, desmonetización 31/1/1975. Usada también en serie 17.
 - Revisión 2026-12-16 (serie 18, investigación 1; lectura web-fetch pedida por la sesión principal desde su propia búsqueda, filas reordenadas por el lector): monedas "5 m$n | 1961 | 12/04/1976 | 29/03/1978"; "10 m$n | 1962 | 12/07/1976 | 29/03/1978"; "25 m$n | 1964 | 12/07/1976 | 29/03/1978". Billetes: 5 m$n (1) 28/11/1935, cese 31/01/1965, desmonetización 01/07/1965; 5 m$n (2) 23/05/1960, 31/01/1965, 31/01/1975; 1000 m$n 21/12/1944, 01/07/1975, 29/03/1978. Monedas de 5 centavos del peso ley: emisión 18/05/1970. Usada también en serie 18.
 - Revisión 2026-12-16 (serie 19, investigación 1; sesión principal, por resumen): una sola fila de monedas de 10 m$n (1962; 12/07/1976; 29/03/1978), sin fila para la de 1966. Billetes de 10 m$n: (1) emisión 17/3/1936, cese 31/1/1965, desmonetización 1/7/1965; (2) 2/1/1943, 31/1/1965, 31/1/1975. Usada también en serie 19.
+- Revisión 2026-12-17 (serie 20; sesión principal, literal, copia del 16/12/2026): "25 m$n | 1964 | 12/07/1976 | 29/03/1978", fila única y sin nota de segundo diseño; billetes: 50 m$n (1) 10/9/1936, cese 30/3/1968, desmonetización 1/7/1975; 50 m$n (2) 2/1/1943, 1/7/1975, 29/3/1978; 100 m$n (1) 14/8/1936, 30/3/1968, 1/7/1975; 100 m$n (2) 23/12/1943, 1/7/1975, 29/3/1978. Usada también en serie 20.
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -4839,6 +4844,7 @@ Formato de cada entrada:
 - Usada también en serie 18 (2026-12-16).
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 0–200.000, citas en fragmentos): p. 26, Ley 12.155: prohibido al BCRA "Emitir billetes de denominaciones de 5 pesos moneda nacional y menores (moneda a cargo del Estado Nacional)"; p. 46, D-L 14.957/46: pasan a su cargo "los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor"; p. 87, D-L 13.126/57 publicado en el Boletín Oficial el 29/10/57; p. 90, función del Directorio: "Fijar los valores y características de los billetes y monedas subsidiarias que emita". Presidentes: Méndez Delfino 28/01/60–31/05/62; Pasman 31/05/62–10/12/62; Otero Monsegur 10/12/62–17/10/63; Elizalde 17/10/63–30/06/66; Micele 30/06–26/07/66 y 03/11–15/12/66; Tami 26/07–03/11/66; Bianchi 15/12/66–04/01/67; Real 04/01/67–25/06/69 (pp. 73–81).
 - Usada también en serie 19 (2026-12-16).
+- Usada también en serie 20 (2026-12-17).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5247,7 +5253,6 @@ Formato de cada entrada:
 - Consultada: 2026-11-25 (agentes de mercado y de comunidad, revisión de la serie 10)
 - Cita clave: solo el título del resultado de búsqueda; la página abre hoy un aviso de cierre del servicio (liquidación de la empresa), sin datos de la pieza.
 - Usada en: serie 10
-
 
 ### F-0493
 - Título: Argentina 1915, 1927, 1929 y 1936 5 centavos (páginas de la wiki)
@@ -5873,6 +5878,7 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 18, investigación 1; sesión principal, por resumen con citas): no menciona la moneda de 5 pesos ni la fragata. P. 16: iniciales "J.N." "pertenecientes al grabador Jorge Nicastro"; nota 13 (p. 22): "recientemente jubilado de la Casa de Moneda de la Nación", "hijo del maestro italiano Pietro Nicastro". Usada también en serie 18.
 - Revisión 2026-12-16 (serie 18, revisión): la copia https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/LaEsculturaMonedasyBilletes.pdf es la misma edición de mayo de 2006; tampoco nombra la moneda de 5 pesos ni la fragata.
 - Revisión 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, por resumen): El Resero, en la plazoleta de Mataderos desde 1934, frente al antiguo Mercado de la Carne, como símbolo del gaucho trabajador rural que abastecía de ganado a la ciudad y a los frigoríficos; nota 9: Emilio Sarniguet (Buenos Aires, 1887–1943), escultor animalista, "amante de los temas netamente argentinos". No menciona la Casa de Tucumán. Usada también en serie 19.
+- Revisión 2026-12-17 (serie 20; un agente, por resumen): no menciona la moneda de 25 pesos; nombra a Juan de Dios Rivera y a Pedro Venavídez como grabadores de las piezas de 1813 (pp. 6 y 20) y a Sarmiento por el billete de 50 pesos (p. 17). Usada también en serie 20.
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6222,6 +6228,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-30 (agentes de la ronda 1, nivel 4, y de la ronda 2; por resumen de la herramienta, cifras no literales)
 - Cita clave: 1 peso KM 57: 6,41 g, 25,5 mm, 1,5 mm, canto liso, "Coin ↑↓", "Nickel plated Steel"; tiradas 1957 118.100.000, 1958 118.200.000, 1959 237.700.000, 1960 75.050.000, 1961 76.900.000, 1962 30.010.000. 20 c KM 55: 4 g, 21 mm, 1,7 mm, liso, acero niquelado; 89.370.000 / 52.710.000 / 56.590.000 / 21.250.000 / 2.083.000 (1957–1961). 10 c KM 54: 3 g, 19 mm, 1,5 mm, liso, acero niquelado; 52.810.000 / 41.920.000 / 29.180.000 (1957–1959). 5 c KM 53 (1957–1959): "Copper-Nickel plated Steel", "Plain"; "Mintage 26,930,000 / 13,110,000 / 14,970,000".
 - Usada en: serie 16
+- Usada también en serie 20 (2026-12-17).
 
 ### F-0587
 - Título: Numista, ficha N# 3259, "50 Centavos 1957–1961" (KM 56)
@@ -6337,6 +6344,7 @@ Formato de cada entrada:
 - Usada también en serie 17 (2026-12-15).
 - Usada también en serie 18 (2026-12-16).
 - Usada también en serie 19 (2026-12-16).
+- Usada también en serie 20 (2026-12-17).
 
 ### F-0598
 - Título: Decreto-Ley 14.719/1957 (06/11/1957; BO 13/11/1957, n.º 18522, p. 1)
@@ -6699,6 +6707,7 @@ Formato de cada entrada:
 - Usada en: serie 17, temas/casa-de-moneda.md (clave para la serie 20)
 - Usada también en serie 18 (2026-12-16).
 - Usada también en serie 19 (2026-12-16).
+- Revisión 2026-12-17 (serie 20, investigación 1; sesión principal, cuatro lecturas, y un agente, dos; citas en fragmentos): p. 4, ficha: acero enchapado en cuproníquel, 6,5 g, 25,5 mm, canto dodecagonal liso, Casa de Moneda; 20.485.000 (1964), 14.884.000 (1965), 16.426.028 (1966), 15.734.000 (1967), 4.446.130 (1968), sin decir de dónde salen; sin variantes notables ni piezas escasas. Pp. 5–6: gestiones de la Asociación Numismática Argentina desde 1961, reunión con el Gerente del Tesoro en junio de 1962, nota en septiembre (10 pesos, con los cospeles en uso), Acta 155. P. 6: emitida "recién en octubre de 1964"; n. 8, Memoria de Hacienda 1964, t. II, p. 205: "se acuña también una nueva moneda de m$n. 25 con un diseño que se aparta de lo común"; n. 9, p. 207: "una moneda de forma dodecagonal y con un diámetro de 25,5 mm"; n. 10, Memoria del BCRA 1964, p. 94: "Con el propósito de integrar nuestro sistema monetario de manera que consulte mejor las necesidades del público"; n. 11, Revista Numismática Argentina n.º 43, p. 23: "un valor intermedio entre los circulantes por entonces de 10 y 50 pesos"; tres presidentes del BCRA entre la reunión y la emisión. Pp. 6–7: descripción oficial (Suplemento del Boletín Estadístico n.º 12, p. 3), discusión del anverso (Cunietti-Ferrando y Janson), punzón del anverso en el museo del BCRA, Catena (1983). No trata la moneda de Sarmiento. Usada también en serie 20.
 
 ### F-0633
 - Título: "El Sesquicentenario de Mayo, la memoria y la acción editorial", *Anuario del Instituto de Historia Argentina* n.º 10 (2010), pp. 137–163
@@ -6949,6 +6958,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-16 (sesión principal desde su propia búsqueda, por resumen)
 - Cita clave: "Sarmiento was President of the Nation between 1868 and 1874"; nació el 15/02/1811 en San Juan.
 - Usada en: serie 18
+- Usada también en serie 20 (2026-12-17).
 
 ### F-0658
 - Título: Comisión de Finanzas, Orden del Día n.º 2074 (Cámara de Diputados, período 123), expediente 7.923-D.-2004: billete o moneda con la fragata *Libertad*
@@ -7333,3 +7343,203 @@ Formato de cada entrada:
 - Consultada: 2026-12-17 (serie 19, revisión; dos agentes de la ronda 1, por resumen)
 - Cita clave: 50.733.000 y 36.588.000 (redondeo de los demás catálogos); acero niquelado, 4,9 g, 23 mm; sin variantes.
 - Usada en: serie 19
+
+### F-0696
+- Título: Numista, ficha N# 5190, "25 Pesos (First Issue of National Coinage in 1813)", 1964–1968 (KM 61)
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/5190
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, investigación 1; sesión principal y dos agentes, por resumen)
+- Cita clave: 20.485.000; 14.884.000; 16.426.028; 15.734.000; 4.446.130 (1964–1968); acero con baño de níquel, 6,5 g, 25,5 mm, 2 mm, canto liso, dodecagonal, "Medal alignment ↑↑"; KM 61 ("Previously KM#36"), CJ 275–279, Schön 61; pone el sol en el anverso y el sello en el reverso; desmonetizada el 1/01/1970 según la ficha; sin grabador ni variantes.
+- Usada en: serie 20
+
+### F-0697
+- Título: Foronum, catálogo, "25 pesos (Conmemorativa de la Primera Moneda Patria)" (n-1512)
+- Autor / institución: Foronum
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1512-25-pesos-conmemorativa-de-la-primera-moneda-patria
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, investigación 1; sesión principal y un agente, por resumen)
+- Cita clave: 20.485.000; 14.884.000; 16.426.000; 15.734.000; 4.448.000; 1964–1967 "Common", 1968 "Scarce" ("standout issue of the series"); acero enchapado en níquel, 6,45 g, 26,00 mm, 12 lados; UNC: USD 2,61 (1964), 7,72 (1965), 2,25 (1966), 3,56 (1967) y 14,44 (1968); rango general, USD 1,11 a 14,44; sin variantes ni notas.
+- Usada en: serie 20
+
+### F-0698
+- Título: Foronum, catálogo, "25 pesos (80 Aniversario de la Muerte de Domingo Faustino Sarmiento)" (n-1513)
+- Autor / institución: Foronum
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1513-25-pesos-80-aniversario-de-la-muerte-de-domingo-faustino-sarmiento
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
+- Cita clave: KM 63; 15.804.390 piezas, Buenos Aires; acero enchapado en níquel; 6,50 g; 26,00 mm; la da por redonda; "Very common"; sin grabador, canto ni variantes.
+- Usada en: serie 20
+
+### F-0699
+- Título: coinvarieties, "Argentina 1968 25 pesos KM-63"
+- Autor / institución: coinvarieties.com (wiki)
+- URL: https://coinvarieties.com/index.php/Argentina_1968_25_pesos_KM-63
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
+- Cita clave: 15.804.390 piezas; acero niquelado; 6,5 g; 25,5 mm; canto liso; agrega 4.446.130 piezas de 1968 del tipo corriente, KM 61.
+- Usada en: serie 20
+
+### F-0700
+- Título: coinscatalog.net, "25 Pesos 80th Anniversary Death of D. Faustino Sarmiento", KM 63
+- Autor / institución: coinscatalog.net (agregador)
+- URL: https://coinscatalog.net/argentina/coin-25-pesos-80th-anniversary-death-of-d-faustino-sarmiento-km-63-republic-decimal-coinage
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
+- Cita clave: 15.800.000 piezas; acero enchapado en níquel; 6,46 g; 26 mm; 2 mm; doce lados; canto liso; cabeza a la izquierda, "DOMINGO FAUSTINO SARMIENTO 1968"; valor sobre corona de laurel; sin grabador.
+- Usada en: serie 20
+
+### F-0701
+- Título: Numisquare, "25 pesos, pattern, Faustino Sarmiento 1968"
+- Autor / institución: Numisquare
+- URL: https://www.numisquare.com/25-pesos-pattern-faustino-sarmiento-1968-9403643260.html
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1; metal, peso y ventas exigen sesión iniciada)
+- Cita clave: ficha de un ensayo ("pattern") dodecagonal de 1968, Casa de Moneda, busto a la izquierda.
+- Usada en: serie 20
+
+### F-0702
+- Título: "La antigua moneda de $25 que vale una fortuna en el mercado de coleccionistas: quizás la tenés en tu casa"
+- Autor / institución: Equipo Audiencias Argentina, El Cronista (30/11/2023)
+- URL: https://www.cronista.com/informacion-gral/la-antigua-moneda-de-25-que-vale-una-fortuna-en-el-mercado-de-coleccionistas-quizas-la-tenes-en-tu-casa
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (divulgación)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
+- Cita clave: precio "entre $500 y $20.000" según Foronum y avisos de Mercado Libre "hasta $700.000"; 12 lados, 26 mm, 6,45 g; nombra una versión "imantada" de 1966 sin explicarla; no cita ventas cerradas.
+- Usada en: serie 20
+
+### F-0703
+- Título: "La antigua moneda argentina homenaje a Sarmiento que vale hasta $10.000 para los coleccionistas"
+- Autor / institución: Redacción El Cronista (13/12/2023)
+- URL: https://www.cronista.com/finanzas-mercados/la-antigua-moneda-argentina-homenaje-a-sarmiento-que-vale-hasta-10000-para-los-coleccionistas
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (divulgación)
+- Consultada: 2026-12-17 (serie 20, investigación 1; sesión principal y un agente, por resumen)
+- Cita clave: "sitios especializados" (enlaza uCoin), "$ 10.000"; "serie conmemorativa del 80 aniversario del fallecimiento de Domingo Faustino Sarmiento"; da cuproníquel, 23 mm y 5 g.
+- Usada en: serie 20
+
+### F-0704
+- Título: Foro de Numista, tema 102348 (25 pesos 1964 con los cuños girados)
+- Autor / institución: OBITV y ZacUK (Numista)
+- URL: https://pl.numista.com/forum/topic102348.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
+- Cita clave: 18/08/2020 y 22–23/10/2020: una pieza de 1964 con alineación de moneda en lugar de medalla; "so weird how this type of minting mistake can happen".
+- Usada en: serie 20
+
+### F-0705
+- Título: "First Patriotic Coins" (Google Arts & Culture)
+- Autor / institución: Museo Histórico y Numismático "Héctor Carlos Janson", BCRA
+- URL: https://artsandculture.google.com/story/first-patriotic-coins-museo-historico-y-numismatico-hector-carlos-janson/GwWB7KYbIQ2wJQ?hl=en
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (museo oficial)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
+- Cita clave: la Asamblea sancionó la ley el 13/04/1813; escudos de oro y reales de plata con peso, ley y valor del sistema español; sol radiante y sello de la Asamblea; el sol se asocia a Inti; en 1815, solo plata. No menciona la moneda de 25 pesos.
+- Usada en: serie 20
+
+### F-0706
+- Título: "First patriotic coin, counterfeit of unknown origin" (Google Arts & Culture)
+- Autor / institución: Museo Histórico y Numismático "Héctor Carlos Janson", BCRA
+- URL: https://artsandculture.google.com/asset/first-patriotic-coin-counterfeit-of-unknown-origin/7QGWsPi9EQhB4g
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (museo oficial)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
+- Cita clave: falsificación de los 8 reales de 1813, en plata, de origen desconocido, con "PROVINCIAS" escrito con B.
+- Usada en: serie 20
+
+### F-0707
+- Título: "Bicentenario de la Primera Moneda Patria"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/bicentenario-de-la-primera-moneda-patria
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
+- Cita clave: decreto de la Asamblea del 13/04/1813; ensayador José Antonio de la Sierra ("J"); ceca "PTS"; "8S"; "EN UNION Y LIBERTAD". No menciona la moneda de 25 pesos.
+- Usada en: serie 20
+
+### F-0708
+- Título: *La Casa de Moneda de Potosí durante las guerras por la Independencia* (ANH, 2014; 2.ª ed., Potosí, 2016)
+- Autor / institución: Arnaldo J. Cunietti-Ferrando
+- URL: https://monedasuruguay.com/bib/c/cunietti.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-17 (serie 20, investigación 1; sesión principal, caracteres 0–100.000, y agentes, 0–200.000 de 284.156; por resumen con fragmentos)
+- Cita clave: p. 19: ley del 13/04/1813, sello de la Asamblea "quitado el sol que lo encabeza"; p. 21: Belgrano entró en Potosí el 19/06/1813, primera rendición el 22, acuñación hasta el 18/11/1813; pp. 21–22: muchos autores creen que las leyendas quedaron trastocadas, "UNIDAS" testada en la faz del sol; p. 24, n. 14: canto laureado como el de las columnarias; pp. 21 y 41: cuños de Pedro Venavides; pp. 45–47: la "J" es José Antonio de Sierra, fundidor mayor que actuó como ensayador, y no Juan Palomo y Sierra, como sostuvo Ferrari (1963). Caracteres 100.000–200.000: "50 cuños de anverso" de 8 reales de 1813; error "PRORVINCIAS"; fino entre 883 y 885 milésimos; peso de la mayoría, "inferior a los 27 gramos".
+- Usada en: serie 20
+
+### F-0709
+- Título: Informe de coyuntura "Situación actual", diciembre de 1964
+- Autor / institución: Instituto de Desarrollo Económico y Social (IDES)
+- URL: https://publicaciones.ides.org.ar/sites/default/files/docs/2020/situacionactual-1-1964.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (documento de época)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
+- Cita clave: el costo de vida en la Capital Federal "creció en 23%" en los nueve primeros meses de 1964; mayoristas, "27,7%" en ocho meses; tipo de cambio "relativamente estable" en doce meses.
+- Usada en: serie 20
+
+### F-0710
+- Título: "Teacher's Day: 137th Anniversary of the Death of Domingo Faustino Sarmiento"
+- Autor / institución: Casa Rosada, Presidencia de la Nación
+- URL: https://www.casarosada.gob.ar/international/latest-news/51066-teacher-s-day-137th-anniversary-of-the-death-of-domingo-faustino-sarmiento
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-17 (serie 20, investigación 1; sesión principal, por resumen)
+- Cita clave: murió en 1888; el 11 de septiembre es el Día del Maestro por ese aniversario; presidente de 1868 a 1874; autor de *Facundo* (1845).
+- Usada en: serie 20
+
+### F-0711
+- Título: "Emisiones conmemorativas"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/emisiones-conmemorativas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
+- Cita clave: constancia negativa: la lista empieza en 1977–1978 (Ley 13.010, según el lector, y Mundial 1978) y no incluye ninguna de las monedas de 25 pesos.
+- Usada en: serie 20
+
+### F-0712
+- Título: Boletín Estadístico, noviembre de 1964 (publicado el 16/11/1964) y octubre de 1964 (14/10/1964)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/en/publicaciones/statistical-bulletin-november-1964/ ; PDF: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/BoletinEstadistico/boldat196411.pdf ; https://www.bcra.gob.ar/en/publicaciones/statistical-bulletin-october-1964/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (no leído)
+- Consultada: 2026-12-17 (serie 20, investigación 1; sesión principal y un agente)
+- Cita clave: el PDF de noviembre abre, pero es un escaneo: "This PDF is empty or contains no machine-readable text"; el de octubre no se abrió.
+- Usada en: serie 20
+
+### F-0713
+- Título: Censo mundial de NGC, Argentina, 25 pesos (S25P)
+- Autor / institución: Numismatic Guaranty Company
+- URL: https://ngccoin.com/census/world/argentina/sc-23/s25p
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
+- Cita clave: la categoría cubre solo las conmemorativas de 1994 en adelante; ninguna pieza de 1964–1968.
+- Usada en: serie 20
+
+### F-0714
+- Título: Objeto CM.449-1997, "Argentina, 25 pesos, 1968"
+- Autor / institución: The Fitzwilliam Museum, Cambridge
+- URL: https://data.fitzmuseum.cam.ac.uk/id/object/270101?format=txt
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (registro de museo)
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
+- Cita clave: solo denominación y año; no describe la pieza, que puede ser de cualquiera de los dos tipos.
+- Usada en: serie 20
+
+### F-0715
+- Título: "El Museo del Banco Central presenta la exposición 'Diseños y rarezas en las primeras monedas patrias'"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/noticias/el-museo-del-banco-central-presenta-la-exposicion-disenos-y-rarezas-en-las-primeras-monedas-patrias/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
+- Cita clave: piezas "acuñadas en 1813 y 1815 por las Provincias Unidas", del Museo Janson, en San Martín 216; sin cantidades.
+- Usada en: serie 20
