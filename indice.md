@@ -37,7 +37,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 | 17 | 1 peso Sesquicentenario de la Revolución de Mayo | 1960 | 274 | 1i+1r | 1i+1r | completa | monedas/1-peso-moneda-nacional/17-1-peso-25-de-mayo-1960.md |
 | 18 | 5 pesos Fragata Presidente Sarmiento | 1961–1968 | 289–295 | 1i+1r | 1i+1r | completa | monedas/1-peso-moneda-nacional/18-5-pesos-fragata-sarmiento-1961-1968.md |
 | 19 | 10 pesos "El Resero" y 10 pesos Sesquicentenario de la Independencia (1966) | 1962–1968 | 281–288 | 1i+1r | 1i+1r | completa | monedas/1-peso-moneda-nacional/19-10-pesos-resero-1962-1968.md |
-| 20 | 25 pesos Primera Moneda Patria y 25 pesos Sarmiento (1968) | 1964–1968 | 275–280 | 1i+1r | 1i | a revisar | monedas/1-peso-moneda-nacional/20-25-pesos-1964-1968.md |
+| 20 | 25 pesos Primera Moneda Patria y 25 pesos Sarmiento (1968) | 1964–1968 | 275–280 | 1i+1r | 1i+1r | completa | monedas/1-peso-moneda-nacional/20-25-pesos-1964-1968.md |
 
 ## 2. Peso ley 18.188 (1970–1983)
 

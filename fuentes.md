@@ -7483,7 +7483,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (documento de época)
 - Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
-- Cita clave: el costo de vida en la Capital Federal "creció en 23%" en los nueve primeros meses de 1964; mayoristas, "27,7%" en ocho meses; tipo de cambio "relativamente estable" en doce meses.
+- Cita clave: el costo de vida en la Capital Federal "creció en 23%" en los nueve primeros meses de 1964; mayoristas, "27,7%" en ocho meses; tipo de cambio "relativamente estable" en doce meses. Revisión 2026-12-17 (sesión principal): las dos alzas son contra "el mismo período del anterior", es decir, 1963 (pp. 33 y 34).
 - Usada en: serie 20
 
 ### F-0710
@@ -7593,7 +7593,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (informe de época)
 - Consultada: 2026-12-17 (serie 20, revisión; un agente, por resumen; 100.000 de 121.569 caracteres)
-- Cita clave: costo de vida, +29,2 % en 1967 y casi +28 % entre febrero de 1967 y febrero de 1968 (pp. 45 y 48); pan y harina, +20 % al por menor; "el salario real se ha deteriorado 8 %" (p. 49). Páginas del OCR.
+- Cita clave: costo de vida: promedio de 1967 contra el de 1966, +29,2 % (p. 45); diciembre de 1966 a diciembre de 1967, 27,4 %, contra 29 % en los doce meses anteriores (p. 21; releído por la sesión principal); casi +28 % entre febrero de 1967 y febrero de 1968 (p. 48); pan y harina, +20 % al por menor; "el salario real se ha deteriorado 8 %" (p. 49). Páginas del OCR.
 - Usada en: serie 20
 
 ### F-0721
