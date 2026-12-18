@@ -43,7 +43,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 
 | # | Serie | Años | Ref. orden (CJ) | Plan | Hechas | Estado | Archivo |
 |---|---|---|---|---|---|---|---|
-| 21 | 50, 20, 10, 5 y 1 centavos | 1970–1976 | 329–360 | 2i+1r | 1i | en investigación | monedas/2-peso-ley-18188/21-centavos-1970-1976.md |
+| 21 | 50, 20, 10, 5 y 1 centavos | 1970–1976 | 329–360 | 2i+1r | 2i | a revisar | monedas/2-peso-ley-18188/21-centavos-1970-1976.md |
 | 22 | 1 peso (1974–1976), 5 y 10 pesos Sol / Almirante Brown, Bicentenario de Brown (1977) | 1974–1978 | 319–328 | 1i+1r | — | pendiente | monedas/2-peso-ley-18188/22-1-5-10-pesos-1974-1978.md |
 | 23 | Campeonato Mundial de Fútbol 1978: 3000, 2000 y 1000 pesos plata; 100, 50 y 20 pesos | 1977–1978 | 297–304, 310–311, 317–318 | 1i+1r | — | pendiente | monedas/2-peso-ley-18188/23-mundial-1978.md |
 | 24 | 100, 50 y 20 pesos (Bicentenario de San Martín 1978, Centenario de la Conquista del Desierto 1979) | 1978–1981 | 305–309, 312–316 | 2i+1r | — | pendiente | monedas/2-peso-ley-18188/24-100-50-20-pesos-1978-1981.md |

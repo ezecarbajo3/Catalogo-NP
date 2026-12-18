@@ -7810,7 +7810,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 1, por resumen con citas)
-- Cita clave: cita la Ley 18.188 y "su Decreto Reglamentario 7.250/69"; la línea monetaria "a partir del 1° de enero de 1970". Trata las "monedas de curso legal alusivas al Campeonato Mundial de Fútbol del año 1978"; no menciona centavos.
+- Cita clave: "las disposiciones establecidas por la Ley 18.188 y su Decreto Reglamentario 7.250/69"; la línea monetaria "a partir del 1° de enero de 1970" (verificado por el auditor en la web). Fechas: comunicación de cobertura del 28/07/1980; pie de la hoja "1.7.80". Trata las "monedas de curso legal alusivas al Campeonato Mundial de Fútbol del año 1978"; no menciona centavos.
 - Usada en: serie 21
 
 ### F-0740
@@ -7820,7 +7820,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 (catálogo: solo pista)
 - Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 4, por resumen)
-- Cita clave: aluminio, 0,62 g, 15,74 mm, 1,5 mm de espesor, canto liso ("Plain"), "Coin alignment ↑↓", ceca Buenos Aires; tiradas 1970 54.568.115, 1971 44.644.000, 1972 92.430.000, 1973 29.515.000, 1974 5.162.000, 1975 3.840.000; desmonetizada el 28/12/1979; "Previously KM#39"; sin variantes ni comentarios. No cita fuente de las tiradas.
+- Cita clave: aluminio, 0,62 g, 15,74 mm, 1,5 mm de espesor, canto liso ("Plain"), "Coin alignment ↑↓", ceca Buenos Aires; tiradas 1970 54.568.115, 1971 44.644.000, 1972 92.430.000, 1973 29.515.000, 1974 5.162.000, 1975 3.840.000; desmonetizada el 28/12/1979; "Previously KM#39"; sin variantes ni comentarios. No declara la fuente de las tiradas; cada fila de año remite al número del catálogo de Janson (CJ). Cifras verificadas por el auditor en la web el 2026-12-18.
 - Usada en: serie 21 (pista)
 
 ### F-0741
@@ -7830,7 +7830,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): no
 - Nivel: 3
 - Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 3, por resumen)
-- Cita clave: cada una a USD 2,15 más 5,25 de envío, "Ungraded - Extremely Fine to About Uncirculated"; más de 10 disponibles de cada una; 27 vendidas del 20 c 1976 y 2 del 50 c 1975; sin mención de rareza ni de variantes.
+- Cita clave: título del 20 c: "VALUE WITH GRAIN SPRIG / WERT MIT KORNZWEIG" (según el auditor, que verificó el anuncio en la web el 2026-12-18; "Mehr als 10 verfügbar"); cada una a USD 2,15 más 5,25 de envío, "Ungraded - Extremely Fine to About Uncirculated"; más de 10 disponibles de cada una; 27 vendidas del 20 c 1976 y 2 del 50 c 1975; sin mención de rareza ni de variantes.
 - Usada en: serie 21
 
 ### F-0742
@@ -7851,4 +7851,14 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-18 (serie 21, investigación 2; agentes de las rondas 1 y 2)
 - Cita clave: constancia: la página existe, fechada el 14/12/1970, y enlaza el PDF boldat197012.pdf, que no apareció en ningún resultado de búsqueda y no se abrió (`pendientes-chrome.md`). Hay páginas iguales para los boletines mensuales de 1969 a 1973 y de 1976.
+- Usada en: serie 21 (constancia)
+
+### F-0744
+- Título: Decretos 7076/1969, 7224/1968 y 1725/1979 en argentina.gob.ar/normativa (constancia de búsqueda del Decreto 7.250/69)
+- Autor / institución: Presidencia de la Nación (Información Legislativa)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-190527/texto ; https://www.argentina.gob.ar/normativa/nacional/norma-186447/texto ; https://www.argentina.gob.ar/normativa/nacional/norma-190299/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: constancia negativa: aparecieron al buscar "7250/69" y no son el decreto reglamentario de la Ley 18.188. El 7076/1969 reglamenta la Ley 18.425 de promoción comercial ("La Secretaría de Estado de Industria y Comercio Interior será la autoridad de aplicación de la Ley N° 18.425"); el 7224/1968 trata de Letras del Tesoro; el 1725/1979 (BO 25/07/1979) es el estatuto de Casa de Moneda S.E. y no menciona la Ley 18.188 ni monedas.
 - Usada en: serie 21 (constancia)
