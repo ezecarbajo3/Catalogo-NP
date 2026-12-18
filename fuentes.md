@@ -7872,7 +7872,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4
 - Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 4, y sesión principal desde su propia búsqueda, por resumen)
-- Cita clave: Sjoelund pasa los e/cm de Janson a estrías totales con un diámetro de 2,1 cm (perímetro ≈ 6,597 cm): 26 e/cm ≈ 171,5 estrías; 21 ≈ 138,5; 42 ≈ 277,1; 17 ≈ 112,5. Sus monedas miden en promedio 2,083 cm y sus conteos "doen't really correspond to Jansen's findings"; tiene un 50 c de 1975 con 137 estrías y reborde grueso medio ("thick medium rim"); le faltan las tres piezas de Janson que considera raras y pide a otros que las cuenten. ArnoV: su 1974 "seems to be the 21 e/cm, i.e. appr. 137 reeds". En el hilo 133368, BCNumismatics propone hablar de estriado grueso y fino ("Coarse milling" / "Fine milling") porque contar es muy difícil; Sjoelund dice que contar por centímetro es impreciso. La tabla de conteos por año es una imagen (no legible).
+- Cita clave: Sjoelund pasa los e/cm de Janson a estrías totales con un diámetro de 2,1 cm (perímetro ≈ 6,597 cm): 26 e/cm ≈ 171,5 estrías; 21 ≈ 138,5; 42 ≈ 277,1; 17 ≈ 112,5. Sus monedas miden en promedio 2,083 cm y sus conteos "doen't really correspond to Jansen's findings"; tiene un 50 c de 1975 con 137 estrías y reborde grueso medio ("thick medium rim"); le faltan las tres piezas de Janson que considera raras y pide a otros que las cuenten. ArnoV: su 1974 "seems to be the 21 e/cm, i.e. appr. 137 reeds" (no dice si contó las estrías). En el hilo 133368, BCNumismatics propone hablar de estriado grueso y fino ("Coarse milling" / "Fine milling") porque contar es muy difícil; Sjoelund dice que contar por centímetro es impreciso. La tabla de conteos por año es una imagen (no legible).
 - Usada en: serie 21
 
 ### F-0746
@@ -7882,7 +7882,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 (catálogo: solo pista)
 - Consultada: 2026-12-18 (serie 21, revisión; sesión principal desde su propia búsqueda, por resumen; también el agente de nivel 4)
-- Cita clave: bronce de aluminio (Cu 92, Al 8), 4,35 g, 20,5 mm, 1,6 mm, "Coin alignment ↑↓", canto estriado. Tiradas: 1970 56.103.729 (CJ 329); 1971 34.947.000 (330); 1972 40.960.000 (331); 1973 59.472.124 (332); 1974 64.063.000 (333.1, fino 26 e/cm; 333.2, grueso 21 e/cm, sin tirada); 1975 64.859.000 (334.1, fino 42 e/cm; 334.2, medio 21 e/cm, y 334.3, grueso 17 e/cm, sin tirada); 1976 9.768.000 (335, grueso 21 e/cm); 1970–1973 fino 26 e/cm. Porcentaje de usuarios que la tienen: 43, 26, 28, 34 y 30 % en las fechas comunes; 333.2 4 %, 334.2 3 %, 334.3 1,4 %, 1976 9 %. "Demonetized 28 December 1979"; "Present in the 1970 Argentina Coin Set (S7013)".
+- Cita clave: bronce de aluminio (Cu 92, Al 8), 4,35 g, 20,5 mm, 1,6 mm, "Coin alignment ↑↓", canto estriado. Tiradas: 1970 56.103.729 (CJ 329); 1971 34.947.000 (330); 1972 40.960.000 (331); 1973 59.472.124 (332); 1974 64.063.000 (333.1, fino 26 e/cm; 333.2, grueso 21 e/cm, sin tirada); 1975 64.859.000 (334.1, fino 42 e/cm; 334.2, medio 21 e/cm, y 334.3, grueso 17 e/cm, sin tirada); 1976 9.768.000 (335, grueso 21 e/cm); 1970–1973 fino 26 e/cm. Porcentaje de usuarios que la tienen: 43, 26, 28, 34 y 30 % en 1970–1974 (canto fino) y 27 % en 1975 (fino); 333.2 4 %, 334.2 3 %, 334.3 1,4 %, 1976 9 %. "Demonetized 28 December 1979"; "Present in the 1970 Argentina Coin Set (S7013)".
 - Usada en: serie 21 (pista)
 
 ### F-0747
