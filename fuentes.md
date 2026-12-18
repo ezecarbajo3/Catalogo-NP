@@ -2528,6 +2528,7 @@ Formato de cada entrada:
 - Revisión 2026-12-17 (serie 20, investigación 1; un agente, caracteres 0–300.000, y sesión principal, 300.000–400.000; por resumen): fichas 11–12 (25 pesos 1968, bronce, 6,2 g, 25,56 mm, "Muy Bueno", canto "dodecagonal liso" en la 12): "Ensayo presentado por Casa de Moneda de la Nación, como muestra para diseño de monedas de la línea Peso Moneda Nacional"; anverso con "25 / PESOS", "REPUBLICA ARGENTINA" y ramas de laurel con lazo; reverso con el perfil izquierdo de Sarmiento, "DOMINGO FAUSTINO SARMIENTO / * 1968 *" y gráfila de puntos. Fichas 49 (bronce) y 50 (cobre dorado): 6,2 g, 25,56 mm, "Excelente", clasificadas como acuñación; "la cabeza de perfil izquierdo de Sarmiento anciano". Sin grabador. Ninguna ficha de la Primera Moneda Patria de 1964–1968 en lo leído (caracteres 400.000–500.000 no releídos en esta sesión). Usada también en serie 20.
 - Revisión 2026-12-17 (serie 20, revisión; sesión principal, caracteres 0–100.000, dos lecturas; agentes, 100.000–500.000; por resumen): ninguna otra ficha de 25 pesos m$n además de las 11, 12, 49 y 50; el lector corta las 32–38. Ficha 12: "Canto dodecagonal liso. Reverso moneda."; en la 11 el texto se corta en el canto. Ficha 49: "Canto dodecagonal liso".
 - Revisión 2026-12-18 (serie 21, investigación 1; agentes de las rondas 1 y 2, por resumen; tramos 0–100.000, ≈400.000 y ≈450.000): ficha del ensayo de 1 peso 1975 (ítem 13): "Las primeras monedas se emitieron en los valores de 1 a 50 centavos" y después las de 1, 5, 10, 50 y 100 pesos ley; vigencia "por decreto N° 7250/69"; ninguna ficha de ensayos de 1 a 50 centavos de 1969–1976.
+- Detalle 2026-12-18 (agente de la ronda 1, nivel 1, por resumen): la ficha del ensayo de 1 peso 1975 lo da como "Acuñación" de la Casa de Moneda de la Nación.
 - Usada también en serie 21 (2026-12-18).
 
 ### F-0232
@@ -5576,6 +5577,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-27 (agente auditor de la serie 12, lectura web)
 - Cita clave (paráfrasis): el peso ley reemplazó al peso moneda nacional desde el 1/01/1970; la Ley 18.188 es de abril de 1969.
 - Usada en: serie 12
+- Revisión 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 2, por resumen): da 1 c de aluminio, 16 mm; 5 c 18 mm; 10 c de latón, 17 mm; 20 c 19 mm; 50 c 21 mm; anverso "Liberty"; según el agente, fecha la salida del 10 c el 1/01/1970; cita Krause 1991, Pick 1994 y Silveyra–Lozano–Díaz, *Falsificación de moneda* (2001).
 - Usada también en serie 21 (2026-12-18).
 
 ### F-0523
@@ -7667,6 +7669,7 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 2, y relectura web-fetch de la sesión principal, por resumen con fragmentos literales)
 - Cita clave: nota 3 (p. 4): la Ley 18.188 no fijó las características de las monedas; las da la Memoria del BCRA de 1969 (p. 89): anverso "la efigie de la Libertad", reverso "el valor en números y el año de acuñación"; la rama de laurel no figura en la Memoria pero se mantuvo. P. 6: el reverso del 1 peso de 1974 "continúa el diseño de las monedas fraccionarias que venían acuñándose desde 1970". No da metal, autor, fechas ni tiradas de los centavos.
+- Detalle 2026-12-18 (misma lectura de la sesión principal, por resumen): el reverso del 1 peso de 1974 lleva el valor, la rama de laurel a la izquierda y el año en el exergo.
 - Usada en: serie 21
 
 ### F-0727
@@ -7677,6 +7680,7 @@ Formato de cada entrada:
 - Nivel: 4
 - Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 4, por resumen)
 - Cita clave: "In 1970, coins were introduced in denominations of 1, 5, 10, 20 and 50 centavos"; retiradas en octubre de 1979. 1 c 0,6 g, 15,5 mm, aluminio, liso; 5 c 0,89 g, 16 mm, aluminio, liso; 10 c 2 g, 16,5 mm, bronce de aluminio, estriado; 20 c 2,94 g, 18,5 mm; 50 c 4,11 g, 20,5 mm (bronce de aluminio, estriado). Sin fuentes citadas, tiradas, variantes ni autor.
+- Detalle 2026-12-18 (mismo agente): da el 20 c y el 50 c como de bronce de aluminio y canto estriado.
 - Usada en: serie 21
 
 ### F-0728
@@ -7697,6 +7701,7 @@ Formato de cada entrada:
 - Nivel: catálogo (solo pista)
 - Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: 1 c KM 64 aluminio, 15,74 mm, 0,62 g, liso; 5 c KM 65 aluminio, 16,63 mm, 0,98 g, liso; 10 c KM 66 bronce de aluminio, 16,5 mm, 2,00 g, estriado; 20 c KM 67, 18,75 mm, 3,07 g; 50 c KM 68, 21,0 mm, 4,35 g; reverso con "ramita de grano". Sin eje, tiradas ni grabador.
+- Detalle 2026-12-18 (mismo agente): 20 c y 50 c de bronce de aluminio, canto estriado.
 - Usada en: serie 21
 
 ### F-0730
