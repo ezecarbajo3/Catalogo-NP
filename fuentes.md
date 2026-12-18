@@ -2527,6 +2527,8 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 19, investigación 1; sesión principal, caracteres 200.000–500.000; un agente, 0–100.000; por resumen): 10 pesos de 1968: n.º 69 y 70, aluminio, 2,04 y 2,05 g; n.º 79–88, alpaca, 5,15 / 5,14 / 5,15 / 5,15 / 5,15 / 5,15 / 5,28 / 5,29 / 5,25 / 5,28 g; todas de 25 mm y canto estriado recto; anverso con la Libertad de Oudiné; reverso "10 / PESOS", rama de laurel y 1968, dodecágono. Ninguna dice "ensayo". Ninguna ficha leída muestra El Resero ni la Casa de Tucumán. El lector corta el texto en 500.000 caracteres: las fichas siguientes no se vieron. Usada también en serie 19.
 - Revisión 2026-12-17 (serie 20, investigación 1; un agente, caracteres 0–300.000, y sesión principal, 300.000–400.000; por resumen): fichas 11–12 (25 pesos 1968, bronce, 6,2 g, 25,56 mm, "Muy Bueno", canto "dodecagonal liso" en la 12): "Ensayo presentado por Casa de Moneda de la Nación, como muestra para diseño de monedas de la línea Peso Moneda Nacional"; anverso con "25 / PESOS", "REPUBLICA ARGENTINA" y ramas de laurel con lazo; reverso con el perfil izquierdo de Sarmiento, "DOMINGO FAUSTINO SARMIENTO / * 1968 *" y gráfila de puntos. Fichas 49 (bronce) y 50 (cobre dorado): 6,2 g, 25,56 mm, "Excelente", clasificadas como acuñación; "la cabeza de perfil izquierdo de Sarmiento anciano". Sin grabador. Ninguna ficha de la Primera Moneda Patria de 1964–1968 en lo leído (caracteres 400.000–500.000 no releídos en esta sesión). Usada también en serie 20.
 - Revisión 2026-12-17 (serie 20, revisión; sesión principal, caracteres 0–100.000, dos lecturas; agentes, 100.000–500.000; por resumen): ninguna otra ficha de 25 pesos m$n además de las 11, 12, 49 y 50; el lector corta las 32–38. Ficha 12: "Canto dodecagonal liso. Reverso moneda."; en la 11 el texto se corta en el canto. Ficha 49: "Canto dodecagonal liso".
+- Revisión 2026-12-18 (serie 21, investigación 1; agentes de las rondas 1 y 2, por resumen; tramos 0–100.000, ≈400.000 y ≈450.000): ficha del ensayo de 1 peso 1975 (ítem 13): "Las primeras monedas se emitieron en los valores de 1 a 50 centavos" y después las de 1, 5, 10, 50 y 100 pesos ley; vigencia "por decreto N° 7250/69"; ninguna ficha de ensayos de 1 a 50 centavos de 1969–1976.
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2846,6 +2848,8 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 18, investigación 1; lectura web-fetch pedida por la sesión principal desde su propia búsqueda, filas reordenadas por el lector): monedas "5 m$n | 1961 | 12/04/1976 | 29/03/1978"; "10 m$n | 1962 | 12/07/1976 | 29/03/1978"; "25 m$n | 1964 | 12/07/1976 | 29/03/1978". Billetes: 5 m$n (1) 28/11/1935, cese 31/01/1965, desmonetización 01/07/1965; 5 m$n (2) 23/05/1960, 31/01/1965, 31/01/1975; 1000 m$n 21/12/1944, 01/07/1975, 29/03/1978. Monedas de 5 centavos del peso ley: emisión 18/05/1970. Usada también en serie 18.
 - Revisión 2026-12-16 (serie 19, investigación 1; sesión principal, por resumen): una sola fila de monedas de 10 m$n (1962; 12/07/1976; 29/03/1978), sin fila para la de 1966. Billetes de 10 m$n: (1) emisión 17/3/1936, cese 31/1/1965, desmonetización 1/7/1965; (2) 2/1/1943, 31/1/1965, 31/1/1975. Usada también en serie 19.
 - Revisión 2026-12-17 (serie 20; sesión principal, literal, copia del 16/12/2026): "25 m$n | 1964 | 12/07/1976 | 29/03/1978", fila única y sin nota de segundo diseño; billetes: 50 m$n (1) 10/9/1936, cese 30/3/1968, desmonetización 1/7/1975; 50 m$n (2) 2/1/1943, 1/7/1975, 29/3/1978; 100 m$n (1) 14/8/1936, 30/3/1968, 1/7/1975; 100 m$n (2) 23/12/1943, 1/7/1975, 29/3/1978. Usada también en serie 20.
+- Revisión 2026-12-18 (serie 21, investigación 1; lectura web-fetch de la sesión principal desde un resultado de su propia búsqueda, por resumen del lector con la tabla completa): tabla "Peso Ley (Ley 18.188)": 1 c 01/01/1970, 5 c 18/05/1970, 10 c 01/12/1970, 20 c 18/05/1970, 50 c 01/01/1970, todas con cese 31/10/1979 y desmonetización 28/12/1979; 1 $ ley 01/10/1974, 5 $ 12/04/1976, 10 $ 12/07/1976, 50 y 100 $ agosto de 1978 (la de 100 impresa "01/0871978"), cese 02/01/1984 y desmonetización 30/03/1984. La introducción fecha la Ley 18.188 el 5/04/1969.
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -5541,6 +5545,7 @@ Formato de cada entrada:
 - Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 2, paráfrasis con citas parciales): sin entradas de 1940 ni 1941; 1942, máquinas calcográficas y billetes grabados en acero, fabricados en Inglaterra, a un color; 1944, edificio en terrenos fiscales de Puerto Nuevo (hoy Retiro); 1946, contrata técnicos y artistas europeos para formar personal y lograr independencia de establecimientos extranjeros: "Mario Baiardi, Pietro Nicastro, Volumnio Cerichelli y Renato Garrasi"; 1948, Primer Plan Quinquenal, "se cambia el sistema de impresión calcográfica húmeda por seca"; 1949, "La Casa imprime los primeros sellos postales calcográficos"; 1950, "Se imprime en huecograbado el primer billete diseñado en Casa de Moneda" (50 centavos, alusivo a la Constitución de 1949, verificado por el auditor) y Baiardi diseña una moneda conmemorativa con San Martín anciano; 1952, primer billete de 1 peso diseñado e impreso íntegramente en la Casa. No menciona Bazor ni el bronce de aluminio. Usada también en serie 14.
 - Revisión 2026-11-29 (serie 15, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, literal): 1950: "Ese mismo año se acuña la primera moneda conmemorativa confeccionada por Mario Baiardi que porta la figura de San Martín anciano, de perfil y vistiendo levita."; 1952: primer billete hecho íntegramente en la Casa (1 peso m$n, "circuló a partir de 1952"); 1954: máquina guillocheadora "KAEMPF" modelo "NOVA", alemana. Sin entradas de 1947, 1951, 1953, 1955, 1956 ni 1957; no menciona monedas de acero. Usada también en serie 15.
 - Usada también en serie 18 (2026-12-16).
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0520
 - Título: Argentina 50 centavos 1941 (KM 39), ficha de catálogo con foto de NumisCorner (coin5761)
@@ -5571,6 +5576,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-27 (agente auditor de la serie 12, lectura web)
 - Cita clave (paráfrasis): el peso ley reemplazó al peso moneda nacional desde el 1/01/1970; la Ley 18.188 es de abril de 1969.
 - Usada en: serie 12
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0523
 - Título: Argentina 1947 2 centavos
@@ -5881,6 +5887,8 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 18, revisión): la copia https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/LaEsculturaMonedasyBilletes.pdf es la misma edición de mayo de 2006; tampoco nombra la moneda de 5 pesos ni la fragata.
 - Revisión 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, por resumen): El Resero, en la plazoleta de Mataderos desde 1934, frente al antiguo Mercado de la Carne, como símbolo del gaucho trabajador rural que abastecía de ganado a la ciudad y a los frigoríficos; nota 9: Emilio Sarniguet (Buenos Aires, 1887–1943), escultor animalista, "amante de los temas netamente argentinos". No menciona la Casa de Tucumán. Usada también en serie 19.
 - Revisión 2026-12-17 (serie 20; un agente, por resumen): no menciona la moneda de 25 pesos; nombra a Juan de Dios Rivera y a Pedro Venavídez como grabadores de las piezas de 1813 (pp. 6 y 20) y a Sarmiento por el billete de 50 pesos (p. 17). Usada también en serie 20.
+- Revisión 2026-12-18 (serie 21, investigación 1; agente de la ronda 2, por resumen): p. 14: "En enero de 1970 la línea monetaria Pesos Moneda Nacional fue remplazada por los Pesos Ley 18.188, renovándose el diseño de monedas y billetes." Adelma Cabrera, reverso del billete de 5 pesos ley (1971, p. 17) y billetes de 500 y 1.000 pesos (1972 y 1973, notas de p. 22). No nombra autor de las monedas de centavos.
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6034,6 +6042,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 1, por resumen; relectura web-fetch pedida por la sesión principal desde su propia búsqueda, texto crudo, citas literales cortas)
 - Cita clave: "a partir del 1° de enero de 1970 el Banco Central ha emitido billetes y monedas que conforman la actual" / "línea monetaria, cuya unidad es el peso." Cita la Ley 18.188 y el Decreto Reglamentario 7.250/69. No menciona "moneda nacional", centavos, cese de curso legal, desmonetización, retiro ni canje.
 - Usada en: serie 15
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0568
 - Título: Comunicación "A" 2 (01/07/1980), CIRMO 1 - 1, texto ordenado "Circulación monetaria" (con hojas reemplazadas hasta el 25/11/1981)
@@ -6044,6 +6053,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (lectura web-fetch pedida por la sesión principal desde su propia búsqueda, texto crudo, citas literales cortas)
 - Cita clave: punto I igual a la "A" 20 (línea del peso desde el 1/01/1970); II.2: "Corresponde retirar de circulación y remitir al Banco Central, para su canje y anulación, las" / "monedas alteradas y los billetes con inscripciones, figuras o leyendas." No menciona "moneda nacional", centavos, cese de curso legal ni desmonetización.
 - Usada en: serie 15
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0569
 - Título: Comunicación "A" 71 (25/11/1981), CIRMO 1 - 1 — puesta en circulación del billete de $ 1.000.000
@@ -6089,6 +6099,7 @@ Formato de cada entrada:
 - Usada en: serie 15
 - Revisión 2026-11-30 (serie 15, revisión): una reseña de las XXXVII Jornadas las fecha el 19–20/08/2017 y da otro título al trabajo de Madonna; ver F-0578.
 - Revisión 2026-12-16 (serie 18, investigación 1; sesión principal, por resumen): p. 4, el San Martín del peso ley, "obra del conocido grabador Jorge Nicastro", con "JN" bajo el cuello; no trata la moneda de 5 pesos de 1961. Usada también en serie 18.
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0573
 - Título: coinvarieties — "Argentina 1950 50 centavos KM 43"
@@ -6150,6 +6161,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-30 (agente de la ronda 2; lectura por resumen)
 - Cita clave (por resumen): Jornadas del 19 y 20 de agosto de 2017; reseña del trabajo de J. Madonna "Novedades en amonedaciones en pesos moneda nacional y pesos ley 18.188" (emisiones 1950–1981): criterio jurídico de "anverso", dificultad para obtener documentación oficial, datos reconstruidos "a partir de otras fuentes del BCRA". No es el *Jornario*.
 - Usada en: serie 15
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0579
 - Título: "Historia del último retrato de San Martín" (30/10/2020)
@@ -6347,6 +6359,7 @@ Formato de cada entrada:
 - Usada también en serie 18 (2026-12-16).
 - Usada también en serie 19 (2026-12-16).
 - Usada también en serie 20 (2026-12-17).
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0598
 - Título: Decreto-Ley 14.719/1957 (06/11/1957; BO 13/11/1957, n.º 18522, p. 1)
@@ -7645,3 +7658,133 @@ Formato de cada entrada:
 - Consultada: 2026-12-17 (serie 20, revisión; un agente, por resumen)
 - Cita clave: 15.804.390 piezas; dodecagonal; "Nickel-clad Steel"; 6,5 g; 25,5 mm; 2 mm; sin grabador ni precio.
 - Usada en: serie 20
+
+### F-0726
+- Título: Pezzano, L., "El sol de las primeras monedas patrias en las emisiones de la denominada ley 18.188", *El Reverso* n.º 81, año 14 (abril de 2023), pp. 3–7
+- Autor / institución: Luciano Pezzano; Centro Filatélico y Numismático de San Francisco (Córdoba)
+- URL: https://monedasuruguay.com/bib/rev/rev081.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 2, y relectura web-fetch de la sesión principal, por resumen con fragmentos literales)
+- Cita clave: nota 3 (p. 4): la Ley 18.188 no fijó las características de las monedas; las da la Memoria del BCRA de 1969 (p. 89): anverso "la efigie de la Libertad", reverso "el valor en números y el año de acuñación"; la rama de laurel no figura en la Memoria pero se mantuvo. P. 6: el reverso del 1 peso de 1974 "continúa el diseño de las monedas fraccionarias que venían acuñándose desde 1970". No da metal, autor, fechas ni tiradas de los centavos.
+- Usada en: serie 21
+
+### F-0727
+- Título: "Peso Ley 18188" (monedas)
+- Autor / institución: billetesargentinos.com.ar (sitio de aficionado)
+- URL: https://www.billetesargentinos.com.ar/monedas/en_peso_ley.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: "In 1970, coins were introduced in denominations of 1, 5, 10, 20 and 50 centavos"; retiradas en octubre de 1979. 1 c 0,6 g, 15,5 mm, aluminio, liso; 5 c 0,89 g, 16 mm, aluminio, liso; 10 c 2 g, 16,5 mm, bronce de aluminio, estriado; 20 c 2,94 g, 18,5 mm; 50 c 4,11 g, 20,5 mm (bronce de aluminio, estriado). Sin fuentes citadas, tiradas, variantes ni autor.
+- Usada en: serie 21
+
+### F-0728
+- Título: Foronum, catálogo: "20 centavos" (FO 37, KM 67) y categoría 48 "Peso Law 18188"
+- Autor / institución: Foronum (catálogo comunitario; solo pista)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-37-20-centavos ; https://en.foronum.com/coins-catalog/argentina/categoria-48-peso-law-18188
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: tiradas del 20 c: 1970 27.029.126; 1971 32.210.714; 1972 219.861; 1973 9.675.618; 1974 41.024.281; 1975 26.540.000; 1976 957.958; 3,07 g, 18,75 mm. Categoría: KM 64 (1 c, 1970–1975), KM 65 (5 c, 1970–1975), KM 66 (10 c, 1970–1976), KM 67 (20 c, 1970–1976), KM 68 (50 c, 1970–1976); menciona cospeles de cobre-aluminio y de acero inoxidable sin asignarlos. Comentarios vacíos.
+- Usada en: serie 21
+
+### F-0729
+- Título: worldcoinsinfo, "Pesos 1970–1983 argentinos"
+- Autor / institución: worldcoinsinfo.com (agregador; solo pista)
+- URL: https://worldcoinsinfo.com/es/paginas/pesos-1970-1983-argentinos.html
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: 1 c KM 64 aluminio, 15,74 mm, 0,62 g, liso; 5 c KM 65 aluminio, 16,63 mm, 0,98 g, liso; 10 c KM 66 bronce de aluminio, 16,5 mm, 2,00 g, estriado; 20 c KM 67, 18,75 mm, 3,07 g; 50 c KM 68, 21,0 mm, 4,35 g; reverso con "ramita de grano". Sin eje, tiradas ni grabador.
+- Usada en: serie 21
+
+### F-0730
+- Título: collectorskey.com, "1970 10 centavos" (peso ley)
+- Autor / institución: collectorskey.com (agregador; solo pista)
+- URL: https://collectorskey.com/world-coins/argentina/peso/peso-ley/1970-10-centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: bronce de aluminio, 2 g, 16,5 mm, eje de medalla, tirada 331.311.277, KM 66; "No additional varieties recorded".
+- Usada en: serie 21
+
+### F-0731
+- Título: Greysheet, fichas "1970 CJ#343 Edge fine with 26 e/cm 10 Centavos" (gsid 236007), "1974 CJ#333.1" (gsid 236029) y "1974 CJ#333.2 Edge thick with 21 e/cm 50 Centavos" (gsid 236030), y "1970 1 centavo KM 64" (gsid 235995, CJ 355 según el título)
+- Autor / institución: Greysheet (guía de precios; espejo de la numeración CJ; solo pista)
+- URL: https://beta.greysheet.com/prices/item/1970-10-centavos-world-coins-km-66-236007/gsid/236007 ; https://beta.greysheet.com/prices/item/1974-50-centavos-world-coins-km-68-236029/gsid/236029 ; https://beta.greysheet.com/prices/item/1974-50-centavos-world-coins-km-68-236030/gsid/236030 ; https://beta.greysheet.com/prices/item/1970-1-centavo-world-coins-km-64-235995/gsid/235995
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (guía de mercado; los datos de variante vienen del catálogo CJ, solo pista)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agentes de las rondas 1 y 2, nivel 3, por resumen; gsid 236029 y 235995 solo por el título en la búsqueda)
+- Cita clave: "CJ#343 … Edge fine with 26 e/cm" (10 c 1970; 2 g, 16,5 mm); "CJ#333.2 Edge thick with 21 e/cm" (50 c 1974; 4,35 g, 20,5 mm); CJ 333.1 = canto fino de 26 e/cm. Precios por grado detrás de suscripción.
+- Usada en: serie 21
+
+### F-0732
+- Título: coinscatalog.net, "50 Centavos Capped Liberty KM# 68" (reform coinage 1970–1983)
+- Autor / institución: coinscatalog.net (agregador; solo pista)
+- URL: https://coinscatalog.net/argentina/coin-50-centavos-capped-liberty-km-68-reform-coinage-1970-1983
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (solo pista)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: tiradas KM 68: 1970 56.100.000; 1971 34.950.000; 1972 40.960.000; 1973 59.470.000; 1974 64.060.000; 1975 64.860.000; 1976 9.768.000; valores de catálogo iguales para todos los años, sin notas de rareza.
+- Usada en: serie 21
+
+### F-0733
+- Título: Numisquare, "50 centavos 1970–1976"
+- Autor / institución: Numisquare (agregador de subastas)
+- URL: https://www.numisquare.com/50-centavos-1970-1976-6784359430.html?lang=en
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: referencias KM 68, CJ 329 a 335, Schön 68; historial de ventas oculto detrás de registro (constancia).
+- Usada en: serie 21
+
+### F-0734
+- Título: eBay (Alemania), anuncio de 10 centavos 1970 de Argentina
+- Autor / institución: vendedor particular en eBay
+- URL: https://www.ebay.de/itm/226710025531
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (plataforma; solo presencia)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: 10 c 1970 de bronce de aluminio a USD 3,50 con envío gratis; "Ungraded – Uncirculated" en el título y "Circulated" en la ficha.
+- Usada en: serie 21
+
+### F-0735
+- Título: "Por la depreciación, la Argentina tuvo efímeras líneas monetarias"
+- Autor / institución: *La Nación* (Buenos Aires)
+- URL: https://lanacion.com.ar/economia/por-la-depreciacion-la-argentina-tuvo-efimeras-lineas-monetarias-nid58208
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual, no de época)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agentes de la ronda 1, niveles 2 y 4, por resumen)
+- Cita clave: 1 peso ley por 100 m$n; convivencia de billetes viejos y nuevos, gente que siguió contando en moneda vieja; "Los precios 'no entraban' para hacer los cálculos"; billetes de 1.000, 5.000 y 10.000 m$n junto a los de 10, 50 y 100 pesos ley hasta 1975. Trata billetes, no monedas.
+- Usada en: serie 21
+
+### F-0736
+- Título: "Cuántos ceros le sacó Argentina a su moneda"
+- Autor / institución: *MDZ* (Mendoza)
+- URL: https://www.mdzol.com/dinero/cuantos-ceros-le-saco-argentina-su-moneda-n1581876
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual)
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: 1 peso ley = 100 m$n, bajo el gobierno de facto de Onganía; la línea llegó a billetes de 1.000.000 de pesos ley. No menciona monedas.
+- Usada en: serie 21
+
+### F-0737
+- Título: BCRA, *Memoria anual 1971* (página "Annual Report 1971" y PDF mem1971.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/en/publicaciones/annual-report-1971/ ; PDF: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Memorias/mem1971.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 2)
+- Cita clave: constancia: el PDF es un escaneo sin texto legible por máquina; no se extrajo nada. La página de 1970 (https://www.bcra.gob.ar/en/publicaciones/annual-report-1970/) enlaza mem1970.pdf, no abierto; la de 1973 también existe.
+- Usada en: serie 21
+
+### F-0738
+- Título: *Memoria BCRA. Directorio y Legislación 1935–2025*
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Memoria-BCRA-Directorio-y-Legislacion-1935-2025.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 2, caracteres 0–200.000 de ≈465.000, por resumen)
+- Cita clave: el índice remite a "Billetes y monedas | Emisiones anteriores" en p. 203, dentro de "Los signos monetarios hasta 2025" (p. 202); el tramo leído (directorios 1949–1982; leyes 13.571, 18.061, 20.539 y decretos-ley 13.126/57 y 13.127/57) no trata monedas de centavos ni el cese de 1979. Decreto-ley 13.126/57, p. 92: el Banco es "el encargado exclusivo de la emisión de billetes y monedas subsidiarias".
+- Usada en: serie 21
