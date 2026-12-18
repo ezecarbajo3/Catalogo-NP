@@ -308,6 +308,7 @@ Formato de cada entrada:
 - Revisión 2026-11-27 (serie 13, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, literal): p. 10: la Memoria del BCRA de 1939 "aconsejó la emisión de nuevas piezas de uno y dos centavos de un tamaño más reducido para facilitar su uso"; "En 1939 se emitieron nuevas monedas de 1 y 2 centavos que en su anverso llevaban el Escudo Nacional simple y en el reverso, el nominal entre laureles"; "comenzaron a circular recién al finalizar el año"; Decreto 29.159 "disponiendo la emisión de monedas de 1, 2 y 50 centavos"; art. 2.º (pp. 10–11): acuñadas por la Casa de Moneda "a solicitud del Banco Central", reverso con el escudo, "República Argentina" y el año, anverso con "el busto que simboliza la Libertad", "Libertad" y el valor; nota 13 (p. 12): el decreto y la carta del 27/06/1939 no mencionan "República". p. 11: García Morales pide a París los punzones de 1, 2 y 50 c; París sugiere a Bazor, Turin y Morlon; Bazor, "proyectos originales" para 1, 2 y 50 c, y Turin, "proyectos en base a nuestros diseños"; la guerra afectó el suministro de cospeles "desde Europa y Estados Unidos". p. 12: 9/11/1939, 32 fotografías de modelos de Bazor para 1, 2 y 50 c. No da peso, aleación, diámetro, grabador final ni tiradas de 1 y 2 c, ni cambio de metal ni fin de la serie. Otras citas literales de la misma lectura: p. 10, "El 18 de abril de 1939 el Poder Ejecutivo dictó el Decreto N° 29.159"; "Se realizaron estudios que dispusieron su reemplazo por piezas más modernas y acuñadas en una aleación considerada apropiada"; p. 11, la carta de García Morales recuerda "los punzones de nuestras monedas de oro, plata y cobre, realizadas por el reputado grabador francés Oudiné"; p. 12, el 23/12/1939 se eligió la Libertad, "indicando que debe levantar el gorro frigio". Usada también en serie 13.
 - Revisión 2026-11-28 (serie 14, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, citas literales de ≤125 caracteres, páginas impresas "N de 21"): p. 15: "El 15 de mayo de 1942 el Poder Ejecutivo Nacional dictó el Decreto N° 119.976"; "una aleación de 920 partes de cobre y 80 partes de aluminio"; considerandos: "la imposibilidad de obtener nuevas provisiones de cospeles en el exterior" (y, en paráfrasis, que tampoco podían fabricarse en el país en cuproníquel); antes, el BCRA había propuesto un "programa de emergencia" con billetes de 50 c y monedas de 5, 10 y 20 c; Libertad "diseñada originariamente para un ensayo de 50 centavos que no llegó a emitirse", "una cabeza de la Libertad más convencional y moderna, obra del escultor francés Lucien Bazor"; "El busto fue acompañado por la palabra LIBERTAD, una rama de laurel y la fecha en el exergo"; "mientras el reverso (de escaso valor artístico) mostraba el valor grande entre dos líneas verticales", "flanqueado por una espiga de trigo y una cabeza de toro". p. 16: los cuños "habían sido confeccionados en la Monnaie de París" y, "transportados en el vapor 'Cabo de Hornos' llegaron al país en setiembre de 1941"; no fueron a depósito: la cabeza de Bazor "se difundió a través de las emisiones corrientes de 5, 10 y 20 centavos desde 1942"; nota 20: Memoria Anual del BCRA, Octavo Ejercicio 1942, p. 83: "El empleo del níquel en la industria bélica hacía imposible obtener del extranjero la provisión de cospeles"; "Era necesario recurrir a discos que pudieran fabricarse en el país con metales que hubiera en existencia". p. 12: modelos del 50 c "aprobados el 11 de setiembre" (1940, por el orden del relato) "y se telegrafió a Francia"; p. 13: "serios entorpecimientos y tardanzas por la guerra". p. 14: el ensayo de 50 c de Bazor, remitido por la Monnaie de Paris el 26/09/1940, fue rechazado por el BCRA, y el Decreto 76.714 (12/11/1940) dispuso que la Casa de Moneda adaptara los diseños de 5, 10 y 20 c: "formará con ellas un sistema de acuñación en serie"; el 50 c de 1941 se acuñó desde el 10/01/1941 con elementos hechos por la Casa de Moneda adaptando esos diseños (paráfrasis del lector). p. 17: Cunietti-Ferrando, diseñada para un 50 c "que no llegó a acuñarse"; p. 18: conjetura del autor de que Bazor se basó en el busto de los 5 francos franceses de 1933; "Imagen 11. KM#40, 5 centavos 1950". No da fecha de fin del tipo ni menciona la San Martín de 1950. Usada también en serie 14.
 - Revisión 2026-11-30 (serie 16, investigación 1; agentes de la ronda 1 y 2, por resumen): no menciona las monedas de 1957–1962; la Libertad de Oudiné tuvo "más de cuatro décadas de vigencia" hasta su reemplazo por la de Bazor en 1942. Constancia para la serie 16.
+- Nota 2026-12-18 (serie 21, investigación 2, agente de nivel 2, por resumen): la Libertad con gorro frigio modelada por Lucien Bazor, con cuños de la Monnaie de Paris llegados en 1941, "se difundió a través de las emisiones corrientes de 5, 10 y 20 centavos desde 1942"; el PDF no menciona las monedas de 1957–1962 ni las de 1970–1976. Usada en serie 21 solo como pista.
 
 ### F-0025
 - Título: Unidad monetaria, vertebración territorial y conformación nacional: el caso de la República Argentina — Anales de Historia Contemporánea 20 (2004), pp. 439–461
@@ -4852,6 +4853,8 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 18, revisión; sesión principal, caracteres 0–200.000, citas en fragmentos): p. 26, Ley 12.155: prohibido al BCRA "Emitir billetes de denominaciones de 5 pesos moneda nacional y menores (moneda a cargo del Estado Nacional)"; p. 46, D-L 14.957/46: pasan a su cargo "los billetes y monedas metálicas de denominaciones de 5 pesos y de menor valor"; p. 87, D-L 13.126/57 publicado en el Boletín Oficial el 29/10/57; p. 90, función del Directorio: "Fijar los valores y características de los billetes y monedas subsidiarias que emita". Presidentes: Méndez Delfino 28/01/60–31/05/62; Pasman 31/05/62–10/12/62; Otero Monsegur 10/12/62–17/10/63; Elizalde 17/10/63–30/06/66; Micele 30/06–26/07/66 y 03/11–15/12/66; Tami 26/07–03/11/66; Bianchi 15/12/66–04/01/67; Real 04/01/67–25/06/69 (pp. 73–81).
 - Usada también en serie 19 (2026-12-16).
 - Usada también en serie 20 (2026-12-17).
+- Revisión 2026-12-18 (serie 21, investigación 2; lectura web-fetch de la sesión principal desde su propia búsqueda, caracteres 200.000–400.000, por resumen): p. 207, introducción: Ley 18.188 "del 05/04/69", unidad "PESO LEY 18.188 ($ ley)" vigente desde el 01/01/70, 1 $ ley = 100 m$n, toda la línea desmonetizada; tabla de monedas igual a F-0257 (1 c 01/01/70, 5 c 18/05/70, 10 c 01/12/70, 20 c 18/05/70, 50 c 01/01/70; cese 31/10/79; desmonetización 28/12/79; 1 $ 01/10/74; 5 $ 12/04/76; 10 $ 12/07/76; 50 y 100 $ 01/08/78; cese 02/01/84; desmonetización 30/03/84). Da bien la fecha del 100 $ (01/08/78), mal impresa en F-0257. Nota 121: la tabla sale de la página web del BCRA (no es independiente de F-0257). Sin mención del Decreto 7.250/69 ni de la norma del cese de 1979 en los caracteres 200.000–400.000.
+- Usada también en serie 21 (2026-12-18). Es el mismo documento que F-0738 (registrado por duplicado en la investigación 1 de la serie 21).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -6067,6 +6070,8 @@ Formato de cada entrada:
 - Cita clave: constancia negativa: "este Banco ha puesto en circulación, en la fecha, el billete de $ 1,0 millón"; no trata retiro, cese ni canje de monedas de centavos.
 - Usada en: serie 15 (constancia)
 - Usada también en serie 17 (2026-12-15).
+- Revisión 2026-12-18 (serie 21, investigación 2; lectura web-fetch de la sesión principal desde su propia búsqueda, por resumen de OCR): la hoja del texto ordenado CIRMO 1, "1 - 1", con pie "28.7.80", que acompaña a la "A" 71, enumera como piezas metálicas de la línea vigente desde "el 1° de enero de 1970" las de 1, 5, 10, 50 y 100 pesos y las conmemorativas del Mundial 1978 de curso legal (20, 50, 100, 1.000, 2.000 y 3.000 pesos); no aparece ninguna moneda de centavos.
+- Usada también en serie 21 (2026-12-18).
 
 ### F-0570
 - Título: coinscatalog.net — fichas "10 Centavos Jose de San Martin KM# 44" (1950), "20 Centavos General San Martin KM# 45" (1950), "20 Centavos General San Martin Republic KM# 48" (1951–1952), "20 Centavos Republic General San Martin KM# 48a" (1952–1953) y "10 Centavos Jose de San Martin KM# 51" (acero, 1954–1956)
@@ -6337,6 +6342,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-30 (agente de la ronda 1, nivel 1, lectura a fondo)
 - Cita clave: "un (1) 'peso argentino' equivalente a diez mil (10.000) pesos (ley 18.188)"; art. 4: curso legal de billetes y monedas anteriores hasta el canje que disponga el BCRA; art. 5: deroga la Ley 18.188. Corrige la pista de la i1, que suponía en esa URL el texto de la Ley 18.188.
 - Usada en: serie 16 (contexto)
+- Usada también en serie 21 (2026-12-18): deroga la Ley 18.188 (contexto del fin de la línea).
 
 ### F-0596
 - Título: stashofcoins.com, "Argentina 1 peso 1957" (ficha con tiradas 1957–1962)
@@ -7682,6 +7688,7 @@ Formato de cada entrada:
 - Cita clave: "In 1970, coins were introduced in denominations of 1, 5, 10, 20 and 50 centavos"; retiradas en octubre de 1979. 1 c 0,6 g, 15,5 mm, aluminio, liso; 5 c 0,89 g, 16 mm, aluminio, liso; 10 c 2 g, 16,5 mm, bronce de aluminio, estriado; 20 c 2,94 g, 18,5 mm; 50 c 4,11 g, 20,5 mm (bronce de aluminio, estriado). Sin fuentes citadas, tiradas, variantes ni autor.
 - Detalle 2026-12-18 (mismo agente): da el 20 c y el 50 c como de bronce de aluminio y canto estriado.
 - Usada en: serie 21
+- Nota 2026-12-18 (serie 21, investigación 2, agentes): los metadatos de la página dan como autor a Marcelo Calniquer Cayani; no cita fuentes. Para 10, 20 y 50 c dice "Brass and Aluminium" / latón y aluminio; "Withdrawn: Oct 1979"; "In 1970, coins were introduced in denominations of 1, 5, 10, 20 and 50 centavos."
 
 ### F-0728
 - Título: Foronum, catálogo: "20 centavos" (FO 37, KM 67) y categoría 48 "Peso Law 18188"
@@ -7783,6 +7790,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 2)
 - Cita clave: constancia: el PDF es un escaneo sin texto legible por máquina; no se extrajo nada. La página de 1970 (https://www.bcra.gob.ar/en/publicaciones/annual-report-1970/) enlaza mem1970.pdf, no abierto; la de 1973 también existe.
 - Usada en: serie 21
+- Nota 2026-12-18 (serie 21, investigación 2, agente de la ronda 2): el PDF de la Memoria de 1979 (https://www.bcra.gob.ar/Pdfs/PublicacionesEstadisticas/Memorias/mem1979.pdf) tampoco tiene texto extraíble (escaneo); la página de 1973 (https://www.bcra.gob.ar/en/publicaciones/annual-report-1973) enlaza mem1973.pdf, no abierto.
 
 ### F-0738
 - Título: *Memoria BCRA. Directorio y Legislación 1935–2025*
@@ -7793,3 +7801,54 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, investigación 1; agente de la ronda 2, caracteres 0–200.000 de ≈465.000, por resumen)
 - Cita clave: el índice remite a "Billetes y monedas | Emisiones anteriores" en p. 203, dentro de "Los signos monetarios hasta 2025" (p. 202); el tramo leído (directorios 1949–1982; leyes 13.571, 18.061, 20.539 y decretos-ley 13.126/57 y 13.127/57) no trata monedas de centavos ni el cese de 1979. Decreto-ley 13.126/57, p. 92: el Banco es "el encargado exclusivo de la emisión de billetes y monedas subsidiarias".
 - Usada en: serie 21
+- **Duplicado de F-0453** (mismo PDF), detectado el 2026-12-18 en la investigación 2 de la serie 21. No se borra (trazabilidad); las citas de la serie 21 pasan a F-0453.
+
+### F-0739
+- Título: Comunicación "A" 3 (circular CIRMO, hoja fechada 28/07/1980)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/Pdfs/comytexord/A0003.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 1, por resumen con citas)
+- Cita clave: cita la Ley 18.188 y "su Decreto Reglamentario 7.250/69"; la línea monetaria "a partir del 1° de enero de 1970". Trata las "monedas de curso legal alusivas al Campeonato Mundial de Fútbol del año 1978"; no menciona centavos.
+- Usada en: serie 21
+
+### F-0740
+- Título: Numista, "1 Centavo" (Argentina, 1970–1975), ficha N# 3236
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/3236
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: aluminio, 0,62 g, 15,74 mm, 1,5 mm de espesor, canto liso ("Plain"), "Coin alignment ↑↓", ceca Buenos Aires; tiradas 1970 54.568.115, 1971 44.644.000, 1972 92.430.000, 1973 29.515.000, 1974 5.162.000, 1975 3.840.000; desmonetizada el 28/12/1979; "Previously KM#39"; sin variantes ni comentarios. No cita fuente de las tiradas.
+- Usada en: serie 21 (pista)
+
+### F-0741
+- Título: eBay (Alemania), anuncios "ARGENTINA 20 centavos 1976" (itm 333355379216) y "ARGENTINA 50 CENTAVOS 1975 UNC CAPPED LIBERTY" (itm 333355403576), vendedor GusWorldCoinsAndNotes
+- Autor / institución: eBay
+- URL: https://www.ebay.de/itm/333355379216 ; https://www.ebay.de/itm/333355403576
+- Archivo (Internet Archive): no
+- Nivel: 3
+- Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: cada una a USD 2,15 más 5,25 de envío, "Ungraded - Extremely Fine to About Uncirculated"; más de 10 disponibles de cada una; 27 vendidas del 20 c 1976 y 2 del 50 c 1975; sin mención de rareza ni de variantes.
+- Usada en: serie 21
+
+### F-0742
+- Título: Hobby of Kings, "Argentina 20 centavos coin Oudine Phrygian cap 1970–1976"
+- Autor / institución: Hobby of Kings (comerciante)
+- URL: https://www.hobbyofkings.com/products/argentina-20-centavos-coin-oudine-phrygian-cap-1970-1976
+- Archivo (Internet Archive): no
+- Nivel: 3
+- Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: año al azar entre 1970 y 1976, "Good to Very fine", USD 8,95 con descuento, 29 unidades; la trata como "Standard circulation coin". El título atribuye la cabeza a Oudiné sin fuente.
+- Usada en: serie 21
+
+### F-0743
+- Título: BCRA, "Boletín Estadístico diciembre de 1970" (página de la publicación)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/publicaciones/boletin-estadistico-diciembre-de-1970/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-18 (serie 21, investigación 2; agentes de las rondas 1 y 2)
+- Cita clave: constancia: la página existe, fechada el 14/12/1970, y enlaza el PDF boldat197012.pdf, que no apareció en ningún resultado de búsqueda y no se abrió (`pendientes-chrome.md`). Hay páginas iguales para los boletines mensuales de 1969 a 1973 y de 1976.
+- Usada en: serie 21 (constancia)
