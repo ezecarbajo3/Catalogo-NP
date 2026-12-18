@@ -5232,6 +5232,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-25 (agente de la ronda 2, investigación 2; primeros 100.000 de 245.991 caracteres, por resumen)
 - Cita clave: constancia negativa: norma vigente (Com. "A" 8132 de 2024 y otras); en el tramo leído no aparecen 1965, 1966, 1967, "cuproníquel" ni "cese de curso legal".
 - Usada en: serie 10 (constancia)
+- Nota 2026-12-18 (serie 21, revisión; agente de la ronda 2, tramo 100.000–246.059, por resumen): constancia negativa: el historial de normas de origen cita la Circular CIRMO-2 (B 6560, C 7777, C 8260, C 8304, C 9955, C 11696) y las "A" 2131 y 3208, pero no los centavos de 1970–1979, el 31/10/1979 ni su desmonetización; "$ Ley 18.188" solo aparece en el apartado 7.16 (conmemorativas del Mundial 1978). Usada también en serie 21 (constancia).
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -6047,7 +6048,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 1, por resumen; relectura web-fetch pedida por la sesión principal desde su propia búsqueda, texto crudo, citas literales cortas)
 - Cita clave: "a partir del 1° de enero de 1970 el Banco Central ha emitido billetes y monedas que conforman la actual" / "línea monetaria, cuya unidad es el peso." Cita la Ley 18.188 y el Decreto Reglamentario 7.250/69. No menciona "moneda nacional", centavos, cese de curso legal, desmonetización, retiro ni canje.
 - Usada en: serie 15
-- Usada también en serie 21 (2026-12-18).
+- Usada también en serie 21 (2026-12-18). Revisión de la serie 21 (2026-12-18, agente de la ronda 2, por resumen): la reseña, p. 8, dice que el trabajo de Madonna trató "la diversidad de criterios en torno a la determinación del anverso" y llegó a resultados "a través de la reconstrucción de información basada en otras fuentes del BCRA"; el texto completo no está en línea.
 
 ### F-0568
 - Título: Comunicación "A" 2 (01/07/1980), CIRMO 1 - 1, texto ordenado "Circulación monetaria" (con hojas reemplazadas hasta el 25/11/1981)
@@ -7841,6 +7842,7 @@ Formato de cada entrada:
 - Nivel: 3
 - Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 3, por resumen)
 - Cita clave: año al azar entre 1970 y 1976, "Good to Very fine", USD 8,95 con descuento, 29 unidades; la trata como "Standard circulation coin". El título atribuye la cabeza a Oudiné sin fuente.
+- Nota 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 4, por resumen): el mismo comerciante titula también el 50 c KM 68 con "Oudine" y lo describe como "Freedom Head Oudine", sin fuente: https://www.hobbyofkings.com/products/argentina-50-centavos-coin-oudine-phrygian-cap-km68-1970-1976
 - Usada en: serie 21
 
 ### F-0743
@@ -7862,3 +7864,73 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 2, por resumen)
 - Cita clave: constancia negativa: aparecieron al buscar "7250/69" y no son el decreto reglamentario de la Ley 18.188. El 7076/1969 reglamenta la Ley 18.425 de promoción comercial ("La Secretaría de Estado de Industria y Comercio Interior será la autoridad de aplicación de la Ley N° 18.425"); el 7224/1968 trata de Letras del Tesoro; el 1725/1979 (BO 25/07/1979) es el estatuto de Casa de Moneda S.E. y no menciona la Ley 18.188 ni monedas.
 - Usada en: serie 21 (constancia)
+
+### F-0745
+- Título: Foro de Numista, "Argentina: 50 centavos 1970-76, km68, number of edge reeds [solved]" (hilo 133885) y "Argentinean coins with different edge reed counts" (hilo 133368)
+- Autor / institución: usuarios de Numista: Sjoelund (mensajes del 11/06, 13/06, 25/08 y 26/06/2023), ArnoV (14/10/2023), Jarcek y Compendium (administradores), BCNumismatics y rsirian1 (22/08/2023)
+- URL: https://pl.numista.com/forum/topic133885.html ; https://pl.numista.com/forum/topic133368.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 4, y sesión principal desde su propia búsqueda, por resumen)
+- Cita clave: Sjoelund pasa los e/cm de Janson a estrías totales con un diámetro de 2,1 cm (perímetro ≈ 6,597 cm): 26 e/cm ≈ 171,5 estrías; 21 ≈ 138,5; 42 ≈ 277,1; 17 ≈ 112,5. Sus monedas miden en promedio 2,083 cm y sus conteos "doen't really correspond to Jansen's findings"; tiene un 50 c de 1975 con 137 estrías y reborde grueso medio ("thick medium rim"); le faltan las tres piezas de Janson que considera raras y pide a otros que las cuenten. ArnoV: su 1974 "seems to be the 21 e/cm, i.e. appr. 137 reeds". En el hilo 133368, BCNumismatics propone hablar de estriado grueso y fino ("Coarse milling" / "Fine milling") porque contar es muy difícil; Sjoelund dice que contar por centímetro es impreciso. La tabla de conteos por año es una imagen (no legible).
+- Usada en: serie 21
+
+### F-0746
+- Título: Numista, "50 Centavos" (Argentina, 1970–1976), ficha N# 2218
+- Autor / institución: Numista (catálogo colaborativo; cita a Janson 2020, KM y Schön)
+- URL: https://en.numista.com/catalogue/pieces2218.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-18 (serie 21, revisión; sesión principal desde su propia búsqueda, por resumen; también el agente de nivel 4)
+- Cita clave: bronce de aluminio (Cu 92, Al 8), 4,35 g, 20,5 mm, 1,6 mm, "Coin alignment ↑↓", canto estriado. Tiradas: 1970 56.103.729 (CJ 329); 1971 34.947.000 (330); 1972 40.960.000 (331); 1973 59.472.124 (332); 1974 64.063.000 (333.1, fino 26 e/cm; 333.2, grueso 21 e/cm, sin tirada); 1975 64.859.000 (334.1, fino 42 e/cm; 334.2, medio 21 e/cm, y 334.3, grueso 17 e/cm, sin tirada); 1976 9.768.000 (335, grueso 21 e/cm); 1970–1973 fino 26 e/cm. Porcentaje de usuarios que la tienen: 43, 26, 28, 34 y 30 % en las fechas comunes; 333.2 4 %, 334.2 3 %, 334.3 1,4 %, 1976 9 %. "Demonetized 28 December 1979"; "Present in the 1970 Argentina Coin Set (S7013)".
+- Usada en: serie 21 (pista)
+
+### F-0747
+- Título: coinvarieties, "Argentina 1971 50 centavos"
+- Autor / institución: coinvarieties.com (wiki de variedades; cita Janson 2015 y el SCWC 2019)
+- URL: https://coinvarieties.com/index.php/Argentina_1971_50_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (solo pista)
+- Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: hay variedades por el espaciado del estriado (sin describirlas) y "All dates are common".
+- Usada en: serie 21 (pista)
+
+### F-0748
+- Título: Numisquare, "5 centavos 1970–1975" (ficha)
+- Autor / institución: Numisquare (catálogo y mercado)
+- URL: https://www.numisquare.com/5-centavos-2535750720.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: tiradas 1970 56.174.000; 1971 3.798.000; 1972 84.250.000; 1973 113.912.000; 1974 18.150.000; 1975 6.940.000; KM 65, CJ 349–354; retirada tras el 28/12/1979. Sin precios ni variantes.
+- Usada en: serie 21 (pista)
+
+### F-0749
+- Título: eBay (Alemania), "1970 Argentina 5 Centavos Aluminum Coin Free Shipping"
+- Autor / institución: vendedor de eBay (no identificado)
+- URL: https://www.ebay.de/itm/226710025536
+- Archivo (Internet Archive): no
+- Nivel: 3
+- Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: USD 5,00 "Buy It Now", envío gratis; "Ungraded", con campos contradictorios (sin circular / circulada); "Please examine the photos because that is the coin you will receive."
+- Usada en: serie 21
+
+### F-0750
+- Título: *El Reverso* n.º 47 (Centro Filatélico y Numismático de San Francisco), programa de las XXXVII Jornadas Nacionales de Numismática y Medallística
+- Autor / institución: Centro Filatélico y Numismático de San Francisco (Córdoba)
+- URL: https://www.monedasuruguay.com/bib/rev/rev047.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-18 (serie 21, revisión; agentes de las rondas 1 y 2, nivel 2, por resumen)
+- Cita clave: p. 16, programa del domingo 20 de agosto (de 2017), segunda sesión, 9.50: "Novedades en amonedaciones en pesos moneda nacional y pesos ley 18.188, de Jorge Madonna"; p. 14, blísteres de regalo con "monedas circulantes de 1, 5, 10, 50 y 100 pesos ley 18.188".
+- Usada en: serie 21
+
+### F-0751
+- Título: BCRA, Comunicación "A" 4 (04/12/1980)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/Pdfs/comytexord/A0004.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 1, por resumen; la URL no salió en la búsqueda de la sesión principal)
+- Cita clave: billetes "de la actual línea monetaria - Ley 18.188 -" de 1, 5, 50 y 100 pesos: "dejan de tener curso legal el 1º de abril de 1981" (canje hasta el 31/03/1981); remite a la "Circular CIRMO 1" (texto ordenado).
+- Usada en: serie 21
