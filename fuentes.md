@@ -8058,7 +8058,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (noticia oficial que cita una ley; no es el texto de la ley)
 - Consultada: 2026-12-19 (serie 22, revisión; agentes de las rondas 1 y 2, por resumen)
-- Cita clave: "En 1977 se sancionó y promulgó la Ley Nº 21.586" (Comisión Nacional de Homenaje al Almirante Brown y réplica de la Casa Amarilla). No menciona monedas.
+- Cita clave: "En 1977 se sancionó y promulgó la Ley Nº 21.586", que "ordenaba la creación de una Comisión Nacional de Homenaje"; la réplica de la Casa Amarilla "se autorizó" en 1978 (la noticia no la atribuye a la ley). No menciona monedas. Precisado por el auditor (2026-12-19).
 - Usada en: serie 22
 
 ### F-0763
