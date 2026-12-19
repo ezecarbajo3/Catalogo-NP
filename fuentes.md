@@ -2534,6 +2534,7 @@ Formato de cada entrada:
 - Usada también en serie 21 (2026-12-18).
 - Usada también en serie 22 (2026-12-19).
 - Revisión 2026-12-19 (serie 22, revisión; sesión principal, caracteres 0–100.000, y agentes, 0–300.000; por resumen): ficha 13, 1 peso 1975, Casa de Moneda de la Nación, bronce, 5,1 g, 22,3 mm, línea "Peso Moneda Nacional" (sic), categoría "Acuñación"; anverso "Sol figurado (Inti) con rayos rectos y flamígeros", "REPUBLICA ARGENTINA" arriba, ramas de laurel unidas con cinta abajo; reverso "ramas de laurel con frutos" alrededor de "1 / PESO", 1975 en el exergo, gráfila perlada, canto estriado recto; alta 01/01/1995, "Otros", "Muy Bueno", bóveda. Ficha 9: "Peso", ceca desconocida, sin fecha, bronce, 5,1 g, 22,92 mm, anverso "Unifaz", reverso "1 / UN PESO / PRUEBA", canto estriado recto; mismos datos de alta. Según un agente, la ficha 54 repite medidas de la 9 con "Casa de Moneda de Chile" y las fichas 89–99 repiten el 1 peso 1975 (a confirmar). Sin fichas de 5 o 10 pesos 1976–1978 ni de Brown en 0–300.000.
+- Nota 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 2, tramo 0–100.000, por resumen): constancia negativa: sin ensayos del Mundial 1978 en ese tramo (aparecen 1880–1968, 1975, 1987, 1992 y 1995). Usada también en serie 23 (constancia).
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2856,6 +2857,7 @@ Formato de cada entrada:
 - Revisión 2026-12-18 (serie 21, investigación 1; lectura web-fetch de la sesión principal desde un resultado de su propia búsqueda, por resumen del lector con la tabla completa): tabla "Peso Ley (Ley 18.188)": 1 c 01/01/1970, 5 c 18/05/1970, 10 c 01/12/1970, 20 c 18/05/1970, 50 c 01/01/1970, todas con cese 31/10/1979 y desmonetización 28/12/1979; 1 $ ley 01/10/1974, 5 $ 12/04/1976, 10 $ 12/07/1976, 50 y 100 $ agosto de 1978 (la de 100 impresa "01/0871978"), cese 02/01/1984 y desmonetización 30/03/1984. La introducción fecha la Ley 18.188 el 5/04/1969.
 - Usada también en serie 21 (2026-12-18).
 - Revisión 2026-12-19 (serie 22, investigación 1): la tabla "Peso Ley (Ley 18.188)" no tiene filas propias para las monedas de 5 y 10 pesos del Bicentenario de Brown de 1977 (constancia, sobre la lectura del 2026-12-18). Usada también en serie 22.
+- Usada también en serie 23 (2026-12-19): cese 02/01/1984 y desmonetización 30/03/1984 de las monedas de 1 a 100 pesos ley; 50 y 100 pesos emitidas en agosto de 1978 (sin filas propias de las del Mundial).
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -4861,6 +4863,7 @@ Formato de cada entrada:
 - Revisión 2026-12-18 (serie 21, investigación 2; lectura web-fetch de la sesión principal desde su propia búsqueda, caracteres 200.000–400.000, por resumen): p. 207, introducción: Ley 18.188 "del 05/04/69", unidad "PESO LEY 18.188 ($ ley)" vigente desde el 01/01/70, 1 $ ley = 100 m$n, toda la línea desmonetizada; tabla de monedas igual a F-0257 (1 c 01/01/70, 5 c 18/05/70, 10 c 01/12/70, 20 c 18/05/70, 50 c 01/01/70; cese 31/10/79; desmonetización 28/12/79; 1 $ 01/10/74; 5 $ 12/04/76; 10 $ 12/07/76; 50 y 100 $ 01/08/78; cese 02/01/84; desmonetización 30/03/84). Da bien la fecha del 100 $ (01/08/78), mal impresa en F-0257. Nota 121: la tabla sale de la página web del BCRA (no es independiente de F-0257). Sin mención del Decreto 7.250/69 ni de la norma del cese de 1979 en los caracteres 200.000–400.000.
 - Usada también en serie 21 (2026-12-18). Es el mismo documento que F-0738 (registrado por duplicado en la investigación 1 de la serie 21).
 - Usada también en serie 22 (2026-12-19).
+- Nota 2026-12-19 (serie 23, investigación 1; agente de la ronda 2, tramos 0–100.000, 200.000–300.000 y 380.000–465.000, por resumen): constancia negativa: sin mención del Mundial 1978, de monedas conmemorativas de 1977–1978 ni de la Casa de Moneda de Chile; p. 167, facultad genérica del Directorio de "disponer la desmonetización de los billetes y monedas" (Ley 21.526); p. 170, la Ley 24.144 (1992) facultó al BCRA a acuñar moneda "con valor numismático o conmemorativo". Usada también en serie 23 (constancia).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5239,6 +5242,7 @@ Formato de cada entrada:
 - Cita clave: constancia negativa: norma vigente (Com. "A" 8132 de 2024 y otras); en el tramo leído no aparecen 1965, 1966, 1967, "cuproníquel" ni "cese de curso legal".
 - Usada en: serie 10 (constancia)
 - Nota 2026-12-18 (serie 21, revisión; agente de la ronda 2, tramo 100.000–246.059, por resumen): constancia negativa: el historial de normas de origen cita la Circular CIRMO-2 (B 6560, C 7777, C 8260, C 8304, C 9955, C 11696) y las "A" 2131 y 3208, pero no los centavos de 1970–1979, el 31/10/1979 ni su desmonetización; "$ Ley 18.188" solo aparece en el apartado 7.16 (conmemorativas del Mundial 1978). Usada también en serie 21 (constancia).
+- Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, tramos 0–200.000, por resumen): índice de la sección 7 "Emisiones conmemorativas" con el apartado "7.16. Monedas alusivas al Campeonato Mundial de Fútbol"; el texto del 7.16 (versión 2a, Comunicación "A" 7572, vigencia 06/08/2022, p. 11): se acuñaron en la Casa de Moneda de Chile piezas de plata proof y de circulación en metales comunes; el BCRA tenía un remanente atesorado, lo clasificó y presentó las piezas en buen estado en estuches de cartulina y blísters, y el resto sueltas. No apareció fila de historial de normas para el 7.16 en el tramo leído. Usada en serie 23.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -6081,6 +6085,7 @@ Formato de cada entrada:
 - Usada también en serie 17 (2026-12-15).
 - Revisión 2026-12-18 (serie 21, investigación 2; lectura web-fetch de la sesión principal desde su propia búsqueda, por resumen de OCR): la hoja del texto ordenado CIRMO 1, "1 - 1", con pie "28.7.80", que acompaña a la "A" 71, enumera como piezas metálicas de la línea vigente desde "el 1° de enero de 1970" las de 1, 5, 10, 50 y 100 pesos y las conmemorativas del Mundial 1978 de curso legal (20, 50, 100, 1.000, 2.000 y 3.000 pesos); no aparece ninguna moneda de centavos.
 - Usada también en serie 21 (2026-12-18).
+- Usada también en serie 23 (2026-12-19): la hoja CIRMO 1 de 1980 lista las seis monedas del Mundial como de curso legal.
 
 ### F-0570
 - Título: coinscatalog.net — fichas "10 Centavos Jose de San Martin KM# 44" (1950), "20 Centavos General San Martin KM# 45" (1950), "20 Centavos General San Martin Republic KM# 48" (1951–1952), "20 Centavos Republic General San Martin KM# 48a" (1952–1953) y "10 Centavos Jose de San Martin KM# 51" (acero, 1954–1956)
@@ -7539,6 +7544,7 @@ Formato de cada entrada:
 - Cita clave: constancia negativa: la lista empieza en 1977–1978 (Ley 13.010, según el lector, y Mundial 1978) y no incluye ninguna de las monedas de 25 pesos.
 - Usada en: serie 20
 - Revisión 2026-12-19 (serie 22, revisión; abierta por la sesión principal, por resumen): entre 1960 y 1985 solo "50° Aniversario Ley N° 13.010" (30/12/1977, fecha que sería un error por 1997) y "Monedas alusivas al Campeonato Mundial de Fútbol 1978" (31/12/1978); ninguna del Almirante Brown. Usada también en serie 22.
+- Usada también en serie 23 (2026-12-19): "Monedas alusivas al Campeonato Mundial de Fútbol 1978" con fecha 31/12/1978.
 
 ### F-0712
 - Título: Boletín Estadístico, noviembre de 1964 (publicado el 16/11/1964) y octubre de 1964 (14/10/1964)
@@ -7691,6 +7697,7 @@ Formato de cada entrada:
 - Detalle 2026-12-18 (misma lectura de la sesión principal, por resumen): el reverso del 1 peso de 1974 lleva el valor, la rama de laurel a la izquierda y el año en el exergo.
 - Usada en: serie 21
 - Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 2, y tres lecturas de la sesión principal, por resumen con citas breves): serie de 1, 5 y 10 pesos "Sol radiante" (nombre de Cunietti-Ferrando 1989, p. 175, nota 1). P. 3: "Metal: 920Cu, 80Al"; 5 g/22 mm, 5,7 g/24 mm, 6,5 g/25 mm; años 1974–1976, 1976–1977, 1976–1978; totales 600.367.659, 185.160.793 y 581.161.416; anverso "de 32 rayos rectos y flamígeros horarios alternados", ramas de laurel cruzadas en el exergo, "REPUBLICA ARGENTINA"; reverso rama de nueve hojas y tres frutos "a diestra", año en el exergo, "Gráfila perlada en reborde interno dodecagonal". Pp. 3–4: Memoria 1973 p. 124 ("se resolvió la emisión de monedas de 1 peso"); Memoria 1974 p. 107, puesta en circulación el 1/10/1974 "de acuerdo a la resolución N°413 del 11.7.73"; nota 4: "reproduce el sol contenido en la primera moneda patria acuñada en 1813". P. 4: Memoria 1975 p. 135, 5 y 10 pesos en lugar de billetes, "con el agregado del monograma con las letras BAs., adoptado por los plateros de Buenos Aires" (medalla de 1790 por la jura de Carlos IV); nota 7, contrato con la Casa de Moneda de Chile por 250 millones, renovado. P. 5: nota 10, Memoria 1976 pp. 90–91, los contratos "se cumplimentaron totalmente con la entrega de 500 millones de unidades"; nota 11, tiradas "Casa de Moneda" según Memorias de la Secretaría de Hacienda 1975 p. 263 y 1976 p. 174: 1974 76.615.467, 1975 172.573.637, 1976 100.075.000 (Cunietti-Janson: 77.292.377, 423.000.000, 100.075.282); propone sumar 250 millones a 1976; nota 12, 5 pesos 12/04/1976 y 10 pesos 12/07/1976 (Memoria 1976 p. 91); nota 13, sol chico (A1-R1, 1974) y grande (A2-R2, 1976), combinaciones A1-R2 (CJ 327.2) y A2-R1 (CJ 327.3), hipótesis de que el sol grande fuera de Santiago descartada; nota 14, *Cuadernos de Numismática y Ciencias Históricas* n.º 18 (abril de 1976), p. 59, "La nueva marca de la ceca estatal de Buenos Aires"; el 1 peso no lleva marca de ceca. P. 6: el sol es el del reverso de los 8 reales de 1813; nota 18, el sol de la bandera es simétrico. P. 7: 1000 pesos del Mundial con el sol, acuñadas en Santiago, 289.295; cese 02/01/1984 y desmonetización 30/03/1984. No trata las monedas de Brown de 1977 ni nombra grabador. El lector se negó a transcribir literalmente el artículo. Usada también en serie 22.
+- Usada también en serie 23 (2026-12-19): p. 7, 1000 pesos con el sol de 1813, acuñadas en Santiago, 289.295; cese 02/01/1984 y desmonetización 30/03/1984; cita a Fenoglio y Tamagnini (Concordia, 2015, pp. 71–89).
 
 ### F-0727
 - Título: "Peso Ley 18188" (monedas)
@@ -8050,6 +8057,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 22, revisión; agente de la ronda 1, nivel 1, por resumen)
 - Cita clave: sancionada el 19/08/1977, publicada en el BO el 25/08/1977 (n.º 23.730, p. 2): "Créase la Sociedad del Estado 'Casa de Moneda'"; art. 1 inc. a): "Fabricar el dinero circulante". No menciona monedas de Brown. Relacionado: Decreto 1725/1979 (BO 25/07/1979, modificación del estatuto), https://www.argentina.gob.ar/normativa/nacional/norma-190299/texto (contexto).
 - Usada en: serie 22
+- Usada también en serie 23 (2026-12-19; agente de la ronda 1, nivel 1): art. 1 b), la Sociedad del Estado puede atender en forma subsidiaria necesidades de "Estados extranjeros"; no menciona Chile ni el Mundial.
 
 ### F-0762
 - Título: "Colocación de la piedra fundamental de Casa Amarilla" (noticia, 15/09/2021)
@@ -8070,6 +8078,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 22, revisión; agente de la ronda 1, nivel 2, por resumen)
 - Cita clave: ceca listada para las monedas de 20, 50 y 100 pesos (1977–1978) y las de plata de 1000, 2000 y 3000 pesos: "Casa de Moneda (Chile)". Útil para la serie 23.
 - Usada en: serie 22
+- Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal en sus dos URL, por resumen; también https://www.bcra.gob.ar/monedas-alusivas-al-campeonato-mundial-de-futbol-1978-2/ y https://www.bcra.gob.ar/en/monedas-alusivas-al-campeonato-mundial-de-futbol-1978/, esta con título equivocado "Moneda Conmemorativa 40 años de Democracia"): 20, 50 y 100 pesos, calidad circulación, Cu 92 / Al 6 / Ni 2, 5 g/22 mm, 5,75 g/23,5 mm, 6,5 g/25 mm, bolsitas de 6 unidades (3 de 1977 y 3 de 1978) o de 3 (de 1978); 1000, 2000 y 3000 pesos, proof, plata 900, 10 g/28 mm, 15 g/33 mm, 25 g/38 mm, sobre de cartulina numerado con 3 piezas de 1977 o de 1978; ceca Casa de Moneda (Chile); fechas 1977 y 1978; anverso de las de cobre con jugadores y estadio sobre meridianos y paralelos; de las de plata, sol de la primera moneda de 1813, sedes, escudo nacional, escudos de las ciudades sede y hemisferio con la Argentina en proyección cenital; reverso con el emblema del certamen, el valor y "PESOS". Sin norma, tiradas, grabador, canto ni fechas de cese. Según el resumen, presenta el Mundial como el primero organizado por el país y la moneda como la única dedicada a un evento deportivo (no leído en literal). Usada en serie 23.
 
 ### F-0764
 - Título: Texto ordenado de billetes y monedas (Comunicación "A" 7572, texto compilado), sección 7.16 (Mundial 78)
@@ -8080,6 +8089,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 22, revisión; agente de la ronda 1, nivel 2, dos lecturas por resumen hasta el carácter ≈126.000)
 - Cita clave: sobre las monedas del Mundial 78: "acuñaron en la Casa de Moneda de Chile"; "cesaron su circulación el 2/1/1984". Sin mención de las monedas de 1, 5 o 10 pesos ni de Brown en el tramo leído.
 - Usada en: serie 22
+- Usada también en serie 23 (2026-12-19): cese de circulación "2/1/1984" y ceca chilena.
 
 ### F-0765
 - Título: Numisquare, fichas "1 peso" (1974–1976), "10 pesos 1976 1978" y "10 pesos Admiral G. Brown 1977"
@@ -8120,6 +8130,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 22, revisión; agente de comunidad, por resumen)
 - Cita clave: 5 pesos Brown (KM 73): tirada 11.297.808; Cu 92 / Al 8; 5,75 g; 23,5 mm; "No additional varieties recorded".
 - Usada en: serie 22
+- Usada también en serie 23 (2026-12-19): 5,75 g y 23,5 mm del 5 pesos de Brown, comparados con el 50 pesos del Mundial (pista).
 
 ### F-0769
 - Título: coin-identifier.com, "10 Pesos, Argentina" (1976–1978)
@@ -8130,3 +8141,163 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 22, revisión; agente de comunidad, por resumen)
 - Cita clave: "Aluminium bronze (Cu 92, Al 8); 6.5 g; 25 mm"; sin tiradas ni variantes.
 - Usada en: serie 22
+
+### F-0770
+- Título: Comunicación "A" 7572 (05/08/2022), punto 7.16 "Monedas alusivas al Campeonato Mundial de Fútbol 1978"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a7572.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, caracteres 0–100.000 de 125.569, por resumen)
+- Cita clave: vigencia 06/08/2022; dirigida a entidades financieras, casas y agencias de cambio y transportadoras de valores; "se acuñaron en la Casa de Moneda de Chile piezas de plata calidad “Proof”" y de circulación en metales comunes; el BCRA tenía un remanente atesorado que clasificó: piezas en buen estado en estuches de cartulina y blísters, el resto sueltas. Tabla: plata 900 / cobre 100, $1.000, 2.000 y 3.000 (10, 15 y 25 g; 28, 33 y 38 mm) sueltas; estuche con las tres "cuño 77"; estuche con las tres "cuño 78"; Cu 92 – Al 6 – Ni 2, $20, 50 y 100 (5, 5,75 y 6,5 g; 22, 23,5 y 25 mm) en bolsita de nylon con una moneda de cada valor y cuño. Sin precios ni cantidades. Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
+- Usada en: serie 23
+
+### F-0771
+- Título: *El Reverso* n.º 71 (boletín del Centro Filatélico y Numismático de San Francisco), sección "La investigación" (p. 14) y comisión directiva (p. 2)
+- Autor / institución: Centro Filatélico y Numismático de San Francisco (Córdoba), vía monedasuruguay.com
+- URL: https://monedasuruguay.com/bib/rev/rev071.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: "Monedas del Mundial '78, de Diego F. Tamagnini y Víctor G. Fenoglio" (Jornario de las XXXIV Jornadas, Concordia, 2014, pp. 71–89); p. 2: Víctor G. Fenoglio, secretario, y Diego Tamagnini, vocal titular, comisión 2018–2020. No menciona la Casa de Moneda de Chile.
+- Usada en: serie 23
+
+### F-0772
+- Título: "Ente Autárquico Mundial 78" (estructura y funciones)
+- Autor / institución: Presidencia de la Nación, argentina.gob.ar
+- URL: https://www.argentina.gob.ar/node/359978
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (página institucional divulgativa)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: el EAM 78 se creó por la Ley 21.349 (art. 4, estructura originaria); el "Centro de Operaciones Mundial '78 (COM78)" se creó el 24 de noviembre de 1977. No menciona monedas.
+- Usada en: serie 23
+
+### F-0773
+- Título: Noticia del 22/05/2018 sobre el ex EAM 78
+- Autor / institución: Presidencia de la Nación, argentina.gob.ar
+- URL: https://www.argentina.gob.ar/node/83422
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (noticia institucional)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: el ente se creó en 1976 "con el fin de organizar la Copa Mundial de Fútbol". Sin monedas.
+- Usada en: serie 23
+
+### F-0774
+- Título: "Why the iconic Argentina World Cup logo was so controversial"
+- Autor / institución: Creative Bloq (medio de diseño; autor y fecha no verificados)
+- URL: https://www.creativebloq.com/design/logos-icons/why-the-iconic-argentina-world-cup-logo-was-so-controversial
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa especializada, sin citas)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: el emblema usado es de Juan Riera (Subsecretaría de Turismo); el concurso de 1972 lo ganaron Guillermo González Ruiz y Ronald Shakespear; López Rega vio en las bandas los brazos alzados de Perón y lo aprobó; se presentó al final de la final de Múnich 1974; la Junta quiso volver al de 1972 pero la FIFA dijo que era tarde. Sin mención de monedas.
+- Usada en: serie 23
+
+### F-0775
+- Título: Calderón Machicado, S., "Relación entre diseño, deporte y tecnología", *Cuadernos del Centro de Estudios en Diseño y Comunicación* n.º 179, pp. 239–250
+- Autor / institución: Universidad de Palermo
+- URL: https://dspace.palermo.edu/ojs/index.php/cdc/article/download/8889/14834
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: el logo del Mundial 78 "fue creado en 1973", "se vuelve político y peronista" y sobrevivió "asociada a la propaganda de la última dictadura militar" (cita a Almeida, 2018). No nombra al diseñador ni las monedas.
+- Usada en: serie 23
+
+### F-0776
+- Título: Numista, fichas N# 14510 (1000 pesos), 14509 (2000 pesos) y 4523 (20 pesos) del Mundial 1978
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/14510 ; https://pl.numista.com/14509 ; https://pl.numista.com/4523
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: 1000 y 2000 pesos: 1977, 98.837 + 1.163 proof; 1978, 187.383 + 1.912 proof; "Mint of Santiago (Chile)"; canto estriado; ↑↓; espesor 1,6 mm (1000) y 2,065 mm (2000); CJ 301/302 (1000) y 299/300 (2000), proof 301.2 y 302.2; KM 78 y 79; desmonetizada el 30/03/1984; anverso del 1000 "ARGENTINA 78" con BUENOS AIRES, CORDOBA, MAR DEL PLATA, MENDOZA, ROSARIO; 2000 pesos USD 26–27, proof 30 (1978) y 41 (1977). 20 pesos: 1977 1.506.000, 1978 2.000.000; "BAˢ" (Buenos Aires); dodecagonal; Cu 92/Al 8; 5 g; 22 mm; 1,955 mm; retirada el 30/3/1983; CJ 317/318; "Poprzednio KM#50". No declara fuente de tiradas.
+- Usada en: serie 23
+
+### F-0777
+- Título: Foronum, "100 pesos (World Soccer Championship 1978)" (FO#1555)
+- Autor / institución: Foronum (catálogo colaborativo)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1555-100-pesos-world-soccer-championship-1978
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: 1977: 1.506.000; 1978: 2.000.012 (ambas "Buenos Aires"); "Copper-nickel-aluminium"; 8,00 g; 26,00 mm. Sin fuente declarada.
+- Usada en: serie 23
+
+### F-0778
+- Título: "Monedas de fútbol conmemorativas argentinas"
+- Autor / institución: worldcoinsinfo.com (catálogo en línea; declara no tener fuentes)
+- URL: https://worldcoinsinfo.com/es/paginas/monedas-futbol-conmemorativas-argentinas.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: 20 pesos 4,90 g/22,0 mm; 50 pesos 5,82 g/24,13 mm; 100 pesos 6,42 g/25,6 mm; canto liso; "bronce de aluminio"; plata 10/15/25 g, 28/33/38 mm, canto estriado; KM 75–80; valores: cobre USD 0,70–1, plata USD 10–12, 12–15 y 30–35. "No compro ni vendo monedas, esto es solo un catálogo."
+- Usada en: serie 23
+
+### F-0779
+- Título: NGC Price Guide, "Argentina 2000 Pesos KM# 79" (1977–1978)
+- Autor / institución: NGC (guía de precios; copia sin fecha)
+- URL: https://www.ngccoin.com/price-guide/world/argentina-2000-pesos-km-79-1977-1978-cuid-1038366-duid-1213060
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (pista para tiradas)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: tiradas: 1977 98.837; 1977 proof 1.000; 1978 187.383; 1978 proof 1.750; antes KM 54; valor de fundición USD 30,61; sin censo.
+- Usada en: serie 23
+
+### F-0780
+- Título: Archives International Auctions, subasta 104, lote 157 (23/07/2025)
+- Autor / institución: Archives International Auctions
+- URL: https://archivesinternational.auctioneersvault.com/catalog/Archivessale104/36/
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: "Four commemorative sets (4 × 6 coins)" de 20, 50, 100, 1000, 2000 y 3000 pesos, "Uncirculated to Gem Uncirculated"; estimación USD 300–500; precio realizado no visible; dice ".999 silver, 1.8 oz" por juego (error frente a la plata 900).
+- Usada en: serie 23
+
+### F-0781
+- Título: Catawiki, lote 100547413, "World Cup Argentina 1978 commemorative coins"
+- Autor / institución: Catawiki
+- URL: https://www.catawiki.com/en/l/100547413-world-cup-argentina-1978-commemorative-coins
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: 20, 50 y 100 pesos "emitidas en 1977 por el BCRA", estado "Mint", oferta de 3 € sin reserva (vendedor de España); lote abierto.
+- Usada en: serie 23
+
+### F-0782
+- Título: eBay, "1977 1978 ARGENTINA - MINT UNC SET (6) - 1978 SOCCER FUTBOL WORLD CUP" (ítem 234084436962)
+- Autor / institución: eBay (vendedor particular)
+- URL: https://www.ebay.de/itm/234084436962
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (presencia y precio pedido)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 3, por resumen; copia del 15/11/2026)
+- Cita clave: seis piezas de 20, 50 y 100 pesos de 1977 y 1978 "mounted inside original colorful informative booklet"; USD 14,99 más USD 9,50 de envío; 14 disponibles, 17 vendidos.
+- Usada en: serie 23
+
+### F-0783
+- Título: CGB, "Argentine lot 20, 50, 100, 1000, 2000 et 3000 pesos Coupe du Monde de football 1977" (fwo_905794)
+- Autor / institución: CGB Numismatique (París)
+- URL: https://www.cgbfr.com/argentine-lot-20-50-100-1000-2000-et-3000-pesos-coupe-du-monde-de-football-1977-spl,fwo_905794,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: lote de las seis piezas en SPL, 60 €, vendido en la tienda en línea en 2025; KM 75–80.
+- Usada en: serie 23
+
+### F-0784
+- Título: "Revisá el cajón": pagan $100.000 al que tenga esta moneda argentina
+- Autor / institución: A24
+- URL: https://www.a24.com/trends/pagan-100000-al-suertudo-que-tenga-esta-moneda-argentina-n1203412
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: cobre de 20, 50 y 100 pesos de 1977–1978 hechas en la Casa de Moneda de Chile; plata en "cantidades limitadas", vendida en sobres numerados de cartulina con tres unidades; avisos de Mercado Libre de más de $100.000 por pieza de plata (2023); los coleccionistas buscan errores de fabricación (genérico).
+- Usada en: serie 23
+
+### F-0785
+- Título: "Monedas de colección: cuánto cuesta la serie especial que salió por el Mundial Argentina 78 y dónde se pueden vender"
+- Autor / institución: El Cronista (Equipo Audiencias Argentina), 02/11/2023
+- URL: https://www.cronista.com/informacion-gral/monedas-de-coleccion-cuanto-cuesta-la-serie-especial-que-salio-por-el-mundial-argentina-78-y-donde-se-pueden-vender
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación)
+- Consultada: 2026-12-19 (serie 23, investigación 1; agentes de la ronda 1 y 2, por resumen)
+- Cita clave: avisos de $60.000 y $125.000 por pieza y $145.000 el juego; "circulan muy pocas de ellas"; dice por error que hay "3 de oro y 3 de plata".
+- Usada en: serie 23
