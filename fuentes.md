@@ -1935,6 +1935,7 @@ Formato de cada entrada:
 - Usada en: serie 03, serie 16
 - Revisión 2026-12-15 (serie 16, agente de la ronda 2, por resumen): 1957 = 3, 1958 = 6, 1959 = 4, 1960 "LIBERTY HEAD LEFT" = 1 y "VICEROY REMOVAL ANNIV." = 4 (serie 17), 1961 = 1, 1962 = 2; los 21 de la lectura anterior son 17 + 4. Sin filas de centavos.
 - Revisión 2026-12-15 (serie 17, agente de la ronda 1, por resumen): "1960 VICEROY REMOVAL ANNIV. ... PESO | MS | 4"; sin grados asignables. Usada también en serie 17.
+- Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 3, por resumen; columnas de grado poco legibles): del peso ley solo dos filas, ambas de 1 peso 1975: "1975 Narrow Rim" 1 (MS) y "1975 Aluminum-Brass Pattern" 1 (MS); ninguna de 5 ni 10 pesos 1976–1978. Usada también en serie 22. (F-0685 es la misma página.)
 
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
@@ -2531,6 +2532,7 @@ Formato de cada entrada:
 - Revisión 2026-12-18 (serie 21, investigación 1; agentes de las rondas 1 y 2, por resumen; tramos 0–100.000, ≈400.000 y ≈450.000): ficha del ensayo de 1 peso 1975 (ítem 13): "Las primeras monedas se emitieron en los valores de 1 a 50 centavos" y después las de 1, 5, 10, 50 y 100 pesos ley; vigencia "por decreto N° 7250/69"; ninguna ficha de ensayos de 1 a 50 centavos de 1969–1976.
 - Detalle 2026-12-18 (agente de la ronda 1, nivel 1, por resumen): la ficha del ensayo de 1 peso 1975 lo da como "Acuñación" de la Casa de Moneda de la Nación.
 - Usada también en serie 21 (2026-12-18).
+- Usada también en serie 22 (2026-12-19).
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2852,6 +2854,7 @@ Formato de cada entrada:
 - Revisión 2026-12-17 (serie 20; sesión principal, literal, copia del 16/12/2026): "25 m$n | 1964 | 12/07/1976 | 29/03/1978", fila única y sin nota de segundo diseño; billetes: 50 m$n (1) 10/9/1936, cese 30/3/1968, desmonetización 1/7/1975; 50 m$n (2) 2/1/1943, 1/7/1975, 29/3/1978; 100 m$n (1) 14/8/1936, 30/3/1968, 1/7/1975; 100 m$n (2) 23/12/1943, 1/7/1975, 29/3/1978. Usada también en serie 20.
 - Revisión 2026-12-18 (serie 21, investigación 1; lectura web-fetch de la sesión principal desde un resultado de su propia búsqueda, por resumen del lector con la tabla completa): tabla "Peso Ley (Ley 18.188)": 1 c 01/01/1970, 5 c 18/05/1970, 10 c 01/12/1970, 20 c 18/05/1970, 50 c 01/01/1970, todas con cese 31/10/1979 y desmonetización 28/12/1979; 1 $ ley 01/10/1974, 5 $ 12/04/1976, 10 $ 12/07/1976, 50 y 100 $ agosto de 1978 (la de 100 impresa "01/0871978"), cese 02/01/1984 y desmonetización 30/03/1984. La introducción fecha la Ley 18.188 el 5/04/1969.
 - Usada también en serie 21 (2026-12-18).
+- Revisión 2026-12-19 (serie 22, investigación 1): la tabla "Peso Ley (Ley 18.188)" no tiene filas propias para las monedas de 5 y 10 pesos del Bicentenario de Brown de 1977 (constancia, sobre la lectura del 2026-12-18). Usada también en serie 22.
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -4855,6 +4858,7 @@ Formato de cada entrada:
 - Usada también en serie 20 (2026-12-17).
 - Revisión 2026-12-18 (serie 21, investigación 2; lectura web-fetch de la sesión principal desde su propia búsqueda, caracteres 200.000–400.000, por resumen): p. 207, introducción: Ley 18.188 "del 05/04/69", unidad "PESO LEY 18.188 ($ ley)" vigente desde el 01/01/70, 1 $ ley = 100 m$n, toda la línea desmonetizada; tabla de monedas igual a F-0257 (1 c 01/01/70, 5 c 18/05/70, 10 c 01/12/70, 20 c 18/05/70, 50 c 01/01/70; cese 31/10/79; desmonetización 28/12/79; 1 $ 01/10/74; 5 $ 12/04/76; 10 $ 12/07/76; 50 y 100 $ 01/08/78; cese 02/01/84; desmonetización 30/03/84). Da bien la fecha del 100 $ (01/08/78), mal impresa en F-0257. Nota 121: la tabla sale de la página web del BCRA (no es independiente de F-0257). Sin mención del Decreto 7.250/69 ni de la norma del cese de 1979 en los caracteres 200.000–400.000.
 - Usada también en serie 21 (2026-12-18). Es el mismo documento que F-0738 (registrado por duplicado en la investigación 1 de la serie 21).
+- Usada también en serie 22 (2026-12-19).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5551,6 +5555,7 @@ Formato de cada entrada:
 - Revisión 2026-11-29 (serie 15, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, literal): 1950: "Ese mismo año se acuña la primera moneda conmemorativa confeccionada por Mario Baiardi que porta la figura de San Martín anciano, de perfil y vistiendo levita."; 1952: primer billete hecho íntegramente en la Casa (1 peso m$n, "circuló a partir de 1952"); 1954: máquina guillocheadora "KAEMPF" modelo "NOVA", alemana. Sin entradas de 1947, 1951, 1953, 1955, 1956 ni 1957; no menciona monedas de acero. Usada también en serie 15.
 - Usada también en serie 18 (2026-12-16).
 - Usada también en serie 21 (2026-12-18).
+- Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 1, por resumen): 19/08/1977, Ley 21.622, la Casa de Moneda pasa a Sociedad del Estado; 1978, máquina CUT-PAK (billetes); 01/06/1983, peso argentino. No menciona las monedas de 1974–1978, a Brown ni cospeles. Usada también en serie 22.
 
 ### F-0520
 - Título: Argentina 50 centavos 1941 (KM 39), ficha de catálogo con foto de NumisCorner (coin5761)
@@ -6108,6 +6113,7 @@ Formato de cada entrada:
 - Revisión 2026-11-30 (serie 15, revisión): una reseña de las XXXVII Jornadas las fecha el 19–20/08/2017 y da otro título al trabajo de Madonna; ver F-0578.
 - Revisión 2026-12-16 (serie 18, investigación 1; sesión principal, por resumen): p. 4, el San Martín del peso ley, "obra del conocido grabador Jorge Nicastro", con "JN" bajo el cuello; no trata la moneda de 5 pesos de 1961. Usada también en serie 18.
 - Usada también en serie 21 (2026-12-18).
+- Usada también en serie 22 (2026-12-19; agente de la ronda 1, nivel 2: San Martín de 1978 grabado por Jorge Nicastro, iniciales JN, sobre un busto de mármol de Félix Pardo de Tavera; nada sobre Brown).
 
 ### F-0573
 - Título: coinvarieties — "Argentina 1950 50 centavos KM 43"
@@ -6344,6 +6350,7 @@ Formato de cada entrada:
 - Cita clave: "un (1) 'peso argentino' equivalente a diez mil (10.000) pesos (ley 18.188)"; art. 4: curso legal de billetes y monedas anteriores hasta el canje que disponga el BCRA; art. 5: deroga la Ley 18.188. Corrige la pista de la i1, que suponía en esa URL el texto de la Ley 18.188.
 - Usada en: serie 16 (contexto)
 - Usada también en serie 21 (2026-12-18): deroga la Ley 18.188 (contexto del fin de la línea).
+- Usada también en serie 22 (2026-12-19).
 
 ### F-0596
 - Título: stashofcoins.com, "Argentina 1 peso 1957" (ficha con tiradas 1957–1962)
@@ -6369,6 +6376,7 @@ Formato de cada entrada:
 - Usada también en serie 19 (2026-12-16).
 - Usada también en serie 20 (2026-12-17).
 - Usada también en serie 21 (2026-12-18).
+- Usada también en serie 22 (2026-12-19).
 
 ### F-0598
 - Título: Decreto-Ley 14.719/1957 (06/11/1957; BO 13/11/1957, n.º 18522, p. 1)
@@ -7678,6 +7686,7 @@ Formato de cada entrada:
 - Cita clave: nota 3 (p. 4): la Ley 18.188 no fijó las características de las monedas; las da la Memoria del BCRA de 1969 (p. 89): anverso "la efigie de la Libertad", reverso "el valor en números y el año de acuñación"; la rama de laurel no figura en la Memoria pero se mantuvo. P. 6: el reverso del 1 peso de 1974 "continúa el diseño de las monedas fraccionarias que venían acuñándose desde 1970". No da metal, autor, fechas ni tiradas de los centavos.
 - Detalle 2026-12-18 (misma lectura de la sesión principal, por resumen): el reverso del 1 peso de 1974 lleva el valor, la rama de laurel a la izquierda y el año en el exergo.
 - Usada en: serie 21
+- Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 2, y tres lecturas de la sesión principal, por resumen con citas breves): serie de 1, 5 y 10 pesos "Sol radiante" (nombre de Cunietti-Ferrando 1989, p. 175, nota 1). P. 3: "Metal: 920Cu, 80Al"; 5 g/22 mm, 5,7 g/24 mm, 6,5 g/25 mm; años 1974–1976, 1976–1977, 1976–1978; totales 600.367.659, 185.160.793 y 581.161.416; anverso "de 32 rayos rectos y flamígeros horarios alternados", ramas de laurel cruzadas en el exergo, "REPUBLICA ARGENTINA"; reverso rama de nueve hojas y tres frutos "a diestra", año en el exergo, "Gráfila perlada en reborde interno dodecagonal". Pp. 3–4: Memoria 1973 p. 124 ("se resolvió la emisión de monedas de 1 peso"); Memoria 1974 p. 107, puesta en circulación el 1/10/1974 "de acuerdo a la resolución N°413 del 11.7.73"; nota 4: "reproduce el sol contenido en la primera moneda patria acuñada en 1813". P. 4: Memoria 1975 p. 135, 5 y 10 pesos en lugar de billetes, "con el agregado del monograma con las letras BAs., adoptado por los plateros de Buenos Aires" (medalla de 1790 por la jura de Carlos IV); nota 7, contrato con la Casa de Moneda de Chile por 250 millones, renovado. P. 5: nota 10, Memoria 1976 pp. 90–91, los contratos "se cumplimentaron totalmente con la entrega de 500 millones de unidades"; nota 11, tiradas "Casa de Moneda" según Memorias de la Secretaría de Hacienda 1975 p. 263 y 1976 p. 174: 1974 76.615.467, 1975 172.573.637, 1976 100.075.000 (Cunietti-Janson: 77.292.377, 423.000.000, 100.075.282); propone sumar 250 millones a 1976; nota 12, 5 pesos 12/04/1976 y 10 pesos 12/07/1976 (Memoria 1976 p. 91); nota 13, sol chico (A1-R1, 1974) y grande (A2-R2, 1976), combinaciones A1-R2 (CJ 327.2) y A2-R1 (CJ 327.3), hipótesis de que el sol grande fuera de Santiago descartada; nota 14, *Cuadernos de Numismática y Ciencias Históricas* n.º 18 (abril de 1976), p. 59, "La nueva marca de la ceca estatal de Buenos Aires"; el 1 peso no lleva marca de ceca. P. 6: el sol es el del reverso de los 8 reales de 1813; nota 18, el sol de la bandera es simétrico. P. 7: 1000 pesos del Mundial con el sol, acuñadas en Santiago, 289.295; cese 02/01/1984 y desmonetización 30/03/1984. No trata las monedas de Brown de 1977 ni nombra grabador. El lector se negó a transcribir literalmente el artículo. Usada también en serie 22.
 
 ### F-0727
 - Título: "Peso Ley 18188" (monedas)
@@ -7690,6 +7699,7 @@ Formato de cada entrada:
 - Detalle 2026-12-18 (mismo agente): da el 20 c y el 50 c como de bronce de aluminio y canto estriado.
 - Usada en: serie 21
 - Nota 2026-12-18 (serie 21, investigación 2, agentes): los metadatos de la página dan como autor a Marcelo Calniquer Cayani; no cita fuentes. Para 10, 20 y 50 c dice "Brass and Aluminium" / latón y aluminio; "Withdrawn: Oct 1979"; "In 1970, coins were introduced in denominations of 1, 5, 10, 20 and 50 centavos."
+- Revisión 2026-12-19 (serie 22, investigación 1; agentes de la ronda 1, por resumen): 1 peso "Brass and Aluminium", 5 g, 22 mm, estriado, introducida en 1974; 5 pesos 5,7 g, 24 mm; 10 pesos 6,5 g, 25 mm, introducidas en 1976; lista también versiones "Brown 1977" de 5 y 10 pesos con las mismas características; retiro en enero de 1984. Usada también en serie 22.
 
 ### F-0728
 - Título: Foronum, catálogo: "20 centavos" (FO 37, KM 67) y categoría 48 "Peso Law 18188"
@@ -7924,6 +7934,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, revisión; agentes de las rondas 1 y 2, nivel 2, por resumen)
 - Cita clave: p. 16, programa del domingo 20 de agosto (de 2017), segunda sesión, 9.50: "Novedades en amonedaciones en pesos moneda nacional y pesos ley 18.188, de Jorge Madonna"; p. 14, blísteres de regalo con "monedas circulantes de 1, 5, 10, 50 y 100 pesos ley 18.188".
 - Usada en: serie 21
+- Usada también en serie 22 (2026-12-19).
 
 ### F-0751
 - Título: BCRA, Comunicación "A" 4 (04/12/1980)
@@ -7934,3 +7945,94 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 1, por resumen; la URL no salió en la búsqueda de la sesión principal)
 - Cita clave: billetes "de la actual línea monetaria - Ley 18.188 -" de 1, 5, 50 y 100 pesos: "dejan de tener curso legal el 1º de abril de 1981" (canje hasta el 31/03/1981); remite a la "Circular CIRMO 1" (texto ordenado).
 - Usada en: serie 21
+- Usada también en serie 22 (2026-12-19).
+
+### F-0752
+- Título: Numista, "5 pesos" (Argentina, 1976–1977), N# 5228
+- Autor / institución: Numista (catálogo comunitario; solo pista)
+- URL: https://en.numista.com/5228
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: bronce de aluminio (Cu 92, Al 8), 5,75 g, 23,5 mm, espesor 1,819 mm, canto estriado, eje de moneda (↑↓), ceca Buenos Aires; tiradas 1976 118.395.109 y 1977 66.765.684; KM 71 ("Previously KM#46"); CJ 323 (1976) y 324 (1977). Sin variantes ni diseñador.
+- Usada en: serie 22
+
+### F-0753
+- Título: Foronum, catálogo: "1 peso" (FO 1545, KM 69) y "10 pesos (200th Anniversary of the Birth of William Brown) 1977" (FO 1549, KM 74)
+- Autor / institución: Foronum (catálogo comunitario; solo pista)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1545-1-peso ; https://en.foronum.com/coins-catalog/argentina/n-1549-10-pesos-200th-anniversary-of-the-birth-of-william-brown/1977 ; también, sin abrir, el 5 pesos de Brown: https://en.foronum.com/coins-catalog/argentina/n-1547-5-pesos-200th-anniversary-of-the-birth-of-william-brown
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 22, investigación 1; agentes de la ronda 1, nivel 4, y de la ronda 2, por resumen)
+- Cita clave: 1 peso, bronce de aluminio, 5,00 g, 22,00 mm; tiradas 1974 Buenos Aires 77.292.377; 1975 Santiago de Chile 235.000.000 y Buenos Aires 423.200.000; 1976 Santiago 265.000.000 y Buenos Aires 100.075.282; rareza "Medium" para 1976 de Santiago, el resto común. 10 pesos de Brown 1977: bronce de aluminio, 6,50 g, 25,00 mm, "60,008,179 units", Buenos Aires, "Common". Sin variantes ni comentarios.
+- Usada en: serie 22
+
+### F-0754
+- Título: coinscatalog.net, fichas "Argentine 5 Pesos 'Admiral G. Brown Bicentennial' 1977 KM# 73", "10 Pesos 'Admiral G. Brown Bicentennial' KM# 74" y "1 Peso 'Pattern Piece' 1975 KM# Pn64"
+- Autor / institución: coinscatalog.net (agregador; solo pista)
+- URL: https://coinscatalog.net/argentina/coin-5-pesos-admiral-g-brown-bicentennial-km-73-reform-coinage-1970-1983 ; https://coinscatalog.net/argentina/coin-10-pesos-admiral-g-brown-bicentennial-km-74-reform-coinage-1970-1983 ; https://coinscatalog.net/argentina/coin-1-peso-pattern-piece-km-pn64-republic-decimal-coinage
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 22, investigación 1; agentes de la ronda 2, por resumen)
+- Cita clave: 5 pesos de Brown, bronce de aluminio, 5,7 g, 24 mm, estriado, "Mintage: 11,300,000 (1977)"; 10 pesos de Brown, 6,5 g, 25,2 mm, 2 mm, "Mintage: 60,010,000"; anverso: busto con armadura a la derecha, "1777" y "1977", leyenda "REPUBLICA ARGENTINA … BICENTENARIO DEL ALMIRANTE G. BROWN"; reverso: valor con rama a la izquierda y fecha. Pn64: sol, "REPUBLICA ARGENTINA" y corona abajo; reverso "1 PESO 1975" con dos ramas; bronce de aluminio, 5,1 g, 22,3 mm, estriado; tirada "-". Sin diseñador.
+- Usada en: serie 22
+
+### F-0755
+- Título: Heritage Auctions, "Argentina Republic Aluminum Bronze Specimen Pattern Peso 1975 SP65 PCGS", World & Ancient Coins Select Auction #232508, lote 63070
+- Autor / institución: Heritage Auctions
+- URL: https://coins.ha.com/itm/argentina/argentina-republic-aluminum-bronze-specimen-pattern-peso-1975-sp65-pcgs-/a/232508-63070.s
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-19 (serie 22, investigación 1; agentes de la ronda 1, nivel 3, y de la ronda 2, por resumen)
+- Cita clave: "Double laurel sprig pattern"; KM-Pn64, CJ-96; PCGS SP65, certificado 42845709; subasta del 19–20/02/2025, "Sold on Feb 20, 2025" (precio visible solo con registro). No dice ceca ni cuántos se conocen.
+- Usada en: serie 22
+
+### F-0756
+- Título: Baldwin's, "Argentina Republic Aluminum Bronze Pattern Peso 1975 SP 64"
+- Autor / institución: A. H. Baldwin & Sons (comercio)
+- URL: https://www.baldwin.co.uk/product/argentina-republic-aluminum-bronze-pattern-peso-1975-sp-64
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: ensayo KM Pn64, PCGS SP64, "lustrous", 5,00 g; £250, "In stock" (precio pedido).
+- Usada en: serie 22
+
+### F-0757
+- Título: Hobby of Kings, "Argentina 10 pesos coin Admiral G. Brown KM74 1977"
+- Autor / institución: Hobby of Kings (comerciante)
+- URL: https://www.hobbyofkings.com/products/argentina-10-pesos-coin-admiral-g-brown-km74-1977
+- Archivo (Internet Archive): no
+- Nivel: 3 (ficha técnica: pista)
+- Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: bronce de aluminio, 6,4 g, 25,1 mm, canto "Milled"; USD 4,55, grado entre Bueno y MBC; desmonetizada el 30/03/1984. Sin tirada ni rareza.
+- Usada en: serie 22
+
+### F-0758
+- Título: coinvarieties.com, "Argentina 1975 peso"
+- Autor / institución: coinvarieties.com (wiki colaborativa)
+- URL: https://coinvarieties.com/index.php/Argentina_1975_peso
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "Wide and narrow rim varieties exist." "All dates are common." Remite a una página del ensayo KM-Pn64. No describe cómo se distinguen ni menciona Chile.
+- Usada en: serie 22
+
+### F-0759
+- Título: Gregoric (nombre de pila no registrado) y Pezzano, L., "Un detalle desapercibido en el sol de las primeras monedas patrias", *Anuario Argentino de Numismática*, vol. III (2020), pp. 51–72
+- Autor / institución: IFINRA (Instituto Federal de Investigadores Numismáticos)
+- URL: https://ifinra.org/wp-content/uploads/2023/02/un-detalle-desapercibido-en-el-sol-de-las-primeras-monedas-patrias-1.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: trata el sol de las monedas patrias de Potosí de 1813–1815 y el de la bandera; no menciona las monedas de 1974–1978 ni la acuñación en Chile (constancia, por resumen; datos de volumen y páginas tomados de la cita de Pezzano [F-0726]).
+- Usada en: serie 22
+
+### F-0760
+- Título: Stuardo Ortiz, C. y Eyzaguirre, J., *Monedas extranjeras acuñadas en Chile* (Santiago, Imprenta Universitaria, 1952)
+- Autor / institución: copia en SURDOC (Servicio Nacional del Patrimonio Cultural, Chile)
+- URL: https://www.surdoc.cl/sites/default/files/library_file/monedas_extranjeras_acunadas_en_chile.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: acuñaciones para terceros países entre 1873 y 1922 (Uruguay, Bolivia; p. ej. "Piezas de un Peso $ 500.049,00", Uruguay 1893); nada de la Argentina de 1975–1976 (constancia: el libro es anterior).
+- Usada en: serie 22
