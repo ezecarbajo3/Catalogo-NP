@@ -8079,6 +8079,7 @@ Formato de cada entrada:
 - Cita clave: ceca listada para las monedas de 20, 50 y 100 pesos (1977–1978) y las de plata de 1000, 2000 y 3000 pesos: "Casa de Moneda (Chile)". Útil para la serie 23.
 - Usada en: serie 22
 - Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal en sus dos URL, por resumen; también https://www.bcra.gob.ar/monedas-alusivas-al-campeonato-mundial-de-futbol-1978-2/ y https://www.bcra.gob.ar/en/monedas-alusivas-al-campeonato-mundial-de-futbol-1978/, esta con título equivocado "Moneda Conmemorativa 40 años de Democracia"): 20, 50 y 100 pesos, calidad circulación, Cu 92 / Al 6 / Ni 2, 5 g/22 mm, 5,75 g/23,5 mm, 6,5 g/25 mm, bolsitas de 6 unidades (3 de 1977 y 3 de 1978) o de 3 (de 1978); 1000, 2000 y 3000 pesos, proof, plata 900, 10 g/28 mm, 15 g/33 mm, 25 g/38 mm, sobre de cartulina numerado con 3 piezas de 1977 o de 1978; ceca Casa de Moneda (Chile); fechas 1977 y 1978; anverso de las de cobre con jugadores y estadio sobre meridianos y paralelos; de las de plata, sol de la primera moneda de 1813, sedes, escudo nacional, escudos de las ciudades sede y hemisferio con la Argentina en proyección cenital; reverso con el emblema del certamen, el valor y "PESOS". Sin norma, tiradas, grabador, canto ni fechas de cese. Según el resumen, presenta el Mundial como el primero organizado por el país y la moneda como la única dedicada a un evento deportivo (no leído en literal). Usada en serie 23.
+- Nota del auditor 2026-12-19 (serie 23; versión en inglés, en literal): "the only one in our history about a sports event"; "the first time our country hosted a world football championship".
 
 ### F-0764
 - Título: Texto ordenado de billetes y monedas (Comunicación "A" 7572, texto compilado), sección 7.16 (Mundial 78)
@@ -8090,6 +8091,7 @@ Formato de cada entrada:
 - Cita clave: sobre las monedas del Mundial 78: "acuñaron en la Casa de Moneda de Chile"; "cesaron su circulación el 2/1/1984". Sin mención de las monedas de 1, 5 o 10 pesos ni de Brown en el tramo leído.
 - Usada en: serie 22
 - Usada también en serie 23 (2026-12-19): cese de circulación "2/1/1984" y ceca chilena.
+- Nota del auditor 2026-12-19 (serie 23; tramo 0–100.000, por resumen): la frase es "Estos valores cesaron su circulación el 2/1/1984", nota puesta después de la fila de las de 20, 50 y 100 pesos (no nombra la plata); el texto compilado muestra tachados los precios de 2001 ($4,5–6,5 la plata suelta, $50 y $40 los estuches, $1 la bolsita).
 
 ### F-0765
 - Título: Numisquare, fichas "1 peso" (1974–1976), "10 pesos 1976 1978" y "10 pesos Admiral G. Brown 1977"
@@ -8151,6 +8153,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, caracteres 0–100.000 de 125.569, por resumen)
 - Cita clave: vigencia 06/08/2022; dirigida a entidades financieras, casas y agencias de cambio y transportadoras de valores; "se acuñaron en la Casa de Moneda de Chile piezas de plata calidad “Proof”" y de circulación en metales comunes; el BCRA tenía un remanente atesorado que clasificó: piezas en buen estado en estuches de cartulina y blísters, el resto sueltas. Tabla: plata 900 / cobre 100, $1.000, 2.000 y 3.000 (10, 15 y 25 g; 28, 33 y 38 mm) sueltas; estuche con las tres "cuño 77"; estuche con las tres "cuño 78"; Cu 92 – Al 6 – Ni 2, $20, 50 y 100 (5, 5,75 y 6,5 g; 22, 23,5 y 25 mm) en bolsita de nylon con una moneda de cada valor y cuño. Sin precios ni cantidades. Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
 - Usada en: serie 23
+- Nota del auditor 2026-12-19 (serie 23; lectura por resumen, tramo 100.000+): el cuadro de origen del texto ordenado dice "7.16. "A" 3383 Según Com. "A" 7572" (es decir, el 7.16 viene de la "A" 3383 de 2001 y la 7572 lo modifica); la comunicación va "A LAS TRANSPORTADORAS DE VALORES" y demás destinatarios.
 
 ### F-0771
 - Título: *El Reverso* n.º 71 (boletín del Centro Filatélico y Numismático de San Francisco), sección "La investigación" (p. 14) y comisión directiva (p. 2)
@@ -8300,4 +8303,14 @@ Formato de cada entrada:
 - Nivel: 2 (prensa de divulgación)
 - Consultada: 2026-12-19 (serie 23, investigación 1; agentes de la ronda 1 y 2, por resumen)
 - Cita clave: avisos de $60.000 y $125.000 por pieza y $145.000 el juego; "circulan muy pocas de ellas"; dice por error que hay "3 de oro y 3 de plata".
+- Usada en: serie 23
+
+### F-0786
+- Título: Comunicación "A" 3383 (07/12/2001), Circular CIRMO 3-11 — monedas alusivas al Campeonato Mundial de Fútbol 1978 (remanente)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A3383.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-19 (serie 23, investigación 1; abierta por el auditor y por la sesión principal, por resumen)
+- Cita clave: dirigida a las entidades financieras; se acuñaron en la Casa de Moneda de Chile piezas de plata calidad "Proof" y de circulación en metales comunes; un remanente quedó en el Banco, que lo clasificó: piezas en buen estado en estuches de cartulina y blísters, el resto sueltas, "con precios unitarios y en conjunto". Plata 900 / cobre 100: $1.000, 2.000 y 3.000 sueltas a $4,50, $5 y $6,50; estuche con las tres "cuño 77" $50, "cuño 78" $40. Cu 92 – Al 6 – Ni 2: $20, 50 y 100 en bolsita de nylon con una moneda de cada valor y cuño, $1; nota: "estos valores" cesaron su circulación el 2/1/1984. Sin cantidades. Firman Ismael A. Salvatore (Gerente de Tesoro) y Héctor O. Biondo (Gerente Principal de Tesoro).
 - Usada en: serie 23
