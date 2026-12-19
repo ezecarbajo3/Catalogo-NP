@@ -2533,6 +2533,7 @@ Formato de cada entrada:
 - Detalle 2026-12-18 (agente de la ronda 1, nivel 1, por resumen): la ficha del ensayo de 1 peso 1975 lo da como "Acuñación" de la Casa de Moneda de la Nación.
 - Usada también en serie 21 (2026-12-18).
 - Usada también en serie 22 (2026-12-19).
+- Revisión 2026-12-19 (serie 22, revisión; sesión principal, caracteres 0–100.000, y agentes, 0–300.000; por resumen): ficha 13, 1 peso 1975, Casa de Moneda de la Nación, bronce, 5,1 g, 22,3 mm, línea "Peso Moneda Nacional" (sic), categoría "Acuñación"; anverso "Sol figurado (Inti) con rayos rectos y flamígeros", "REPUBLICA ARGENTINA" arriba, ramas de laurel unidas con cinta abajo; reverso "ramas de laurel con frutos" alrededor de "1 / PESO", 1975 en el exergo, gráfila perlada, canto estriado recto; alta 01/01/1995, "Otros", "Muy Bueno", bóveda. Ficha 9: "Peso", ceca desconocida, sin fecha, bronce, 5,1 g, 22,92 mm, anverso "Unifaz", reverso "1 / UN PESO / PRUEBA", canto estriado recto; mismos datos de alta. Según un agente, la ficha 54 repite medidas de la 9 con "Casa de Moneda de Chile" y las fichas 89–99 repiten el 1 peso 1975 (a confirmar). Sin fichas de 5 o 10 pesos 1976–1978 ni de Brown en 0–300.000.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2868,6 +2869,7 @@ Formato de cada entrada:
 - Revisión 2026-11-21 (serie 07, investigación 4; lectura de agente, caracteres 0–100.000 de 466.907): nada del 2 c, la Ley 1130, 1892, el níquel ni la Ley 3321; solo un informe del Banco Nacional del 16/08/1831 sobre la circulación de cobre (fuera de rango). Usada también en serie 07.
 - Revisión 2026-11-24 (serie 09, investigación 1; lectura de agente, caracteres 0–100.000, repetida): sin níquel ni Ley 3321 · constancia.
 - Revisión 2026-11-29 (serie 14, revisión; agente de la ronda 1, nivel 1, caracteres 0–100.000): documentos de 1789–1863; nada de centavos, aluminio, Bazor ni el Decreto 119.976. Usada también en serie 14 (constancia).
+- Revisión 2026-12-19 (serie 22, revisión; agente de la ronda 2, caracteres 0–100.000 de 466.907, por resumen): solo documentos de 1789–1863; nada de los contratos con Chile de 1975–1976 ni de resoluciones del BCRA sobre 1, 5 o 10 pesos ley. Usada también en serie 22.
 
 ### F-0259
 - Título: Libros históricos (Historia económica bancaria)
@@ -5556,6 +5558,7 @@ Formato de cada entrada:
 - Usada también en serie 18 (2026-12-16).
 - Usada también en serie 21 (2026-12-18).
 - Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 1, por resumen): 19/08/1977, Ley 21.622, la Casa de Moneda pasa a Sociedad del Estado; 1978, máquina CUT-PAK (billetes); 01/06/1983, peso argentino. No menciona las monedas de 1974–1978, a Brown ni cospeles. Usada también en serie 22.
+- Revisión 2026-12-19 (serie 22): la fecha de la Ley 21.622 queda confirmada con su texto [F-0761] (BO 25/08/1977).
 
 ### F-0520
 - Título: Argentina 50 centavos 1941 (KM 39), ficha de catálogo con foto de NumisCorner (coin5761)
@@ -7535,6 +7538,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 2, por resumen)
 - Cita clave: constancia negativa: la lista empieza en 1977–1978 (Ley 13.010, según el lector, y Mundial 1978) y no incluye ninguna de las monedas de 25 pesos.
 - Usada en: serie 20
+- Revisión 2026-12-19 (serie 22, revisión; abierta por la sesión principal, por resumen): entre 1960 y 1985 solo "50° Aniversario Ley N° 13.010" (30/12/1977, fecha que sería un error por 1997) y "Monedas alusivas al Campeonato Mundial de Fútbol 1978" (31/12/1978); ninguna del Almirante Brown. Usada también en serie 22.
 
 ### F-0712
 - Título: Boletín Estadístico, noviembre de 1964 (publicado el 16/11/1964) y octubre de 1964 (14/10/1964)
@@ -8035,4 +8039,94 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: acuñaciones para terceros países entre 1873 y 1922 (Uruguay, Bolivia; p. ej. "Piezas de un Peso $ 500.049,00", Uruguay 1893); nada de la Argentina de 1975–1976 (constancia: el libro es anterior).
+- Usada en: serie 22
+
+### F-0761
+- Título: Ley 21.622 (Casa de Moneda Sociedad del Estado), texto
+- Autor / institución: InfoLEG / argentina.gob.ar, Ministerio de Justicia
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-39076/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-19 (serie 22, revisión; agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: sancionada el 19/08/1977, publicada en el BO el 25/08/1977 (n.º 23.730, p. 2): "Créase la Sociedad del Estado 'Casa de Moneda'"; art. 1 inc. a): "Fabricar el dinero circulante". No menciona monedas de Brown. Relacionado: Decreto 1725/1979 (BO 25/07/1979, modificación del estatuto), https://www.argentina.gob.ar/normativa/nacional/norma-190299/texto (contexto).
+- Usada en: serie 22
+
+### F-0762
+- Título: "Colocación de la piedra fundamental de Casa Amarilla" (noticia, 15/09/2021)
+- Autor / institución: Presidencia de la Nación / Armada Argentina (argentina.gob.ar)
+- URL: https://www.argentina.gob.ar/node/277577
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (noticia oficial que cita una ley; no es el texto de la ley)
+- Consultada: 2026-12-19 (serie 22, revisión; agentes de las rondas 1 y 2, por resumen)
+- Cita clave: "En 1977 se sancionó y promulgó la Ley Nº 21.586" (Comisión Nacional de Homenaje al Almirante Brown y réplica de la Casa Amarilla). No menciona monedas.
+- Usada en: serie 22
+
+### F-0763
+- Título: "Monedas alusivas al Campeonato Mundial de Fútbol 1978"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/monedas-alusivas-al-campeonato-mundial-de-futbol-1978/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-19 (serie 22, revisión; agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: ceca listada para las monedas de 20, 50 y 100 pesos (1977–1978) y las de plata de 1000, 2000 y 3000 pesos: "Casa de Moneda (Chile)". Útil para la serie 23.
+- Usada en: serie 22
+
+### F-0764
+- Título: Texto ordenado de billetes y monedas (Comunicación "A" 7572, texto compilado), sección 7.16 (Mundial 78)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texcomp/A7572n-ci.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-19 (serie 22, revisión; agente de la ronda 1, nivel 2, dos lecturas por resumen hasta el carácter ≈126.000)
+- Cita clave: sobre las monedas del Mundial 78: "acuñaron en la Casa de Moneda de Chile"; "cesaron su circulación el 2/1/1984". Sin mención de las monedas de 1, 5 o 10 pesos ni de Brown en el tramo leído.
+- Usada en: serie 22
+
+### F-0765
+- Título: Numisquare, fichas "1 peso" (1974–1976), "10 pesos 1976 1978" y "10 pesos Admiral G. Brown 1977"
+- Autor / institución: Numisquare (catálogo colaborativo; usa numeración Cayón-Janson)
+- URL: https://www.numisquare.com/1-peso-1195962840.html?lang=es ; https://www.numisquare.com/10-pesos-1976-1978-5114734340.html ; https://www.numisquare.com/10-pesos-admiral-g-brown-1977-4738416310.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 22, revisión; agentes de mercado, comunidad y ronda 2, por resumen; varios campos tras registro)
+- Cita clave: 1 peso 1975: CJ 327.1 sol chico con reborde ancho (anv. y rev.), 327.2 sol chico/anv. ancho con rev. fino, 327.3 sol grande/anv. fino con rev. ancho, 327.4 sol grande con anv. y rev. finos; 423.000.000 solo para 327.1; espesor 2 mm, ↑↓; "circulated until 30 March 1984". 10 pesos: rama de olivo, "Bs"; "inflation topped 300%… surviving examples often look unworn". La ficha del 1 peso trae un texto ajeno (gorro frigio, LIBERTAD): poco fiable.
+- Usada en: serie 22
+
+### F-0766
+- Título: Numista, ejemplos de la ficha N# 5227 (1 peso 1974–1976)
+- Autor / institución: Numista (colecciones de usuarios)
+- URL: https://pl.numista.com/catalogue/examples.php?id=5227
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 22, revisión; agente de mercado, por resumen)
+- Cita clave: ejemplar de una colección privada rotulado "CJ# 327.4, A2 R2, Large Sun and Fine Rim" (1975).
+- Usada en: serie 22
+
+### F-0767
+- Título: coinvarieties.com, "Argentina 1976 peso"
+- Autor / institución: coinvarieties.com (wiki de coleccionistas)
+- URL: https://coinvarieties.com/index.php/Argentina_1976_peso
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-19 (serie 22, revisión; agente de comunidad, por resumen)
+- Cita clave: "Recorded mintage of 100,075,282"; bronce de aluminio, 5 g, 22 mm, canto estriado; lo numera KM 75; no registra variantes para 1976; atribuye a la inflación la vida corta de la moneda.
+- Usada en: serie 22
+
+### F-0768
+- Título: CollectorsKey, "1977 5 pesos" (Argentina, peso ley)
+- Autor / institución: CollectorsKey (catálogo en línea)
+- URL: https://collectorskey.com/world-coins/argentina/peso/peso-ley/1977-5-pesos/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 22, revisión; agente de comunidad, por resumen)
+- Cita clave: 5 pesos Brown (KM 73): tirada 11.297.808; Cu 92 / Al 8; 5,75 g; 23,5 mm; "No additional varieties recorded".
+- Usada en: serie 22
+
+### F-0769
+- Título: coin-identifier.com, "10 Pesos, Argentina" (1976–1978)
+- Autor / institución: coin-identifier.com (catálogo en línea)
+- URL: https://coin-identifier.com/coins/10-pesos-argentina-1976-1978-1514
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (pista)
+- Consultada: 2026-12-19 (serie 22, revisión; agente de comunidad, por resumen)
+- Cita clave: "Aluminium bronze (Cu 92, Al 8); 6.5 g; 25 mm"; sin tiradas ni variantes.
 - Usada en: serie 22
