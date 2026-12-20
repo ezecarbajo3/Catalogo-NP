@@ -1936,6 +1936,7 @@ Formato de cada entrada:
 - Revisión 2026-12-15 (serie 16, agente de la ronda 2, por resumen): 1957 = 3, 1958 = 6, 1959 = 4, 1960 "LIBERTY HEAD LEFT" = 1 y "VICEROY REMOVAL ANNIV." = 4 (serie 17), 1961 = 1, 1962 = 2; los 21 de la lectura anterior son 17 + 4. Sin filas de centavos.
 - Revisión 2026-12-15 (serie 17, agente de la ronda 1, por resumen): "1960 VICEROY REMOVAL ANNIV. ... PESO | MS | 4"; sin grados asignables. Usada también en serie 17.
 - Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 3, por resumen; columnas de grado poco legibles): del peso ley solo dos filas, ambas de 1 peso 1975: "1975 Narrow Rim" 1 (MS) y "1975 Aluminum-Brass Pattern" 1 (MS); ninguna de 5 ni 10 pesos 1976–1978. Usada también en serie 22. (F-0685 es la misma página.)
+- Usada también en serie 24 (2026-12-20; agente de la ronda 1, nivel 3, por resumen): no lista 50 ni 100 pesos de 1978–1981 · constancia.
 
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
@@ -2535,6 +2536,7 @@ Formato de cada entrada:
 - Usada también en serie 22 (2026-12-19).
 - Revisión 2026-12-19 (serie 22, revisión; sesión principal, caracteres 0–100.000, y agentes, 0–300.000; por resumen): ficha 13, 1 peso 1975, Casa de Moneda de la Nación, bronce, 5,1 g, 22,3 mm, línea "Peso Moneda Nacional" (sic), categoría "Acuñación"; anverso "Sol figurado (Inti) con rayos rectos y flamígeros", "REPUBLICA ARGENTINA" arriba, ramas de laurel unidas con cinta abajo; reverso "ramas de laurel con frutos" alrededor de "1 / PESO", 1975 en el exergo, gráfila perlada, canto estriado recto; alta 01/01/1995, "Otros", "Muy Bueno", bóveda. Ficha 9: "Peso", ceca desconocida, sin fecha, bronce, 5,1 g, 22,92 mm, anverso "Unifaz", reverso "1 / UN PESO / PRUEBA", canto estriado recto; mismos datos de alta. Según un agente, la ficha 54 repite medidas de la 9 con "Casa de Moneda de Chile" y las fichas 89–99 repiten el 1 peso 1975 (a confirmar). Sin fichas de 5 o 10 pesos 1976–1978 ni de Brown en 0–300.000.
 - Nota 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 2, tramo 0–100.000, por resumen): constancia negativa: sin ensayos del Mundial 1978 en ese tramo (aparecen 1880–1968, 1975, 1987, 1992 y 1995). Usada también en serie 23 (constancia).
+- Revisión 2026-12-20 (serie 24, investigación 1; agentes de las rondas 1 y 2, por resumen): caracteres 0–300.000 sin fichas de 50 o 100 pesos de 1978–1981, San Martín, Conquista del Desierto ni cospeles de acero (las fichas llegan a 1975); mención incidental "hasta 100 pesos Ley 18.188". Falta 300.000–500.000. Usada en serie 24 (constancia parcial).
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2858,6 +2860,7 @@ Formato de cada entrada:
 - Usada también en serie 21 (2026-12-18).
 - Revisión 2026-12-19 (serie 22, investigación 1): la tabla "Peso Ley (Ley 18.188)" no tiene filas propias para las monedas de 5 y 10 pesos del Bicentenario de Brown de 1977 (constancia, sobre la lectura del 2026-12-18). Usada también en serie 22.
 - Usada también en serie 23 (2026-12-19): cese 02/01/1984 y desmonetización 30/03/1984 de las monedas de 1 a 100 pesos ley; 50 y 100 pesos emitidas en agosto de 1978 (sin filas propias de las del Mundial).
+- Usada también en serie 24 (2026-12-20): emisión de 50 y 100 pesos 01/08/1978 (errata "01/0871978" en la del 100), cese 02/01/1984 y desmonetización 30/03/1984 (sobre la lectura del 2026-12-18).
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -4864,6 +4867,7 @@ Formato de cada entrada:
 - Usada también en serie 21 (2026-12-18). Es el mismo documento que F-0738 (registrado por duplicado en la investigación 1 de la serie 21).
 - Usada también en serie 22 (2026-12-19).
 - Nota 2026-12-19 (serie 23, investigación 1; agente de la ronda 2, tramos 0–100.000, 200.000–300.000 y 380.000–465.000, por resumen): constancia negativa: sin mención del Mundial 1978, de monedas conmemorativas de 1977–1978 ni de la Casa de Moneda de Chile; p. 167, facultad genérica del Directorio de "disponer la desmonetización de los billetes y monedas" (Ley 21.526); p. 170, la Ley 24.144 (1992) facultó al BCRA a acuñar moneda "con valor numismático o conmemorativo". Usada también en serie 23 (constancia).
+- Usada también en serie 24 (2026-12-20): misma tabla, fecha del 100 pesos bien impresa (sobre lecturas anteriores).
 
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
@@ -5243,6 +5247,7 @@ Formato de cada entrada:
 - Usada en: serie 10 (constancia)
 - Nota 2026-12-18 (serie 21, revisión; agente de la ronda 2, tramo 100.000–246.059, por resumen): constancia negativa: el historial de normas de origen cita la Circular CIRMO-2 (B 6560, C 7777, C 8260, C 8304, C 9955, C 11696) y las "A" 2131 y 3208, pero no los centavos de 1970–1979, el 31/10/1979 ni su desmonetización; "$ Ley 18.188" solo aparece en el apartado 7.16 (conmemorativas del Mundial 1978). Usada también en serie 21 (constancia).
 - Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, tramos 0–200.000, por resumen): índice de la sección 7 "Emisiones conmemorativas" con el apartado "7.16. Monedas alusivas al Campeonato Mundial de Fútbol"; el texto del 7.16 (versión 2a, Comunicación "A" 7572, vigencia 06/08/2022, p. 11): se acuñaron en la Casa de Moneda de Chile piezas de plata proof y de circulación en metales comunes; el BCRA tenía un remanente atesorado, lo clasificó y presentó las piezas en buen estado en estuches de cartulina y blísters, y el resto sueltas. No apareció fila de historial de normas para el 7.16 en el tramo leído. Usada en serie 23.
+- Usada también en serie 24 (2026-12-20; agente de la ronda 2, caracteres 0–100.000, por resumen): sección 7 (7.1–7.52) sin entrada de 1979; "Conquista del Desierto" solo como motivo del reverso del billete de $100 con Roca · constancia.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -5563,6 +5568,7 @@ Formato de cada entrada:
 - Usada también en serie 21 (2026-12-18).
 - Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 1, por resumen): 19/08/1977, Ley 21.622, la Casa de Moneda pasa a Sociedad del Estado; 1978, máquina CUT-PAK (billetes); 01/06/1983, peso argentino. No menciona las monedas de 1974–1978, a Brown ni cospeles. Usada también en serie 22.
 - Revisión 2026-12-19 (serie 22): la fecha de la Ley 21.622 queda confirmada con su texto [F-0761] (BO 25/08/1977).
+- Usada también en serie 24 (2026-12-20; agente de la ronda 1, por resumen): sociedad del Estado en 1977 (Ley 21.622); entradas de 1978–1984 sin acuñaciones; 01/06/1983, "se adoptó la figura del General San Martín para toda la línea" (billetes del peso argentino).
 
 ### F-0520
 - Título: Argentina 50 centavos 1941 (KM 39), ficha de catálogo con foto de NumisCorner (coin5761)
@@ -6061,6 +6067,7 @@ Formato de cada entrada:
 - Cita clave: "a partir del 1° de enero de 1970 el Banco Central ha emitido billetes y monedas que conforman la actual" / "línea monetaria, cuya unidad es el peso." Cita la Ley 18.188 y el Decreto Reglamentario 7.250/69. No menciona "moneda nacional", centavos, cese de curso legal, desmonetización, retiro ni canje.
 - Usada en: serie 15
 - Usada también en serie 21 (2026-12-18). Revisión de la serie 21 (2026-12-18, agente de la ronda 2, por resumen): la reseña, p. 8, dice que el trabajo de Madonna trató "la diversidad de criterios en torno a la determinación del anverso" y llegó a resultados "a través de la reconstrucción de información basada en otras fuentes del BCRA"; el texto completo no está en línea.
+- Usada también en serie 24 (2026-12-20; agente de la ronda 1, por resumen): repite el cambio a cospeles de acero chapeado con latón al níquel para $50 y $100 desde mayo de 1980.
 
 ### F-0568
 - Título: Comunicación "A" 2 (01/07/1980), CIRMO 1 - 1, texto ordenado "Circulación monetaria" (con hojas reemplazadas hasta el 25/11/1981)
@@ -6072,6 +6079,7 @@ Formato de cada entrada:
 - Cita clave: punto I igual a la "A" 20 (línea del peso desde el 1/01/1970); II.2: "Corresponde retirar de circulación y remitir al Banco Central, para su canje y anulación, las" / "monedas alteradas y los billetes con inscripciones, figuras o leyendas." No menciona "moneda nacional", centavos, cese de curso legal ni desmonetización.
 - Usada en: serie 15
 - Usada también en serie 21 (2026-12-18).
+- Revisión 2026-12-20 (serie 24, investigación 1; relectura web-fetch de la sesión principal desde su propia búsqueda y agente de la ronda 2, por resumen): monedas de $1, $5, $10, $50 y $100, circulares, canto acanalado; originalmente Cu 92 / Al 6 / Ni 2; desde mayo de 1980 los de $50 y $100 en cospeles de acero chapeado con latón y níquel, iguales forma, canto y coloración; conmemorativas: solo el Mundial 1978 ($20 a $3000; las tres mayores en plata 900); San Martín solo como efigie de los billetes; sin Conquista del Desierto ni Casa de Moneda. Usada en serie 24.
 
 ### F-0569
 - Título: Comunicación "A" 71 (25/11/1981), CIRMO 1 - 1 — puesta en circulación del billete de $ 1.000.000
@@ -6086,6 +6094,7 @@ Formato de cada entrada:
 - Revisión 2026-12-18 (serie 21, investigación 2; lectura web-fetch de la sesión principal desde su propia búsqueda, por resumen de OCR): la hoja del texto ordenado CIRMO 1, "1 - 1", con pie "28.7.80", que acompaña a la "A" 71, enumera como piezas metálicas de la línea vigente desde "el 1° de enero de 1970" las de 1, 5, 10, 50 y 100 pesos y las conmemorativas del Mundial 1978 de curso legal (20, 50, 100, 1.000, 2.000 y 3.000 pesos); no aparece ninguna moneda de centavos.
 - Usada también en serie 21 (2026-12-18).
 - Usada también en serie 23 (2026-12-19): la hoja CIRMO 1 de 1980 lista las seis monedas del Mundial como de curso legal.
+- Usada también en serie 24 (2026-12-20; agente de la ronda 1, por resumen): mismo texto ordenado (28.7.80); San Martín como efigie de los billetes de 50 pesos en adelante; no describe el diseño de las monedas.
 
 ### F-0570
 - Título: coinscatalog.net — fichas "10 Centavos Jose de San Martin KM# 44" (1950), "20 Centavos General San Martin KM# 45" (1950), "20 Centavos General San Martin Republic KM# 48" (1951–1952), "20 Centavos Republic General San Martin KM# 48a" (1952–1953) y "10 Centavos Jose de San Martin KM# 51" (acero, 1954–1956)
@@ -6122,6 +6131,7 @@ Formato de cada entrada:
 - Revisión 2026-12-16 (serie 18, investigación 1; sesión principal, por resumen): p. 4, el San Martín del peso ley, "obra del conocido grabador Jorge Nicastro", con "JN" bajo el cuello; no trata la moneda de 5 pesos de 1961. Usada también en serie 18.
 - Usada también en serie 21 (2026-12-18).
 - Usada también en serie 22 (2026-12-19; agente de la ronda 1, nivel 2: San Martín de 1978 grabado por Jorge Nicastro, iniciales JN, sobre un busto de mármol de Félix Pardo de Tavera; nada sobre Brown).
+- Revisión 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 2, tres lecturas, y relectura web-fetch de la sesión principal desde su propia búsqueda, por resumen; el lector no transcribe literal): trata solo los 50 y 100 pesos 1978–1981, no la Conquista del Desierto ni un 20 pesos. P. 3: 50 pesos 7,5 g, 26 mm, canto estriado, 1978 40.601.317; 100 pesos 8 g, 28 mm, canto estriado con variantes, 1978 113.826.499; metal de los autores 92 Cu / 8 Al; bicentenario del nacimiento (Yapeyú, 25/2/1778), segunda emisión conmemorativa sanmartiniana; nota 2: Memoria BCRA 1978 (44.º ejercicio), p. 119, emisión 1/8/1978 en reemplazo de los billetes; nota 3: billetes cesan en 1978 y pierden curso legal el 1/4/1981. Anverso: busto a la izquierda, "GENERAL JOSE DE SAN MARTIN", "1778 / 1978", gráfila perlada; reverso: valor, "PESOS", "REPUBLICA ARGENTINA", año y monograma "BAs" (plateros, 1790; adoptado en 1976). P. 4: Nicastro, "JN" bajo el cuello; nota 5 (Catena, p. 142): busto de mármol de Pardo de Tavera, Salón Blanco de la Casa de Gobierno, con capa, combina las litografías de Madou (1828). P. 5: debate del anverso (Catena, Cunietti, Janson), Madonna 2018 p. 113: documentación del BCRA, el anverso es el retrato; 1979, laurel en lugar de las fechas; 1980, depreciación y cospeles de acero enchapado (canto grisáceo); nota 16: "A" 2 CIRMO (1980) p. 4, Cu 92 / Al 6 / Ni 2; variantes "hombro curvo"/"hombro recto" (100 p 1980–81, 50 p 1980) que son pliegues de la capa, estriado del canto del 100 p 1978; tabla sin fuente: 1979 21.728.900 / 43.389.383; 1980 94.133.171 / 154.259.592; 1981 26.507.500 / 99.512.000; 1981 último año; peso argentino (Ley 22.707), el 1 centavo de aluminio-magnesio reemplaza al 100 pesos, el 50 sin equivalente; cese 2/1/1984 y desmonetización 30/3/1984 (el resumen las asocia al billete de 1.000.000). P. 6: Madonna, "Las monedas híbridas de 100 pesos de San Martín": dos híbridas (anverso laurel con reverso 1978; anverso 1778/1978 con reverso 1979), "un medio centenar" de cada una, ambas de 1979; descubiertas por Miguel Morucci (Santa Fe), *Cuadernos de Numismática y Ciencias Históricas* n.º 40 (abril 1984) p. 45; Janson en las IV Jornadas (octubre 1984, Banco Ciudad); Cunietti (1989) p. 181; Madonna, XXXIX Jornadas (Alta Gracia, 2021) pp. 172–196; Dabbah (2017) p. 98; la de 1979 apareció en una revisión de bolsas del BCRA. Usada en serie 24.
 
 ### F-0573
 - Título: coinvarieties — "Argentina 1950 50 centavos KM 43"
@@ -6702,6 +6712,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-15 (agente de la ronda 2, por resumen)
 - Cita clave: Moneda de 1 peso argentino desde el 6/7/1984; no menciona el cese de las monedas de 1 m$n (constancia).
 - Usada en: serie 17
+- Usada también en serie 24 (2026-12-20; agente de la ronda 2, por resumen): monedas de 1, 5, 10 y 50 centavos y 1 peso argentino, Ley 22.707 y Decreto 1025/83; no menciona las monedas de 50 y 100 pesos ley, ni su cese ni su desmonetización · constancia.
 
 ### F-0629
 - Título: "La primera moneda con el modelo oficial del Escudo Nacional", *El Reverso* n.º 74 (febrero de 2022), pp. 5–7
@@ -7545,6 +7556,7 @@ Formato de cada entrada:
 - Usada en: serie 20
 - Revisión 2026-12-19 (serie 22, revisión; abierta por la sesión principal, por resumen): entre 1960 y 1985 solo "50° Aniversario Ley N° 13.010" (30/12/1977, fecha que sería un error por 1997) y "Monedas alusivas al Campeonato Mundial de Fútbol 1978" (31/12/1978); ninguna del Almirante Brown. Usada también en serie 22.
 - Usada también en serie 23 (2026-12-19): "Monedas alusivas al Campeonato Mundial de Fútbol 1978" con fecha 31/12/1978.
+- Usada también en serie 24 (2026-12-20; agente de la ronda 2, por resumen): antes de 1983 lista solo el Mundial 1978 y el 50.º aniversario de la Ley 13.010; ninguna moneda de 1979 (Conquista del Desierto) · constancia.
 
 ### F-0712
 - Título: Boletín Estadístico, noviembre de 1964 (publicado el 16/11/1964) y octubre de 1964 (14/10/1964)
@@ -7698,6 +7710,7 @@ Formato de cada entrada:
 - Usada en: serie 21
 - Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 2, y tres lecturas de la sesión principal, por resumen con citas breves): serie de 1, 5 y 10 pesos "Sol radiante" (nombre de Cunietti-Ferrando 1989, p. 175, nota 1). P. 3: "Metal: 920Cu, 80Al"; 5 g/22 mm, 5,7 g/24 mm, 6,5 g/25 mm; años 1974–1976, 1976–1977, 1976–1978; totales 600.367.659, 185.160.793 y 581.161.416; anverso "de 32 rayos rectos y flamígeros horarios alternados", ramas de laurel cruzadas en el exergo, "REPUBLICA ARGENTINA"; reverso rama de nueve hojas y tres frutos "a diestra", año en el exergo, "Gráfila perlada en reborde interno dodecagonal". Pp. 3–4: Memoria 1973 p. 124 ("se resolvió la emisión de monedas de 1 peso"); Memoria 1974 p. 107, puesta en circulación el 1/10/1974 "de acuerdo a la resolución N°413 del 11.7.73"; nota 4: "reproduce el sol contenido en la primera moneda patria acuñada en 1813". P. 4: Memoria 1975 p. 135, 5 y 10 pesos en lugar de billetes, "con el agregado del monograma con las letras BAs., adoptado por los plateros de Buenos Aires" (medalla de 1790 por la jura de Carlos IV); nota 7, contrato con la Casa de Moneda de Chile por 250 millones, renovado. P. 5: nota 10, Memoria 1976 pp. 90–91, los contratos "se cumplimentaron totalmente con la entrega de 500 millones de unidades"; nota 11, tiradas "Casa de Moneda" según Memorias de la Secretaría de Hacienda 1975 p. 263 y 1976 p. 174: 1974 76.615.467, 1975 172.573.637, 1976 100.075.000 (Cunietti-Janson: 77.292.377, 423.000.000, 100.075.282); propone sumar 250 millones a 1976; nota 12, 5 pesos 12/04/1976 y 10 pesos 12/07/1976 (Memoria 1976 p. 91); nota 13, sol chico (A1-R1, 1974) y grande (A2-R2, 1976), combinaciones A1-R2 (CJ 327.2) y A2-R1 (CJ 327.3), hipótesis de que el sol grande fuera de Santiago descartada; nota 14, *Cuadernos de Numismática y Ciencias Históricas* n.º 18 (abril de 1976), p. 59, "La nueva marca de la ceca estatal de Buenos Aires"; el 1 peso no lleva marca de ceca. P. 6: el sol es el del reverso de los 8 reales de 1813; nota 18, el sol de la bandera es simétrico. P. 7: 1000 pesos del Mundial con el sol, acuñadas en Santiago, 289.295; cese 02/01/1984 y desmonetización 30/03/1984. No trata las monedas de Brown de 1977 ni nombra grabador. El lector se negó a transcribir literalmente el artículo. Usada también en serie 22.
 - Usada también en serie 23 (2026-12-19): p. 7, 1000 pesos con el sol de 1813, acuñadas en Santiago, 289.295; cese 02/01/1984 y desmonetización 30/03/1984; cita a Fenoglio y Tamagnini (Concordia, 2015, pp. 71–89).
+- Usada también en serie 24 (2026-12-20): monograma BAs adoptado por la ceca en 1976 (sobre lecturas anteriores).
 
 ### F-0727
 - Título: "Peso Ley 18188" (monedas)
@@ -7711,6 +7724,7 @@ Formato de cada entrada:
 - Usada en: serie 21
 - Nota 2026-12-18 (serie 21, investigación 2, agentes): los metadatos de la página dan como autor a Marcelo Calniquer Cayani; no cita fuentes. Para 10, 20 y 50 c dice "Brass and Aluminium" / latón y aluminio; "Withdrawn: Oct 1979"; "In 1970, coins were introduced in denominations of 1, 5, 10, 20 and 50 centavos."
 - Revisión 2026-12-19 (serie 22, investigación 1; agentes de la ronda 1, por resumen): 1 peso "Brass and Aluminium", 5 g, 22 mm, estriado, introducida en 1974; 5 pesos 5,7 g, 24 mm; 10 pesos 6,5 g, 25 mm, introducidas en 1976; lista también versiones "Brown 1977" de 5 y 10 pesos con las mismas características; retiro en enero de 1984. Usada también en serie 22.
+- Usada también en serie 24 (2026-12-20; agente de la ronda 1, nivel 4, por resumen): 100 pesos 8 g, 27 mm, "latón y aluminio", canto acanalado; 50 pesos 7,5 g, 26 mm; las conmemorativas de San Martín 1978 y del Desierto 1979, con las mismas características; retiradas en enero de 1984; ningún 20 pesos salvo el del Mundial; sin 1981 ni tiradas.
 
 ### F-0728
 - Título: Foronum, catálogo: "20 centavos" (FO 37, KM 67) y categoría 48 "Peso Law 18188"
@@ -7834,6 +7848,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, investigación 2; agente de la ronda 1, nivel 1, por resumen con citas)
 - Cita clave: "las disposiciones establecidas por la Ley 18.188 y su Decreto Reglamentario 7.250/69"; la línea monetaria "a partir del 1° de enero de 1970" (verificado por el auditor en la web). Fechas: comunicación de cobertura del 28/07/1980; pie de la hoja "1.7.80". Trata las "monedas de curso legal alusivas al Campeonato Mundial de Fútbol del año 1978"; no menciona centavos.
 - Usada en: serie 21
+- Revisión 2026-12-20 (serie 24, investigación 1; agentes de las rondas 1 y 2, por resumen): "los valores de $ 50 y $ 100 se acuñan en cospeles de acero chapeado con latón al níquel" desde mayo de 1980 (antes Cu 92 / Al 6 / Ni 2); base: Ley 18.188 y Decreto 7250/69; conmemorativas solo del Mundial 1978, sin la Conquista del Desierto. Usada en serie 24.
 
 ### F-0740
 - Título: Numista, "1 Centavo" (Argentina, 1970–1975), ficha N# 3236
@@ -7957,6 +7972,7 @@ Formato de cada entrada:
 - Cita clave: billetes "de la actual línea monetaria - Ley 18.188 -" de 1, 5, 50 y 100 pesos: "dejan de tener curso legal el 1º de abril de 1981" (canje hasta el 31/03/1981); remite a la "Circular CIRMO 1" (texto ordenado).
 - Usada en: serie 21
 - Usada también en serie 22 (2026-12-19).
+- Usada también en serie 24 (2026-12-20; agente de la ronda 1, por resumen): los billetes de 50 y 100 pesos "continuarán circulando, a partir de esa fecha, únicamente en forma de monedas"; firmas de Miguel C. Bruzón y Elías Salama.
 
 ### F-0752
 - Título: Numista, "5 pesos" (Argentina, 1976–1977), N# 5228
@@ -8417,6 +8433,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 2, por resumen)
 - Cita clave: Diario Uno: 100 pesos 1978 con "la mezcla de los cuños", reverso con una rama de laureles en lugar de la fecha conmemorativa de San Martín (titular "12 mil", cuerpo "1200 dólares"); TodoJujuy: 100 pesos 1978 y 1979 híbridas (anverso 1978 con reverso 1979 de laureles y viceversa; "1778-1978"), USD 600–1.250, "los especialistas" sin nombre. No es de la serie del Mundial: corresponde a la serie 24.
 - Usada en: serie 23 (constancia); pista para la serie 24
+- Usada también en serie 24 (2026-12-20; agentes de la ronda 1, por resumen): Diario Uno, nota de Marcos Barrera del 07/09/2023; avisos de Mercado Libre de hasta 8 millones de pesos.
 
 ### F-0797
 - Título: Decretos "S" 3543/1977 y 3544/1977 y Decreto 1725/1979 (constancia de descarte)
@@ -8427,6 +8444,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 2, por resumen)
 - Cita clave: 3544/1977 (21/11/1977, BO 16/12/2013): compra de un inmueble en Las Condes, Santiago de Chile, como "vivienda de servicio para el señor Agregado Militar"; 3543/1977: compra de una casa en Ciudad de México para el agregado militar; 1725/1979: estatuto de la Sociedad del Estado Casa de Moneda. Ninguno trata las monedas del Mundial (aparecieron en búsquedas sobre ellas).
 - Usada en: serie 23 (constancia)
+- Usada también en serie 24 (2026-12-20; agente de la ronda 1, por resumen): Decreto 1725/1979, sancionado el 19/07/1979, BO n.º 24.213 del 25/07/1979, p. 5; modifica el estatuto aprobado por el Decreto 2475/1977; sin monedas.
 
 ### F-0798
 - Título: Archivo Nacional de la Memoria, *Dictadura, deporte y memoria* (constancia)
@@ -8457,3 +8475,83 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 1, por resumen)
 - Cita clave: moneda chilena de 1 peso de 1978 (39.706.000 ejemplares, según la ficha) atribuida al medallista René Thenot de la Casa de Moneda de Santiago, según la lectura del agente; no trata monedas argentinas.
 - Usada en: serie 23 (pista sobre el personal de la ceca)
+
+### F-0801
+- Título: Comunicación "A" 992 (02/03/1987) (constancia)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0992.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: trata de los billetes de A 50 y A 100 (australes), retirados desde el 31/05/1987; nada sobre las monedas del peso ley ni sobre las fechas de 1984.
+- Usada en: serie 24 (constancia)
+
+### F-0802
+- Título: "La moneda híbrida argentina de 100 pesos: un error de acuñación que puede valer hasta USD 1250"
+- Autor / institución: Alex Quintar, NoticiasNQN (Neuquén), 25/12/2024
+- URL: https://www.noticiasnqn.com.ar/amp/noticias/2024/12/25/307639-la-moneda-hibrida-argentina-de-100-pesos-un-error-de-acunacion-que-puede-valer-hasta-usd-1250
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación, sin fuentes numismáticas)
+- Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: fecha 1978 con reverso de laurel ≈ USD 600; fecha 1979 con "1778-1978" ≈ USD 1.250; estimaciones propias sin tasador, guía ni subasta; los comercios ofrecen USD 200–300 menos; teorías del origen: cuños mezclados, souvenirs de una exposición de la Sociedad Rural o producción deliberada de un empleado.
+- Usada en: serie 24
+
+### F-0803
+- Título: "Con el dólar blue récord, pagan US$600 por monedas mulas: cuáles son y dónde venderlas"
+- Autor / institución: El Cronista (sin firma), noviembre de 2021 según el lector
+- URL: https://www.cronista.com/economia-politica/con-el-dolar-blue-record-pagan-us-600-por-monedas-mulas-cuales-son-y-donde-venderlas
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación)
+- Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: "Se llaman 'monedas mulas' o 'híbridas' por el error que tuvo lugar en 1978"; anverso del bicentenario con reverso de laurel, o a la inversa; cita a Infobae y al catálogo *La Moneda Circulante en el Territorio Argentino* (2020): USD 600, y una se habría subastado a ese precio.
+- Usada en: serie 24
+
+### F-0804
+- Título: El Cronista, "La moneda argentina que celebraba la Conquista del Desierto y ahora tiene valor para los coleccionistas" y "La moneda homenaje a la Conquista del Desierto que se vende por $2.000.000 para los coleccionistas"
+- Autor / institución: El Cronista (sin firma ni fecha visibles)
+- URL: https://www.cronista.com/informacion-gral/la-moneda-argentina-que-celebraba-la-conquista-del-desierto-y-ahora-tiene-valor-para-los-coleccionistas ; https://www.cronista.com/informacion-gral/la-moneda-homenaje-a-la-conquista-del-desierto-que-se-vende-por-2000000-para-los-coleccionistas
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación)
+- Consultada: 2026-12-20 (serie 24, investigación 1; agentes de la ronda 1, niveles 2 y 3, por resumen)
+- Cita clave: 100 pesos 1979, anverso con Roca a caballo, "Centenario de la Conquista del Desierto", 1879–1979; reverso con valor, "República Argentina" y año; metal "aluminio y bronce"; sin tirada, norma ni autor. La segunda: aviso de Mercado Libre de ≈ $2.000.000 (6 cuotas de $333.333), "ejemplar único", y describe un anverso con "1978-1979" (posible error).
+- Usada en: serie 24
+
+### F-0805
+- Título: eBay, "1978 Argentina 100 Pesos, 200th Anniversary of Jose de San Martin, UNC, Combined Ship" (ítem 387323955568)
+- Autor / institución: eBay (vendedor sin identificar)
+- URL: https://www.ebay.com/itm/387323955568
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: precio pedido USD 3,75, sin circular, suelta.
+- Usada en: serie 24
+
+### F-0806
+- Título: Foro de Numista, "This year is incorrect" (topic15459), febrero de 2013
+- Autor / institución: usuarios juanikinder y Makake77 (Numista)
+- URL: https://ja.numista.com/forum/topic15459.html ; https://it.numista.com/forum/topic15459.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: "Year 1978 doesn't exist for this coin." (juanikinder, sobre el 100 pesos KM 85 fechado 1978, que Krause listaría solo en BU); otro usuario sugiere confusión con el KM 82; sin conclusión.
+- Usada en: serie 24
+
+### F-0807
+- Título: Numista, ficha 5234, "100 pesos (José de San Martín)" 1978–1979 (catálogo, pista)
+- Autor / institución: colaboradores de Numista
+- URL: https://ja.numista.com/5234
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo colaborativo: solo pista)
+- Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: bronce de aluminio (Cu 92, Al 8), 8 g, 27 mm, 2 mm, canto estriado, eje de moneda, ceca Buenos Aires; 1978 BAs 113.826.499 (sin cifra de 1979); KM 82 (antes KM 57), Schön 82, CJ 305 (1978) y 306 (1979); sin grabador; enlaza los hilos "This year is incorrect" y "Argentina: 100 pesos 1978, km82, number of edge reeds".
+- Usada en: serie 24 (pista)
+
+### F-0808
+- Título: Sánchez Caballero, H. A., "El Teniente General Julio Argentino Roca en la medalla", *Investigaciones y Ensayos* n.º 30 (enero–junio de 1981) (constancia)
+- Autor / institución: Horacio A. Sánchez Caballero; Academia Nacional de la Historia
+- URL: https://repositorio.anh.org.ar/bitstream/anh/797/1/BaANH2761%20El%20teniente%20general%20Julio%20Argentino%20Roca%20en%20la%20medalla%20-%20H.%20A.%20Sanchez%20Caballero.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "1979. Se celebra este año el primer centenario de la Conquista Militar del Desierto." Catálogo de medallas de 1874–1941; no menciona monedas ni medallas del centenario.
+- Usada en: serie 24 (contexto y constancia)
