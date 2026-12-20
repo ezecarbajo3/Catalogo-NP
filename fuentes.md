@@ -6195,6 +6195,7 @@ Formato de cada entrada:
 - Cita clave (por resumen): Jornadas del 19 y 20 de agosto de 2017; reseña del trabajo de J. Madonna "Novedades en amonedaciones en pesos moneda nacional y pesos ley 18.188" (emisiones 1950–1981): criterio jurídico de "anverso", dificultad para obtener documentación oficial, datos reconstruidos "a partir de otras fuentes del BCRA". No es el *Jornario*.
 - Usada en: serie 15
 - Usada también en serie 21 (2026-12-18).
+- Usada también en serie 24 (2026-12-20, investigación 2): la ponencia de Madonna que Pezzano cita como "XXXVII Jornadas, 2018, p. 113" se presentó el domingo 20/08/2017 en San Francisco; el año 2018 sería el del Jornario.
 
 ### F-0579
 - Título: "Historia del último retrato de San Martín" (30/10/2020)
@@ -6370,6 +6371,7 @@ Formato de cada entrada:
 - Usada en: serie 16 (contexto)
 - Usada también en serie 21 (2026-12-18): deroga la Ley 18.188 (contexto del fin de la línea).
 - Usada también en serie 22 (2026-12-19).
+- Usada también en serie 24 (2026-12-20, investigación 2; agente de la ronda 2, por resumen): sancionada el 06/01/1983; art. 4 mantiene el curso legal de los billetes y monedas anteriores hasta el canje que disponga el BCRA, sin fecha; art. 5 deroga la Ley 18.188.
 
 ### F-0596
 - Título: stashofcoins.com, "Argentina 1 peso 1957" (ficha con tiradas 1957–1962)
@@ -7747,6 +7749,7 @@ Formato de cada entrada:
 - Cita clave: 1 c KM 64 aluminio, 15,74 mm, 0,62 g, liso; 5 c KM 65 aluminio, 16,63 mm, 0,98 g, liso; 10 c KM 66 bronce de aluminio, 16,5 mm, 2,00 g, estriado; 20 c KM 67, 18,75 mm, 3,07 g; 50 c KM 68, 21,0 mm, 4,35 g; reverso con "ramita de grano". Sin eje, tiradas ni grabador.
 - Detalle 2026-12-18 (mismo agente): 20 c y 50 c de bronce de aluminio, canto estriado.
 - Usada en: serie 21
+- Usada también en serie 24 (2026-12-20, investigación 2; agente de la ronda 2, por resumen): KM 83 (50 p, 1979–1980, no magnética), KM 83a (50 p, 1980–1981, magnética), KM 85 (100 p, 1979–1980, no magnética), KM 85a (100 p, 1980–1981, "brass-clad steel"); sin 1978, sin Conquista del Desierto, sin tiradas ni 20 pesos en esta línea.
 
 ### F-0730
 - Título: collectorskey.com, "1970 10 centavos" (peso ley)
@@ -8174,6 +8177,7 @@ Formato de cada entrada:
 - Cita clave: vigencia 06/08/2022; dirigida a entidades financieras, casas y agencias de cambio y transportadoras de valores; "se acuñaron en la Casa de Moneda de Chile piezas de plata calidad “Proof”" y de circulación en metales comunes; el BCRA tenía un remanente atesorado que clasificó: piezas en buen estado en estuches de cartulina y blísters, el resto sueltas. Tabla: plata 900 / cobre 100, $1.000, 2.000 y 3.000 (10, 15 y 25 g; 28, 33 y 38 mm) sueltas; estuche con las tres "cuño 77"; estuche con las tres "cuño 78"; Cu 92 – Al 6 – Ni 2, $20, 50 y 100 (5, 5,75 y 6,5 g; 22, 23,5 y 25 mm) en bolsita de nylon con una moneda de cada valor y cuño. Sin precios ni cantidades. Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
 - Usada en: serie 23
 - Nota del auditor 2026-12-19 (serie 23; lectura por resumen, tramo 100.000+): el cuadro de origen del texto ordenado dice "7.16. "A" 3383 Según Com. "A" 7572" (es decir, el 7.16 viene de la "A" 3383 de 2001 y la 7572 lo modifica); la comunicación va "A LAS TRANSPORTADORAS DE VALORES" y demás destinatarios.
+- Usada también en serie 24 (2026-12-20, investigación 2; agente de la ronda 2, caracteres 0–100.000, por resumen): el 7.16 trata solo las del Mundial; la Conquista del Desierto aparece como motivo del reverso del billete de $100 de Roca (constancia).
 
 ### F-0771
 - Título: *El Reverso* n.º 71 (boletín del Centro Filatélico y Numismático de San Francisco), sección "La investigación" (p. 14) y comisión directiva (p. 2)
@@ -8184,6 +8188,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 2, por resumen)
 - Cita clave: "Monedas del Mundial '78, de Diego F. Tamagnini y Víctor G. Fenoglio" (Jornario de las XXXIV Jornadas, Concordia, 2014, pp. 71–89); p. 2: Víctor G. Fenoglio, secretario, y Diego Tamagnini, vocal titular, comisión 2018–2020. No menciona la Casa de Moneda de Chile.
 - Usada en: serie 23
+- Usada también en serie 24 (2026-12-20, investigación 2; agente de la ronda 1, nivel 2, por resumen): p. 14 cita a Madonna, "Monedas híbridas circulantes en el territorio argentino", Jornario de las XXXIX Jornadas (Alta Gracia, 2019), pp. 172–196; p. 4: *La Moneda Circulante en el Territorio Argentino* de Janson cumplía 25 años en 2021.
 
 ### F-0772
 - Título: "Ente Autárquico Mundial 78" (estructura y funciones)
@@ -8560,3 +8565,183 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: "1979. Se celebra este año el primer centenario de la Conquista Militar del Desierto." Catálogo de medallas de 1874–1941; no menciona monedas ni medallas del centenario.
 - Usada en: serie 24 (contexto y constancia)
+
+### F-0809
+- Título: *El Reverso — Otra cara de la numismática*, especial XXXIX Jornadas Nacionales de Numismática y Medallística (reseña de las Jornadas)
+- Autor / institución: Centro Filatélico y Numismático de San Francisco (Córdoba), vía monedasuruguay.com
+- URL: https://monedasuruguay.com/bib/rev/revj39.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 2, y relectura de la sesión principal desde su propia búsqueda, por resumen)
+- Cita clave: Jornadas del 17 y 18 de agosto de 2019 en Alta Gracia (Córdoba), organizadas por el Centro Filatélico y Numismático Alta Gracia (Cine Teatro Monumental Sierras); el domingo 18, Jorge Madonna presentó "Monedas híbridas circulantes en el territorio argentino": reconstruyó la historia de "las célebres piezas de 100 pesos de 1978 con laurel en lugar de fechas y 1979 con fechas en lugar de laurel", "las monedas híbridas por excelencia de la amonedación nacional". Según el agente, define la moneda híbrida (incluidas las "mula") y propone cinco tipos según la causa, ilustrados sobre todo con macuquinas de Potosí. El resumen no dice cuántas se conocen ni quién las descubrió.
+- Usada en: serie 24
+
+### F-0810
+- Título: *El Reverso* n.º 61 (diciembre de 2019), nota sobre el Buenos Aires Coin Show 2019
+- Autor / institución: Centro Filatélico y Numismático de San Francisco (Córdoba), vía monedasuruguay.com
+- URL: https://monedasuruguay.com/bib/rev/rev061.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: en el Coin Show 2019 Jorge Madonna disertó sobre las híbridas de 100 pesos, "monedas híbridas por excelencia de la amonedación nacional"; el San Eloy 2019 homenajeó a Jorge N. Janson.
+- Usada en: serie 24
+
+### F-0811
+- Título: Casa Rosada, "Halls & Salons" (historia del edificio; Salón Blanco)
+- Autor / institución: Presidencia de la Nación, Casa Rosada
+- URL: https://www.casarosada.gob.ar/92-la-casa-rosada/history/46256-halls-salons
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: "On the left of this ornate ensemble there is a bust of General San Martin, made by Philippine artist Félix Pardo de Tavera." (Salón Blanco, a la izquierda del conjunto de la chimenea). Da fecha para el busto de Belgrano (1993) pero no para el de San Martín.
+- Usada en: serie 24
+
+### F-0812
+- Título: artículo sobre el Centenario de la Conquista del Desierto (1979), revista *E-Latina* (Universidad de Buenos Aires, Facultad de Ciencias Sociales), descarga 10213 (autor y título a completar)
+- Autor / institución: *E-Latina*, Grupo de Estudios de Sociología Histórica de América Latina (UBA)
+- URL: https://publicaciones.sociales.uba.ar/index.php/elatina/article/download/10213/pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: "decreto -ley 21.802 de creación de una Comisión Nacional de Homenaje al Centenario de la Conquista del Desierto (1879-1979)", presidida por el ministro del Interior Albano Harguindeguy; cita el Decreto 2917/1977 (11 de junio como fecha del centenario) y el libro *La Conquista del desierto* (1980), editado por la Comisión y financiado por el Banco de la Nación. No menciona monedas ni sellos.
+- Usada en: serie 24 (contexto)
+
+### F-0813
+- Título: Azconegui, "La construcción de sentidos del Centenario" (título completo a verificar; trata el Centenario de la Conquista del Desierto en Neuquén, 1979)
+- Autor / institución: Azconegui (nombre completo a verificar); Centro de Estudios Históricos de Estado, Política y Cultura (CEHEPYC), Universidad Nacional del Comahue
+- URL: https://cehepyc.uncoma.edu.ar/wp-content/uploads/2013azconeguilaconstrucciondesentidos.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave (paráfrasis del lector): el Decreto 2917/77, del 23/09/1977, fijó el 11 de junio (fin de la campaña de Roca en 1879) como fecha del Centenario (p. 4, nota 10); la Comisión Nacional de Homenaje programó los actos; carta del ministro del Interior ("Arguindeguy") al gobernador de Neuquén, 06/10/1978 (nota 11); acto central el 11/06/1979 en la Plaza del Centenario de Neuquén, con 33 pabellones de guerra, Videla como único orador y dos placas descubiertas (pp. 7–8). No menciona monedas, medallas ni sellos.
+- Usada en: serie 24 (contexto)
+
+### F-0814
+- Título: Comunicación "A" 3030 (03/12/1999, BO 17/12/1999), "Emisión del nuevo billete de $ 100"
+- Autor / institución: Banco Central de la República Argentina (texto en argentina.gob.ar/normativa, norma 61585)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-61585/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, investigación 2; abierta por la sesión principal desde su propia búsqueda, por resumen)
+- Cita clave: "este Banco pondrá en circulación el billete de nuevo diseño de $ 100"; "Anverso: Julio A. Roca"; "Reverso: "La Conquista del Desierto"". BO n.º 29.295, p. 59. No menciona monedas.
+- Usada en: serie 24 (curiosidades)
+
+### F-0815
+- Título: *Selección bibliográfica sobre numismática argentina*
+- Autor / institución: Banco Central de la República Argentina, Biblioteca
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/BCRAyVos/Biblioteca/Seleccion_bibliografica_sobre_numism%C3%A1tica_argentina.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (referencia bibliográfica; no respalda contenidos)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 2, por resumen)
+- Cita clave: Cunietti-Ferrando, 1989, dos obras: *Monedas argentinas: desde la época colonial hasta nuestros días* (Numismática Buenos Aires; BCRA-BP 31.068) y *Monedas y medallas: cuatro siglos…* (Manrique Zago; 32.584); Janson con siete entradas (1998–2012); Morucci solo con *Las fichas tranviarias argentinas* (2003).
+- Usada en: serie 24 (pista bibliográfica)
+
+### F-0816
+- Título: Foro de Numista, "Argentina: 100 pesos 1978, km82, number of edge reeds" (topic133891)
+- Autor / institución: usuarios de Numista (Sjoelund; referee rsirian1)
+- URL: https://ja.numista.com/forum/topic133891.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: hilo del 26/06/2023 (4 mensajes, marcado resuelto): pide agregar líneas por año a la ficha N# 5234 "derived from Jansen's catalog", que daría 19 y 24 estrías por cm; con 2,8 cm de diámetro serían unas 167 y 211 estrías; los conteos propios del usuario no coinciden; cierra sin número definido.
+- Usada en: serie 24 (variantes, a confirmar)
+
+### F-0817
+- Título: Numista, fichas 5233 ("50 pesos" 1978), 5236 ("50 pesos – Patagonia Conquest" 1979) y 5238 ("100 pesos – Patagonia Conquest" 1979) (catálogo, pista)
+- Autor / institución: colaboradores de Numista
+- URL: https://pl.numista.com/5233 ; https://pl.numista.com/5236 ; https://pl.numista.com/5238
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo colaborativo: solo pista)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: 5233: 50 p 1978 BAs 40.601.317; 7,5 g; 26 mm; 2 mm; Cu 92 / Al 8; estriado; KM 81; CJ 312. 5236: 50 p Conquista 1979 BAs 34.761.829; 7,5 g; 26 mm; 2,059 mm; Cu 92 / Al 8; estriado; KM 84; CJ 316; retirada 30/03/1984. 5238: 100 p Conquista 1979 BAs 34.132.135; 8 g; 27 mm; 1,95 mm; Cu 92 / Al 8; estriado; KM 86 (antes KM 61); Schön 84; CJ 309. Sin grabador.
+- Usada en: serie 24 (pista)
+
+### F-0818
+- Título: Foronum, fichas n-1551 (50 pesos 1978), n-1556 (100 pesos 1978) y n-1559 (100 pesos Centenario de la Conquista del Desierto 1979) (catálogo, pista)
+- Autor / institución: Foronum (catálogo de coleccionistas)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1551-50-pesos-200th-anniversary-of-the-birth-of-jose-de-san-martin ; https://en.foronum.com/coins-catalog/argentina/n-1556-100-pesos-200th-anniversary-of-the-birth-of-jose-de-san-martin ; https://en.foronum.com/coins-catalog/argentina/n-1559-100-pesos-centennial-of-the-conquest-of-the-desert
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 4, por resumen)
+- Cita clave: n-1551: 40.601.317; 7,50 g; 26 mm; KM 81. n-1556: 113.826.000; 7,90 g; 27,30 mm; KM 82. n-1559: 34.132.135; 8,00 g; 28,00 mm; bronce de aluminio; KM 86; "very common".
+- Usada en: serie 24 (pista)
+
+### F-0819
+- Título: coinscatalog.net, fichas "100 Pesos Armored Bust of José de San Martín KM# 82" y "100 Pesos Conquest of Patagonia Centennial 1979 KM# 86" (catálogo, pista)
+- Autor / institución: coinscatalog.net (agregador; declara Krause como fuente)
+- URL: https://coinscatalog.net/argentina/coin-100-pesos-armored-bust-of-jose-de-san-martin-km-82-reform-coinage-1970-1983 ; https://coinscatalog.net/argentina/coin-100-pesos-conquest-of-patagonia-centennial-km-86-reform-coinage-1970-1983
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agentes de la ronda 1, nivel 4, y de la ronda 2, por resumen)
+- Cita clave: KM 82: 1978, 113.800.000; 7,9 g; 27,3 mm; estriado; 1979 sin tirada; lista aparte un "KM# 85" 100 pesos 1978–1980. KM 86: "Mintage: 34,130,000 (1979)", "Krause catalog, KM# 86"; 8 g; 27,2 mm; 2 mm; estriado; bronce de aluminio; jinete con lanza en la mano derecha, mirando a la izquierda; "CENTENARIO DE LA CONQUISTA DEL DESIERTO 1879-1979"; sin diseñador.
+- Usada en: serie 24 (pista)
+
+### F-0820
+- Título: collectorskey.com, "1978 100 pesos non magnetic" (KM 85) (catálogo, pista)
+- Autor / institución: collectorskey.com (agregador)
+- URL: https://www.collectorskey.com/world-coins/argentina/peso/peso-ley/1978-100-pesos-non-magnetic
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: "197,649,383 for the 1978 non-magnetic variety"; solo KM# 85, sin CJ ni diseñador.
+- Usada en: serie 24 (pista)
+
+### F-0821
+- Título: Hobby of Kings, fichas "Argentina 100 pesos coin Patagonia conquest horse lance KM86 1979" y "Argentina 100 pesos José de San Martín coin KM85 1978–1980"
+- Autor / institución: Hobby of Kings (comercio en línea)
+- URL: https://www.hobbyofkings.com/products/argentina-100-pesos-coin-patagonia-conquest-horse-lance-km86-1979 ; https://www.hobbyofkings.com/products/argentina-100-pesos-jose-de-san-martin-coin-km85-1978-1980
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio; datos técnicos de catálogo, pista)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: KM 86: "Aluminium-bronze… 8 g… 27.2 mm… Milled", 2 mm; jinete con lanza; lote circulado al azar (G–VF), USD 4,56, agotado. KM 85: "Aluminium-bronze… 8.1 g… Reeded", 27,2 mm, ceca BA, desmonetizada el 30/03/1984 (descripción de caras confusa).
+- Usada en: serie 24 (pista y mercado)
+
+### F-0822
+- Título: Numisquare, "50 pesos patagonia conquest 1979" (ficha 5872039490) y "100 pesos non magnetic 1978-1980" (8658688500) (catálogo, pista)
+- Autor / institución: numisquare.com (agregador; datos técnicos tras registro)
+- URL: https://www.numisquare.com/50-pesos-patagonia-conquest-1979-5872039490.html?lang=pt ; https://www.numisquare.com/100-pesos-non-magnetic-1978-1980-8658688500.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agentes de la ronda 1, niveles 3 y 4, por resumen)
+- Cita clave: 50 p Conquista (KM 84): jinete a la izquierda con lanza vertical sobre una base, "CENTENARIO DE LA CONQUISTA DEL DESIERTO", "1879-1979" entre dos estrellas, gráfila perlada. "100 pesos non magnetic" tratado como tipo aparte, 1978–1980, circulación hasta el 30/03/1984.
+- Usada en: serie 24 (pista)
+
+### F-0823
+- Título: coin-identifier.com, "100 Pesos José de San Martín, Argentina 1978–1979" (ficha 1523) (catálogo, pista)
+- Autor / institución: coin-identifier.com (agregador)
+- URL: https://coin-identifier.com/coins/100-pesos-jose-de-san-martin-argentina-1978-1979-1523
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: Cu 92 / Al 8; 8 g; 27 mm; 2 mm; ceca Buenos Aires; leyenda "GENERAL JOSE DE SAN MARTIN 1778 1978"; diseñador "n/a".
+- Usada en: serie 24 (pista)
+
+### F-0824
+- Título: "Monedas mulas: pagan hasta 250 mil y pueden estar perdidas en un cajón"
+- Autor / institución: diario *El Sol* (Mendoza), sección De Revista
+- URL: https://www.elsol.com.ar/de-revista/monedas-mulas-pagan-hasta-250-mil-y-pueden-estar-perdidas-en-un-cajon/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa actual sin fuentes numismáticas)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: "Los coleccionistas pueden pagar hasta 250 mil pesos"; describe las dos híbridas como "las únicas dos híbridas argentinas". Sin fecha de venta ni fuente.
+- Usada en: serie 24 (mercado, a confirmar)
+
+### F-0825
+- Título: "La increíble historia de la moneda argentina que vale 1.250 dólares y puede estar guardada en un cajón"
+- Autor / institución: *Diario de Cuyo* (San Juan), sección Tendencia (nota replicada en Ámbito, Canal 26, LM Neuquén y NoticiasNQN)
+- URL: https://www.diariodecuyo.com.ar/tendencia/la-increible-historia-la-moneda-argentina-que-vale-1250-dolares-y-puede-estar-guardada-un-cajon-n6568425
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa actual)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave (paráfrasis del lector): tabla de precios en USD; variante "A" (anverso 1979 / reverso "1778-1978") sin circular 800–1.200, MBC 400–600; variante "B" (anverso 1978 / reverso laurel) sin circular 250–450, MBC 100–200; ventas rápidas en excelente estado 500–700; más de 1.000 solo en calidad "gema"; desgastada pierde 60–70 %. Dice basarse en Janson, Sixbid, NumisBids, comerciantes de la calle Maipú, FENyMA y el Banco Nación, sin enlazar ventas. Teorías de origen "ninguna confirmada oficialmente". Advierte de falsificaciones armadas uniendo mitades de monedas genuinas, que se detectan por el canto, el peso y la línea de unión.
+- Usada en: serie 24 (mercado y falsificaciones, a confirmar)
+
+### F-0826
+- Título: "Moneda de colección se vende por una cifra millonaria por un error de impresión"
+- Autor / institución: *El Cronista*
+- URL: https://www.cronista.com/informacion-gral/moneda-de-coleccion-se-vende-por-una-cifra-millonaria-por-un-error-de-impresion
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa actual)
+- Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave (paráfrasis del lector): aviso de Mercado Libre de la híbrida "con el laurel" por $1.200.000 (precio pedido).
+- Usada en: serie 24 (mercado, a confirmar)
