@@ -8745,3 +8745,23 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 3, por resumen)
 - Cita clave (paráfrasis del lector): aviso de Mercado Libre de la híbrida "con el laurel" por $1.200.000 (precio pedido).
 - Usada en: serie 24 (mercado, a confirmar)
+
+### F-0827
+- Título: Ley 21.802 (sancionada el 19/05/1978, BO 02/06/1978, n.º 23.926), Comisión Nacional de Homenaje al Centenario de la Conquista del Desierto
+- Autor / institución: Presidencia de la Nación (texto en argentina.gob.ar/normativa)
+- URL: https://www.argentina.gob.ar/normativa/nacional/ley-21802-303855/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, investigación 2; hallada por el auditor y abierta también por la sesión principal, por resumen)
+- Cita clave: art. 1, "Créase la Comisión Nacional de Homenaje al Centenario de la Conquista del Desierto", para programar los homenajes nacionales y coordinar los de provincias, organismos e instituciones; art. 2, la preside el ministro del Interior, con Secretaría General, Comité asesor (academias, fuerzas armadas, museos y archivos) y Comité Ejecutivo; art. 4, sede en el Museo Roca (Instituto de Investigaciones Históricas), con apoyo del Ministerio de Cultura y Educación; art. 5, termina su cometido el 31/03/1980; art. 6, gastos a Rentas Generales. No menciona monedas, medallas, sellos, el Banco Central ni la Casa de Moneda.
+- Usada en: serie 24 (contexto y constancia)
+
+### F-0828
+- Título: Casa Rosada, "Salón Blanco" (Memoria de la recuperación del Palacio de Gobierno, salones)
+- Autor / institución: Presidencia de la Nación, Casa Rosada
+- URL: https://www.casarosada.gob.ar/informacion/archivo/62-memoria-recuperacion-palacio-gobierno/salones/27950-salon-blanco
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, investigación 2; auditor, por resumen)
+- Cita clave (paráfrasis del lector): busto de San Martín de Félix Pardo de Tavera, "artista filipino", "en el ángulo derecho del salón"; el testero de la chimenea exhibe el busto de la República de Ettore Ximenes. Sin fecha del busto de San Martín.
+- Usada en: serie 24 (diseño; discrepancia de ubicación con F-0811)
