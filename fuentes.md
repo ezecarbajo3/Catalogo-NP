@@ -8314,3 +8314,143 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 23, investigación 1; abierta por el auditor y por la sesión principal, por resumen)
 - Cita clave: dirigida a las entidades financieras; se acuñaron en la Casa de Moneda de Chile piezas de plata calidad "Proof" y de circulación en metales comunes; un remanente quedó en el Banco, que lo clasificó: piezas en buen estado en estuches de cartulina y blísters, el resto sueltas, "con precios unitarios y en conjunto". Plata 900 / cobre 100: $1.000, 2.000 y 3.000 sueltas a $4,50, $5 y $6,50; estuche con las tres "cuño 77" $50, "cuño 78" $40. Cu 92 – Al 6 – Ni 2: $20, 50 y 100 en bolsita de nylon con una moneda de cada valor y cuño, $1; nota: "estos valores" cesaron su circulación el 2/1/1984. Sin cantidades. Firman Ismael A. Salvatore (Gerente de Tesoro) y Héctor O. Biondo (Gerente Principal de Tesoro).
 - Usada en: serie 23
+
+### F-0787
+- Título: Texto ordenado "Circulación monetaria" vigente al 07/05/2004 (v-cirmo3_22-08-04.pdf), apartado 7.16 "Monedas alusivas al Campeonato Mundial de Fútbol" (p. 17) y tabla de origen de las disposiciones
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_22-08-04.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 23, revisión; abierta por la sesión principal y por un agente de la ronda 2, por resumen)
+- Cita clave: pie de página "Versión: 1a. COMUNICACIÓN 'A' 4137, Vigencia 07/05/2004, Página 17"; el 7.16 repite que las monedas se acuñaron en la Casa de Moneda de Chile y que un remanente "se encontraba atesorado" en el BCRA, clasificado en estuches, blísters y sueltas; precios: plata suelta $4,5, $5 y $6,5; estuche "cuño 77" $50; "cuño 78" $40; bolsita de nylon con 20, 50 y 100 de Cu 92 – Al 6 – Ni 2, $1; nota: cesaron su circulación el 2/1/1984. Sin cantidades. En la tabla de origen: "7.16. 'A' 3383", la misma comunicación que el 7.15; la lista de comunicaciones titula la "A" 3383 "Emisión de monedas conmemorativas del Gral. Justo José de Urquiza. Monedas alusivas al Campeonato Mundial de Fútbol 1978".
+- Usada en: serie 23
+
+### F-0788
+- Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
+- Autor / institución: FENyMA; copia en la biblioteca de monedasuruguay.com
+- URL: https://monedasuruguay.com/bib/rev/revj34.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 1, por resumen con citas parciales)
+- Cita clave: el trabajo de Diego F. Tamagnini y Víctor Fenoglio, presentado el domingo 17 de agosto, "resume los resultados preliminares de una investigación" sobre la emisión de monedas del primer Mundial organizado por la Argentina; según la nota se hicieron "veinticinco diferentes" formas de presentación de las monedas.
+- Usada en: serie 23
+
+### F-0789
+- Título: Boletín de las XXXV Jornadas Nacionales de Numismática y Medallística (Córdoba, 2015), revj35, y boletín revj36 (autoridades 2016–2018)
+- Autor / institución: FENyMA; copia en la biblioteca de monedasuruguay.com
+- URL: https://monedasuruguay.com/bib/rev/revj35.pdf ; https://monedasuruguay.com/bib/rev/revj36.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 2, por resumen)
+- Cita clave: revj35 incluye entre los trabajos del Jornario de las XXXIV Jornadas, presentado y distribuido en Córdoba, "Monedas del Mundial '78", de Diego Tamagnini y Víctor G. Fenoglio (delegación de San Francisco); revj36 no trata el Mundial (solo autoridades: Tamagnini y Fenoglio, vicepresidente y secretario en 2016–2018, según el agente).
+- Usada en: serie 23
+
+### F-0790
+- Título: CGB, "Argentine 3000 pesos coupe du monde de football 1978 SUP" (fwo_389716) y "… 1977 SPL" (fwo_1091789)
+- Autor / institución: CGB Numismatique (París), tienda en línea
+- URL: https://www.cgbfr.com/argentine-3000-pesos-coupe-du-monde-de-football-1978-sup,fwo_389716,a.html ; https://www.cgbfr.com/argentine-3000-pesos-coupe-du-monde-de-football-1977-spl,fwo_1091789,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-20 (serie 23, revisión; agente de mercado, por resumen)
+- Cita clave: 1978: SUP (AU), 45,00 €, "Item sold on our e-shop (2016)", plata 900, 38,10 mm, 24,98 g, canto estriado, "Quantity minted : 187383"; 1977: MS (sin graduadora), 110,00 €, sin fecha de venta, "Quantity minted : 98837". Ninguna de las dos menciona ceca, estuche ni proof. Las tiradas son de la tienda, sin fuente (pista).
+- Usada en: serie 23
+
+### F-0791
+- Título: CDMA en MA-Shops, "Argentina Set 20 - 3000 Pesos 1977-1978 Santiago, World Cup MS(63)" (ítem 1546999)
+- Autor / institución: CDMA (comercio), plataforma MA-Shops
+- URL: https://www.ma-shops.com/cdma/item.php?id=1546999
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-20 (serie 23, revisión; agente de mercado, por resumen)
+- Cita clave: juego de 20 a 3000 pesos 1977–1978, MS(63), 129,00 EUR (137,84 US$), "Mint : Santiago", peso 110 g; sin fecha de venta, sin estuche ni mención de proof.
+- Usada en: serie 23
+
+### F-0792
+- Título: Greysheet, "1978 3000 pesos World Football Championship" (gsid 236078)
+- Autor / institución: CDN Publishing (Greysheet), guía de precios
+- URL: https://livetest.greysheet.com/prices/item/1978_3000_pesos_world_football_championship-world-coins/gsid/236078
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (guía de precios; los números de catálogo, pista)
+- Consultada: 2026-12-20 (serie 23, revisión; agente de mercado, por resumen)
+- Cita clave: clasifica la pieza como "Proof (PR)", plata .900, CJ# 298.1; precios detrás de suscripción.
+- Usada en: serie 23
+
+### F-0793
+- Título: Foronum, "3.000 pesos (Campeonato Mundial de Fútbol-1978)" (n-1786) y "50 pesos (Campeonato Mundial de Fútbol-1978)" (n-1550)
+- Autor / institución: Foronum (catálogo colaborativo; solo pista)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1786-3000-pesos-campeonato-mundial-de-futbol-1978 ; https://en.foronum.com/coins-catalog/argentina/n-1550-50-pesos-campeonato-mundial-de-futbol-1978
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: pista)
+- Consultada: 2026-12-20 (serie 23, revisión; agente de comunidad, por resumen)
+- Cita clave: 3000 pesos: 1977 = 98.837, 1978 = 187.383, "Very scarce", 25,00 g, 38,00 mm, plata 0,900, ceca Buenos Aires sin marca; 50 pesos: 1977 = 1.506.000, 1978 = 2.000.012, 6,00 g, 24,00 mm, "Copper-nickel-aluminium", ceca Buenos Aires.
+- Usada en: serie 23
+
+### F-0794
+- Título: Numisquare, "50 pesos (Soccer) 1977–1978"
+- Autor / institución: Numisquare (catálogo; solo pista)
+- URL: https://www.numisquare.com/50-pesos-soccer-1977-1978-2666789380.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: pista)
+- Consultada: 2026-12-20 (serie 23, revisión; agente de comunidad, por resumen)
+- Cita clave: 1977 (BAˢ, CJ#310) = 1.506.000; 1978 (BAˢ, CJ#311) = 2.000.000; "BAˢ" a la izquierda del símbolo central en la descripción del reverso; peso, diámetro y canto detrás de login.
+- Usada en: serie 23
+
+### F-0795
+- Título: CoinVarieties, "Argentina 1978 20 pesos"
+- Autor / institución: coinvarieties.com (catálogo; solo pista)
+- URL: https://coinvarieties.com/index.php/Argentina_1978_20_pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: pista)
+- Consultada: 2026-12-20 (serie 23, revisión; agente de comunidad, por resumen)
+- Cita clave: tirada 2.000.000, 5 g, 20 mm, canto liso, bronce de aluminio, KM 75; sin variantes, errores ni marca de ceca.
+- Usada en: serie 23
+
+### F-0796
+- Título: Prensa sobre la "moneda mula" de 100 pesos 1978: Diario Uno ("Coleccionistas pagan 12 mil dólares por una moneda mula argentina de 1978") y TodoJujuy ("Pagan miles de dólares por una moneda argentina con un error")
+- Autor / institución: Diario Uno (Mendoza); TodoJujuy
+- URL: https://www.diariouno.com.ar/sociedad/coleccionistas-pagan-12-mil-dolares-una-moneda-mula-argentina-1978-n1208164 ; https://www.todojujuy.com/pais/pagan-miles-dolares-una-moneda-argentina-un-error-n263604
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de divulgación, sin fuentes numismáticas)
+- Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 2, por resumen)
+- Cita clave: Diario Uno: 100 pesos 1978 con "la mezcla de los cuños", reverso con una rama de laureles en lugar de la fecha conmemorativa de San Martín (titular "12 mil", cuerpo "1200 dólares"); TodoJujuy: 100 pesos 1978 y 1979 híbridas (anverso 1978 con reverso 1979 de laureles y viceversa; "1778-1978"), USD 600–1.250, "los especialistas" sin nombre. No es de la serie del Mundial: corresponde a la serie 24.
+- Usada en: serie 23 (constancia); pista para la serie 24
+
+### F-0797
+- Título: Decretos "S" 3543/1977 y 3544/1977 y Decreto 1725/1979 (constancia de descarte)
+- Autor / institución: Presidencia de la Nación (argentina.gob.ar/normativa)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-225520/texto ; https://www.argentina.gob.ar/normativa/nacional/norma-225512/texto ; https://www.argentina.gob.ar/normativa/nacional/190299/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 2, por resumen)
+- Cita clave: 3544/1977 (21/11/1977, BO 16/12/2013): compra de un inmueble en Las Condes, Santiago de Chile, como "vivienda de servicio para el señor Agregado Militar"; 3543/1977: compra de una casa en Ciudad de México para el agregado militar; 1725/1979: estatuto de la Sociedad del Estado Casa de Moneda. Ninguno trata las monedas del Mundial (aparecieron en búsquedas sobre ellas).
+- Usada en: serie 23 (constancia)
+
+### F-0798
+- Título: Archivo Nacional de la Memoria, *Dictadura, deporte y memoria* (constancia)
+- Autor / institución: Archivo Nacional de la Memoria (Secretaría de Derechos Humanos)
+- URL: https://argentina.gob.ar/sites/default/files/anm_-_dictadura_deporte_y_memoria.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 1, por resumen)
+- Cita clave: no menciona monedas, emblema, Casa de Moneda ni Chile; recuerda el eslogan de época "los argentinos somos derechos y humanos" (pp. 14–15).
+- Usada en: serie 23
+
+### F-0799
+- Título: Banco Central de Chile, repositorio digital, BCCh-sbc-v14-p595_625.pdf ("Casa de Moneda") (constancia)
+- Autor / institución: Banco Central de Chile
+- URL: https://repositoriodigital.bcentral.cl/xmlui/bitstream/handle/20.500.12580/3784/BCCh-sbc-v14-p595_625.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 1, por resumen)
+- Cita clave: historia institucional de la Casa de Moneda de Chile hasta 1926 y antes (nota 11: el nombre "Casa de Moneda de Chile" se adoptó en 1953); no menciona la Argentina, el Mundial ni cantidades.
+- Usada en: serie 23 (constancia)
+
+### F-0800
+- Título: SURDOC, registro 24-2612 (1 peso chileno de 1978, colección Garcés Silva, Museo de Artes Decorativas)
+- Autor / institución: Servicio Nacional del Patrimonio Cultural (Chile)
+- URL: https://surdoc.cl/registro/24-2612/pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 1, por resumen)
+- Cita clave: moneda chilena de 1 peso de 1978 (39.706.000 ejemplares, según la ficha) atribuida al medallista René Thenot de la Casa de Moneda de Santiago, según la lectura del agente; no trata monedas argentinas.
+- Usada en: serie 23 (pista sobre el personal de la ceca)
