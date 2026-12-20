@@ -8323,6 +8323,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-20 (serie 23, revisión; abierta por la sesión principal y por un agente de la ronda 2, por resumen)
 - Cita clave: pie de página "Versión: 1a. COMUNICACIÓN 'A' 4137, Vigencia 07/05/2004, Página 17"; el 7.16 repite que las monedas se acuñaron en la Casa de Moneda de Chile y que un remanente "se encontraba atesorado" en el BCRA, clasificado en estuches, blísters y sueltas; precios: plata suelta $4,5, $5 y $6,5; estuche "cuño 77" $50; "cuño 78" $40; bolsita de nylon con 20, 50 y 100 de Cu 92 – Al 6 – Ni 2, $1; nota: cesaron su circulación el 2/1/1984. Sin cantidades. En la tabla de origen: "7.16. 'A' 3383", la misma comunicación que el 7.15; la lista de comunicaciones titula la "A" 3383 "Emisión de monedas conmemorativas del Gral. Justo José de Urquiza. Monedas alusivas al Campeonato Mundial de Fútbol 1978".
+- Verificación del auditor (2026-12-20, en literal, tramo 100.000–200.000): pie de la p. 17 "Versión: 1a. COMUNICACIÓN 'A' 4137 Vigencia: 07/05/2004"; el 7.15 (Urquiza) lleva en la p. 16 "1a. 'A' 3383, vigencia 07/12/2001"; "Un remanente de dichas piezas se encontraba atesorado en esta Institución". La tabla de origen (después del carácter 200.000) la leyó solo la sesión principal, por resumen.
 - Usada en: serie 23
 
 ### F-0788
@@ -8333,6 +8334,7 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 1, por resumen con citas parciales)
 - Cita clave: el trabajo de Diego F. Tamagnini y Víctor Fenoglio, presentado el domingo 17 de agosto, "resume los resultados preliminares de una investigación" sobre la emisión de monedas del primer Mundial organizado por la Argentina; según la nota se hicieron "veinticinco diferentes" formas de presentación de las monedas.
+- Verificación del auditor (2026-12-20, en literal): Jornadas "Concordia, 16 y 17 de agosto de 2014"; el trabajo, en la mañana del domingo 17 de agosto; la cifra es de la redactora ("por ahora la cifra de veinticinco diferentes"), referida a los investigadores de San Francisco; escribe "Víctor F. Fenoglio" (probable errata).
 - Usada en: serie 23
 
 ### F-0789
@@ -8343,6 +8345,7 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-12-20 (serie 23, revisión; agente de la ronda 2, por resumen)
 - Cita clave: revj35 incluye entre los trabajos del Jornario de las XXXIV Jornadas, presentado y distribuido en Córdoba, "Monedas del Mundial '78", de Diego Tamagnini y Víctor G. Fenoglio (delegación de San Francisco); revj36 no trata el Mundial (solo autoridades: Tamagnini y Fenoglio, vicepresidente y secretario en 2016–2018, según el agente).
+- Verificación del auditor (2026-12-20, revj35): p. 12, "también se presentó y distribuyó en las Jornadas, el Jornario de las XXXIV Jornadas"; p. 2, comisión directiva 2013–2015 con Tamagnini vocal titular y Fenoglio vocal suplente; p. 24, delegación de San Francisco: "los vocales de la Comisión Directiva Enzo Masciangelo, Diego Tamagnini y Víctor Fenoglio". revj36 no verificado.
 - Usada en: serie 23
 
 ### F-0790
