@@ -45,16 +45,17 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - La página del BCRA llama "Decreto PEN 22.707" a lo que es una ley [F-0257, F-0595] · confirmado (errata de la página).
 - **Decreto 1096/1985 (firmado el 14/06/1985):** desde el 15/06/1985 rige el austral, "equivalente a Mil (1.000) Pesos Argentinos"; el art. 2 dispone el cese del curso legal del peso ley y del peso argentino como unidades, y sus billetes y monedas valen su equivalente en australes; el art. 13 manda no tener en cuenta las fracciones menores a medio centavo de austral [F-0842] · confirmado.
 - **Comunicación "A" 1523 (24/08/1989):** "mantienen un curso legal por su equivalente en australes las monedas de 5,10 y 50 pesos argentinos" [F-0840] · confirmado.
-- **Constancias:** no aparecieron la comunicación de los 5 y 10 pesos (fines de 1984), la del 50 pesos (mayo de 1985), ni las normas del cese de 1985 y de 1991. El Decreto 2128/1991, del peso de 1992, no trata estas monedas [F-0843]; la "A" 992 (1987) retira billetes de pesos argentinos, no monedas [F-0801].
+- **Constancias:** no aparecieron la comunicación de los 5 y 10 pesos (fines de 1984), la del 50 pesos (mayo de 1985), ni las normas del cese de 1985 y de 1991. El Decreto 2128/1991 (10/10/1991), que creó el peso de 1992, equivalente a 10.000 australes desde el 01/01/1992, no trata estas monedas [F-0843]; la "A" 992 (1987) retira billetes de pesos argentinos, no monedas [F-0801].
 - **El 50 pesos no figura** en la página "Emisiones conmemorativas" del BCRA [F-0711] · confirmado (constancia, agente de nivel 1).
 
 ## Contexto histórico y económico
-- **La inflación:** 433,7 % en 1983, 688,0 % en 1984 y 385,4 % en 1985 [F-0851] · probable (prensa que recopila la serie; no se abrió la del INDEC). Otra nota habla de 209,7 % minorista y 311 % mayorista [F-0850] · a confirmar (ver Discrepancias).
+- **La inflación:** 433,7 % en 1983, 688,0 % en 1984 y 385,4 % en 1985; 3.079,5 % en 1989 [F-0851] · a confirmar (una nota de prensa; el lector no dio la fuente ni si es variación de diciembre a diciembre o promedio; falta la serie del INDEC). Otra nota habla de 209,7 % minorista y 311 % mayorista [F-0850] · a confirmar (ver Discrepancias).
+- **La línea anterior:** el peso ley 18.188 regía desde el 01/01/1970 y tenía billetes de hasta 1.000.000 [F-0257, F-0829] · confirmado.
 - **Cuatro ceros menos:** el billete de 1.000.000 de pesos ley pasó a valer 100 pesos argentinos, por la equivalencia de la ley [F-0595] · confirmado (cálculo). La página de Todo-Argentina lo da como 10 pesos argentinos según el lector: sería un error de la página o de la lectura [F-0844] · a confirmar.
 - **"El más efímero":** *La Nación* dice que el peso argentino "duró sólo dos" años y lo llama "el más efímero" de los signos monetarios [F-0735] · probable.
 - **El austral:** nació el 15/06/1985 [F-0842] · confirmado; ministro, Juan Vital Sourrouille [F-0852] · probable. La nueva línea "se hizo de la noche a la mañana": al principio circularon billetes de 1.000 pesos argentinos con un sello que decía "un austral", y los de diseño nuevo llegaron el 31/10 [F-0735] · probable.
-- **Lo que reemplazaron:** según Pezzano, el 1 centavo de aluminio y magnesio reemplazó a la moneda de 100 pesos ley, y la de 50 no tuvo equivalente [F-0572] · probable. Las monedas de 1 a 100 pesos ley cesaron el 02/01/1984 [F-0257] · confirmado. Por la equivalencia, los 5, 10 y 50 centavos valían 500, 1.000 y 5.000 pesos ley, tres valores que hasta entonces eran billetes y que cesaron el 02/04/1984 [F-0595, F-0257] · confirmado (cálculo).
-- **La convivencia con los billetes:** el billete de 1 $a salió el 01/06/1983 y cesó el mismo día que la moneda; los de 5, 10, 50 y 100 $a, emitidos también el 01/06/1983, cesaron el 31/05/1987 y se desmonetizaron el 01/12/1987 [F-0257] · confirmado. La "A" 992 (02/03/1987) dispuso ese retiro, con canje hasta el 30/09/1987 [F-0801] · confirmado.
+- **Lo que reemplazaron:** según Pezzano, el 1 centavo de aluminio y magnesio reemplazó a la moneda de 100 pesos ley (la del busto de San Martín), y la de 50 no tuvo equivalente [F-0572] · probable. Las monedas de 1 a 100 pesos ley cesaron el 02/01/1984 [F-0257] · confirmado. Por la equivalencia, los 5, 10 y 50 centavos valían 500, 1.000 y 5.000 pesos ley, tres valores que hasta entonces eran billetes y que cesaron el 02/04/1984 [F-0595, F-0257] · confirmado (cálculo).
+- **La convivencia con los billetes:** el billete de 1 $a salió el 01/06/1983 y cesó el mismo día que la moneda; los de 5, 10, 50 y 100 $a, emitidos también el 01/06/1983 (y el de 500, posterior), cesaron el 31/05/1987 y se desmonetizaron el 01/12/1987 [F-0257] · confirmado. La "A" 992 (02/03/1987) dispuso ese retiro, con canje hasta el 30/09/1987 [F-0801] · confirmado.
 
 ## Diseño y grabadores
 - **Centavos (1983):** cabeza de la Libertad con gorro frigio, a la izquierda, y "REPUBLICA ARGENTINA"; del otro lado, el valor, "CENTAVOS" y el año [F-0845, F-0847] · probable. Es la "clásica cabeza de la Libertad" de Oudiné [F-0844; en catálogos, F-0845] · probable.
@@ -82,7 +83,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Ceca:** Buenos Aires según los catálogos [F-0846, F-0845] · a confirmar (ninguna fuente oficial leída nombra la ceca).
 
 ## Acuñación y tiradas
-Ninguna fuente oficial. Las cifras exactas son las del catálogo de Aguirre Horn, que no cita su origen; se usan solo como pista.
+Ninguna fuente oficial. Las cifras exactas son las del catálogo de Aguirre Horn, que no liga ninguna a su bibliografía; se usan solo como pista.
 
 | Moneda y año | Tirada (pista) | Fuente | Confianza | Otras cifras |
 |---|---|---|---|---|
@@ -137,9 +138,9 @@ Ninguna fuente oficial. Las cifras exactas son las del catálogo de Aguirre Horn
 - **Héctor J. Vilaseca:** Subgerente General; firma las "A" 335 y "A" 507 [F-0841, F-0628] · confirmado.
 - **Elías Salama:** Gerente General en 1987 [F-0801] · confirmado.
 - **José J. López y Roberto C. Riccardi:** firman la "A" 1523 de 1989 [F-0840] · confirmado.
-- **Eugenio Oudiné:** autor de la cabeza de la Libertad que repiten los centavos [F-0844] · probable; la misma de la serie del patacón y de los níqueles de 1896 [F-0500] · probable.
+- **Eugenio Oudiné:** autor de la cabeza de la Libertad que repiten los centavos [F-0844] · probable; la misma de la serie del patacón (desde 1881) y de los níqueles de 1896 [F-0500] · probable. Francés; su biografía está en las primeras series.
 - **Jorge Nicastro:** grabador de la Casa de Moneda, hijo de Pietro Nicastro; llegó a Gerente Técnico [F-0552] · confirmado. Su autoría del 1, el 10 y el 50 pesos es de catálogo [F-0240] · a confirmar.
-- **Víctor Meano y Julio Dormal:** arquitectos del Congreso. Meano ganó el concurso de 1895 y murió en 1904; Dormal terminó la obra, inaugurada en 1906 [F-0611] · confirmado.
+- **Víctor Meano y Julio Dormal:** arquitectos del Congreso, propuesto por Miguel Juárez Celman en 1889 y con una cúpula inspirada en la del Capitolio de Washington. Meano ganó el concurso de 1895 y murió en 1904; Dormal terminó la obra, inaugurada en 1906 [F-0611] · confirmado.
 - **Juan Bautista Prímoli, Andrés Blanqui y Mario J. Buschiazzo:** los dos primeros, autores del Cabildo del siglo XVIII; Buschiazzo lo restauró en 1940 y dirigió la reconstrucción de la Casa de Tucumán en 1941 [F-0611] · confirmado.
 - **Juan Vital Sourrouille:** ministro que lanzó el austral [F-0852] · probable.
 
@@ -158,7 +159,7 @@ Ninguna fuente oficial. Las cifras exactas son las del catálogo de Aguirre Horn
 
 ## Historias y curiosidades
 - El 50 pesos salió el 31/05/1985, quince días antes de que rigiera el austral, y circuló con curso legal más de seis años, casi todos con otra moneda [F-0257, F-0842] · confirmado (cálculo).
-- El 10 pesos de la Casa de Tucumán valió un centavo de la moneda siguiente [F-0842] · confirmado (cálculo).
+- El 10 pesos de la Casa de Tucumán valió un centavo de la moneda siguiente [F-0842]; un millón de esas piezas equivalía a un peso de 1992 [F-0843] · confirmado (cálculo).
 - La prensa actual presenta el 1 centavo como pieza que "solo estuvo en circulación 2 años" [F-0849] · probable.
 
 ## Observaciones de mercado
@@ -176,7 +177,7 @@ Ninguna fuente oficial. Las cifras exactas son las del catálogo de Aguirre Horn
 - **Metal de los 5, 10 y 50 pesos:** Cu 92 / Al 8 [F-0240], "latón" [F-0845, F-0847, F-0848], "bronce" [F-0844, F-0846], "bronce de aluminio" para el 50 [F-0847], y "cupro-nickel" en la nota histórica de Foronum para el 10 y el 50 [F-0846]. Sin fuente oficial.
 - **Tirada del 1 peso:** 184.691.379 [F-0240] o 184.631.379 [F-0846].
 - **Tiradas del 5 pesos:** 1984, 11.205.971 [F-0240] u 11.206.971 [F-0846]; 1985, 14.617.609 [F-0240] o 14.168.609 [F-0846].
-- **Medidas:** 1 peso, espesor de 2 mm según el BCRA [F-0628] y 2,4 mm en un catálogo [F-0847]; 10 pesos, 3,6, 3,9 o 4 g [F-0848, F-0846, F-0847]; 50 pesos, 4,83 o 5 g [F-0847, F-0846]; Wikipedia da diámetros algo menores: 17, 18, 19 y 20 mm para los centavos y 22 mm para el 50 pesos [F-0853].
+- **Medidas:** 1 peso, espesor de 2 mm según el BCRA [F-0628] y 2,4 mm en un catálogo [F-0847]; 10 pesos, 3,6, 3,9 o 4 g [F-0848, F-0846, F-0847]; 50 pesos, 4,83 o 5 g [F-0847, F-0846]; Wikipedia da diámetros algo menores: 17, 18, 19 y 20 mm para los centavos, 23 para el 1 peso, 20 para el 5, 21 para el 10 y 22 para el 50 [F-0853].
 - **Inflación:** 433,7 % en 1983 [F-0851]; 209,7 % minorista en otra nota [F-0850], que además se contradice sobre la equivalencia del austral.
 - **Fecha del 1 centavo:** emisión el 01/07/1983 [F-0257], pero ya nombrado en la línea el 17/06/1983 [F-0841].
 
@@ -193,9 +194,10 @@ Ninguna fuente oficial. Las cifras exactas son las del catálogo de Aguirre Horn
 - **Variantes:** revisar fotos de lotes (tamaño de los números, cuños) del 10 y 50 centavos, los de mayor tirada.
 
 ## Supuestos
+- **El centavo, anunciado antes de salir.** La "A" 335 habría enumerado la línea prevista, con el 1 centavo sin emitir hasta el 01/07/1983. Se apoya en: la tabla del BCRA [F-0257] y en que la misma comunicación nombra billetes que aún no circulaban [F-0841]. · supuesto
 - **Por qué el aluminio cesó en 1985 y el cobre no.** El 1 peso valía una décima de centavo de austral y los centavos todavía menos, mientras que el 5 pesos valía justo medio centavo. Las cinco piezas de menor valor habrían quedado por debajo de la fracción mínima. Se apoya en: el art. 13 del Decreto 1096/1985 [F-0842], y en que el billete de 1 $a cesó el mismo día que esas monedas [F-0257]. Falta la norma del cese. · supuesto
 - **Hicieron de moneda chica del austral.** Entre el 15/06 y el 23/09/1985 no hubo monedas de austral, así que las de 5, 10 y 50 pesos habrían cubierto los valores de ½, 1 y 5 centavos, los mismos tres con que empezó la nueva línea. Se apoya en: las fechas [F-0257], la equivalencia [F-0842] y la "A" 1523 [F-0840]. · supuesto
-- **Erratas en las tiradas.** Para el 1 peso, 184.691.379 sería la cifra buena, porque redondea a los 184.700.000 de otro catálogo. Para el 5 pesos de 1984, 11.205.971 redondea a los 11.206.000 de Numista y 11.206.971 no. Para el de 1985, 14.168.609 es la que se acerca a los 14.168.000 de Numista. Se apoya en: la comparación de cifras [F-0240, F-0845, F-0846, F-0847]. · supuesto
+- **Erratas en las tiradas.** Para el 1 peso, 184.691.379 sería la cifra buena, porque redondea a los 184.700.000 de otro catálogo y 184.631.379 no. Para el 5 pesos, las cifras de Numista (11.206.000 y 14.168.000) son las de Foronum (11.206.971 y 14.168.609) sin los tres últimos dígitos; la de 1984 también sale de redondear 11.205.971, pero la de 1985 no se explica con 14.617.609, que parece una transposición de cifras. Numista y Foronum pueden tener el mismo origen, así que no son pruebas independientes. Se apoya en: la comparación de cifras [F-0240, F-0845, F-0846, F-0847]. · supuesto
 - **Numeración CJ.** Los diez números 361 a 370 del índice alcanzan justo para diez combinaciones de valor y año, de mayor a menor: 361, 50 pesos; 362–363, 10 pesos; 364–365, 5 pesos; 366, 1 peso; 367 a 370, 50, 10, 5 y 1 centavos. Se apoya en: CJ 364, 365 y 369 vistos en Numista [F-0845] y las fechas de los catálogos [F-0240]. Quedaría sin lugar una variante o una fecha adicional. · supuesto
 - **Cuánto aluminio.** Las cinco monedas de aluminio sumarían unas 816 millones de piezas y unas 1.390 toneladas de metal. Se apoya en: tiradas y pesos de catálogo [F-0240, F-0847]. · supuesto
 - **Billetes que pasaron a moneda.** Los 5, 10 y 50 centavos habrían tenido por función sacar de circulación los billetes de 500, 1.000 y 5.000 pesos ley. Se apoya en: la equivalencia [F-0595] y en que esos billetes cesaron diez meses después [F-0257]. · supuesto
@@ -208,7 +210,7 @@ Confianza dentro del texto: una fuente sola, `[F-####]`, indica un dato confirma
 
 ## 1. Antes de la moneda
 
-A comienzos de 1983 la moneda argentina se escribía con demasiados ceros. El peso ley 18.188, que había nacido en 1970, tenía billetes de hasta un millón [F-0829]. La prensa que recopila la serie de precios da para ese año una inflación del 433,7 % [F-0851 · probable]. Otra nota, de *El Cronista*, habla de 209,7 % en los precios minoristas y 311 % en los mayoristas [F-0850 · a confirmar]; como las dos cifras no pueden describir el mismo período, la diferencia queda abierta hasta ver la serie oficial.
+A comienzos de 1983 la moneda argentina se escribía con demasiados ceros. El peso ley 18.188, que había nacido en 1970, tenía billetes de hasta un millón [F-0257, F-0829]. La prensa que recopila la serie de precios da para ese año una inflación del 433,7 % [F-0851 · a confirmar]. Otra nota, de *El Cronista*, habla de 209,7 % en los precios minoristas y 311 % en los mayoristas [F-0850 · a confirmar]; las dos cifras no coinciden, quizá por tratarse de períodos o índices distintos, y la diferencia queda abierta hasta ver la serie oficial.
 
 La respuesta fue quitar ceros. La Ley 22.707, sancionada el 6 de enero de 1983 y publicada el 11, creó el "peso argentino", de símbolo $a, y fijó que cada uno equivaldría a 10.000 pesos ley [F-0595]. El billete de un millón pasaba a valer cien pesos argentinos. La firmaron el presidente Reynaldo Bignone y su ministro Jorge Wehbe [F-0595].
 
@@ -224,7 +226,9 @@ Ese segundo decreto, el 1206, del 19 de mayo, preparó el cambio: declaró feria
 
 El 17 de junio, el Banco Central comunicó a los bancos cómo era la línea completa. La Comunicación "A" 335 dice que "a partir del 1º del corriente mes esta Institución emite billetes y monedas", y enumera monedas de 1, 5, 10 y 50 centavos y billetes de 1 a 1.000 pesos argentinos, con la aclaración de que los de 500 y 1.000 todavía no circulaban [F-0841]. La firmaron Héctor J. Baldo, Subgerente del Tesoro, y Héctor J. Vilaseca, Subgerente General [F-0841]. No describía las piezas: la hoja con sus características se enviaría después.
 
-La tabla de emisiones del Banco Central permite afinar. Las monedas de 5, 10 y 50 centavos salieron el 1 de junio de 1983, el mismo día que el peso argentino; la de 1 centavo, un mes más tarde, el 1 de julio [F-0257]. Cuando la "A" 335 la nombró, entonces, ya formaba parte de la línea pero aún no se había emitido. La misma tabla tiene un desliz simpático: atribuye la creación de la moneda a un "Decreto PEN 22.707", cuando se trata de una ley [F-0257, F-0595].
+La tabla de emisiones del Banco Central permite afinar. Las monedas de 5, 10 y 50 centavos salieron el 1 de junio de 1983, el mismo día que el peso argentino; la de 1 centavo, un mes más tarde, el 1 de julio [F-0257]. La "A" 335, sin embargo, ya la contaba en la línea dos semanas antes de esa fecha [F-0841]. La misma tabla atribuye la creación de la moneda a un "Decreto PEN 22.707", cuando se trata de una ley [F-0257, F-0595].
+
+> **Supuesto.** La comunicación habría enumerado la línea tal como estaba prevista, con el centavo todavía sin emitir. Se apoya en que hizo lo mismo con los billetes de 500 y 1.000, aunque en ese caso lo aclaró [F-0841].
 
 Traducidos a la moneda anterior, los centavos no eran insignificantes. Un centavo valía 100 pesos ley, y por eso el investigador Luciano Pezzano lo presenta como el reemplazo de la moneda de 100 pesos con el busto de San Martín; la de 50 pesos no tuvo equivalente [F-0572 · probable]. Los de 5, 10 y 50 centavos valían 500, 1.000 y 5.000 pesos ley: tres cifras que hasta ese momento existían en billete.
 
@@ -268,9 +272,9 @@ Los catálogos ubican la acuñación en Buenos Aires [F-0845, F-0846 · a confir
 
 ### 1983: los centavos
 
-Todos los centavos conocidos llevan la fecha 1983. Las tiradas exactas proceden de un catálogo que no declara su fuente, así que deben leerse como una pista: 19.959.318 piezas de 1 centavo, 59.869.688 de 5, 307.512.776 de 10 y 243.909.043 de 50 [F-0240 · a confirmar]. Los demás catálogos dan los mismos números, enteros o redondeados [F-0845, F-0846, F-0847, F-0849 · a confirmar]. Que coincidan no los vuelve independientes: pueden haberse copiado de un mismo original.
+Todos los centavos conocidos llevan la fecha 1983. Las tiradas exactas proceden de un catálogo que no dice de dónde tomó cada una, así que deben leerse como una pista: 19.959.318 piezas de 1 centavo, 59.869.688 de 5, 307.512.776 de 10 y 243.909.043 de 50 [F-0240 · a confirmar]. Los demás catálogos dan los mismos números, enteros o redondeados [F-0845, F-0846, F-0847, F-0849 · a confirmar]. Que coincidan no los vuelve independientes: pueden haberse copiado de un mismo original.
 
-El reparto dice algo de la época. Del centavo se habría hecho la quinceava parte que del de 10: la moneda más chica nacía con poco trabajo por delante.
+Con esas cifras, la tirada del 1 centavo fue unas quince veces menor que la del 10 [F-0240 · a confirmar].
 
 ### 1984: el peso y los edificios
 
@@ -282,7 +286,7 @@ El 3 de diciembre se sumaron las de 5 y 10 pesos [F-0257]. Con fecha 1984 se hab
 
 Los 5 y 10 pesos existen también con fecha 1985 [F-0845, F-0846 · probable]. Del de 10 se dan 9.898.717 piezas [F-0240, F-0846 · a confirmar]. Del de 5 hay dos versiones más alejadas: 14.617.609 y 14.168.609 [F-0240, F-0846 · a confirmar].
 
-> **Supuesto.** Las diferencias serían erratas de copia. Para el 1 peso, 184.691.379 parece la cifra buena, porque redondea a los 184.700.000 que da un tercer catálogo [F-0847]. Para el 5 pesos de 1984, 11.205.971 redondea a los 11.206.000 de Numista; para el de 1985, 14.168.609 es la que se acerca a sus 14.168.000 [F-0845]. Solo una memoria del Banco Central o de la Casa de Moneda puede cerrar la cuestión.
+> **Supuesto.** Las diferencias serían erratas de copia. Para el 1 peso, 184.691.379 parece la cifra buena, porque redondea a los 184.700.000 que da un tercer catálogo [F-0847], y la otra no. Para el 5 pesos, Numista da 11.206.000 y 14.168.000 [F-0845], que son las cifras de Foronum sin los tres últimos dígitos. La de 1984 también podría salir de redondear 11.205.971, de modo que no decide; en la de 1985, en cambio, 14.617.609 queda sola y parece tener cifras cambiadas de lugar. Como los catálogos se copian entre sí, nada de esto es una prueba. Solo una memoria del Banco Central o de la Casa de Moneda puede cerrar la cuestión.
 
 El 31 de mayo de 1985 salió la última: los 50 pesos del cincuentenario del Banco Central [F-0257], con 3.300.000 piezas según todos los catálogos que dan el dato [F-0240, F-0846, F-0847 · a confirmar].
 
@@ -303,7 +307,7 @@ El 31 de mayo de 1985 salió la última: los 50 pesos del cincuentenario del Ban
 
 ## 5. La moneda en la calle
 
-De cómo recibió la gente estas monedas no apareció todavía ningún testimonio de época. Lo que sí se conoce es la velocidad a la que perdían valor: 688,0 % de inflación en 1984 y 385,4 % en 1985 [F-0851 · probable]. La historia de Todo-Argentina lo resume sin vueltas: "Era previsible que las nuevas emisiones fueran pronto devoradas por la inflación" [F-0844 · probable]. *La Nación* recuerda al peso argentino como "el más efímero" de los signos monetarios, porque "duró sólo dos" años [F-0735 · probable].
+De cómo recibió la gente estas monedas no apareció todavía ningún testimonio de época. Lo que sí se conoce es la velocidad a la que perdían valor: 688,0 % de inflación en 1984 y 385,4 % en 1985 [F-0851 · a confirmar]. La historia de Todo-Argentina lo resume sin vueltas: "Era previsible que las nuevas emisiones fueran pronto devoradas por la inflación" [F-0844 · probable]. *La Nación* recuerda al peso argentino como "el más efímero" de los signos monetarios, porque "duró sólo dos" años [F-0735 · probable].
 
 La secuencia de emisiones cuenta la misma historia desde el lado de las monedas. En junio de 1983 el valor más alto en metal era de 50 centavos; en julio de 1984, de 1 peso; en diciembre, de 10; en mayo de 1985, de 50 [F-0257]. En dos años la moneda mayor se había multiplicado por cien.
 
@@ -319,9 +323,9 @@ Las piezas de aluminio cayeron juntas. Los cuatro centavos y el 1 peso perdieron
 
 > **Supuesto.** El corte habría seguido la lógica del propio decreto, que mandaba no tener en cuenta las fracciones menores a medio centavo de austral [F-0842]. Un peso argentino era apenas una décima de centavo; cinco, justo la mitad. Todo lo que estaba por debajo de esa línea se retiró, y todo lo que estaba en ella o por encima siguió. La norma que ordenó el retiro no se encontró.
 
-Las otras tres tuvieron una segunda vida sorprendentemente larga. El 24 de agosto de 1989, en plena hiperinflación (3.079,5 % ese año [F-0851 · probable]), la Comunicación "A" 1523 todavía recordaba que "mantienen un curso legal por su equivalente en australes las monedas de 5,10 y 50 pesos argentinos" [F-0840]. La firmaron José J. López y Roberto C. Riccardi [F-0840]. Para entonces habían sobrevivido a los billetes de su mismo valor: los de 5, 10 y 50 pesos argentinos, junto con el de 100, habían dejado de valer el 31 de mayo de 1987 [F-0257], por una comunicación que firmaron Baldo, ya Gerente del Tesoro, y el gerente general Elías Salama [F-0801].
+Las otras tres tuvieron una segunda vida sorprendentemente larga. El 24 de agosto de 1989, en plena hiperinflación (3.079,5 % ese año [F-0851 · a confirmar]), la Comunicación "A" 1523 todavía recordaba que "mantienen un curso legal por su equivalente en australes las monedas de 5,10 y 50 pesos argentinos" [F-0840]. La firmaron José J. López y Roberto C. Riccardi [F-0840]. Para entonces habían sobrevivido a los billetes de su mismo valor: los de 5, 10 y 50 pesos argentinos, junto con los de 100 y 500, habían dejado de valer el 31 de mayo de 1987 [F-0257], por una comunicación que firmaron Baldo, ya Gerente del Tesoro, y el gerente general Elías Salama [F-0801].
 
-El final llegó el 31 de julio de 1991, con desmonetización el 30 de septiembre [F-0257]. Unas semanas más tarde, el 10 de octubre, se firmó el Decreto 2128, que creó el peso de 1992 y no necesitó mencionarlas [F-0843].
+El final llegó el 31 de julio de 1991, con desmonetización el 30 de septiembre [F-0257]. El 10 de octubre, diez días después de la desmonetización, se firmó el Decreto 2128, que creó el peso de 1992 y no necesitó mencionarlas [F-0843].
 
 Qué se hizo con las monedas devueltas, si se fundieron o se vendieron como rezago, no consta en ninguna de las fuentes consultadas.
 
@@ -357,7 +361,7 @@ Ninguna fuente describe el desgaste de estas monedas.
 
 La moneda de 50 pesos celebró medio siglo del Banco Central quince días antes de que cambiara la moneda que ese banco emitía. Tuvo más de seis años de curso legal, casi todos bajo un signo monetario que no era el suyo [F-0257, F-0842].
 
-Una pieza de 10 pesos argentinos de 1984 fue, sin cambiar un solo trazo, un centavo de austral. Quien la hubiera conservado hasta el último día la habría entregado en 1991 por una fracción ya simbólica: hacían falta mil para juntar 10 australes, y con el peso de 1992, que valía 10.000 australes [F-0843], un millón de ellas equivaldría a un peso.
+Una pieza de 10 pesos argentinos de 1984 fue, sin cambiar un solo trazo, un centavo de austral. Quien la hubiera conservado hasta el último día la habría entregado en 1991 por ese mismo centavo: hacían falta mil para juntar 10 australes y, como el peso de 1992 valió 10.000 australes [F-0843], un millón de ellas equivalía a un peso (cálculo a partir de las dos equivalencias).
 
 El sitio Todo-Argentina, al explicar los cuatro ceros, dice según la lectura automática que el billete de un millón pasó a ser de diez pesos argentinos [F-0844 · a confirmar]; por la ley eran cien [F-0595].
 
@@ -390,7 +394,7 @@ El sitio Todo-Argentina, al explicar los cuatro ceros, dice según la lectura au
 - 1985-07-19 · Cesan los centavos, la moneda y el billete de 1 peso argentino [F-0257].
 - 1985-09-23 · Monedas de ½, 1 y 5 centavos de austral; el 14/10, las de 10 y 50 [F-0257].
 - 1985-10-11 · Desmonetización de los centavos y del 1 peso [F-0257].
-- 1987-05-31 · Cesan los billetes de 5, 10, 50 y 100 pesos argentinos [F-0257, F-0801].
+- 1987-05-31 · Cesan los billetes de 5, 10, 50, 100 y 500 pesos argentinos [F-0257, F-0801].
 - 1989-08-24 · Comunicación "A" 1523: las monedas de 5, 10 y 50 pesos argentinos siguen valiendo [F-0840].
 - 1991-07-31 · Cesan las monedas de 5, 10 y 50 pesos argentinos [F-0257].
 - 1991-09-30 · Desmonetización de esas tres monedas [F-0257].
