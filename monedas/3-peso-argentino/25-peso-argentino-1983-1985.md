@@ -235,7 +235,7 @@ Confianza dentro del texto: una fuente sola, `[F-####]`, indica un dato confirma
 
 ## 1. Antes de la moneda
 
-A comienzos de 1983 la moneda argentina se escribía con demasiados ceros. El peso ley 18.188, que había nacido en 1970, tenía billetes de hasta un millón [F-0257, F-0829]. La prensa que recopila la serie de precios da para ese año una inflación del 433,7 % [F-0851 · a confirmar]. Otra nota, de *El Cronista*, habla de 209,7 % en los precios minoristas y 311 % en los mayoristas [F-0850 · a confirmar]; las dos cifras no coinciden, quizá por tratarse de períodos o índices distintos, y la diferencia queda abierta hasta ver la serie oficial.
+A comienzos de 1983 la moneda argentina se escribía con demasiados ceros. El peso ley 18.188, que había nacido en 1970, tenía billetes de hasta un millón [F-0257, F-0829]. Los precios subían alrededor de 15 % por mes, según la oficina de la CEPAL en Buenos Aires [F-0856 · probable], y una serie que publicó la prensa da para el año completo un 433,7 % [F-0851 · probable]. Los dos datos concuerdan: quince por ciento mensual, compuesto durante doce meses, lleva a cerca de 435 %. Otra nota, de *El Cronista*, habla de 209,7 % en los precios minoristas y 311 % en los mayoristas [F-0850 · a confirmar]; queda sola frente a las otras dos, quizá porque mide otro período, y la diferencia seguirá abierta hasta ver la serie oficial.
 
 La respuesta fue quitar ceros. La Ley 22.707, sancionada el 6 de enero de 1983 y publicada el 11, creó el "peso argentino", de símbolo $a, y fijó que cada uno equivaldría a 10.000 pesos ley [F-0595]. El billete de un millón pasaba a valer cien pesos argentinos. La firmaron el presidente Reynaldo Bignone y su ministro Jorge Wehbe [F-0595].
 
@@ -269,6 +269,8 @@ Los cuatro centavos de 1983 llevan el mismo dibujo: la cabeza de la Libertad con
 
 Podría haber sido otra cosa. Una historia de la moneda publicada en el sitio Todo-Argentina cuenta que "artistas del Banco Central habían diseñado una serie de monedas" con animales autóctonos, y que ese proyecto se dejó de lado para volver a la Libertad clásica [F-0844 · a confirmar: una sola página, sin autor ni fuente]. Según el mismo texto, los animales tuvieron revancha dos años después, cuando el hornero, el ñandú y el puma ocuparon las monedas de medio, uno y cinco centavos de austral, con "la iconografía faunística propuesta anteriormente" [F-0844 · a confirmar]. Si se confirma, los animales del austral serían, en su idea, monedas del peso argentino que no llegaron a nacer.
 
+Hay un indicio suelto que invita a pensar en ese proyecto: unas piezas de muestra, fechadas en 1985 por el catálogo que las registra, que llevan un pez y un árbol [F-0854 · a confirmar]. Se describen en el apartado 9, junto con las razones para no dar el vínculo por hecho.
+
 ### Tres edificios
 
 Los valores en pesos dejaron la alegoría y eligieron edificios. El de 1 peso, de 1984, muestra el Congreso. La Comunicación "A" 507 lo describe con el edificio al centro, "Congreso Nacional" arriba y "República Argentina" abajo; el reverso lleva el valor en número y en letras y el año [F-0628]. El palacio tiene su propia historia: lo propuso el presidente Miguel Juárez Celman en 1889, el concurso de 1895 lo ganó Víctor Meano, que tomó como modelo para la cúpula la del Capitolio de Washington, y tras su muerte, en 1904, la obra la terminó Julio Dormal; se inauguró en 1906 [F-0611].
@@ -281,7 +283,9 @@ El 50 pesos de 1985 festeja al propio emisor. En una cara, una pequeña cabeza d
 
 ### ¿Quién las grabó?
 
-No hay respuesta firme. Un catálogo en línea atribuye a Jorge Nicastro el 1, el 10 y el 50 pesos, sin citar de dónde lo toma, y no dice nada del 5 [F-0240 · a confirmar]. La atribución suena posible, porque Nicastro, hijo del grabador italiano Pietro Nicastro, hizo carrera en la Casa de Moneda hasta ser su Gerente Técnico [F-0552]. Pero el folleto del museo del Banco Central que explica los tres edificios no nombra a ningún grabador [F-0611].
+No hay respuesta firme. Un catálogo en línea atribuye a Jorge Nicastro el 1, el 10 y el 50 pesos, sin citar de dónde lo toma, y no dice nada del 5 [F-0240 · a confirmar]. La atribución suena posible, porque Nicastro, hijo del grabador italiano Pietro Nicastro, hizo carrera en la Casa de Moneda hasta ser su Gerente Técnico [F-0552]. Pero el folleto del museo del Banco Central que explica los tres edificios no nombra a ningún grabador [F-0611], y el que el mismo museo dedicó a la escultura en las monedas menciona a Nicastro por otra pieza y no habla de estas [F-0552].
+
+La cuestión podría resolverse con una lupa. Nicastro solía firmar con sus iniciales: "JN" aparece en el San Martín de las monedas de 1978 [F-0572 · probable] y "J.N." en la del voto femenino de 1997 [F-0552 · probable]. Ninguna descripción consultada dice que haya una firma en los pesos argentinos, pero tampoco que alguien la haya buscado.
 
 ## 4. La fabricación y la acuñación, año por año
 
@@ -291,7 +295,7 @@ Los centavos y el peso se hicieron en una aleación de 96 % de aluminio y 4 % de
 
 Uno de esos catálogos da una mezcla muy distinta, 70 % de aluminio y 30 % de magnesio [F-0240 · a confirmar]. La contradicen las dos comunicaciones del Banco Central, que son las que valen aquí.
 
-En los 5, 10 y 50 pesos la situación es la inversa: los catálogos las dan como piezas de aleación de cobre, pero falta el documento oficial que diga cuál. Se habla de 92 % de cobre y 8 % de aluminio, de "latón", de "bronce" y de "bronce de aluminio" [F-0240, F-0844, F-0845, F-0846, F-0847, F-0848 · a confirmar], y uno llega a decir "cupro-nickel" para el 10 y el 50 [F-0846 · a confirmar]. Las medidas también bailan un poco. El 5 pesos pesa 3,5 o 3,6 gramos, mide 19,5 o 19,6 milímetros y tiene 1,7 de espesor; el 10, entre 3,6 y 4 gramos, con 20,6 a 20,8 milímetros y 1,8 de espesor; el 50, 4,83 o 5 gramos, con 23 milímetros y 1,7 de espesor [F-0240, F-0845, F-0846, F-0847, F-0848 · a confirmar]. Wikipedia da diámetros algo menores para casi toda la serie: 17, 18, 19 y 20 milímetros para los centavos, 20 para el 5 pesos, 21 para el 10 y 22 para el 50 [F-0853 · a confirmar]. Todas tendrían canto liso y eje de moneda, es decir, una cara invertida respecto de la otra [F-0845, F-0847 · a confirmar].
+En los 5, 10 y 50 pesos la situación es la inversa: los catálogos las dan como piezas de aleación de cobre, pero falta el documento oficial que diga cuál. Se habla de 92 % de cobre y 8 % de aluminio, de "latón", de "bronce" y de "bronce de aluminio" [F-0240, F-0844, F-0845, F-0846, F-0847, F-0848, F-0857 · a confirmar], y uno llega a decir "cupro-nickel" para el 10 y el 50 [F-0846 · a confirmar]. Las medidas también bailan un poco. El 5 pesos pesa 3,5 o 3,6 gramos, mide 19,5 o 19,6 milímetros y tiene 1,7 de espesor; el 10, entre 3,6 y 4 gramos, con 20,6 a 20,8 milímetros y 1,8 de espesor; el 50, 4,83 o 5 gramos, con 23 milímetros y 1,7 de espesor [F-0240, F-0845, F-0846, F-0847, F-0848 · a confirmar]. Wikipedia da diámetros algo menores para casi toda la serie: 17, 18, 19 y 20 milímetros para los centavos, 20 para el 5 pesos, 21 para el 10 y 22 para el 50 [F-0853 · a confirmar]. Todas tendrían canto liso y eje de moneda, es decir, una cara invertida respecto de la otra [F-0845, F-0847 · a confirmar].
 
 Los catálogos ubican la acuñación en Buenos Aires [F-0845, F-0846 · a confirmar]. No se sabe de dónde vinieron los cospeles, los discos lisos que se estampan, ni cuánto costaba hacer una moneda que valía tan poco.
 
@@ -332,9 +336,9 @@ El 31 de mayo de 1985 salió la última: los 50 pesos del cincuentenario del Ban
 
 ## 5. La moneda en la calle
 
-De cómo recibió la gente estas monedas no apareció todavía ningún testimonio de época. Lo que sí se conoce es la velocidad a la que perdían valor: 688,0 % de inflación en 1984 y 385,4 % en 1985 [F-0851 · a confirmar]. La historia de Todo-Argentina lo resume sin vueltas: "Era previsible que las nuevas emisiones fueran pronto devoradas por la inflación" [F-0844 · probable]. *La Nación* recuerda al peso argentino como "el más efímero" de los signos monetarios, porque "duró sólo dos" años [F-0735 · probable].
+De cómo recibió la gente estas monedas no apareció todavía ningún testimonio de época. Lo que sí se conoce es la velocidad a la que perdían valor: 688,0 % de inflación en 1984 [F-0851 · probable] y 385,4 % en 1985 [F-0851 · a confirmar]. En junio de 1985, casi a la vez que se despedía el peso argentino, la CEPAL escribió que los precios de 1984 habían subido "casi el 700%" entre una punta y otra del año, y que en la segunda mitad el ritmo había trepado a 21 % por mes [F-0856 · probable]. En medio de esa carrera, el 3 de diciembre, salieron las monedas de 5 y 10 pesos [F-0257]. La historia de Todo-Argentina lo resume sin vueltas: "Era previsible que las nuevas emisiones fueran pronto devoradas por la inflación" [F-0844 · probable]. *La Nación* recuerda al peso argentino como "el más efímero" de los signos monetarios, porque "duró sólo dos" años [F-0735 · probable].
 
-La secuencia de emisiones cuenta la misma historia desde el lado de las monedas. En junio de 1983 el valor más alto en metal era de 50 centavos; en julio de 1984, de 1 peso; en diciembre, de 10; en mayo de 1985, de 50 [F-0257]. En dos años la moneda mayor se había multiplicado por cien.
+La secuencia de emisiones cuenta la misma historia desde el lado de las monedas. En junio de 1983 el valor más alto en metal era de 50 centavos; en julio de 1984, de 1 peso; en diciembre, de 10; en mayo de 1985, de 50 [F-0257]. En dos años la moneda mayor se había multiplicado por cien. A los billetes les pasó lo mismo: según *La Nación*, el más alto era al principio el de 100, y dos años después los había de 10.000 [F-0735 · probable].
 
 El 14 de junio de 1985 se firmó el Decreto 1096, y al día siguiente empezó a regir el austral, a razón de mil pesos argentinos por unidad [F-0842]. Lo lanzó el ministro Juan Vital Sourrouille [F-0852 · probable]. El cambio "se hizo de la noche a la mañana": al principio se usaron billetes de 1.000 pesos argentinos con un sello que decía "un austral", y los de diseño nuevo llegaron recién el 31 de octubre [F-0735 · probable].
 
@@ -364,13 +368,23 @@ No se conocen ventas oficiales de remanentes, tesoros ni colecciones célebres l
 
 Es una serie barata y fácil. El catálogo de Aguirre Horn les pone a todas el grado de rareza más bajo, R1 [F-0240 · a confirmar]. Numista da índices de 8 y 9 sobre 100 para el 5 pesos y el 5 centavos [F-0845 · a confirmar]. Foronum matiza: llama "escaso" al 5 pesos de 1984 y "común" al de 1985, y "medio" al 10 pesos de 1984 frente a un 1985 "muy común" [F-0846 · a confirmar]. Lo segundo va contra la tirada, que es mayor en 1984. Son índices armados con las colecciones de los usuarios, no censos, de modo que sirven para sospechar y no para afirmar. El 50 pesos, con la tirada más baja de todas, figura como muy común [F-0846 · a confirmar].
 
-En noviembre de 2023 *El Cronista* presentó el 1 centavo como pieza de colección que "solo estuvo en circulación 2 años", con valores de 2,16 a 2,41 euros en Foronum y unos $ 2.000 pedidos en Mercado Libre [F-0849 · a confirmar]. El resto de la serie se mueve, en los valores orientativos de Foronum, entre 27 centavos de dólar y poco más de 2 dólares: 5 centavos, 0,37 a 0,66; 10 centavos, 0,30 a 1,01; 50 centavos, 0,27 a 0,91; 1 peso, 0,30 a 0,84; 5 pesos, 0,35 a 1,54; 10 pesos, 0,38 a 2,11; 50 pesos, 0,92 a 1,42 [F-0846 · a confirmar]. Otros catálogos dan para el 1 centavo sin circular de 0,20 a 0,45 dólares, y para el 50 pesos, de 0,60 a 1,50 [F-0847 · a confirmar] o de 2 a 3 [F-0848 · a confirmar]. No se hallaron ventas en subasta ni ejemplares certificados por NGC o PCGS.
+En noviembre de 2023 *El Cronista* presentó el 1 centavo como pieza de colección que "solo estuvo en circulación 2 años", con valores de 2,16 a 2,41 euros en Foronum y unos $ 2.000 pedidos en Mercado Libre [F-0849 · a confirmar]. El resto de la serie se mueve, en los valores orientativos de Foronum, entre 27 centavos de dólar y poco más de 2 dólares: 5 centavos, 0,37 a 0,66; 10 centavos, 0,30 a 1,01; 50 centavos, 0,27 a 0,91; 1 peso, 0,30 a 0,84; 5 pesos, 0,35 a 1,54; 10 pesos, 0,38 a 2,11; 50 pesos, 0,92 a 1,42 [F-0846 · a confirmar]. Otros catálogos dan para el 1 centavo sin circular de 0,20 a 0,45 dólares, y para el 50 pesos, de 0,60 a 1,50 [F-0847 · a confirmar] o de 2 a 3 [F-0848 · a confirmar]. Un 10 pesos de 1985 casi sin uso se ofrecía en eBay a 2,25 dólares; el vendedor lo describe como de latón [F-0857 · a confirmar: es un precio pedido, no una venta]. Dos sesiones de búsqueda no dieron ventas en subasta ni ejemplares certificados por NGC o PCGS.
 
 ## 9. Variantes, errores, pruebas y falsificaciones
 
-Aquí el capítulo es corto. Ninguno de los catálogos leídos registra variantes [F-0240, F-0845, F-0846, F-0847], y las búsquedas en foros, redes y subastas no dieron errores de acuñación ni falsificaciones. Eso describe lo que hay publicado en línea, no lo que existe: nadie parece haber estudiado los cuños de los 10 y 50 centavos, los valores de mayor tirada.
+Las monedas que circularon dan poco para este apartado. Ninguno de los catálogos leídos les registra variantes [F-0240, F-0845, F-0846, F-0847], y las búsquedas en foros, redes y subastas no dieron errores de acuñación ni falsificaciones. Eso describe lo que hay publicado en línea, no lo que existe: nadie parece haber estudiado los cuños de los 10 y 50 centavos, los valores de mayor tirada.
 
-El inventario de ensayos del museo del Banco Central tampoco tiene piezas de estos años; lo más cercano son dos pruebas de 1987 con el ñandú, de la línea del austral [F-0231].
+Lo más intrigante son las piezas que no circularon. El catálogo en línea coinscatalog registra, con fecha 1985, dos diseños que nunca se emitieron. Uno lleva un árbol y el número 1; el otro, un pez y el número 5. Los dos dicen "REPUBLICA ARGENTINA" de un lado y, del otro, "MUESTRA", el valor dentro de un adorno y un año incompleto, "198" [F-0854 · a confirmar]. Cada diseño se habría hecho en tres metales: 60 piezas en bronce, 60 en cobre y 20 en plata. El del árbol mide 19,1 milímetros y pesa 4,5, 4,7 o 5,1 gramos según el metal; el del pez, 22,1 milímetros y 6,1, 6,4 o 6,9 gramos [F-0854 · a confirmar]. Son redondas; las fichas que dan el canto lo dan liso, y las que dan el eje lo describen como de medalla, es decir, con las dos caras derechas al girar la pieza de costado, al revés de lo que los catálogos dicen de las monedas emitidas.
+
+El catálogo las titula "1 Peso" y "5 Pesos", pero la leyenda que transcribe no nombra la unidad. Tampoco coinciden con lo que salió a la calle: el 1 peso del Congreso es de aluminio y mide 23 milímetros [F-0628], y el 5 pesos del Cabildo, 19,5 [F-0240 · a confirmar]. No da ceca, grabador, precio ni procedencia, y ninguna otra fuente consultada las menciona. Hasta que aparezca una segunda, hay que tomarlas como una noticia y no como un hecho.
+
+> **Supuesto.** El pez podría tener relación con la serie de animales que, según Todo-Argentina, se dejó de lado [F-0844]. Se apoya en el motivo, en la palabra "MUESTRA" y en la época [F-0854]. En contra pesan tres cosas: ese proyecto habría sido anterior a los centavos de 1983, la otra pieza lleva un árbol y no un animal, y en 1985 ya se preparaba el austral, de modo que el 1 y el 5 podrían ser de otra unidad. Para confirmarlo haría falta un documento del Banco Central o de la Casa de Moneda, o al menos el origen de las piezas.
+
+> **Supuesto.** Más que ensayos de una moneda corriente, parecen juegos de presentación. Se apoya en que hay ejemplares de plata, un metal impensable para el cambio chico de esos años, y en las cantidades redondas y pequeñas, iguales en los dos valores [F-0854].
+
+El mismo catálogo registra una prueba del 50 pesos del cincuentenario: "50 PESOS PRUEBA" de un lado y, del otro, la cabecita de la Libertad en su corona con "B.C.R.A PRUEBA". Tiene el metal, el peso y el diámetro de la moneda definitiva, y la ficha la describe como de doce lados [F-0855 · a confirmar]. No dice cuántas hay.
+
+El inventario de ensayos del museo del Banco Central no tiene ninguna de estas piezas ni otra de esos años; lo más cercano son dos pruebas de 1987 con el ñandú, de la línea del austral [F-0231].
 
 En los catálogos internacionales la serie ocupa los números KM 87 a 94, uno por valor [F-0845, F-0847, F-0848 · a confirmar].
 
@@ -394,13 +408,14 @@ El sitio Todo-Argentina, al explicar los cuatro ceros, dice según la lectura au
 
 - **Las tiradas oficiales.** Todas las cifras vienen de catálogos. Hay tres en disputa: el 1 peso y los 5 pesos de los dos años.
 - **El metal de los 5, 10 y 50 pesos**, y el peso y las medidas oficiales de casi toda la serie. Falta encontrar las comunicaciones de fines de 1984 y de mayo de 1985.
-- **Las normas del retiro** de 1985 y de 1991, y el texto del Decreto 1025/1983.
-- **Quién las diseñó y grabó**, si Nicastro intervino y en cuáles, y dónde se hicieron los cospeles.
+- **Las normas del retiro** de 1985 y de 1991, y el texto del Decreto 1025/1983. Se buscaron en dos sesiones. La comunicación "A" 663, fechada el mismo día en que salió el 50 pesos, resultó tratar de depósitos y préstamos en moneda extranjera [F-0858].
+- **Quién las diseñó y grabó**, si Nicastro intervino y en cuáles (¿hay un "JN" en alguna?), y dónde se hicieron los cospeles.
 - **La serie de animales descartada:** quién la dibujó, cuándo y si quedan bocetos.
-- **La inflación de 1983**, con dos cifras que no concuerdan [F-0851, F-0850].
+- **Las muestras del árbol y el pez**, y la prueba del 50 pesos: quién las hizo, para qué, en qué unidad estaban pensadas y dónde están hoy [F-0854, F-0855].
+- **La inflación oficial.** La cifra de 1983 y la de 1984 tienen apoyo en la CEPAL [F-0856], pero falta la serie del INDEC, sobre todo para 1985.
 - **La vida en la calle:** si faltó cambio, qué se pensó del aluminio y cómo se usaron las monedas viejas como centavos de austral.
 - **Variantes, errores y rareza real.** No hay estudios ni censos.
-- **Los supuestos por verificar:** la función del Decreto 1025; los centavos como reemplazo de billetes; las erratas en las tiradas; el peso total del aluminio; las monedas de 5, 10 y 50 pesos como cambio del austral; el motivo del corte de 1985; la numeración del catálogo argentino, y los puntos de desgaste.
+- **Los supuestos por verificar:** la función del Decreto 1025; los centavos como reemplazo de billetes; las erratas en las tiradas; el peso total del aluminio; las monedas de 5, 10 y 50 pesos como cambio del austral; el motivo del corte de 1985; la numeración del catálogo argentino; los puntos de desgaste; el vínculo entre las muestras de 1985 y la fauna descartada, y si eran piezas de presentación.
 
 ## 13. Cronología
 - 1983-01-06 · Se sanciona la Ley 22.707, que crea el peso argentino (publicada el 11/01) [F-0595].
@@ -414,6 +429,7 @@ El sitio Todo-Argentina, al explicar los cuatro ceros, dice según la lectura au
 - 1984-05-18 · Comunicación "A" 480: los centavos son de aluminio 96 / magnesio 4 [F-0829].
 - 1984-07-06 · Moneda de 1 peso, con el Congreso [F-0628, F-0257].
 - 1984-12-03 · Monedas de 5 pesos (Cabildo) y 10 pesos (Casa de Tucumán) [F-0257, F-0611].
+- 1985 · Fecha que un catálogo da a las muestras del árbol y el pez y a la prueba del 50 pesos [F-0854, F-0855 · a confirmar].
 - 1985-05-31 · Moneda de 50 pesos por el cincuentenario del Banco Central [F-0257].
 - 1985-06-14 · Se firma el Decreto 1096/1985; el austral rige desde el 15/06 [F-0842].
 - 1985-07-19 · Cesan los centavos, la moneda y el billete de 1 peso argentino [F-0257].
