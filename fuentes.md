@@ -8979,7 +8979,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 (catálogo: solo pista)
 - Consultada: 2026-12-21 (serie 25, investigación 1; sesión principal y dos agentes, por resumen)
-- Cita clave: 1 c 19.960.000 (1,1 g, 18 mm, 1,8 mm); 10 c 307.500.000 (1,55 g, 20,08 mm, 2 mm); 1 peso 184.700.000 (2,2 g, 23 mm, 2,4 mm); 10 pesos 16.530.000 (1984) y 9.899.000 (1985) (latón, 4 g, 20,8 mm, 1,8 mm); 50 pesos 3.300.000 (bronce de aluminio, 4,83 g, 23 mm, 1,7 mm); canto liso y ↑↓ en todas. 50 pesos: "CINCUENTENARIO DEL BANCO CENTRAL B.C.R.A 1935-1985", Libertad pequeña en corona; del otro lado, valor y fecha. La KM 90 no trae tirada. Sin variantes. Valores orientativos: 1 c, USD 0,20 a 0,45 (MS60 a MS65); 50 pesos, 0,60 a 1,50.
+- Cita clave: 1 c 19.960.000 (1,1 g, 18 mm, 1,8 mm); 10 c 307.500.000 (1,55 g, 20,08 mm, 2 mm); 1 peso 184.700.000 (2,2 g, 23 mm, 2,4 mm); 10 pesos 16.530.000 (1984) y 9.899.000 (1985) (latón, 4 g, 20,8 mm, 1,8 mm); 50 pesos 3.300.000 (bronce de aluminio, 4,83 g, 23 mm, 1,7 mm); canto liso y ↑↓ en todas. Forma del 50 pesos: "Round" (auditor, 2026-12-21). 50 pesos: "CINCUENTENARIO DEL BANCO CENTRAL B.C.R.A 1935-1985", Libertad pequeña en corona; del otro lado, valor y fecha. La KM 90 no trae tirada. Sin variantes. Valores orientativos: 1 c, USD 0,20 a 0,45 (MS60 a MS65); 50 pesos, 0,60 a 1,50.
 - Usada en: serie 25
 
 ### F-0848
@@ -9069,7 +9069,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (organismo internacional; documento de época)
 - Consultada: 2026-12-21 (serie 25, investigación 2; un agente y la sesión principal, por resumen, caracteres 0–100.000 de 111.534; las tablas tienen el OCR dañado)
-- Cita clave: el IPC "entre extremos del año alcanzó casi el 700%" en 1984 (pp. 49–50, cuadro 16); alrededor de 15 % mensual en 1983, 17 % en la primera mitad de 1984 y 21 % en la segunda. Las cifras exactas de los cuadros no se pueden leer: un agente leyó 431,7 % (1983) y 699,0 % (1984), que la sesión principal no pudo confirmar.
+- Cita clave: el IPC "entre extremos del año alcanzó casi el 700%" en 1984 (pp. 49–50, cuadro 16); alrededor de 15 % mensual en 1983, 17 % en la primera mitad de 1984 y 21 % en la segunda. Las cifras exactas de los cuadros no se pueden leer: un agente leyó 431,7 % (1983) y 699,0 % (1984), que la sesión principal no pudo confirmar; el auditor vio "699.0" en un cuadro y un "431.7" sin poder asignarle año. Ritmo mensual: cuadro 17.
 - Usada en: serie 25
 
 ### F-0857
