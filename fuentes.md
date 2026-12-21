@@ -2538,6 +2538,7 @@ Formato de cada entrada:
 - Nota 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 2, tramo 0–100.000, por resumen): constancia negativa: sin ensayos del Mundial 1978 en ese tramo (aparecen 1880–1968, 1975, 1987, 1992 y 1995). Usada también en serie 23 (constancia).
 - Revisión 2026-12-20 (serie 24, investigación 1; agentes de las rondas 1 y 2, por resumen): caracteres 0–300.000 sin fichas de 50 o 100 pesos de 1978–1981, San Martín, Conquista del Desierto ni cospeles de acero (las fichas llegan a 1975); mención incidental "hasta 100 pesos Ley 18.188". Falta 300.000–500.000. Usada en serie 24 (constancia parcial).
 - Revisión 2026-12-20 (serie 24, revisión; agente de la ronda 2, caracteres 300.000–500.000, por resumen): ninguna ficha de 1976–1981 (sin 20, 50 ni 100 pesos, San Martín, Conquista del Desierto, acero ni laurel); la última pieza de la línea es un peso de 1975. El texto introductorio dice que se acuñaron monedas "de 1, 5, 10, 50 y hasta 100 pesos Ley 18.188" y que el diseño pasó de la Libertad y el Sol de Mayo al busto de San Martín (paráfrasis). El lector corta en 500.000 caracteres. Usada también en serie 24.
+- Revisión 2026-12-21 (serie 25, investigación 1; tres agentes, caracteres 0–300.000, y sesión principal, 300.000–500.000, todo por resumen): ninguna ficha de ensayo o prueba fechada de 1982 a 1985 ni de la línea "peso argentino" · constancia. Las más cercanas son dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm (fichas 14–15, línea austral; clave para la serie 26). Usada también en serie 25.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2660,6 +2661,7 @@ Formato de cada entrada:
 - Usada también en serie 18 (2026-12-16).
 - Usada también en serie 19 (2026-12-16).
 - Usada también en serie 20 (2026-12-17).
+- Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, caracteres 0–100.000, por resumen): capítulo "PESOS ARGENTINOS (1983–1985)". 1 c 19.959.318; 5 c 59.869.688; 10 c 307.512.776; 50 c 243.909.043 (1983; "700 Al + 300 Mg"; 1,1 / 1,2 / 1,5 / 1,7 g; 18 / 19 / 20 / 21 mm); 1 peso 1984 184.691.379 (2,2 g, 23 mm); 5 pesos 1984 11.205.971 y 1985 14.617.609 (920 Cu + 80 Al, 3,6 g, 19,5 mm); 10 pesos 1984 16.528.343 y 1985 9.898.717 (4 g, 20,6 mm); 50 pesos 1985 3.300.000 (5 g, 23 mm). Grabador Jorge Nicastro en el 1, el 10 y el 50 pesos. Todas R1, sin variantes; la bibliografía es general (Janson, Cohen, Gancedo, sitio del BCRA) y no se liga a ninguna cifra. Solo pista. Usada también en serie 25.
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -2863,6 +2865,7 @@ Formato de cada entrada:
 - Usada también en serie 23 (2026-12-19): cese 02/01/1984 y desmonetización 30/03/1984 de las monedas de 1 a 100 pesos ley; 50 y 100 pesos emitidas en agosto de 1978 (sin filas propias de las del Mundial).
 - Usada también en serie 24 (2026-12-20): emisión de 50 y 100 pesos 01/08/1978 (errata "01/0871978" en la del 100), cese 02/01/1984 y desmonetización 30/03/1984 (sobre la lectura del 2026-12-18).
 - Revisión 2026-12-20 (serie 24, revisión; sesión principal, por resumen, en la versión en inglés https://www.bcra.gob.ar/en/?page_id=47432): peso ley, billetes: 50 $, 15/03/1972 – 01/04/1981 – 01/04/1982; 100 $, 15/02/1971 – 01/04/1981 – 01/04/1982; 500 y 1.000 $, cese 02/04/1984, desmonetización 29/06/1984; 5.000 $, cese 02/04/1984, desmonetización 26/06/1984; 10.000 y 1.000.000 $, 19/07/1985 y 11/10/1985. Monedas de 1, 5, 10, 50 y 100 $: cese 02/01/1984, desmonetización 30/03/1984; emisión de 50 y 100, 01/08/1978 (la de 100, impresa "01/0871978").
+- Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 1 y sesión principal, por resumen con las filas): monedas del peso argentino (emisión / cese / desmonetización): 1 c 01/07/1983; 5, 10 y 50 c 01/06/1983; 1 $a 06/07/1984, todas 19/07/1985 y 11/10/1985; 5 y 10 $a 03/12/1984 y 50 $a 31/05/1985, las tres 31/07/1991 y 30/09/1991. Billetes: 1 $a 01/06/1983, 19/07/1985, 11/10/1985; 5, 10, 50 y 100 $a 01/06/1983, 31/05/1987, 01/12/1987. Monedas de austral: ½, 1 y 5 c 23/09/1985, 10 y 50 c 14/10/1985; cese 31/12/1991, desmonetización 01/03/1992. La página llama "Decreto PEN 22.707" a la Ley 22.707. Usada también en serie 25.
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -6135,6 +6138,7 @@ Formato de cada entrada:
 - Usada también en serie 22 (2026-12-19; agente de la ronda 1, nivel 2: San Martín de 1978 grabado por Jorge Nicastro, iniciales JN, sobre un busto de mármol de Félix Pardo de Tavera; nada sobre Brown).
 - Revisión 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 2, tres lecturas, y relectura web-fetch de la sesión principal desde su propia búsqueda, por resumen; el lector no transcribe literal): trata solo los 50 y 100 pesos 1978–1981, no la Conquista del Desierto ni un 20 pesos. P. 3: 50 pesos 7,5 g, 26 mm, canto estriado, 1978 40.601.317; 100 pesos 8 g, 28 mm, canto estriado con variantes, 1978 113.826.499; metal de los autores 92 Cu / 8 Al; bicentenario del nacimiento (Yapeyú, 25/2/1778), segunda emisión conmemorativa sanmartiniana; nota 2: Memoria BCRA 1978 (44.º ejercicio), p. 119, emisión 1/8/1978 en reemplazo de los billetes; nota 3: billetes cesan en 1978 y pierden curso legal el 1/4/1981. Anverso: busto a la izquierda, "GENERAL JOSE DE SAN MARTIN", "1778 / 1978", gráfila perlada; reverso: valor, "PESOS", "REPUBLICA ARGENTINA", año y monograma "BAs" (plateros, 1790; adoptado en 1976). P. 4: Nicastro, "JN" bajo el cuello; nota 5 (Catena, p. 142): busto de mármol de Pardo de Tavera, Salón Blanco de la Casa de Gobierno, con capa, combina las litografías de Madou (1828). P. 5: debate del anverso (Catena, Cunietti, Janson), Madonna 2018 p. 113: documentación del BCRA, el anverso es el retrato; 1979, laurel en lugar de las fechas; 1980, depreciación y cospeles de acero enchapado (canto grisáceo); nota 16: "A" 2 CIRMO (1980) p. 4, Cu 92 / Al 6 / Ni 2; variantes "hombro curvo"/"hombro recto" (100 p 1980–81, 50 p 1980) que son pliegues de la capa, estriado del canto del 100 p 1978; tabla sin fuente: 1979 21.728.900 / 43.389.383; 1980 94.133.171 / 154.259.592; 1981 26.507.500 / 99.512.000; 1981 último año; peso argentino (Ley 22.707), el 1 centavo de aluminio-magnesio reemplaza al 100 pesos, el 50 sin equivalente; cese 2/1/1984 y desmonetización 30/3/1984 (el resumen las asocia al billete de 1.000.000). P. 6: Madonna, "Las monedas híbridas de 100 pesos de San Martín": dos híbridas (anverso laurel con reverso 1978; anverso 1778/1978 con reverso 1979), "un medio centenar" de cada una, ambas de 1979; descubiertas por Miguel Morucci (Santa Fe), *Cuadernos de Numismática y Ciencias Históricas* n.º 40 (abril 1984) p. 45; Janson en las IV Jornadas (octubre 1984, Banco Ciudad); Cunietti (1989) p. 181; Madonna, XXXIX Jornadas (Alta Gracia, 2021) pp. 172–196; Dabbah (2017) p. 98; la de 1979 apareció en una revisión de bolsas del BCRA. Usada en serie 24.
 - Detalle 2026-12-20 (serie 24; relectura de la sesión principal y del agente de la ronda 1, por resumen): Morucci descubrió las híbridas "a comienzos de los años 80"; Madonna concluye que ambas son de 1979 porque el cuño de anverso con laurel y el de reverso fechado 1979 se abrieron ese año, y que el error de colocación de cuños ocurrió dos veces; los *Cuadernos* se citan con la sigla CNBA; nota 13: Catena, *Manual del coleccionista* (1988), p. 17. El auditor (2026-12-20) verificó en la web las tiradas de 1978–1981 y la "segunda emisión conmemorativa sanmartiniana".
+- Usada también en serie 25 (2026-12-21): el 1 centavo de aluminio y magnesio reemplazó a la moneda de 100 pesos ley; la de 50 no tuvo equivalente (lectura del 2026-12-20).
 
 ### F-0573
 - Título: coinvarieties — "Argentina 1950 50 centavos KM 43"
@@ -6374,6 +6378,7 @@ Formato de cada entrada:
 - Usada también en serie 21 (2026-12-18): deroga la Ley 18.188 (contexto del fin de la línea).
 - Usada también en serie 22 (2026-12-19).
 - Usada también en serie 24 (2026-12-20, investigación 2; agente de la ronda 2, por resumen): sancionada el 06/01/1983; art. 4 mantiene el curso legal de los billetes y monedas anteriores hasta el canje que disponga el BCRA, sin fecha; art. 5 deroga la Ley 18.188.
+- Revisión 2026-12-21 (serie 25, investigación 1; agente de la ronda 2, por resumen): el BCRA emitirá "peso argentino" ($a) desde la fecha que fije un decreto y a más tardar el 30/06/1983; el centavo es la centésima parte; firman Bignone y Jorge Wehbe. Usada también en serie 25.
 
 ### F-0596
 - Título: stashofcoins.com, "Argentina 1 peso 1957" (ficha con tiradas 1957–1962)
@@ -6546,6 +6551,7 @@ Formato de cada entrada:
 - Cita clave: "El motivo del cabildo porteño fue retomado en 1960, al conmemorarse los 150 años de la Revolución del 25 de Mayo" "en la moneda de 1 peso m/n y en el reverso del billete de 5 pesos m/n." (p. 5, citas en fragmentos); epígrafe: "Anverso de la moneda de 1 peso m/n, de 1960." Por resumen: Cabildo en el billete de 100 pesos de Buenos Aires de 1841 (grabado por Francisco Vincent sobre modelos de Richard Adams y Carlos Enrique Pellegrini), reedición de 1845 remodelada por John Alais, billete de 1.000.000 de pesos ley (1981–1985), 5 pesos argentinos de 1984, 1 austral de 1989 y 25 centavos; proyecto del siglo XVIII con torre central; torre reconstruida en la restauración de 1940. Auditor: proyecto atribuido a Blanqui, con torre central y dos plantas de arquería. No da grabador, tirada, norma ni metal, ni describe el sol.
 - Usada en: serie 17
 - Revisión 2026-12-16 (serie 19, investigación 1; sesión principal y agente, por resumen): p. 7: la Casa, "en el reverso de la moneda de 10 pesos m/n, al cumplirse los 150 años de la Declaración"; 1984, 10 pesos argentinos; 1989, 5 australes; p. 8: 50 centavos desde 1992; billetes de 1888 (p. 6) y de 1 m$n (1951 según este texto). Casa de la década de 1760, dote de Francisca Bazán, casada con Miguel Laguna; en 1903 Roca dispuso el templete, "demoliendo el resto de la propiedad"; reconstrucción de Buschiazzo con "los antiguos planos" y el portón replicado de una foto. Usada también en serie 19 (clave para las series 25, 27 y 32).
+- Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen con citas): p. 18: "También el Congreso Nacional ilustró el anverso de la moneda de 1 peso argentino acuñada en 1984"; pp. 17–18: palacio propuesto por Juárez Celman en 1889, concurso de 1895 ganado por Víctor Meano, cúpula inspirada en el Capitolio, muerte de Meano en 1904, obra terminada por Julio Dormal, inauguración en 1906; p. 5: 5 pesos argentinos (1984); p. 7: 10 pesos argentinos (1984); pp. 3–4: Prímoli y Blanqui, autores del Cabildo, restaurado por Buschiazzo en 1940. Sin metal ni grabador. Usada también en serie 25.
 
 ### F-0612
 - Título: El sesquicentenario de Mayo: algunas miradas historiográficas (XI Jornadas Interescuelas/Departamentos de Historia, Tucumán, 2007)
@@ -6718,6 +6724,7 @@ Formato de cada entrada:
 - Cita clave: Moneda de 1 peso argentino desde el 6/7/1984; no menciona el cese de las monedas de 1 m$n (constancia).
 - Usada en: serie 17
 - Usada también en serie 24 (2026-12-20; agente de la ronda 2, por resumen): monedas de 1, 5, 10 y 50 centavos y 1 peso argentino, Ley 22.707 y Decreto 1025/83; no menciona las monedas de 50 y 100 pesos ley, ni su cese ni su desmonetización · constancia.
+- Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen): 1 $a en circulación desde el día 6; aluminio-magnesio 96/4; 23 mm; espesor 2 mm; circular, canto liso; anverso, edificio del Congreso con "Congreso Nacional" arriba y "República Argentina" abajo; reverso, valor en número y letras y año; no da el peso. El billete de 1 $a y el de 10.000 pesos ley siguen con curso legal. Circular CIRMO-1 (10). Firman Héctor J. Baldo (Subgerente del Tesoro) y Héctor J. Vilaseca (Subgerente General). Usada también en serie 25.
 
 ### F-0629
 - Título: "La primera moneda con el modelo oficial del Escudo Nacional", *El Reverso* n.º 74 (febrero de 2022), pp. 5–7
@@ -7562,6 +7569,7 @@ Formato de cada entrada:
 - Revisión 2026-12-19 (serie 22, revisión; abierta por la sesión principal, por resumen): entre 1960 y 1985 solo "50° Aniversario Ley N° 13.010" (30/12/1977, fecha que sería un error por 1997) y "Monedas alusivas al Campeonato Mundial de Fútbol 1978" (31/12/1978); ninguna del Almirante Brown. Usada también en serie 22.
 - Usada también en serie 23 (2026-12-19): "Monedas alusivas al Campeonato Mundial de Fútbol 1978" con fecha 31/12/1978.
 - Usada también en serie 24 (2026-12-20; agente de la ronda 2, por resumen): antes de 1983 lista solo el Mundial 1978 y el 50.º aniversario de la Ley 13.010; ninguna moneda de 1979 (Conquista del Desierto) · constancia.
+- Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 1, por resumen): no tiene fila para la moneda de 50 pesos argentinos de 1985 ni para otra de 1983–1985 · constancia. Usada también en serie 25.
 
 ### F-0712
 - Título: Boletín Estadístico, noviembre de 1964 (publicado el 16/11/1964) y octubre de 1964 (14/10/1964)
@@ -7812,6 +7820,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, investigación 1; agentes de la ronda 1, niveles 2 y 4, por resumen)
 - Cita clave: 1 peso ley por 100 m$n; convivencia de billetes viejos y nuevos, gente que siguió contando en moneda vieja; "Los precios 'no entraban' para hacer los cálculos"; billetes de 1.000, 5.000 y 10.000 m$n junto a los de 10, 50 y 100 pesos ley hasta 1975. Trata billetes, no monedas.
 - Usada en: serie 21
+- Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 4, por resumen): el peso argentino "duró sólo dos" años, "el más efímero"; el austral "se hizo de la noche a la mañana", con billetes de 1.000 pesos argentinos sellados "un austral"; los de diseño nuevo, desde el 31/10. No menciona monedas. Usada también en serie 25.
 
 ### F-0736
 - Título: "Cuántos ceros le sacó Argentina a su moneda"
@@ -8497,6 +8506,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: trata de los billetes de A 50 y A 100 (australes), retirados desde el 31/05/1987; nada sobre las monedas del peso ley ni sobre las fechas de 1984.
 - Usada en: serie 24 (constancia)
+- Revisión 2026-12-21 (serie 25, investigación 1; agente de la ronda 2, por resumen): 02/03/1987, CIRMO 1-25: los billetes de $a 5, 10, 50, 100 y 500 se retiran desde el 31/05/1987 (canje hasta el 30/09/1987) y los de $a 1.000, 5.000 y 10.000, el 30/11/1987 (canje hasta el 31/03/1988); no trata las monedas de $a. Firman Baldo (Gerente del Tesoro) y Elías Salama (Gerente General). Precisa la lectura anterior, que hablaba de billetes de A 50 y A 100. Usada también en serie 25.
 
 ### F-0802
 - Título: "La moneda híbrida argentina de 100 pesos: un error de acuñación que puede valer hasta USD 1250"
@@ -8783,6 +8793,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, revisión; agente de nivel 1 y sesión principal, por resumen)
 - Cita clave: los billetes de $ 10.000, 50.000, 100.000, 500.000 y 1.000.000 de la línea Ley 18.188 "mantienen su curso legal por su equivalente en 'pesos argentinos'". Cita la Ley 22.707 y el Decreto 1.025/83. Firman Miguel C. Bruzón (gerente del Tesoro) y Héctor J. Vilaseca (subgerente general). No menciona las monedas de pesos ley.
 - Usada en: serie 24 (destino)
+- Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 1, por resumen, no literal): la hoja de CIRMO-1 enumera las monedas de 1, 5, 10 y 50 centavos: aluminio 96 % y magnesio 4 %, circulares, canto liso, sin diámetro. Usada también en serie 25.
 
 ### F-0830
 - Título: Decreto 1206/1983 (19/05/1983, BO 23/05/1983, n.º 25.178), feriado bancario por la nueva unidad monetaria
@@ -8793,6 +8804,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, revisión; agente de la ronda 2, por resumen)
 - Cita clave: "regirá una nueva unidad monetaria 'peso argentino' ($a)"; feriado bancario el 31/05 y el 01/06/1983. No trata del canje ni de las monedas.
 - Usada en: serie 24 (contexto); útil para la serie 25
+- Revisión 2026-12-21 (serie 25, investigación 1; agente de la ronda 2): "VISTO la Ley N° 22.707 y el Decreto N° 1.025 del 5 de mayo de 1983". Usada también en serie 25.
 
 ### F-0831
 - Título: Hobby of Kings, "Argentina 50 pesos coin Patagonia conquest stars horse KM84 1979"
@@ -8893,3 +8905,134 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, revisión; agentes de nivel 1 y de la ronda 2, por resumen)
 - Cita clave: ninguna trata del cese de las monedas de pesos ley. "A" 19: régimen informativo contable. "A" 398: billete de $a 1.000 (San Martín anciano; reverso, el Paso de los Andes). "A" 418: deuda externa privada (leídos 100.000 de 112.929 caracteres). "A" 455: sector público. "A" 1523: billete de A 10.000; mantienen curso legal las monedas de 5, 10 y 50 pesos argentinos.
 - Usada en: serie 24 (constancia); la "A" 398 y la "A" 1523, útiles para las series 25 a 27
+- Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen con cita): "A" 1523, 24/08/1989: "Asimismo, mantienen un curso legal por su equivalente en australes las monedas de 5,10 y 50 pesos argentinos." Firman José J. López y Roberto C. Riccardi; las monedas de austral de ½, 1 y 5 c son de cobre-aluminio 92/8 y las de A 1, 5 y 10, de aluminio-magnesio 96/4. Usada también en serie 25.
+
+### F-0841
+- Título: BCRA, Comunicación "A" 335 (17/06/1983), línea monetaria "peso argentino"; CIRMO 1-6
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/pdfs/comytexord/A0335.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-21 (serie 25, investigación 1; agente de nivel 1 y sesión principal, por resumen con citas)
+- Cita clave: "a partir del 1º del corriente mes esta Institución emite billetes y monedas, de curso legal"; la línea "está compuesta por monedas de 1, 5, 10 y 50 centavos y por billetes de $a 1, 5, 10, 50, 100, 500 y 1.000"; los de 500 y 1.000 aún no circulaban; cita la Ley 22.707 y el Decreto 1.025/83; las monedas y billetes viejos siguen "por su equivalente en 'pesos argentinos' y 'centavos'". Sin aleación ni medidas; el Anexo I se remitiría después. Firman Baldo y Vilaseca.
+- Usada en: serie 25
+
+### F-0842
+- Título: BCRA, Comunicación "A" 674 (15/06/1985), con el texto del Decreto 1096/85 (austral)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/pdfs/comytexord/A0674.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-21 (serie 25, investigación 1; agente de nivel 1, por resumen con citas)
+- Cita clave: "UN (1) AUSTRAL equivalente a Mil (1.000) Pesos Argentinos", desde el 15/06/1985; art. 2: "el cese del curso legal del Peso (Ley Nº 18.188) y del Peso Argentino creado por Ley Nº 22.707", con los billetes y monedas de esas líneas valiendo su equivalente en australes; art. 13: no se tienen en cuenta las fracciones menores a medio centavo de austral. Decreto firmado el 14/06/1985.
+- Usada en: serie 25
+
+### F-0843
+- Título: Decreto 2128/1991 (10/10/1991, BO 17/10/1991, n.º 27.243)
+- Autor / institución: Poder Ejecutivo Nacional (Información Legislativa)
+- URL: https://www.argentina.gob.ar/normativa/nacional/decreto-2128-1991-7384/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-21 (serie 25, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: 1 peso = 10.000 australes desde el 1/01/1992; firman Menem y Cavallo. No trata el cese ni la desmonetización de las monedas de 5, 10 y 50 pesos argentinos (constancia).
+- Usada en: serie 25
+
+### F-0844
+- Título: Historia de la moneda metálica argentina, cap. 13
+- Autor / institución: Todo-Argentina (sin autor)
+- URL: https://www.todo-argentina.net/historia/hist_moneda/moneda13.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-21 (serie 25, investigación 1; sesión principal, cuatro lecturas, por resumen con citas breves)
+- Cita clave: "Si bien artistas del Banco Central habían diseñado una serie de monedas con representantes de la fauna autóctono[a]", los centavos de 1983 repitieron la "clásica cabeza de la Libertad" de Oudiné; "reaparecieron entonces los valores de 1, 5, 10 y 50 centavos, juntamente con el peso papel, en vigor desde Junio de 1983"; "Era previsible que las nuevas emisiones fueran pronto devoradas por la inflación"; 1 peso en aluminio, 5 y 10 pesos en bronce; 50 pesos en mayo de 1985; las monedas de ½, 1 y 5 centavos de austral tomaron "la iconografía faunística propuesta anteriormente".
+- Usada en: serie 25
+
+### F-0845
+- Título: Numista, 5 centavos 1983 (N# 3244) y 5 pesos 1984–1985 (N# 5240) (catálogo, pista)
+- Autor / institución: Numista
+- URL: https://pl.numista.com/3244 ; https://en.numista.com/5240
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-21 (serie 25, investigación 1; agentes, por resumen)
+- Cita clave: 5 c: 59.869.688; aluminio, 1,2 g, 19 mm, 1,9 mm; KM 88, CJ 369; rareza 9/100. 5 pesos: 11.206.000 (1984) y 14.168.000 (1985); latón, 3,5 g, 19,6 mm, 1,7 mm, liso, ↑↓; KM 92, CJ 364 y 365; fin de curso legal 30/09/1991; rareza 8/100. Sin grabador ni variantes.
+- Usada en: serie 25
+
+### F-0846
+- Título: Foronum, fichas del peso argentino, FO# 1017 a 1024 (catálogo, pista)
+- Autor / institución: Foronum
+- URL: https://en.foronum.com/coins-catalog/argentina/categoria-49-argentine-peso ; https://en.foronum.com/coins-catalog/argentina/n-1018-5-centavos ; https://en.foronum.com/coins-catalog/argentina/n-1019-10-centavos ; https://en.foronum.com/coins-catalog/argentina/n-1020-50-centavos ; https://en.foronum.com/coins-catalog/argentina/n-1021-1-peso ; https://en.foronum.com/coins-catalog/argentina/n-1022-5-pesos ; https://en.foronum.com/coins-catalog/argentina/n-1023-10-pesos ; https://en.foronum.com/coins-catalog/argentina/n-1024-50-pesos-50-aniversario-del-banco-central
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-21 (serie 25, investigación 1; sesión principal y dos agentes, por resumen)
+- Cita clave: 5 c 59.870.000 (1,24 g, 19 mm, "Medium"); 10 c 307.513.000 (1,55 g, 20,08 mm); 50 c 243.909.000 (1,70 g, 21 mm); 1 peso 184.631.379 (2,30 g, 23,3 mm); 5 pesos 11.206.971 (1984, "Scarce") y 14.168.609 (1985, "Common"), 3,60 g, 19,5 mm; 10 pesos 16.528.343 (1984, "Medium") y 9.898.717 (1985, "Very common"), 3,90 g, 20,8 mm; 50 pesos 3.300.000 (5 g, 23 mm, "Very common"). Ceca Buenos Aires. Precios de USD 0,27 a 2,11. La nota histórica llama "cupro-nickel" a los 10 y 50 pesos. Sin variantes ni comentarios.
+- Usada en: serie 25
+
+### F-0847
+- Título: coinscatalog.net, fichas KM 87, 89, 90, 91, 93 y 94 (catálogo, pista)
+- Autor / institución: coinscatalog.net (agregador)
+- URL: https://coinscatalog.net/argentina/coin-centavo-capped-liberty-km-87-reform-coinage-1983-1985 ; https://coinscatalog.net/argentina/coin-10-centavos-capped-liberty-km-89-reform-coinage-1983-1985 ; https://coinscatalog.net/argentina/50-centavos-1983 ; https://coinscatalog.net/argentina/coin-peso-capitol-building-km-91-reform-coinage-1983-1985 ; https://coinscatalog.net/argentina/coin-10-pesos-independence-hall-at-tucuman-km-93-reform-coinage-1983-1985 ; https://coinscatalog.net/argentina/coin-50-pesos-capped-liberty-km-94-reform-coinage-1983-1985
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-21 (serie 25, investigación 1; sesión principal y dos agentes, por resumen)
+- Cita clave: 1 c 19.960.000 (1,1 g, 18 mm, 1,8 mm); 10 c 307.500.000 (1,55 g, 20,08 mm, 2 mm); 1 peso 184.700.000 (2,2 g, 23 mm, 2,4 mm); 10 pesos 16.530.000 (1984) y 9.899.000 (1985) (latón, 4 g, 20,8 mm, 1,8 mm); 50 pesos 3.300.000 (bronce de aluminio, 4,83 g, 23 mm, 1,7 mm); canto liso y ↑↓ en todas. 50 pesos: "CINCUENTENARIO DEL BANCO CENTRAL B.C.R.A 1935-1985", Libertad pequeña en corona; del otro lado, valor y fecha. La KM 90 no trae tirada. Sin variantes. Valores orientativos: 1 c, USD 0,20 a 0,45 (MS60 a MS65); 50 pesos, 0,60 a 1,50.
+- Usada en: serie 25
+
+### F-0848
+- Título: worldcoinsinfo, "Pesos 1983–1985 argentinos" y "Argentina 50 pesos" (catálogo, pista)
+- Autor / institución: worldcoinsinfo.com
+- URL: https://worldcoinsinfo.com/es/paginas/pesos-1983-1985-argentinos.html ; https://worldcoinsinfo.com/es/paginas/argentina-50-pesos-monedas.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-21 (serie 25, investigación 1; dos agentes, por resumen)
+- Cita clave: 5 c 1,24 g y 19,2 mm; 10 c 1,55 g y 20,1 mm; 50 c 1,70 g y 21,2 mm; 1 peso 2,20 g y 23 mm; 5 pesos latón, 3,60 g y 19,5 mm; 10 pesos latón, 3,60 g (texto corrupto) y 20,8 mm; 50 pesos latón, 4,83 g y 23 mm, KM 94, XF USD 2–3. Sin tiradas.
+- Usada en: serie 25
+
+### F-0849
+- Título: "La moneda argentina de 1 centavo que solo estuvo en circulación 2 años y tiene valor de colección"
+- Autor / institución: *El Cronista*, 29/11/2023
+- URL: https://www.cronista.com/informacion-gral/la-moneda-argentina-de-1-centavo-que-solo-estuvo-en-circulacion-2-anos-y-tiene-valor-de-coleccion
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa actual, datos tomados de un catálogo)
+- Consultada: 2026-12-21 (serie 25, investigación 1; dos agentes, por resumen)
+- Cita clave: 1 centavo 1983: 19.959.000, aluminio, 1,10 g, 18 mm; 2,16 a 2,41 euros en Foronum y unos $ 2.000 en Mercado Libre (precio pedido).
+- Usada en: serie 25
+
+### F-0850
+- Título: "A 27 años del nacimiento del peso argentino"
+- Autor / institución: *El Cronista*
+- URL: https://www.cronista.com/impresa-general/a-27-anos-del-nacimiento-del-peso-argentino/?outputType=amp-type
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual, no de época)
+- Consultada: 2026-12-21 (serie 25, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: inflación minorista del "209,7%" y mayorista del "311%", que la nota asociaría a 1983; billetes de hasta un millón; lo introdujo Bignone. Contradicción interna: austral de 100 pesos argentinos en el texto y de 1.000 en la tabla.
+- Usada en: serie 25
+
+### F-0851
+- Título: "¿Cuál fue la tasa de inflación en Argentina durante los últimos 40 años, año por año y presidente por presidente?"
+- Autor / institución: *La Voz de San Justo* (San Francisco, Córdoba), 12/01/2024
+- URL: https://www.lavozdesanjusto.com.ar/cual-fue-la-tasa-de-inflacion-en-argentina-durante-los-ultimos-40-anos-ano-por-ano-y-presidente-por-presidente
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual)
+- Consultada: 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen)
+- Cita clave: 1983, 433,7 %; 1984, 688,0 %; 1985, 385,4 %; 1986, 81,9 %; 1987, 174,8 %; 1988, 387,7 %; 1989, 3.079,5 %; 1990, 2.314,0 %; 1991, 84,0 %. El lector no dio la fuente de la serie.
+- Usada en: serie 25
+
+### F-0852
+- Título: "El austral, la moneda que se contaba en cientos de miles"
+- Autor / institución: *La Nación*
+- URL: https://www.lanacion.com.ar/economia/el-austral-la-moneda-que-se-contaba-en-cientos-de-miles-nid1275264/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa actual, no de época)
+- Consultada: 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen)
+- Cita clave: el austral se lanzó el 15/06/1985, con Juan Vital Sourrouille de ministro; no menciona las monedas de pesos argentinos usadas como centavos (constancia).
+- Usada en: serie 25
+
+### F-0853
+- Título: "Argentine peso (1983–1985)" (enciclopedia, pista)
+- Autor / institución: Wikipedia en inglés (cita el *Standard Catalog of World Coins 1801–1991*, 18.ª ed.)
+- URL: https://en.wikipedia.org/wiki/Argentine_peso_(1983%E2%80%931985)
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (solo pista)
+- Consultada: 2026-12-21 (serie 25, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: fechas de emisión y cese iguales a las de la tabla del BCRA; diámetros 17, 18, 19 y 20 mm para los centavos, 23, 20, 21 y 22 mm para los pesos; "Cincuentenario del Banco Central" en el 50 pesos.
+- Usada en: serie 25
