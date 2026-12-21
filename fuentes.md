@@ -8558,7 +8558,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 4, por resumen)
 - Cita clave: bronce de aluminio (Cu 92, Al 8), 8 g, 27 mm, 2 mm, canto estriado, eje de moneda, ceca Buenos Aires; 1978 BAs 113.826.499 (sin cifra de 1979); KM 82 (antes KM 57), Schön 82, CJ 305 (1978) y 306 (1979); sin grabador; enlaza los hilos "This year is incorrect" y "Argentina: 100 pesos 1978, km82, number of edge reeds".
 - Usada en: serie 24 (pista)
-- Revisión 2026-12-20 (serie 24, revisión; sesión principal): 1978, CJ 305, 113.826.499; 1979, CJ 306, sin tirada, comentario "BU"; no menciona mulas. Lista una venta de Heritage del 25/05/2023: 100 pesos con error de acuñación descentrada, NGC MS65, USD 41 con comisión (lote no visto). Tipos relacionados: N# 5237 (no magnética) y 8117 (magnética).
+- Revisión 2026-12-20 (serie 24, revisión; sesión principal): 1978, CJ 305, 113.826.499; 1979, CJ 306, sin tirada, comentario "BU"; no menciona mulas. Lista una venta de Heritage del 25/05/2023: 100 pesos con error de acuñación descentrada, NGC MS65, USD 41 con comisión (lote no visto). Releída por el auditor: 1978 BAs, CJ 305, subasta 232322, lote 61263; "struck 10 % off center" sale solo de la dirección web del lote. Tipos relacionados: N# 5237 (no magnética) y 8117 (magnética).
 
 ### F-0808
 - Título: Sánchez Caballero, H. A., "El Teniente General Julio Argentino Roca en la medalla", *Investigaciones y Ensayos* n.º 30 (enero–junio de 1981) (constancia)
@@ -8876,7 +8876,7 @@ Formato de cada entrada:
 
 ### F-0839
 - Título: "Julio A. Roca y la 'Conquista del desierto': monumentalización, patrimonio y usos del pasado durante las décadas de 1930 y 1940", *Quinto Sol* 23(1), 2019
-- Autor / institución: Facundo Cersósimo, según el lector de Redalyc (el de Dialnet suma a M. Barbosa Lopes; autoría a verificar)
+- Autor / institución: Facundo Cersósimo, según el lector de Redalyc (el de Dialnet suma a M. Barbosa Lopes; autoría a verificar: el auditor no la pudo confirmar)
 - URL: https://dialnet.unirioja.es/descarga/articulo/7194725.pdf ; https://www.redalyc.org/journal/231/23157271008/23157271008.pdf
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
