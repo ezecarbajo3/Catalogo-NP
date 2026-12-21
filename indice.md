@@ -52,7 +52,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 
 | # | Serie | Años | Ref. orden (CJ) | Plan | Hechas | Estado | Archivo |
 |---|---|---|---|---|---|---|---|
-| 25 | Peso argentino: 50 pesos a 1 centavo | 1983–1985 | 361–370 | 2i+1r | 2i | a revisar | monedas/3-peso-argentino/25-peso-argentino-1983-1985.md |
+| 25 | Peso argentino: 50 pesos a 1 centavo | 1983–1985 | 361–370 | 2i+1r | 2i+1r | completa | monedas/3-peso-argentino/25-peso-argentino-1983-1985.md |
 
 ## 4. Austral (1985–1991)
 
