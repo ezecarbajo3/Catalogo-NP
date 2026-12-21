@@ -2537,6 +2537,7 @@ Formato de cada entrada:
 - Revisión 2026-12-19 (serie 22, revisión; sesión principal, caracteres 0–100.000, y agentes, 0–300.000; por resumen): ficha 13, 1 peso 1975, Casa de Moneda de la Nación, bronce, 5,1 g, 22,3 mm, línea "Peso Moneda Nacional" (sic), categoría "Acuñación"; anverso "Sol figurado (Inti) con rayos rectos y flamígeros", "REPUBLICA ARGENTINA" arriba, ramas de laurel unidas con cinta abajo; reverso "ramas de laurel con frutos" alrededor de "1 / PESO", 1975 en el exergo, gráfila perlada, canto estriado recto; alta 01/01/1995, "Otros", "Muy Bueno", bóveda. Ficha 9: "Peso", ceca desconocida, sin fecha, bronce, 5,1 g, 22,92 mm, anverso "Unifaz", reverso "1 / UN PESO / PRUEBA", canto estriado recto; mismos datos de alta. Según un agente, la ficha 54 repite medidas de la 9 con "Casa de Moneda de Chile" y las fichas 89–99 repiten el 1 peso 1975 (a confirmar). Sin fichas de 5 o 10 pesos 1976–1978 ni de Brown en 0–300.000.
 - Nota 2026-12-19 (serie 23, investigación 1; agente de la ronda 1, nivel 2, tramo 0–100.000, por resumen): constancia negativa: sin ensayos del Mundial 1978 en ese tramo (aparecen 1880–1968, 1975, 1987, 1992 y 1995). Usada también en serie 23 (constancia).
 - Revisión 2026-12-20 (serie 24, investigación 1; agentes de las rondas 1 y 2, por resumen): caracteres 0–300.000 sin fichas de 50 o 100 pesos de 1978–1981, San Martín, Conquista del Desierto ni cospeles de acero (las fichas llegan a 1975); mención incidental "hasta 100 pesos Ley 18.188". Falta 300.000–500.000. Usada en serie 24 (constancia parcial).
+- Revisión 2026-12-20 (serie 24, revisión; agente de la ronda 2, caracteres 300.000–500.000, por resumen): ninguna ficha de 1976–1981 (sin 20, 50 ni 100 pesos, San Martín, Conquista del Desierto, acero ni laurel); la última pieza de la línea es un peso de 1975. El texto introductorio dice que se acuñaron monedas "de 1, 5, 10, 50 y hasta 100 pesos Ley 18.188" y que el diseño pasó de la Libertad y el Sol de Mayo al busto de San Martín (paráfrasis). El lector corta en 500.000 caracteres. Usada también en serie 24.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2861,6 +2862,7 @@ Formato de cada entrada:
 - Revisión 2026-12-19 (serie 22, investigación 1): la tabla "Peso Ley (Ley 18.188)" no tiene filas propias para las monedas de 5 y 10 pesos del Bicentenario de Brown de 1977 (constancia, sobre la lectura del 2026-12-18). Usada también en serie 22.
 - Usada también en serie 23 (2026-12-19): cese 02/01/1984 y desmonetización 30/03/1984 de las monedas de 1 a 100 pesos ley; 50 y 100 pesos emitidas en agosto de 1978 (sin filas propias de las del Mundial).
 - Usada también en serie 24 (2026-12-20): emisión de 50 y 100 pesos 01/08/1978 (errata "01/0871978" en la del 100), cese 02/01/1984 y desmonetización 30/03/1984 (sobre la lectura del 2026-12-18).
+- Revisión 2026-12-20 (serie 24, revisión; sesión principal, por resumen, en la versión en inglés https://www.bcra.gob.ar/en/?page_id=47432): peso ley, billetes: 50 $, 15/03/1972 – 01/04/1981 – 01/04/1982; 100 $, 15/02/1971 – 01/04/1981 – 01/04/1982; 500 y 1.000 $, cese 02/04/1984, desmonetización 29/06/1984; 5.000 $, cese 02/04/1984, desmonetización 26/06/1984; 10.000 y 1.000.000 $, 19/07/1985 y 11/10/1985. Monedas de 1, 5, 10, 50 y 100 $: cese 02/01/1984, desmonetización 30/03/1984; emisión de 50 y 100, 01/08/1978 (la de 100, impresa "01/0871978").
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -8545,6 +8547,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 4, por resumen)
 - Cita clave: "Year 1978 doesn't exist for this coin." (juanikinder, sobre el 100 pesos KM 85 fechado 1978, que Krause listaría solo en BU); otro usuario sugiere confusión con el KM 82; sin conclusión.
 - Usada en: serie 24
+- Revisión 2026-12-20 (serie 24, revisión; sesión principal y agente de nivel 4): mensajes del 18 y 19/02/2013. Makake77 copia la entrada de Krause: "KM# 85 100 PESOS, Aluminum-Bronze, 27.4 mm" (antes KM 60): 1978, tirada "—", solo BU 300; 1979, 43,389,383, BU 1.50; 1980, 154,260,000, BU 1.50. juanikinder responde que el catálogo argentino no menciona una de 1978 y supone que es falsa o una mula.
 
 ### F-0807
 - Título: Numista, ficha 5234, "100 pesos (José de San Martín)" 1978–1979 (catálogo, pista)
@@ -8555,6 +8558,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 4, por resumen)
 - Cita clave: bronce de aluminio (Cu 92, Al 8), 8 g, 27 mm, 2 mm, canto estriado, eje de moneda, ceca Buenos Aires; 1978 BAs 113.826.499 (sin cifra de 1979); KM 82 (antes KM 57), Schön 82, CJ 305 (1978) y 306 (1979); sin grabador; enlaza los hilos "This year is incorrect" y "Argentina: 100 pesos 1978, km82, number of edge reeds".
 - Usada en: serie 24 (pista)
+- Revisión 2026-12-20 (serie 24, revisión; sesión principal): 1978, CJ 305, 113.826.499; 1979, CJ 306, sin tirada, comentario "BU"; no menciona mulas. Lista una venta de Heritage del 25/05/2023: 100 pesos con error de acuñación descentrada, NGC MS65, USD 41 con comisión (lote no visto). Tipos relacionados: N# 5237 (no magnética) y 8117 (magnética).
 
 ### F-0808
 - Título: Sánchez Caballero, H. A., "El Teniente General Julio Argentino Roca en la medalla", *Investigaciones y Ensayos* n.º 30 (enero–junio de 1981) (constancia)
@@ -8565,6 +8569,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: "1979. Se celebra este año el primer centenario de la Conquista Militar del Desierto." Catálogo de medallas de 1874–1941; no menciona monedas ni medallas del centenario.
 - Usada en: serie 24 (contexto y constancia)
+- Revisión 2026-12-20 (serie 24, revisión; agente de la ronda 2): releído; la frase del centenario está en presente ("este año"), como si se hubiera escrito en 1979, aunque el número es de 1981 (lectura propia); sin monedas.
 
 ### F-0809
 - Título: *El Reverso — Otra cara de la numismática*, especial XXXIX Jornadas Nacionales de Numismática y Medallística (reseña de las Jornadas)
@@ -8605,6 +8610,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 1, por resumen)
 - Cita clave: "decreto -ley 21.802 de creación de una Comisión Nacional de Homenaje al Centenario de la Conquista del Desierto (1879-1979)", presidida por el ministro del Interior Albano Harguindeguy; cita el Decreto 2917/1977 (11 de junio como fecha del centenario) y el libro *La Conquista del desierto* (1980), editado por la Comisión y financiado por el Banco de la Nación. No menciona monedas ni sellos.
 - Usada en: serie 24 (contexto)
+- Revisión 2026-12-20 (serie 24, revisión; agente de la ronda 2): el artículo es de María Itatí Valle, "Memoria hegemónica: el Congreso Nacional de Historia de la Conquista del Desierto (Argentina, 1979)", *e-l@tina* 23(90), 2025. No menciona monedas, medallas, estampillas, el Banco Central ni la Casa de Moneda.
 
 ### F-0813
 - Título: Azconegui, "La construcción de sentidos del Centenario" (título completo a verificar; trata el Centenario de la Conquista del Desierto en Neuquén, 1979)
@@ -8715,6 +8721,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 2, por resumen)
 - Cita clave: Cu 92 / Al 8; 8 g; 27 mm; 2 mm; ceca Buenos Aires; leyenda "GENERAL JOSE DE SAN MARTIN 1778 1978"; diseñador "n/a".
 - Usada en: serie 24 (pista)
+- Revisión 2026-12-20 (serie 24, revisión; sesión principal): ficha 1526, "100 Pesos magnetic, Argentina 1980–1981" (https://coin-identifier.com/coins/100-pesos-magnetic-argentina-1980-1981-1526): acero chapeado con latón, 7,9 g, 27,2 mm; sin tirada.
 
 ### F-0824
 - Título: "Monedas mulas: pagan hasta 250 mil y pueden estar perdidas en un cajón"
@@ -8735,6 +8742,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 2; agente de la ronda 1, nivel 3, por resumen)
 - Cita clave (paráfrasis del lector): tabla de precios en USD; variante "A" (anverso 1979 / reverso "1778-1978") sin circular 800–1.200, MBC 400–600; variante "B" (anverso 1978 / reverso laurel) sin circular 250–450, MBC 100–200; ventas rápidas en excelente estado 500–700; más de 1.000 solo en calidad "gema"; desgastada pierde 60–70 %. Dice basarse en Janson, Sixbid, NumisBids, comerciantes de la calle Maipú, FENyMA y el Banco Nación, sin enlazar ventas. Teorías de origen "ninguna confirmada oficialmente". Advierte de falsificaciones armadas uniendo mitades de monedas genuinas, que se detectan por el canto, el peso y la línea de unión.
 - Usada en: serie 24 (mercado y falsificaciones, a confirmar)
+- Revisión 2026-12-20 (serie 24, revisión; agente de nivel 4): la réplica de LM Neuquén (https://www.lmneuquen.com/pais/una-moneda-argentina-es-la-mas-buscada-los-coleccionistas-y-vale-miles-dolares-cual-es-n1163799/amp) da USD 600 y 1.250 y no cita fuentes.
 
 ### F-0826
 - Título: "Moneda de colección se vende por una cifra millonaria por un error de impresión"
@@ -8765,3 +8773,123 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 24, investigación 2; auditor, por resumen)
 - Cita clave (paráfrasis del lector): busto de San Martín de Félix Pardo de Tavera, "artista filipino", "en el ángulo derecho del salón"; el testero de la chimenea exhibe el busto de la República de Ettore Ximenes. Sin fecha del busto de San Martín.
 - Usada en: serie 24 (diseño; discrepancia de ubicación con F-0811)
+
+### F-0829
+- Título: BCRA, Comunicación "A" 480 (18/05/1984), billete de $a 500; Circular CIRMO 1
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0480.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, revisión; agente de nivel 1 y sesión principal, por resumen)
+- Cita clave: los billetes de $ 10.000, 50.000, 100.000, 500.000 y 1.000.000 de la línea Ley 18.188 "mantienen su curso legal por su equivalente en 'pesos argentinos'". Cita la Ley 22.707 y el Decreto 1.025/83. Firman Miguel C. Bruzón (gerente del Tesoro) y Héctor J. Vilaseca (subgerente general). No menciona las monedas de pesos ley.
+- Usada en: serie 24 (destino)
+
+### F-0830
+- Título: Decreto 1206/1983 (19/05/1983, BO 23/05/1983, n.º 25.178), feriado bancario por la nueva unidad monetaria
+- Autor / institución: Poder Ejecutivo Nacional (argentina.gob.ar/normativa)
+- URL: https://www.argentina.gob.ar/normativa/nacional/decreto-1206-1983-183704/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, revisión; agente de la ronda 2, por resumen)
+- Cita clave: "regirá una nueva unidad monetaria 'peso argentino' ($a)"; feriado bancario el 31/05 y el 01/06/1983. No trata del canje ni de las monedas.
+- Usada en: serie 24 (contexto); útil para la serie 25
+
+### F-0831
+- Título: Hobby of Kings, "Argentina 50 pesos coin Patagonia conquest stars horse KM84 1979"
+- Autor / institución: Hobby of Kings (comercio en línea)
+- URL: https://www.hobbyofkings.com/products/argentina-50-pesos-coin-patagonia-conquest-stars-horse-km84-1979
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (datos técnicos de catálogo, pista)
+- Consultada: 2026-12-20 (serie 24, revisión; agente de nivel 3, por resumen)
+- Cita clave: 50 pesos 1979, KM 84: aluminio-bronce, 7,6 g, 26,2 mm, 2 mm, canto "milled", ceca BA; agotada.
+- Usada en: serie 24 (pista y mercado)
+
+### F-0832
+- Título: "La moneda argentina más buscada: puede estar perdida en un cajón y vale hasta u$s1.250"
+- Autor / institución: Ámbito, 26/12/2024
+- URL: https://www.ambito.com/informacion-general/la-moneda-argentina-mas-buscada-puede-estar-perdida-un-cajon-y-vale-us1250-n6096730
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa actual)
+- Consultada: 2026-12-20 (serie 24, revisión; agentes de niveles 3 y 4, por resumen)
+- Cita clave: (paráfrasis del lector) dos híbridas de 100 pesos, USD 600 y 1.250; tres teorías de origen; falsas armadas con mitades de monedas, que delata el canto; fotos atribuidas a "Río de la Plata Numismática".
+- Usada en: serie 24 (mercado y falsificaciones, a confirmar)
+
+### F-0833
+- Título: "La moneda argentina que puede valer más de un millón de pesos por un error: cómo identificarla" (título según la URL)
+- Autor / institución: Todo Jujuy, 01/07/2025
+- URL: https://www.todojujuy.com/pais/la-moneda-argentina-que-puede-valer-mas-un-millon-pesos-un-error-como-identificarla-n268390
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa actual)
+- Consultada: 2026-12-20 (serie 24, revisión; agente de nivel 3, por resumen)
+- Cita clave: (paráfrasis del lector) "no hay versión oficial" del origen; repite las tres teorías y los precios de USD 600 y 1.250; advierte de falsificaciones que unen mitades de monedas originales.
+- Usada en: serie 24 (mercado y falsificaciones, a confirmar)
+
+### F-0834
+- Título: coinscatalog.net, fichas KM# 83 (50 pesos 1979–1980), KM# 83a (50 pesos 1980–1981) y KM# 85a (100 pesos 1980–1981) (catálogo, pista)
+- Autor / institución: coinscatalog.net (agregador; declara Krause como fuente)
+- URL: https://coinscatalog.net/argentina/coin-50-pesos-bust-of-jose-de-san-martin-km-83-reform-coinage-1970-1983 ; https://coinscatalog.net/argentina/coin-50-pesos-anniversary-of-jose-de-san-martins-birth-km-83a-reform-coinage-1970-1983 ; https://coinscatalog.net/argentina/coin-100-pesos-general-san-martin-km-85a-reform-coinage-1970-1983
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-20 (serie 24, revisión; sesión principal, por resumen)
+- Cita clave: KM 83: bronce de aluminio, 7,5 g, 26,2 mm, 2,2 mm; 1979, 21,730,000; 1980, incluida en KM 83a. KM 83a: acero chapeado con latón, 7,3 g, 26,3 mm, 2,2 mm; 1980, 94,730,000; 1981, 26,510,000. KM 85a: 7,91 g, 27,2 mm, 2,2 mm; 1980 sin cifra; 1981, 99,510,000.
+- Usada en: serie 24 (pista)
+
+### F-0835
+- Título: Foro de Numista, "Argentina 50 pesos 1980" (topic26052), enero de 2014
+- Autor / institución: usuarios tinuss, oldves (árbitro del catálogo), cyprusalexander y cobra (Numista)
+- URL: https://pl.numista.com/forum/topic26052.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-20 (serie 24, revisión; sesión principal, por resumen)
+- Cita clave: tinuss busca el 50 pesos 1980 no magnético (08/01/2014); oldves responde que existe en bronce de aluminio (KM 83), distinto del de acero (KM 83a), y que once usuarios lo ofrecen en canje; cyprusalexander observa que no parece fácil de hallar.
+- Usada en: serie 24 (variantes, a confirmar)
+
+### F-0836
+- Título: NumisCorner, "Coin, Argentina, 100 Pesos, 1981, AU(55-58), Brass Clad Steel, KM:85a"
+- Autor / institución: NumisCorner (comercio en línea)
+- URL: https://www.numiscorner.com/products/413888-coin-argentina-100-pesos-1981-au-55-58-brass-clad-steel-km-85a
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-20 (serie 24, revisión; sesión principal, por resumen)
+- Cita clave: 100 pesos 1981, acero chapeado con latón, 7,9 g, AU 55–58, 5 €, vendida; "Prev. KM#60a".
+- Usada en: serie 24 (mercado)
+
+### F-0837
+- Título: eBay.de 387790405909, "100 Pesos 1978 Unc."
+- Autor / institución: vendedor antsci-1635 (eBay)
+- URL: https://www.ebay.de/itm/387790405909
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-20 (serie 24, revisión; agente de nivel 3, por resumen)
+- Cita clave: 100 pesos 1978 sin circular, aluminio-bronce, USD 5 (precio pedido); sin peso ni diámetro.
+- Usada en: serie 24 (mercado, a confirmar)
+
+### F-0838
+- Título: Ensayo de catalogación, versión 7.1 (constancia)
+- Autor / institución: IFINRA (Instituto Federal de Investigadores Numismáticos de la República Argentina), 2024
+- URL: https://ifinra.org/wp-content/uploads/2024/03/ensayo-de-catalogacion-version-7.1-3.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 24, revisión; agente de nivel 2, por resumen; primeros 100.000 de 153.655 caracteres)
+- Cita clave: cataloga billetes del Banco Central, no monedas; no trae numeración CJ. P. 19: el reverso del billete de 100 pesos con Roca reproduce el óleo de Juan Manuel Blanes.
+- Usada en: serie 24 (constancia)
+
+### F-0839
+- Título: "Julio A. Roca y la 'Conquista del desierto': monumentalización, patrimonio y usos del pasado durante las décadas de 1930 y 1940", *Quinto Sol* 23(1), 2019
+- Autor / institución: Facundo Cersósimo, según el lector de Redalyc (el de Dialnet suma a M. Barbosa Lopes; autoría a verificar)
+- URL: https://dialnet.unirioja.es/descarga/articulo/7194725.pdf ; https://www.redalyc.org/journal/231/23157271008/23157271008.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-20 (serie 24, revisión; agente de nivel 2, por resumen)
+- Cita clave: (paráfrasis del lector) la dictadura decidió conmemorar el centenario de la Conquista en 1979, con el relato canónico reforzado y un sesgo antichileno. No menciona monedas, medallas, la Casa de Moneda ni el BCRA.
+- Usada en: serie 24 (contexto)
+
+### F-0840
+- Título: BCRA, Comunicaciones "A" 19 (15/04/1981), 398 (27/10/1983), 418 (05/12/1983), 455 (20/02/1984) y 1523 (24/08/1989) (constancia)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/Pdfs/comytexord/A0019.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0398.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0418.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0455.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A1523.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-20 (serie 24, revisión; agentes de nivel 1 y de la ronda 2, por resumen)
+- Cita clave: ninguna trata del cese de las monedas de pesos ley. "A" 19: régimen informativo contable. "A" 398: billete de $a 1.000 (San Martín anciano; reverso, el Paso de los Andes). "A" 418: deuda externa privada (leídos 100.000 de 112.929 caracteres). "A" 455: sector público. "A" 1523: billete de A 10.000; mantienen curso legal las monedas de 5, 10 y 50 pesos argentinos.
+- Usada en: serie 24 (constancia); la "A" 398 y la "A" 1523, útiles para las series 25 a 27
