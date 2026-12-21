@@ -77,6 +77,7 @@ Formato de cada entrada:
 - Revisión 2026-11-25 (serie 10, investigación 1; agente de nivel 2, por resumen): director Juan F. Sarhy en 1908; en 1898 llegó la primera prensa tipográfica de billetes (E. Lambert, Francia) y en 1900 se compraron otras dos; níquel para el Paraguay en 1900 (ya registrado). Usada también en serie 10.
 - Revisión 2026-11-25 (serie 10, revisión; agente de nivel 2, por resumen): entre 1895 y 1942 la línea de tiempo nombra un solo director, Juan F. Sarhy (1908); en 1897 la Casa contrató al grabador Eugenio Mouchón para las matrices de los billetes (no de las monedas); la Ley 3321 y los cuños del níquel no aparecen.
 - Usada también en serie 11.
+- Revisión 2026-12-21 (serie 25, investigación 2; agente, por resumen): en 1983 solo dice que "cambia el signo monetario a Peso Argentino"; nada de las monedas de 1983–1985 · constancia.
 
 ### F-0005
 - Título: Supuestos ensayos argentinos de 1880
@@ -1817,6 +1818,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-07 (agentes de la ronda 1)
 - Cita clave: moneda de $1 "UN PESO", plata 900, 25 gramos, 37 mm, proof, canto estriado, emitida el 10/06/2015, acuñada en la "Fábrica Nacional de Moneda y Timbre - Real Casa de Moneda (España)"; "en cuyo diseño se replica la pieza de 50 centavos moneda nacional de plata conocida como «Medio Patacón»"; escudo con "un total de 14 banderas" y dos cañones; efigie de la Libertad de Oudiné.
 - Usada en: serie 03, serie 04
+- Revisión 2026-12-21 (serie 25, investigación 2; agente, por resumen): no menciona el 50 pesos de 1985 ni el cincuentenario · constancia. Usada también en serie 25.
 
 ### F-0169
 - Título: Colección Janson | Destacados (30/05/2018)
@@ -5918,6 +5920,7 @@ Formato de cada entrada:
 - Revisión 2026-12-17 (serie 20; un agente, por resumen): no menciona la moneda de 25 pesos; nombra a Juan de Dios Rivera y a Pedro Venavídez como grabadores de las piezas de 1813 (pp. 6 y 20) y a Sarmiento por el billete de 50 pesos (p. 17). Usada también en serie 20.
 - Revisión 2026-12-18 (serie 21, investigación 1; agente de la ronda 2, por resumen): p. 14: "En enero de 1970 la línea monetaria Pesos Moneda Nacional fue remplazada por los Pesos Ley 18.188, renovándose el diseño de monedas y billetes." Adelma Cabrera, reverso del billete de 5 pesos ley (1971, p. 17) y billetes de 500 y 1.000 pesos (1972 y 1973, notas de p. 22). No nombra autor de las monedas de centavos.
 - Usada también en serie 21 (2026-12-18).
+- Revisión 2026-12-21 (serie 25, investigación 2; sesión principal, por resumen): no menciona monedas de 1983–1985 ni el 50 pesos de 1985; las iniciales "J.N." son las de la moneda del voto femenino de 1997, para la que Nicastro actualizó cuños de Baiardi (útil para la serie 38). Usada también en serie 25.
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6139,6 +6142,7 @@ Formato de cada entrada:
 - Revisión 2026-12-20 (serie 24, investigación 1; agente de la ronda 1, nivel 2, tres lecturas, y relectura web-fetch de la sesión principal desde su propia búsqueda, por resumen; el lector no transcribe literal): trata solo los 50 y 100 pesos 1978–1981, no la Conquista del Desierto ni un 20 pesos. P. 3: 50 pesos 7,5 g, 26 mm, canto estriado, 1978 40.601.317; 100 pesos 8 g, 28 mm, canto estriado con variantes, 1978 113.826.499; metal de los autores 92 Cu / 8 Al; bicentenario del nacimiento (Yapeyú, 25/2/1778), segunda emisión conmemorativa sanmartiniana; nota 2: Memoria BCRA 1978 (44.º ejercicio), p. 119, emisión 1/8/1978 en reemplazo de los billetes; nota 3: billetes cesan en 1978 y pierden curso legal el 1/4/1981. Anverso: busto a la izquierda, "GENERAL JOSE DE SAN MARTIN", "1778 / 1978", gráfila perlada; reverso: valor, "PESOS", "REPUBLICA ARGENTINA", año y monograma "BAs" (plateros, 1790; adoptado en 1976). P. 4: Nicastro, "JN" bajo el cuello; nota 5 (Catena, p. 142): busto de mármol de Pardo de Tavera, Salón Blanco de la Casa de Gobierno, con capa, combina las litografías de Madou (1828). P. 5: debate del anverso (Catena, Cunietti, Janson), Madonna 2018 p. 113: documentación del BCRA, el anverso es el retrato; 1979, laurel en lugar de las fechas; 1980, depreciación y cospeles de acero enchapado (canto grisáceo); nota 16: "A" 2 CIRMO (1980) p. 4, Cu 92 / Al 6 / Ni 2; variantes "hombro curvo"/"hombro recto" (100 p 1980–81, 50 p 1980) que son pliegues de la capa, estriado del canto del 100 p 1978; tabla sin fuente: 1979 21.728.900 / 43.389.383; 1980 94.133.171 / 154.259.592; 1981 26.507.500 / 99.512.000; 1981 último año; peso argentino (Ley 22.707), el 1 centavo de aluminio-magnesio reemplaza al 100 pesos, el 50 sin equivalente; cese 2/1/1984 y desmonetización 30/3/1984 (el resumen las asocia al billete de 1.000.000). P. 6: Madonna, "Las monedas híbridas de 100 pesos de San Martín": dos híbridas (anverso laurel con reverso 1978; anverso 1778/1978 con reverso 1979), "un medio centenar" de cada una, ambas de 1979; descubiertas por Miguel Morucci (Santa Fe), *Cuadernos de Numismática y Ciencias Históricas* n.º 40 (abril 1984) p. 45; Janson en las IV Jornadas (octubre 1984, Banco Ciudad); Cunietti (1989) p. 181; Madonna, XXXIX Jornadas (Alta Gracia, 2021) pp. 172–196; Dabbah (2017) p. 98; la de 1979 apareció en una revisión de bolsas del BCRA. Usada en serie 24.
 - Detalle 2026-12-20 (serie 24; relectura de la sesión principal y del agente de la ronda 1, por resumen): Morucci descubrió las híbridas "a comienzos de los años 80"; Madonna concluye que ambas son de 1979 porque el cuño de anverso con laurel y el de reverso fechado 1979 se abrieron ese año, y que el error de colocación de cuños ocurrió dos veces; los *Cuadernos* se citan con la sigla CNBA; nota 13: Catena, *Manual del coleccionista* (1988), p. 17. El auditor (2026-12-20) verificó en la web las tiradas de 1978–1981 y la "segunda emisión conmemorativa sanmartiniana".
 - Usada también en serie 25 (2026-12-21): el 1 centavo de aluminio y magnesio reemplazó a la moneda de 100 pesos ley; la de 50 no tuvo equivalente (lectura del 2026-12-20).
+- Revisión 2026-12-21 (serie 25, investigación 2; agente, por resumen): "iniciales 'JN' pueden verse en la propia moneda" (San Martín de 1978); nada sobre el grabador de las monedas de 1983–1985 · constancia.
 
 ### F-0573
 - Título: coinvarieties — "Argentina 1950 50 centavos KM 43"
@@ -7821,6 +7825,7 @@ Formato de cada entrada:
 - Cita clave: 1 peso ley por 100 m$n; convivencia de billetes viejos y nuevos, gente que siguió contando en moneda vieja; "Los precios 'no entraban' para hacer los cálculos"; billetes de 1.000, 5.000 y 10.000 m$n junto a los de 10, 50 y 100 pesos ley hasta 1975. Trata billetes, no monedas.
 - Usada en: serie 21
 - Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 4, por resumen): el peso argentino "duró sólo dos" años, "el más efímero"; el austral "se hizo de la noche a la mañana", con billetes de 1.000 pesos argentinos sellados "un austral"; los de diseño nuevo, desde el 31/10. No menciona monedas. Usada también en serie 25.
+- Revisión 2026-12-21 (serie 25, investigación 2; agente, por resumen): "Al aparecer, el valor más alto era el billete de 100 unidades. Dos años después los había de 10.000."; no habla de monedas ni de falta de cambio.
 
 ### F-0736
 - Título: "Cuántos ceros le sacó Argentina a su moneda"
@@ -9035,4 +9040,54 @@ Formato de cada entrada:
 - Nivel: 4 (solo pista)
 - Consultada: 2026-12-21 (serie 25, investigación 1; agente de nivel 4, por resumen)
 - Cita clave: fechas de emisión y cese iguales a las de la tabla del BCRA; diámetros 17, 18, 19 y 20 mm para los centavos, 23, 20, 21 y 22 mm para los pesos; "Cincuentenario del Banco Central" en el 50 pesos.
+- Usada en: serie 25
+
+### F-0854
+- Título: coinscatalog.net, fichas de muestras de 1985: "1 Peso Tree Pattern" (bronce), "Tree Pattern Piece" (cobre), "Silver 1 Peso Pattern Tree"; "5 Pesos Pattern Fish" (bronce), "Fish Pattern Piece" (cobre), "Silver 5 Pesos Fish Pattern" (catálogo, pista)
+- Autor / institución: coinscatalog.net (agregador)
+- URL: https://coinscatalog.net/argentina/coin-1-peso-tree-pattern-republic ; https://coinscatalog.net/argentina/coin-1-peso-tree-pattern-piece-republic ; https://coinscatalog.net/argentina/coin-silver-1-peso-pattern-tree-republic ; https://coinscatalog.net/argentina/coin-5-pesos-pattern-fish-republic ; https://coinscatalog.net/argentina/coin-5-pesos-fish-pattern-piece-republic ; https://coinscatalog.net/argentina/coin-silver-5-pesos-fish-pattern-republic
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-21 (serie 25, investigación 2; sesión principal, las seis fichas por resumen)
+- Cita clave: "MUESTRA 1 198" y "MUESTRA 5 198"; "REPUBLICA ARGENTINA" con un árbol o un pez. 1: 4,5 / 4,7 / 5,1 g y 19,1 mm (bronce / cobre / plata); 5: 6,1 / 6,4 / 6,9 g y 22,1 mm. Cantidad ("1985 Muestra"): 60 / 60 / 20 en los dos valores. Eje medalla y canto liso donde la ficha los da. Sin KM, ceca, grabador, precio ni origen del dato.
+- Usada en: serie 25
+
+### F-0855
+- Título: coinscatalog.net, "Argentine 50 Pesos Capped Liberty Pattern 1985" (catálogo, pista)
+- Autor / institución: coinscatalog.net (agregador)
+- URL: https://coinscatalog.net/argentina/coin-50-pesos-capped-liberty-pattern-republic
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-21 (serie 25, investigación 2; sesión principal, por resumen)
+- Cita clave: "50 PESOS PRUEBA"; "B.C.R.A PRUEBA"; "Small capped liberty head within wreath"; bronce de aluminio, 5 g, 23 mm, "12-sided", canto liso, ↑↓; sin cantidad, KM ni precio.
+- Usada en: serie 25
+
+### F-0856
+- Título: Nota sobre la evolución de la economía argentina en 1984 (junio de 1985)
+- Autor / institución: CEPAL, Oficina en Buenos Aires
+- URL: https://repositorio.cepal.org/bitstream/handle/11362/28507/S8500616_es.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (organismo internacional; documento de época)
+- Consultada: 2026-12-21 (serie 25, investigación 2; un agente y la sesión principal, por resumen, caracteres 0–100.000 de 111.534; las tablas tienen el OCR dañado)
+- Cita clave: el IPC "entre extremos del año alcanzó casi el 700%" en 1984 (pp. 49–50, cuadro 16); alrededor de 15 % mensual en 1983, 17 % en la primera mitad de 1984 y 21 % en la segunda. Las cifras exactas de los cuadros no se pueden leer: un agente leyó 431,7 % (1983) y 699,0 % (1984), que la sesión principal no pudo confirmar.
+- Usada en: serie 25
+
+### F-0857
+- Título: "Argentina 10 Pesos 1985 KM 93" (oferta)
+- Autor / institución: eBay, vendedor GusWorldCoinsAndNotes
+- URL: https://www.ebay.de/itm/333356371572
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado)
+- Consultada: 2026-12-21 (serie 25, investigación 2; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: "Brass"; "Ungraded - Extremely Fine to About Uncirculated"; USD 2,25 pedidos.
+- Usada en: serie 25
+
+### F-0858
+- Título: Comunicaciones "A" 652 (17/05/1985), 663 (31/05/1985), 712 (15/07/1985) y 2539 (13/05/1997), descartadas
+- Autor / institución: BCRA
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0652.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0663.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0712.pdf ; https://www.argentina.gob.ar/normativa/nacional/norma-43497/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (constancia negativa)
+- Consultada: 2026-12-21 (serie 25, investigación 2; agentes de las rondas 1 y 2, por resumen)
+- Cita clave: 652 y 663, depósitos en moneda extranjera y Bonos Externos 1984; 712, efectivo mínimo; 2539 (norma 43497 de argentina.gob.ar), monedas del 50.º aniversario de UNICEF (útil para la serie 38). Ninguna trata las monedas del peso argentino.
 - Usada en: serie 25
