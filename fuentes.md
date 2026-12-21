@@ -1467,6 +1467,7 @@ Formato de cada entrada:
 - Revisión 2026-11-21 (serie 08, investigación 1): se usa el diámetro legal del 20 c (23 mm) ya registrado; el PDF no apareció en resultados de búsqueda (`pendientes-chrome.md` #46). Usada también en serie 08.
 - Usada también en serie 11.
 
+- Revisión 2026-12-21 (serie 25, revisión; dos agentes, caracteres 0–100.000 y 100.000–final de ≈285.000, por resumen, no literal; el PDF volvió a abrirse desde un resultado de búsqueda): capítulo del peso argentino. Tiradas iguales a las de F-0240 en las diez combinaciones (1 peso 184.691.379; 5 pesos 11.205.971 y 14.617.609) y 50 pesos 1985 "3.300.000" más 500 de "fondo espejo". Metal de los centavos "Al 96 / Mn 4" según la lectura (¿Mg?); 1 c 1,097 g, 18 mm, 1,098 mm (la misma lectura da también 1,229 g, 19 mm y 1,6 mm); 5 c 1,229 g, 19 mm, 1,6 mm; 10 c 1,670 g, "2,1" (21) mm, 1,995 mm; 50 c 1,518 g, 20 mm, 1,986 mm (10 y 50 c parecen invertidos); 1 peso aluminio, 2,22 g, 23 mm, 2,245 mm; 5 pesos 1984 Cu 92 / Al 8, 3,630 g, 19,5 mm, 1,710 mm; 10 pesos bronce-aluminio, 3,930 g, 20,5 mm, 1,97 mm; 50 pesos bronce-aluminio, 5 g, 23 mm, 1,5 mm, canto "estriado" en una lectura y "liso" en otra. Variantes: 1 peso 1984 "con ventanas" y "sin ventanas" en el Congreso; 5 pesos 1985 con diferencias en el Cabildo y en las letras "AR", fecha gruesa o fina; 10 pesos 1984 fecha fina o gruesa. Libertad de "André Oudiné"; ningún grabador para 1983–1985; Nicastro solo en 1996, 1997 y 2000. Una lectura de los primeros 100.000 caracteres trae que a Carlos Rodríguez Dufour "le debemos el diseño de la mayoría de las monedas desde 1978" (la otra lectura no la halló en el tramo posterior). Sin ensayos de 1983–1987 en el tramo leído. Solo pista. Usada también en serie 25.
 ### F-0135
 - Título: Eliasberg Prices Stun Numismatic World (22/04/2005)
 - Autor / institución: NGC (comunicado "courtesy of American Numismatic Rarities")
@@ -5922,6 +5923,7 @@ Formato de cada entrada:
 - Usada también en serie 21 (2026-12-18).
 - Revisión 2026-12-21 (serie 25, investigación 2; sesión principal, por resumen): no menciona monedas de 1983–1985 ni el 50 pesos de 1985; las iniciales "J.N." son las de la moneda del voto femenino de 1997, para la que Nicastro actualizó cuños de Baiardi (útil para la serie 38). Usada también en serie 25.
 
+- Revisión 2026-12-21 (serie 25, revisión; agente de la ronda 1, nivel 2, copia LaEsculturaMonedasyBilletes.pdf, por resumen): "En junio de 1983 los Pesos Ley 18.188 dieron lugar a los Pesos Argentinos"; nada sobre las monedas de 1983–1985 ni sus grabadores.
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
 - Autor / institución: Blanco, S. y Nazarala, D.
@@ -9090,4 +9092,84 @@ Formato de cada entrada:
 - Nivel: 1 (constancia negativa)
 - Consultada: 2026-12-21 (serie 25, investigación 2; agentes de las rondas 1 y 2, por resumen)
 - Cita clave: 652 y 663, depósitos en moneda extranjera y Bonos Externos 1984; 712, efectivo mínimo; 2539 (norma 43497 de argentina.gob.ar), monedas del 50.º aniversario de UNICEF (útil para la serie 38). Ninguna trata las monedas del peso argentino.
+- Usada en: serie 25
+
+### F-0859
+- Título: Comunicación "A" 557 (27/11/1984), CIRMO-1 (billete de $a 5.000 y hoja del texto ordenado)
+- Autor / institución: BCRA (firman Miguel C. Bruzón, Gerente del Tesoro, y Héctor J. Vilaseca, Subgerente General)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A0557.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-21 (serie 25, revisión; un agente de la ronda 1 y la sesión principal, por resumen)
+- Cita clave: monedas de 1, 5, 10 y 50 centavos y de $a 1, circulares, "con canto liso, en cospeles de aluminio (96%) y magnesio (4%)"; billete de $a 5.000 (Alberdi) desde el 29/11/1984. No da peso ni diámetro, ni nombra las monedas de $a 5 y 10.
+- Usada en: serie 25
+
+### F-0860
+- Título: Comunicación "A" 768 (19/09/1985), CIRMO 1-17: emisión de monedas de ½, 1 y 5 centavos de austral
+- Autor / institución: BCRA (firman Roberto C. Riccardi, Gerente del Tesoro, y Germán R. Pampillo, Subgerente General)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a0768.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-21 (serie 25, revisión; un agente de la ronda 1 y la sesión principal, por resumen)
+- Cita clave: las monedas "de igual equivalencia" de la línea pesos argentinos ($a 5, 10 y 50) "que se encuentren en circulación" mantienen su curso legal; las de austral, cobre-aluminio 92/8, circulares, canto liso, 1,5 mm de espesor, 19,5 mm (½ c, hornero), 20,5 mm (1 c, ñandú) y 23,0 mm (5 c, puma), con "República Argentina" en el anverso; sin peso.
+- Usada en: serie 25 (útil para la serie 26)
+
+### F-0861
+- Título: Comunicación "A" 1562 (07/11/1989), CIRMO 1-39, con texto ordenado
+- Autor / institución: BCRA
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a1562.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-21 (serie 25, revisión; agente de la ronda 1, nivel 1, por resumen)
+- Cita clave: las monedas de 5, 10 y 50 $a mantienen el curso legal por su equivalente en australes; no da su composición.
+- Usada en: serie 25
+
+### F-0862
+- Título: Índice de Comunicaciones (hasta 2012)
+- Autor / institución: BCRA
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/SistemasFinancierosYdePagos/Comunicaciones/indhasta1207.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-21 (serie 25, revisión; agente de la ronda 2, caracteres 0–200.000 de 3.183.257, por resumen)
+- Cita clave: circulares CIRMO 1 de 1984–1985: "A0559 29.11.1984 Circular Circulación Monetaria - CIRMO 1 - 12."; A 616 (01/04/1985, 1-13); A 657 (27/05/1985, 1-14); A 707 (12/07/1985, 1-15); A 730 (29/07/1985, 1-16, "Línea monetaria Austral"); A 768 (19/09/1985, 1-17, monedas de ½, 1 y 5 centavos); A 783 (10/10/1985, 1-18, monedas de 10 y 50 centavos); A 792 (30/10/1985, 1-19, billetes de A 1). El índice no describe el contenido de las cuatro primeras.
+- Usada en: serie 25
+
+### F-0863
+- Título: Moneda Peso Argentino
+- Autor / institución: billetesargentinos.com.ar (Marcelo Calniquer Cayani)
+- URL: https://www.billetesargentinos.com.ar/monedas/peso_argentino.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (sitio de coleccionista; catálogo, solo pista)
+- Consultada: 2026-12-21 (serie 25, revisión; agente de la ronda 2, por resumen)
+- Cita clave: centavos de aluminio, 1,1 / 1,2 / 1,5 / 1,7 g y 18 / 19 / 20 / 21 mm; $a 1, 2,2 g y 23 mm; $a 5, 10 y 50 de "bronce", 3,6 g y 19 mm, 4 g y 20,5 mm, 5 g y 23 mm; canto liso; "vigencia" 11/10/1985 para el aluminio y 31/07/1991 para las demás. Sin fuentes.
+- Usada en: serie 25
+
+### F-0864
+- Título: "Moneda de 1 peso del año 1984, con reloj en frontispicio" (título de un hilo) y sección "Peso argentino"
+- Autor / institución: Foro de Numismática Argentina (monedas.foroargentina.net)
+- URL: https://monedas.foroargentina.net/t4266-moneda-de-1-peso-del-ano-1984con-reloj-en-frontispicio ; https://monedas.foroargentina.net/f31-peso-argentino
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-21 (serie 25, revisión; agente de la ronda 1, nivel 4: título visto en la portada del foro; el hilo no se leyó)
+- Cita clave: "MONEDA DE 1 PESO DEL AÑO 1984,CON RELOJ EN FRONTISPICIO"; el mismo título aparece en un listado de Mercado Libre que no se pudo abrir.
+- Usada en: serie 25
+
+### F-0865
+- Título: "Ensayos Argentinos" (nota del 30/11/2026) y resultado del lote 285, Online Auction 28
+- Autor / institución: Río de la Plata Compañía Numismática (rpnumis.com); resultado vía CoinArchives
+- URL: https://rpnumis.com/2026/11/30/ensayos-argentinos/ ; https://www.coinarchives.com/w/results.php?search=argentin+peso
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado)
+- Consultada: 2026-12-21 (serie 25, revisión; agentes de las rondas 1 y 2, nivel 3, por resumen)
+- Cita clave: lote 285, "Argentina, Ensayo, 1 Peso 198X", bronce, 19,11 mm, 4,48 g, UNC, "Solo 60 acuñadas", ref. "CJ 99.2"; estimación USD 100–150, realizado USD 120 (14/12/2026, según CoinArchives). La nota no describe el diseño, las leyendas ni la procedencia.
+- Usada en: serie 25
+
+### F-0866
+- Título: Argentina 50 pesos 1985, 50th Anniversary, KM 94 (oferta)
+- Autor / institución: Hobby of Kings
+- URL: https://www.hobbyofkings.com/products/argentina-50-pesos-coin-50th-anniversary-oudines-freedom-phrygian-cap-km-94-1985
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio)
+- Consultada: 2026-12-21 (serie 25, revisión; agente de la ronda 1, nivel 3, por resumen)
+- Cita clave: USD 9,95; "Various grades from Good to Very fine"; bronce-aluminio, 5 g, 23 mm, 1,7 mm.
 - Usada en: serie 25
