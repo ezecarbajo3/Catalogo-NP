@@ -245,6 +245,7 @@ Formato de cada entrada:
 - Cita clave: nacido en París el 1 de enero de 1810, muerto en París el 12 de abril de 1887; Prix de Rome de grabado en 1831; dibujante primero para la oficina de rentas y luego para la Casa de Moneda (Monnaie); considerado "the father of the modern medal". No menciona la Argentina.
 - Usada en: serie 01, serie 03
 - Revisión 2026-11-13 (serie 05, revisión): única referencia del artículo: Encyclopædia Britannica, 11.ª ed. (1911), vol. 20, p. 378.
+- Revisión 2026-12-22 (auditor de la serie 26, por resumen): nacido en 1810, Prix de Rome de grabado en 1831. Usada también en: serie 26.
 
 ### F-0020
 - Título: Straining at the Anchor: The Argentine Currency Board and the Search for Macroeconomic Stability, 1880-1935 — capítulo "Post script", pp. 221-235
@@ -9427,6 +9428,7 @@ Formato de cada entrada:
 - Nivel: catálogo (pista)
 - Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 4, por resumen)
 - Cita clave: "Previously KM#70."; 3,6 g, 19,6 mm, 1,8 mm, tirada 7.915.129; sin variantes ni comentarios.
+- Revisión 2026-12-22 (auditor de la serie 26, lectura de https://pl.numista.com/5243): KM# 95 y CJ# 396, además de "Previously KM#70".
 - Usada en: serie 26 (pista)
 
 ### F-0889
