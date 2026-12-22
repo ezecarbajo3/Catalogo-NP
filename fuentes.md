@@ -2844,6 +2844,7 @@ Formato de cada entrada:
 - Cita clave: "Mediante la sanción de la Ley 1130, modificada por la Ley 3871 del 4 de noviembre de 1899 se establece como unidad monetaria argentina el PESO MONEDA NACIONAL (m$n)." Tabla de monedas del peso moneda nacional: 1 y 2 c (1882), 5, 10 y 20 c (1896), 50 c (emisión 1941; cese 31/01/1969; desmonetización 29/03/1978), 1, 5, 10 y 25 m$n. No incluye el oro ni la plata de 1881–1883.
 - Revisión 2026-11-30 (tarde, serie 16): releída en literal por una lectura web-fetch pedida por la sesión principal. Subsección "Billetes" del peso moneda nacional: "1 m$n (1) | 1935 | 31/12/1960 | 29/12/1962" y "1 m$n (2) | 29/3/1952 | 31/12/1960 | 29/12/1962" ("(1) Primer diseño", "(2) Segundo diseño"); "50 centavos (1) | 19/5/1942 | 31/12/1960 | 31/12/1962" y "50 centavos (2) | 27/2/1950 | 31/12/1960 | 29/12/1962". Monedas: encabezado "Denominación | Emisión | Cese curso legal | Desmonetización", sin columna de norma ni de metal; filas de 1 y 2 centavos "1882 | 21/04/1959 | 02/01/1960" y las de 5–50 c y 1–25 m$n ya registradas. La página hermana https://www.bcra.gob.ar/emisiones-anteriores-de-billetes-y-monedas/ es un índice ("Peso Moneda Nacional | Ley Nro.1130, modificada por Ley Nro.3871 | 05/11/1881"; "No se encontraron emisiones para la categoría monedas-anteriores"). Ambas con fecha de modificación 24/11/2026.
 - Revisión 2026-12-21 (serie 26, investigación 1; agente de nivel 1, versión en inglés, por resumen): ½, 1 y 5 c emitidas el 23/09/1985; 10 y 50 c el 14/10/1985; todas, cese 31/12/1991 y desmonetización 01/03/1992; la tabla no cita normas. La versión en castellano de www2.bcra.gob.ar falló (robots).
+- Nota 2026-12-21 (serie 26, investigación 1; auditor, lectura web de la versión en inglés): monedas de A 1, 5 y 10 emitidas el 27/03/1989, el 22/05/1989 y el 26/06/1989.
 - Usada en: serie 04, serie 09, serie 16; serie 26
 - Revisión 2026-11-11 (serie 05): fila "20 centavos | 1896 | 31/01/1967 | 01/04/1967" (emisión, cese de curso legal, desmonetización); 10 c (1896) 21/01/1966 y 01/07/1966. No hay fila para el 20 c de plata. Lectura de agente.
 - Revisión 2026-11-19 (serie 07; lectura de agente por resumen): filas separadas "1 centavo | 1882 | 21/04/1959 | 02/01/1960" y "2 centavos | 1882 | 21/04/1959 | 02/01/1960" (emisión, cese de curso legal, desmonetización). Usada también en serie 07.
@@ -8916,6 +8917,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-20 (serie 24, revisión; agentes de nivel 1 y de la ronda 2, por resumen)
 - Cita clave: ninguna trata del cese de las monedas de pesos ley. "A" 19: régimen informativo contable. "A" 398: billete de $a 1.000 (San Martín anciano; reverso, el Paso de los Andes). "A" 418: deuda externa privada (leídos 100.000 de 112.929 caracteres). "A" 455: sector público. "A" 1523: billete de A 10.000; mantienen curso legal las monedas de 5, 10 y 50 pesos argentinos.
+- Revisión 2026-12-21 (serie 26, investigación 1; auditor, lectura web por resumen): la "A" 1523 da también las monedas de 10 y 50 centavos de austral, dodecagonales, en cobre-aluminio 92/8; las firmas de López y Riccardi aparecen en la parte de billetes. Usada también en serie 26.
 - Usada en: serie 24 (constancia); la "A" 398 y la "A" 1523, útiles para las series 25 a 27
 - Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen con cita): "A" 1523, 24/08/1989: "Asimismo, mantienen un curso legal por su equivalente en australes las monedas de 5,10 y 50 pesos argentinos." Firman José J. López y Roberto C. Riccardi; las monedas de austral de ½, 1 y 5 c son de cobre-aluminio 92/8 y las de A 1, 5 y 10, de aluminio-magnesio 96/4. Usada también en serie 25.
 
@@ -9205,6 +9207,7 @@ Formato de cada entrada:
 - Nivel: 3 (catálogo, pista); el hilo, 4
 - Consultada: 2026-12-21 (serie 26, investigación 1; agentes de la ronda 1, nivel 3, y de la ronda 2, por resumen)
 - Cita clave: 50 c KM 99, latón, 5,4 g, 24,6 mm, 1,9 mm, dodecagonal, canto liso, eje ↑↓ (moneda), cabeza de la Libertad; tiradas 1985 13.884.000, 1986 59.074.000, 1987 64.525.000, 1988 62.388.000. 1 c KM 96.2, 3,2 g, 20,64 mm, 1,6 mm, 1986–1987, 1987: 87.314.996. 5 c KM 97.2 (CJ 390.2, 391, 392), 4 g, 23,1 mm, 1,8 mm, 1986–1988, 1987: 56.181.000, 1988: 23.895.000. Foro: 96.1 = 4 g y 1,8 mm; 96.2 = 3,2 g y 1,6 mm; sin causa ni fecha del cambio.
+- Nota 2026-12-21 (serie 26, investigación 1; agente de nivel 3, por resumen): la ficha del 50 c da también CJ 381–384 y Schön 99; la del 5 c liviano, ceca Buenos Aires.
 - Usada en: serie 26
 
 ### F-0869

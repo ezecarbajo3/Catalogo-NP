@@ -5,7 +5,7 @@ sistema: "austral"
 anios: "1985–1988"
 denominaciones: [½ centavo, 1 centavo, 5 centavos, 10 centavos, 50 centavos]
 metal: "Cobre-aluminio 92/8 en los cinco valores (BCRA); los catálogos lo llaman latón o bronce de aluminio"
-km: [KM 95 (½ c), KM 96.1 y 96.2 (1 c), KM 97.1 y 97.2 (5 c), KM 98 (10 c), KM 99 (50 c); CJ 381–384 (50 c) y CJ 390.2, 391 y 392 (5 c liviano) según Numista; todos de catálogo, pista]
+km: [KM 96.1 y 96.2 (1 c), KM 97.1 y 97.2 (5 c), KM 98 (10 c), KM 99 (50 c); CJ 381–384 (50 c) y CJ 390.2, 391 y 392 (5 c liviano) según Numista; todos de catálogo, pista]
 estado: en investigación
 sesiones: [i1 2026-12-21]
 ultima_actualizacion: "2026-12-21"
@@ -23,21 +23,22 @@ Las cinco monedas fraccionarias del austral, la unidad que reemplazó al peso ar
 Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` · `a confirmar` · `supuesto` (explicando en qué se apoya). Ver `PROTOCOLO.md` §6.1. Casi todas las lecturas son por resumen del lector.
 
 ## Normativa
-- **Decreto 1096/1985 (14/06/1985):** crea el austral, "UN (1) AUSTRAL equivalente a Mil (1.000) Pesos Argentinos", desde el 15/06/1985; dispone el cese del curso legal del peso ley 18.188 y del peso argentino, cuyos billetes y monedas valen su equivalente en australes; art. 13: no se computan las fracciones menores a medio centavo de austral. Texto transcripto en la Comunicación "A" 674 (15/06/1985) [F-0842] · confirmado. Gancedo lo cita en la ficha del ½ c ("Decreto 1.096 del 14 de junio de 1985. Vigencia 15 de junio 1985") [F-0134] · pista.
+- **Decreto 1096/1985 (14/06/1985):** crea el austral, "UN (1) AUSTRAL equivalente a Mil (1.000) Pesos Argentinos", desde el 15/06/1985; dispone el cese del curso legal del peso ley 18.188 y del peso argentino, cuyos billetes y monedas valen su equivalente en australes; art. 13: no se computan las fracciones menores a medio centavo de austral. Texto transcripto en la Comunicación "A" 674 (15/06/1985) [F-0842] · confirmado. Gancedo lo cita en la ficha del ½ c, con su vigencia desde el 15/06/1985 [F-0134] · pista.
 - **Comunicación "A" 730 (29/07/1985, CIRMO 1-16):** "Línea monetaria Austral (A)" [F-0862] · confirmado (número, fecha y título); texto no leído.
 - **Comunicación "A" 768 (19/09/1985, CIRMO 1-17):** emisión de las monedas de ½ (hornero), 1 (ñandú) y 5 centavos (puma), de cobre-aluminio 92/8, circulares, canto liso, 1,5 mm de espesor, 19,5, 20,5 y 23,0 mm, con "República Argentina" en el anverso; mantiene el curso legal de las monedas "de igual equivalencia" de la línea pesos argentinos ($a 5, 10 y 50). Firman Roberto C. Riccardi (Gerente del Tesoro) y Germán R. Pampillo (Subgerente General) [F-0860] · confirmado.
 - **Comunicación "A" 783 (10/10/1985, CIRMO 1-18):** "Emisión de monedas de 10 y 50 centavos" [F-0862] · confirmado (número, fecha y título); texto no leído: diseño, metal y medidas oficiales del 10 y del 50 c siguen sin fuente.
 - **Fechas de emisión:** ½, 1 y 5 c, 23/09/1985; 10 y 50 c, 14/10/1985 [F-0257] · confirmado.
 - **1986–1988, sin comunicaciones de monedas:** en el índice del BCRA, las circulares de circulación monetaria de esos años (A 854, 898, 939, 992, 1086, 1170, 1179, 1265) tratan billetes y procedimientos; ninguna emite monedas nuevas ni cambia las existentes [F-0862] · probable (filtro hecho por el lector sobre los títulos; un cambio de peso sin comunicación propia no se vería).
-- **Texto ordenado de 1989–1990:** la "A" 1523 (24/08/1989) da el ½, 1 y 5 c en cobre-aluminio 92/8 [F-0840]; la "A" 1562 (07/11/1989, CIRMO 1-39), punto 3: las de ½, 1 y 5 c, circulares, y las de 10 y 50 c, dodecagonales, todas "en cospeles de cobre-aluminio (92/8)"; firman Juan C. Domínguez y Roberto C. Riccardi [F-0861]; la "A" 1757 (02/11/1990) repite el metal [F-0867] · confirmado.
+- **Texto ordenado de 1989–1990:** la "A" 1523 (24/08/1989) da el ½, 1 y 5 c en cobre-aluminio 92/8 y el 10 y 50 c dodecagonales, en el mismo metal [F-0840]; la "A" 1562 (07/11/1989, CIRMO 1-39), punto 3: las de ½, 1 y 5 c, circulares, y las de 10 y 50 c, dodecagonales, todas "en cospeles de cobre-aluminio (92/8)"; firman Juan C. Domínguez y Roberto C. Riccardi [F-0861]; la "A" 1757 (02/11/1990) repite el metal [F-0867] · confirmado.
 - **Convivencia con los pesos argentinos:** las monedas de $a 5, 10 y 50 mantuvieron el curso legal por su equivalente en australes (½, 1 y 5 centavos) [F-0860, F-0840, F-0861] · confirmado.
 - **Cese:** Comunicación "A" 1914 (20/12/1991, CIRMO 1-53): cese del curso legal de las monedas de la línea austral menores a A 50 y del billete de A 50 [F-0862] · confirmado (número y fecha; el objeto, por el título parafraseado por el lector; texto no leído). Fecha efectiva del cese: 31/12/1991 [F-0257] · confirmado.
 - **Desmonetización:** 01/03/1992 [F-0257] · confirmado. La norma que la fija no aparece en el índice entre 1989 y 1992 [F-0862] · constancia.
 - **Fin del austral:** Decreto 2128/1991 (10/10/1991, BO 17/10/1991): peso desde el 01/01/1992, 1 peso = A 10.000; firman Menem y Cavallo; no trata el cese de las monedas de austral [F-0843] · confirmado.
-- **Otras monedas de la línea, para las series vecinas:** "A" 1380 (22/03/1989), moneda de A 1; "A" 1428 (19/05/1989), A 5; "A" 1468 (23/06/1989), A 10; "A" 1755 (31/10/1990), A 500; "A" 1781 (28/11/1990), A 100 y A 1.000 [F-0862] · confirmado (títulos).
+- **Otras monedas de la línea, para las series vecinas:** "A" 1380 (22/03/1989), moneda de A 1; "A" 1428 (19/05/1989), A 5; "A" 1468 (23/06/1989), A 10; "A" 1755 (31/10/1990), A 500; "A" 1781 (28/11/1990), A 100 y A 1.000 [F-0862] · confirmado (títulos). Las de A 1, 5 y 10 salieron el 27/03, el 22/05 y el 26/06/1989 [F-0257] · confirmado, y son de aluminio-magnesio 96/4 [F-0861] · confirmado.
 - No tratan estas monedas: Decreto 2128/1991 [F-0843] y "A" 1915 (24/12/1991, línea peso; firman Ruben O. Berti y Jorge Rodríguez) [F-0858] · constancia.
 
 ## Contexto histórico y económico
+- Los billetes del peso argentino empezaron a circular el 01/06/1983 [F-0257] · confirmado (detalle en la serie 25).
 - El austral se lanzó el 15/06/1985, con Juan Vital Sourrouille de ministro de Economía [F-0852] · probable.
 - Sourrouille lo recordó como "una operación política"; Roberto Cortés Conde, que el plan buscaba que la gente "perdiera la memoria inflacionaria"; Mario Rapoport, que la inflación "no se detiene con magia" [F-0852] · probable (citas de una nota de La Nación de 2010, por resumen).
 - Inflación de 1984: "casi el 700%", según la CEPAL [F-0856] · probable.
@@ -65,7 +66,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Peso | 3,6 g | 4 g (1985–1986); 3,2 g (1986–1987) | 5 g (1985–1986); 4 g (1986–1988) | 4,5 g | 5,4 g | [F-0134, F-0240, F-0868] | a confirmar (catálogos) |
 | Canto | liso | liso | liso | liso | liso | ½–5 c [F-0860]; 10 y 50 c [F-0134, F-0240, F-0877] | confirmado (½–5 c); probable |
 | Eje | — | — | — | — | moneda (↑↓) | [F-0868] | a confirmar |
-| Ceca | Casa de Moneda, Buenos Aires | | | | | [F-0240, F-0868] | a confirmar (sin fuente oficial) |
+| Ceca | "CECA Argentina" (Aguirre Horn); Buenos Aires (Numista, 5 c liviano) | | | | | [F-0240, F-0868] | a confirmar (solo catálogos) |
 | Grabador | sin dato | | | | (Libertad de Oudiné) | [F-0134, F-0240] | — |
 
 - **Otras medidas:** ½ c, 3,63 g y 18 mm [F-0875]; ½ c, 16 mm [F-0872, F-0873]; ½ c, 19,6 mm, y 1 c, 20,6 mm [F-0240]; 1 c liviano 20,64 mm y 1,6 mm, 4 g "1,8 mm" [F-0868]; 5 c 23,1 mm [F-0240, F-0868, F-0869] y 1,8 mm el liviano [F-0868]; Gancedo: ½ c 1,763 mm, 1 c 1,407 mm, 5 c 1,640 mm [F-0134]; 10 c 4,35 g y 21,5 mm [F-0871, F-0877]; 50 c 5,5 g y 24,5 mm [F-0877] · a confirmar. Ver Discrepancias.
@@ -94,7 +95,7 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 | 50 c 1988 | 62.386.246 | 61.888.088 | 62.388.000 | a confirmar | tres cifras distintas |
 
 - **Total por catálogo (suma propia sobre Aguirre Horn):** ≈1.213 millones de piezas (1.213.060.054) en cuatro años · supuesto (cálculo sobre cifras de catálogo).
-- **Dieciséis combinaciones de valor y año** (½ c: 1985; 1 c: 1985–1987; 5, 10 y 50 c: 1985–1988), las mismas en los dos catálogos [F-0134, F-0240] · probable. Coinciden con los dieciséis números del rango CJ 381–396 (ver Supuestos).
+- **Dieciséis combinaciones de valor y año** (½ c: 1985; 1 c: 1985–1987; 5, 10 y 50 c: 1985–1988), las mismas en los dos catálogos [F-0134, F-0240] · a confirmar (solo catálogos). Coinciden con los dieciséis números del rango CJ 381–396 que da el índice de esta base (ver Supuestos).
 - **Aligeramiento de 1986:** el 1 c pasó de 4 a 3,2 g y el 5 c de 5 a 4 g durante 1986; 1987 y 1988 son solo livianos [F-0134, F-0240, F-0868, F-0870] · a confirmar (solo catálogos, coincidentes). Causa y fecha exacta: sin fuente.
 - **Presentaciones:** sin sets, blísters ni carteras oficiales halladas · constancia.
 
@@ -106,7 +107,7 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 - Fundiciones, retiros por cantidad o canje: sin datos · constancia.
 
 ## Rareza real y supervivencia
-- El ½ c tiene la tirada más baja de la serie (7,9 millones según los catálogos) y un solo año [F-0134, F-0240] · a confirmar; Aguirre Horn le da rareza "R1" [F-0240] · pista.
+- El ½ c tiene la tirada más baja de la serie (7,9 millones según los catálogos) y un solo año [F-0134, F-0240] · a confirmar; Aguirre Horn le da rareza "R1", el grado más común de su escala (en ese catálogo, R4 es extremadamente raro) [F-0240] · pista.
 - Prensa de divulgación de 2023 y 2025: el ½ c es "muy buscado" por coleccionistas, sin precio ni tirada [F-0872, F-0873] · a confirmar.
 - Foros y blogs: difícil de conseguir en Santa Fe [F-0875]; "rareza" acuñada poco por su bajo valor [F-0876] · a confirmar (choca con los 7,9 millones del catálogo).
 - El 50 c de 1985 es la fecha de menor tirada del 50 c (13,9 millones) [F-0134, F-0240, F-0868] · a confirmar.
@@ -118,7 +119,7 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 ### 1986
 - 1 c, 5 c, 10 c y 50 c; el 1 y el 5 c en dos pesos (4 y 3,2 g; 5 y 4 g) [F-0134, F-0240, F-0868] · a confirmar.
 ### 1987
-- 1 c (último año), 5 c, 10 c y 50 c, livianos [F-0134, F-0240] · a confirmar. 5.000 piezas de 1 c en alpaca que no salieron a circulación [F-0134] · a confirmar; dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm, en el Museo del BCRA [F-0231] · confirmado.
+- 1 c (último año), 5 c, 10 c y 50 c, livianos [F-0134, F-0240] · a confirmar. 5.000 piezas de 1 c en alpaca que no salieron a circulación [F-0134] · a confirmar; dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm, en el Museo del BCRA; son las únicas piezas de prueba de esta línea en su inventario [F-0231] · confirmado.
 ### 1988
 - 5 c, 10 c y 50 c, último año de la serie [F-0134, F-0240] · a confirmar.
 
@@ -160,10 +161,10 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 ## Historias y curiosidades
 - El hornero habría sido elegido ave nacional en una encuesta escolar de 1927, con más de diez mil votos [F-0875] · a confirmar (foro que cita otra página).
 - Notas de color sobre el ñandú (caza con boleadoras, plumeros, incubación del macho) en un blog [F-0876] · a confirmar.
-- Los diámetros oficiales del ½, 1 y 5 c (19,5, 20,5 y 23 mm) son los que los catálogos dan a los $a 5, 10 y 50 que valían lo mismo (ver serie 25 y Supuestos) [F-0860, F-0134, F-0240] · confirmado (las medidas de austral) / a confirmar (las de pesos argentinos).
+- Los diámetros oficiales del ½, 1 y 5 c (19,5, 20,5 y 23 mm) son, con una décima de diferencia en el de 10 $a (20,5 o 20,6 mm), los que los catálogos dan a los $a 5, 10 y 50 que valían lo mismo (ver serie 25 y Supuestos) [F-0860, F-0134, F-0240] · confirmado (las medidas de austral) / a confirmar (las de pesos argentinos).
 - Un coleccionista: "Me faltan casi todas" [F-0874] · detalle.
-- Dos notas de divulgación (2023 y 2025) dan al ½ c 16 mm, contra los 19,5 mm oficiales [F-0872, F-0873, F-0860] · confirmado (el error).
-- KM#70 para el ½ c en un foro, frente a KM 95 en otros catálogos [F-0875, F-0868] · pista.
+- Dos notas de divulgación (2023 y 2025) dan al ½ c 16 mm, contra los 19,5 mm oficiales, y El Cronista confunde qué va en cada cara [F-0872, F-0873, F-0860] · confirmado (el error).
+- KM#70 para el ½ c en un foro [F-0875] · pista (no coincide con la numeración KM 96–99 de los otros valores en Numista [F-0868]).
 
 ## Observaciones de mercado
 - Sin resultados de subasta, censos de NGC o PCGS ni ejemplares notables hallados · constancia.
@@ -199,10 +200,10 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 - Diseñadores y grabadores de la fauna y del escudo: cuadernillos "BCRA y Vos", artistas del BCRA de 1983–1985 (vínculo con la fauna descartada del peso argentino, serie 25).
 
 ## Supuestos
-- **Mismos cospeles que los pesos argentinos.** Los $a 5, 10 y 50 y el ½, 1 y 5 c de austral valían lo mismo, y los catálogos dan a los primeros el mismo metal (Cu 92 / Al 8) y los mismos diámetros (19,5, 20,5 y 23 mm) que el BCRA da a los segundos [F-0860, F-0134, F-0240]. Se habrían usado los mismos discos. Haría falta una fuente de la Casa de Moneda.
+- **Mismos cospeles que los pesos argentinos.** Los $a 5, 10 y 50 y el ½, 1 y 5 c de austral valían lo mismo, y los catálogos dan a los primeros el mismo metal (Cu 92 / Al 8) y los mismos diámetros (19,5, 20,5–20,6 y 23 mm) que el BCRA da a los segundos [F-0860, F-0134, F-0240]. Se habrían usado los mismos discos. Haría falta una fuente de la Casa de Moneda.
 - **Aligeramiento por ahorro.** El paso del 1 c de 4 a 3,2 g y del 5 c de 5 a 4 g en 1986, sin comunicación del BCRA que cambie el metal [F-0862, F-0861], sería un cospel más delgado (Numista da 1,8 y 1,6 mm al 1 c [F-0868]) para abaratar piezas que la inflación desvalorizaba. Se apoya en el mantenimiento del metal 92/8 en 1989 [F-0861]. Haría falta la Memoria del BCRA de 1986.
 - **Las 5.000 piezas de alpaca y los ensayos del museo.** Las 5.000 piezas de 1 c de 1987 en alpaca de Gancedo [F-0134] y los dos ensayos de 1987 con el ñandú en alpaca del Museo del BCRA [F-0231] serían la misma prueba de metal. Se apoya en el año, el motivo y el metal. Haría falta el peso de las piezas de Gancedo (el museo da 4,6 g, más que cualquier 1 c de circulación).
-- **CJ 381–396.** Los dieciséis números del rango coinciden con las dieciséis combinaciones de valor y año; los subtipos livianos llevarían subnúmeros (Numista cita CJ 390.2 para el 5 c liviano [F-0868]). Se apoya en el conteo. Haría falta el Janson.
+- **CJ 381–396.** Los dieciséis números del rango coinciden con las dieciséis combinaciones de valor y año; los subtipos livianos llevarían subnúmeros (Numista cita CJ 390.2 para el 5 c liviano y CJ 381–384 para los cuatro años del 50 c [F-0868]). Se apoya en el conteo y en el rango del índice de esta base. Haría falta el Janson.
 - **El 50 c de 1986.** La cifra de Gancedo (56.073.902) y la de Aguirre Horn (59.073.902) difieren en un solo dígito; sería una errata de una de las dos, y Numista (59.074.000) apoya a Aguirre Horn [F-0134, F-0240, F-0868].
 - **El fin del ½ c.** El ½ c se habría dejado de acuñar después de 1985 porque la inflación lo volvió inútil y porque las monedas de $a 5 ya cubrían ese valor [F-0860]. Se apoya en que es el único valor con un solo año [F-0134, F-0240]. Haría falta una fuente del BCRA.
 - **Cese en un mismo paquete.** El cese del 31/12/1991, de todas las monedas de austral menores a A 50, se habría hecho para preparar el paso al peso del 01/01/1992 [F-0862, F-0843]. Se apoya en las fechas.
@@ -213,25 +214,25 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 
 ## 1. Antes de la moneda
 
-A mediados de 1985 la Argentina llevaba dos años con el peso argentino, la unidad que había empezado a regir el 1 de junio de 1983 y que ya cargaba con una inflación que la CEPAL estimó en "casi el 700%" para 1984 [F-0856 · probable]. Sus monedas de aluminio, de 1 centavo a 1 peso, habían perdido casi todo su poder de compra, y sus tres monedas de cobre-aluminio, de 5, 10 y 50 pesos, eran las únicas que todavía servían para algo (la historia de esas piezas está en la serie 25).
+A mediados de 1985 la Argentina llevaba dos años con el peso argentino, la unidad cuyos billetes habían empezado a circular el 1 de junio de 1983 [F-0257], con una inflación que la CEPAL estimó en "casi el 700%" para 1984 [F-0856 · probable]. Sus monedas iban de 1 centavo a 50 pesos (la historia de esas piezas está en la serie 25).
 
 En ese cuadro, el ministro de Economía, Juan Vital Sourrouille, lanzó el 15 de junio de 1985 un programa de estabilización que tomó el nombre de la moneda nueva: el austral [F-0852 · probable]. Años después, el propio Sourrouille lo recordaría como "una operación política", y el historiador económico Roberto Cortés Conde diría que el plan buscaba que la gente "perdiera la memoria inflacionaria"; Mario Rapoport, en la misma nota, advertía que la inflación "no se detiene con magia" [F-0852 · probable: citas de una nota de La Nación de 2010, leídas por resumen].
 
 ## 2. El nacimiento
 
-El Decreto 1096, firmado el 14 de junio de 1985, creó el austral a razón de "UN (1) AUSTRAL equivalente a Mil (1.000) Pesos Argentinos" desde el día siguiente, y dispuso el cese del curso legal del peso ley 18.188 y del peso argentino, cuyos billetes y monedas pasaron a valer su equivalente en la moneda nueva [F-0842]. El Banco Central transcribió el decreto en su Comunicación "A" 674, del mismo 15 de junio [F-0842]. Un artículo del decreto, el 13, fijó un límite que iba a pesar sobre las monedas chicas: no se computaban las fracciones menores a medio centavo de austral [F-0842]. El medio centavo quedó así como la unidad mínima de cuenta del sistema. El catálogo de Gancedo, de 2005, cita este decreto y su vigencia del 15 de junio en la ficha del medio centavo [F-0134 · a confirmar: catálogo].
+El Decreto 1096, firmado el 14 de junio de 1985, creó el austral a razón de "UN (1) AUSTRAL equivalente a Mil (1.000) Pesos Argentinos" desde el día siguiente, y dispuso el cese del curso legal del peso ley 18.188 y del peso argentino, cuyos billetes y monedas pasaron a valer su equivalente en la moneda nueva [F-0842]. El Banco Central transcribió el decreto en su Comunicación "A" 674, del mismo 15 de junio [F-0842]. Un artículo del decreto, el 13, fijó que no se computaban las fracciones menores a medio centavo de austral [F-0842]. El medio centavo quedó así como la unidad mínima de cuenta del sistema. El catálogo de Gancedo, de 2005, cita este decreto y su vigencia del 15 de junio en la ficha del medio centavo [F-0134 · a confirmar: catálogo].
 
-La equivalencia tuvo una consecuencia práctica inmediata. Un centavo de austral valía diez pesos argentinos, de modo que las monedas de 5, 10 y 50 pesos argentinos acuñadas en 1984 y 1985 equivalían exactamente a medio, uno y cinco centavos de la unidad nueva. El Banco Central las dejó circular: la Comunicación "A" 768 mantuvo el curso legal de las monedas "de igual equivalencia" de la línea pesos argentinos [F-0860], y los textos ordenados de 1989 todavía repetían que conservaban su curso legal por su equivalente en australes [F-0840, F-0861].
+La equivalencia tuvo una consecuencia práctica inmediata. Un centavo de austral valía diez pesos argentinos, de modo que las monedas de 5, 10 y 50 pesos argentinos equivalían exactamente a medio, uno y cinco centavos de la unidad nueva. El Banco Central las dejó circular: la Comunicación "A" 768 mantuvo el curso legal de las monedas "de igual equivalencia" de la línea pesos argentinos [F-0860], y los textos ordenados de 1989 todavía repetían que conservaban su curso legal por su equivalente en australes [F-0840, F-0861].
 
-El 29 de julio de 1985 el Banco Central emitió la Comunicación "A" 730, la circular de circulación monetaria número 1-16, titulada "Línea monetaria Austral (A)" [F-0862]. Su texto no se ha podido leer todavía, pero por su título sería la que presentó el conjunto de billetes y monedas de la unidad nueva.
+El 29 de julio de 1985 el Banco Central emitió la Comunicación "A" 730, la circular de circulación monetaria número 1-16, titulada "Línea monetaria Austral (A)" [F-0862]. Su texto no se ha podido leer todavía.
 
 ## 3. El diseño
 
 Las tres monedas más chicas se dieron a conocer el 19 de septiembre de 1985 con la Comunicación "A" 768, firmada por Roberto C. Riccardi, Gerente del Tesoro, y Germán R. Pampillo, Subgerente General del Banco Central [F-0860]. Cada una llevaba un animal de la fauna argentina: el medio centavo, un hornero; el centavo, un ñandú; los cinco centavos, un puma. La leyenda "República Argentina" iba en el anverso [F-0860]. Los catálogos las llaman "El Hornero", "El Ñandú" y "El Puma" [F-0134 · a confirmar: catálogo].
 
-La elección de animales tenía un antecedente. Según una historia de la moneda metálica argentina publicada en la web, artistas del Banco Central habían diseñado para el peso argentino una serie con fauna autóctona que se dejó de lado en favor de la cabeza de la Libertad de Oudiné, y las monedas de austral de medio, uno y cinco centavos tomaron "la iconografía faunística propuesta anteriormente" [F-0844 · a confirmar: fuente única]. Ninguna fuente leída nombra a esos artistas, ni al grabador que abrió los cuños del hornero, el ñandú y el puma.
+La elección de animales tenía un antecedente. Según una historia de la moneda metálica argentina publicada en la web, artistas del Banco Central habían diseñado para el peso argentino una serie con fauna autóctona que se dejó de lado, porque los centavos de 1983 repitieron la cabeza de la Libertad de Oudiné, y las monedas de austral de medio, uno y cinco centavos tomaron "la iconografía faunística propuesta anteriormente" [F-0844 · a confirmar: fuente única]. Ninguna fuente leída nombra a esos artistas, ni al grabador que abrió los cuños del hornero, el ñandú y el puma.
 
-Las otras dos piezas se anunciaron el 10 de octubre de 1985, con la Comunicación "A" 783, titulada "Emisión de monedas de 10 y 50 centavos" [F-0862]. Tampoco su texto se pudo leer, de modo que la descripción oficial de esos dos valores sigue faltando. Los catálogos, una página de coleccionistas y un foro coinciden en lo que muestran: el 10 centavos lleva el Escudo Nacional y el 50 centavos, la cabeza de la Libertad con gorro frigio del grabador francés Eugène Oudiné [F-0134, F-0240, F-0874, F-0877 · probable]. Un usuario de un foro resumió el conjunto con una frase justa: los cinco diseños, "aunque no demasiado complejos, fueron todos diferentes" [F-0874 · probable].
+Las otras dos piezas se anunciaron el 10 de octubre de 1985, con la Comunicación "A" 783, titulada "Emisión de monedas de 10 y 50 centavos" [F-0862]. Tampoco su texto se pudo leer, de modo que la descripción oficial de esos dos valores sigue faltando. Los catálogos, una página de coleccionistas y un foro coinciden en lo que muestran: el 10 centavos lleva el Escudo Nacional y el 50 centavos, la cabeza de la Libertad con gorro frigio de Eugène Oudiné [F-0134, F-0240, F-0874, F-0877 · probable]. Un usuario de un foro resumió el conjunto: los cinco diseños, "aunque no demasiado complejos, fueron todos diferentes" [F-0874 · a confirmar].
 
 La forma separaba las dos familias. Las de medio, uno y cinco centavos eran circulares y las de diez y cincuenta, dodecagonales, es decir, de doce lados, como lo describe el texto ordenado del Banco Central de noviembre de 1989 [F-0861].
 
@@ -239,23 +240,23 @@ El índice de esta base nombra a la serie "fauna y próceres". Lo hallado no lo 
 
 ## 4. La fabricación y la acuñación, año por año
 
-Las cinco monedas son de cobre-aluminio en proporción 92/8, según el Banco Central: la "A" 768 lo dice de las tres chicas [F-0860], la "A" 1523, de agosto de 1989, lo repite [F-0840] y la "A" 1562, de noviembre de 1989, firmada por Juan C. Domínguez y Roberto C. Riccardi, lo extiende a las cinco, "en cospeles de cobre-aluminio (92/8)" [F-0861]; la "A" 1757, de noviembre de 1990, dice lo mismo [F-0867]. Los catálogos y los coleccionistas llaman a esa aleación "latón", "bronce de aluminio" o "bronce y aluminio" [F-0868, F-0134, F-0877 · a confirmar], nombres distintos para un mismo metal amarillo. Ninguna fuente dice quién proveyó los cospeles, con qué máquinas se acuñó ni cuánto costó; los catálogos atribuyen la acuñación a la Casa de Moneda de Buenos Aires [F-0240, F-0868 · a confirmar: sin fuente oficial].
+Las cinco monedas son de cobre-aluminio en proporción 92/8, según el Banco Central: la "A" 768 lo dice de las tres chicas [F-0860], la "A" 1523, de agosto de 1989, lo repite [F-0840] y la "A" 1562, de noviembre de 1989, firmada por Juan C. Domínguez y Roberto C. Riccardi, lo extiende a las cinco, "en cospeles de cobre-aluminio (92/8)" [F-0861]; la "A" 1757, de noviembre de 1990, dice lo mismo [F-0867]. Los catálogos y los coleccionistas llaman a esa aleación "latón", "bronce de aluminio" o "bronce y aluminio" [F-0868, F-0134, F-0877 · pista], nombres distintos para un mismo metal. Ninguna fuente dice quién proveyó los cospeles, con qué máquinas se acuñó ni cuánto costó; los catálogos dan la ceca como "Argentina" o Buenos Aires [F-0240, F-0868 · a confirmar: sin fuente oficial].
 
-La ficha oficial de las tres chicas da canto liso, 1,5 milímetros de espesor y diámetros de 19,5 milímetros para el medio centavo, 20,5 para el centavo y 23 para los cinco centavos [F-0860]. Esos diámetros son los mismos que los catálogos dan a las monedas de 5, 10 y 50 pesos argentinos, que valían lo mismo y que también figuran como de cobre-aluminio 92/8 [F-0134, F-0240 · a confirmar].
+La ficha oficial de las tres chicas da canto liso, 1,5 milímetros de espesor y diámetros de 19,5 milímetros para el medio centavo, 20,5 para el centavo y 23 para los cinco centavos [F-0860]. Esos diámetros son, con una décima de diferencia en el de 10 pesos (20,5 o 20,6), los que los catálogos dan a las monedas de 5, 10 y 50 pesos argentinos, que valían lo mismo y que también figuran como de cobre-aluminio 92/8 [F-0134, F-0240 · a confirmar].
 
 > **Supuesto.** Las monedas de 5, 10 y 50 pesos argentinos y las de ½, 1 y 5 centavos de austral se habrían acuñado sobre los mismos discos de metal. Se apoya en que tenían el mismo valor, el mismo metal y los mismos diámetros, uno oficial y otro de catálogo [F-0860, F-0134, F-0240]. Para confirmarlo haría falta una fuente de la Casa de Moneda o la medición de piezas de ambas líneas.
 
-El Banco Central no publicó el peso. Los catálogos de Gancedo (2005) y de Aguirre Horn dan 3,6 gramos al medio centavo, 4 al centavo, 5 a los cinco centavos, 4,5 a los diez y 5,4 a los cincuenta [F-0134, F-0240 · a confirmar]. Para el diez y el cincuenta centavos, que no tienen ficha oficial leída, dan diámetros de 21,5 o 21,7 milímetros y de 24 a 24,6 milímetros, con canto liso [F-0134, F-0240, F-0868 · a confirmar].
+No se halló un peso oficial. Los catálogos de Gancedo (2005) y de Aguirre Horn dan 3,6 gramos al medio centavo, 4 al centavo, 5 a los cinco centavos, 4,5 a los diez y 5,4 a los cincuenta [F-0134, F-0240 · a confirmar]. Para el diez y el cincuenta centavos, que no tienen ficha oficial leída, dan diámetros de 21,5 o 21,7 milímetros y de 24 a 24,6 milímetros [F-0134, F-0240, F-0868, F-0877 · a confirmar], con espesores de 1,668 milímetros para el diez y de 1,62 a 1,9 para el cincuenta [F-0134, F-0868 · a confirmar], y canto liso [F-0134, F-0240, F-0877 · probable]. Otras fuentes dan al medio centavo 19,6 milímetros, o 3,63 gramos y 18 milímetros, y al centavo 20,6 o 20,64, y al cinco centavos 23,1 [F-0240, F-0875, F-0868, F-0869 · a confirmar].
 
 Las cantidades acuñadas tampoco tienen fuente oficial. Gancedo dice haber tomado los datos de emisión de la Sección Emisión del Banco Central, pero no atribuye cada cifra [F-0134], y Aguirre Horn trae casi las mismas cifras sin fuente propia [F-0240]. Todas se cuentan aquí como datos a confirmar.
 
-**1985.** Fue el único año con los cinco valores. Las tres monedas de fauna salieron a la calle el 23 de septiembre y las de diez y cincuenta centavos, el 14 de octubre [F-0257]. Según los dos catálogos se acuñaron 7.915.129 medios centavos, 76.081.568 centavos, 36.924.469 piezas de cinco centavos, 23.268.000 de diez y 13.884.000 de cincuenta [F-0134, F-0240 · a confirmar: sin fuente oficial]. El medio centavo no volvió a acuñarse: los catálogos y los coleccionistas lo dan solo con fecha 1985 [F-0134, F-0240, F-0874 · probable].
+**1985.** Fue el único año con los cinco valores. Las tres monedas de fauna salieron a la calle el 23 de septiembre y las de diez y cincuenta centavos, el 14 de octubre [F-0257]. Según los dos catálogos se acuñaron 7.915.129 medios centavos (un foro habla de unos 7,5 millones [F-0875 · a confirmar]), 76.081.568 centavos, 36.924.469 piezas de cinco centavos, 23.268.000 de diez y 13.884.000 de cincuenta [F-0134, F-0240 · a confirmar: sin fuente oficial]. El medio centavo no volvió a acuñarse: los catálogos y los coleccionistas lo dan solo con fecha 1985 [F-0134, F-0240, F-0874 · probable].
 
 > **Supuesto.** El medio centavo se habría dejado de acuñar porque la inflación lo volvió inútil enseguida y porque las monedas de 5 pesos argentinos, que seguían en curso, ya cubrían ese valor [F-0860]. Se apoya en que es el único valor con un solo año [F-0134, F-0240]. Haría falta una fuente del Banco Central.
 
-**1986.** Fue el año de las tiradas grandes y del aligeramiento. Los catálogos dan 118.934.000 centavos, 66.414.000 piezas de cinco centavos, 158.427.000 de diez y 56.073.902 o 59.073.902 de cincuenta, según el catálogo [F-0134, F-0240 · a confirmar]. Durante ese año, el centavo pasó de 4 a 3,2 gramos y los cinco centavos, de 5 a 4 [F-0134, F-0240, F-0868 · a confirmar: solo catálogos, que coinciden]. Numista separa los dos pesos como tipos distintos (KM 96.1 y 96.2 para el centavo, KM 97.1 y 97.2 para los cinco centavos) [F-0868 · pista], y la guía de precios de NGC tiene una ficha propia para el centavo "KM 96.2 1986-1987" [F-0870 · probable: solo el título]. Ninguna comunicación del Banco Central de 1986 a 1988 emite monedas nuevas ni cambia las existentes [F-0862 · probable], y la de 1989 mantiene el metal 92/8 [F-0861].
+**1986.** Fue el año del aligeramiento. Los catálogos dan 118.934.000 centavos, 66.414.000 piezas de cinco centavos, 158.427.000 de diez y 56.073.902 o 59.073.902 de cincuenta, según el catálogo [F-0134, F-0240 · a confirmar]. Durante ese año, el centavo pasó de 4 a 3,2 gramos y los cinco centavos, de 5 a 4 [F-0134, F-0240, F-0868 · a confirmar: solo catálogos, que coinciden]. Numista separa los dos pesos como tipos distintos (KM 96.1 y 96.2 para el centavo, KM 97.1 y 97.2 para los cinco centavos) [F-0868 · pista], y la guía de precios de NGC tiene una ficha propia para el centavo "KM 96.2 1986-1987" [F-0870 · probable: solo el título]. Ninguna comunicación del Banco Central de 1986 a 1988 emite monedas nuevas ni cambia las existentes [F-0862 · probable], y la de 1989 mantiene el metal 92/8 [F-0861].
 
-> **Supuesto.** El aligeramiento de 1986 habría sido un cospel más delgado del mismo metal, para abaratar piezas que la inflación desvalorizaba. Se apoya en que el metal oficial siguió siendo el mismo [F-0861], en que no hay comunicación que lo cambie [F-0862] y en que Numista da al centavo liviano 1,6 milímetros de espesor frente a 1,8 del pesado [F-0868]. Para confirmarlo haría falta la Memoria del Banco Central de 1986 o un documento de la Casa de Moneda.
+> **Supuesto.** El aligeramiento de 1986 habría sido un cospel más delgado del mismo metal, para abaratar piezas que la inflación desvalorizaba. Se apoya en que el metal oficial siguió siendo el mismo [F-0861], en que no hay comunicación que lo cambie [F-0862] y en que Numista da al centavo liviano 1,6 milímetros de espesor frente a 1,8 del pesado, y 1,8 al cinco centavos liviano [F-0868]. Para confirmarlo haría falta la Memoria del Banco Central de 1986 o un documento de la Casa de Moneda.
 
 Los catálogos no coinciden en dónde ponen los 118.934.000 centavos de 1986: Gancedo los asigna al tipo de 3,2 gramos y Aguirre Horn, al de 4 gramos, con el de 3,2 incluido en esa cifra [F-0134, F-0240 · a confirmar]. Lo mismo pasa con los cinco centavos, donde los dos registran una variante de 4 gramos sin cifra propia [F-0134, F-0240].
 
@@ -265,9 +266,11 @@ Los catálogos no coinciden en dónde ponen los 118.934.000 centavos de 1986: Ga
 
 **1988.** Último año de la serie, con tres valores: 23.889.410 o 23.895.700 piezas de cinco centavos, 173.998.471 o 174.003.000 de diez y 62.386.246 o 61.888.088 de cincuenta, según el catálogo [F-0134, F-0240 · a confirmar].
 
-En total, los catálogos suman dieciséis combinaciones de valor y año [F-0134, F-0240 · probable] y, con las cifras de Aguirre Horn, unos 1.213 millones de monedas en cuatro años.
+En total, los catálogos suman dieciséis combinaciones de valor y año [F-0134, F-0240 · a confirmar] y no registran sets, blísters ni carteras oficiales.
 
-> **Supuesto.** El rango CJ 381–396 del catálogo de referencia del mercado tiene dieciséis números, uno por cada combinación de valor y año; los tipos livianos de 1986 llevarían subnúmeros (Numista cita un CJ 390.2 para el cinco centavos liviano) [F-0868]. Se apoya solo en el conteo. Haría falta consultar el Janson.
+> **Supuesto.** Con las cifras de Aguirre Horn, la serie sumaría unos 1.213 millones de monedas en cuatro años [F-0240]. Es una suma propia sobre cifras de catálogo; haría falta la cifra oficial de cada año.
+
+> **Supuesto.** El rango CJ 381–396 del catálogo de referencia del mercado, que da el índice de esta base, tiene dieciséis números, uno por cada combinación de valor y año; los tipos livianos de 1986 llevarían subnúmeros (Numista cita un CJ 390.2 para el cinco centavos liviano y CJ 381–384 para el cincuenta) [F-0868]. Se apoya solo en el conteo. Haría falta consultar el Janson.
 
 ## 5. La moneda en la calle
 
@@ -275,13 +278,13 @@ Las cinco monedas circularon junto con las de 5, 10 y 50 pesos argentinos, que v
 
 No se ha hallado prensa de 1985 a 1988 que cuente cómo las recibió el público. Lo más cercano a una voz de la calle es una broma de un foro de 2012, según la cual la gente se enojaba al recibir medios centavos y los tiraba [F-0875 · a confirmar: anécdota sin fecha ni lugar]. Gancedo agrega que al medio centavo se lo llamaba "cariñosamente" "El Hornero" [F-0134 · a confirmar].
 
-En noviembre de 1989 y de 1990, el texto ordenado del Banco Central todavía describía las cinco monedas como parte del circulante, junto a las nuevas monedas de 1, 5 y 10 australes, de aluminio-magnesio [F-0861, F-0867]. Ese año habían empezado a salir esas monedas de australes enteros: la de 1 austral en marzo, la de 5 en mayo y la de 10 en junio de 1989 [F-0862].
+En noviembre de 1989 y de 1990, el texto ordenado del Banco Central todavía describía las cinco monedas como parte del circulante, junto a las nuevas monedas de 1, 5 y 10 australes, de aluminio-magnesio 96/4 [F-0861, F-0867]. Esas monedas de australes enteros se habían anunciado en 1989, con las comunicaciones "A" 1380 (22 de marzo, 1 austral), "A" 1428 (19 de mayo, 5 australes) y "A" 1468 (23 de junio, 10 australes), y salieron el 27 de marzo, el 22 de mayo y el 26 de junio [F-0862, F-0257]. En 1990 llegaron las de 500, 100 y 1.000 australes ("A" 1755 y 1781) [F-0862]. La "A" 1523, de agosto de 1989, firmada por José J. López y Roberto C. Riccardi, ya repetía la vigencia de las monedas de pesos argentinos [F-0840].
 
 ## 6. El destino
 
 El 20 de diciembre de 1991, el Banco Central emitió la Comunicación "A" 1914, la circular de circulación monetaria 1-53, que dispuso el cese del curso legal de las monedas de la línea austral menores a 50 australes y del billete de 50 australes [F-0862 · el objeto, según el título leído por resumen]. Las cinco monedas de esta serie dejaron de valer el 31 de diciembre de 1991 y quedaron desmonetizadas el 1 de marzo de 1992 [F-0257]. No se ha encontrado la norma que fija esta última fecha: en el índice de comunicaciones de 1989 a 1992 no figura una circular titulada como desmonetización de monedas [F-0862].
 
-El cese llegó al día anterior al comienzo del peso convertible. El Decreto 2128, del 10 de octubre de 1991, firmado por Carlos Menem y Domingo Cavallo, había fijado el peso desde el 1 de enero de 1992 a razón de 10.000 australes por peso [F-0843]. A esa equivalencia, un peso de 1992 valía un millón de centavos de austral.
+El cese llegó el día anterior al comienzo del peso convertible. El Decreto 2128, del 10 de octubre de 1991, firmado por Carlos Menem y Domingo Cavallo, había fijado el peso desde el 1 de enero de 1992 a razón de 10.000 australes por peso [F-0843]. A esa equivalencia, un peso de 1992 valía un millón de centavos de austral. Ni ese decreto ni la "A" 1915, del 24 de diciembre de 1991, firmada por Ruben O. Berti y Jorge Rodríguez para la línea del peso, tratan estas monedas [F-0843, F-0858].
 
 > **Supuesto.** El cese de todas las monedas de austral menores a 50 australes en un mismo acto, el último día de 1991, se habría pensado para limpiar el circulante antes del paso al peso. Se apoya en las fechas de la "A" 1914 y del Decreto 2128 [F-0862, F-0843].
 
@@ -289,19 +292,19 @@ No hay datos de retiros por cantidad, canjes ni fundiciones.
 
 ## 7. La vida posterior
 
-No se ha encontrado nada sobre existencias guardadas, ventas oficiales, lotes aparecidos o colecciones célebres. El austral en sí quedó en la memoria como la moneda de la hiperinflación: una nota de La Nación de 2010 recuerda que tuvo 11 monedas y 12 billetes y que se extinguió en 1992 con la Convertibilidad [F-0852 · probable].
+No se ha encontrado nada sobre existencias guardadas, ventas oficiales, lotes aparecidos o colecciones célebres. Una nota de La Nación de 2010 recuerda que tuvo 11 monedas y 12 billetes y que se extinguió en 1992 con la Convertibilidad [F-0852 · probable].
 
 ## 8. La moneda hoy
 
-Según los catálogos, el medio centavo es la pieza de menor tirada y la única de un solo año, y Aguirre Horn le asigna una rareza "R1" [F-0134, F-0240 · a confirmar]. Dos notas de divulgación, de El Cronista en 2023 y de Diario Uno en 2025, lo presentan como una moneda "muy buscada" por los coleccionistas, sin dar precio, tirada ni variante [F-0872, F-0873 · a confirmar]. En un foro, un coleccionista contó en 2012 que era difícil de conseguir en Santa Fe [F-0875 · a confirmar], y un blog lo llama una rareza acuñada en poca cantidad [F-0876 · a confirmar], lo que choca con los casi ocho millones que dan los catálogos. Entre los cincuenta centavos, la fecha de menor tirada es 1985 [F-0134, F-0240, F-0868 · a confirmar].
+Según los catálogos, el medio centavo es la pieza de menor tirada y la única de un solo año, aunque Aguirre Horn le asigna una rareza "R1", el grado más común de su escala [F-0134, F-0240 · a confirmar]. Dos notas de divulgación, de El Cronista en 2023 y de Diario Uno en 2025, lo presentan como una moneda "muy buscada" por los coleccionistas, sin dar precio, tirada ni variante [F-0872, F-0873 · a confirmar]. En un foro, un coleccionista contó en 2012 que era difícil de conseguir en Santa Fe [F-0875 · a confirmar], y un blog lo llama una rareza acuñada en poca cantidad [F-0876 · a confirmar], lo que choca con los casi ocho millones que dan los catálogos. Entre los cincuenta centavos, la fecha de menor tirada es 1985 [F-0134, F-0240, F-0868 · a confirmar].
 
-No se hallaron resultados de subasta, poblaciones de NGC o PCGS ni ejemplares notables. Hay ofertas sueltas, como un diez centavos de 1987 en todocolección [F-0871], y lotes en Mercado Libre que no se leyeron.
+No se hallaron resultados de subasta, poblaciones de NGC o PCGS ni ejemplares notables. Hay ofertas sueltas, como un diez centavos de 1987 en todocolección [F-0871], y lotes y avisos de "monedas australes error" en Mercado Libre que no se leyeron.
 
 ## 9. Variantes, errores, pruebas y falsificaciones
 
-La variante mejor documentada es la del peso: el centavo de 4 y de 3,2 gramos y el cinco centavos de 5 y de 4 gramos, ambos en 1986 [F-0134, F-0240, F-0868, F-0869 · a confirmar]. Según los usuarios de Numista, el centavo pesado mide 1,8 milímetros de espesor y el liviano, 1,6 [F-0868 · a confirmar]; la balanza es la forma más segura de separarlos.
+La variante mejor documentada es la del peso: el centavo de 4 y de 3,2 gramos y el cinco centavos de 5 y de 4 gramos, ambos en 1986 [F-0134, F-0240, F-0868, F-0869 · a confirmar]. Según los usuarios de Numista, el centavo pesado mide 1,8 milímetros de espesor y el liviano, 1,6 [F-0868 · a confirmar]; el peso es lo que los distingue en los catálogos.
 
-Gancedo registra cinco variantes de cuño del medio centavo de 1985: letras finas o gruesas en la "R" de "Argentina", letras gruesas, la "C" de "centavo" gruesa o fina, y un apóstrofo sobre la "R" de "República", que el catálogo trata como curiosidad [F-0134 · a confirmar].
+Gancedo registra cinco variantes de cuño del medio centavo de 1985: letras finas o gruesas en la "R" de "Argentina", letras gruesas, la "C" de "centavo" gruesa o fina, y un apóstrofo sobre la "R" de "República" [F-0134 · a confirmar].
 
 Las pruebas son las de alpaca de 1987 ya contadas: las 5.000 piezas de Gancedo y los dos ensayos del museo del Banco Central [F-0134 · a confirmar; F-0231]. No se documentaron errores de acuñación ni falsificaciones.
 
@@ -311,9 +314,9 @@ Ninguna fuente describe los puntos de desgaste de estas monedas ni sus problemas
 
 ## 11. Curiosidades
 
-Según un foro, que cita otra página, el hornero del medio centavo fue elegido ave nacional en una encuesta escolar de 1927 con más de diez mil votos [F-0875 · a confirmar]. Un blog dedicado a la moneda del ñandú agrega que los gauchos lo cazaban con boleadoras, que sus plumas servían de plumero y que es el macho el que incuba [F-0876 · a confirmar].
+Según un foro, que cita otra página, el hornero del medio centavo fue elegido ave nacional en una encuesta escolar de 1927 con más de diez mil votos [F-0875 · a confirmar]. Un blog de coleccionista agrega, sobre el ñandú del centavo, que los gauchos lo cazaban con boleadoras, que sus plumas servían de plumero y que es el macho el que incuba [F-0876 · a confirmar].
 
-Las dos notas de divulgación que celebran el medio centavo le dan 16 milímetros de diámetro, cuando la comunicación oficial dice 19,5 [F-0872, F-0873, F-0860]; El Cronista, además, confunde qué va en cada cara [F-0872]. Un foro le asigna el número KM#70 [F-0875 · pista], distinto del KM 95 que usan otros catálogos [F-0868 · pista].
+Las dos notas de divulgación que celebran el medio centavo le dan 16 milímetros de diámetro, cuando la comunicación oficial dice 19,5 [F-0872, F-0873, F-0860]; El Cronista, además, confunde qué va en cada cara [F-0872]. Un foro le asigna el número KM#70 [F-0875 · pista], que no encaja en la numeración KM 96 a 99 que Numista da a los otros valores [F-0868 · pista].
 
 El nombre con que esta base ordena la serie, "fauna y próceres", no coincide con las monedas: no hay próceres, sino un escudo y una Libertad. Un usuario de un foro resumió el estado de su colección de esta línea con una frase corta: "Me faltan casi todas" [F-0874].
 
