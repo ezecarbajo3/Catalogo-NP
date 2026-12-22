@@ -311,6 +311,8 @@ Formato de cada entrada:
 - Revisión 2026-11-28 (serie 14, investigación 1; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, citas literales de ≤125 caracteres, páginas impresas "N de 21"): p. 15: "El 15 de mayo de 1942 el Poder Ejecutivo Nacional dictó el Decreto N° 119.976"; "una aleación de 920 partes de cobre y 80 partes de aluminio"; considerandos: "la imposibilidad de obtener nuevas provisiones de cospeles en el exterior" (y, en paráfrasis, que tampoco podían fabricarse en el país en cuproníquel); antes, el BCRA había propuesto un "programa de emergencia" con billetes de 50 c y monedas de 5, 10 y 20 c; Libertad "diseñada originariamente para un ensayo de 50 centavos que no llegó a emitirse", "una cabeza de la Libertad más convencional y moderna, obra del escultor francés Lucien Bazor"; "El busto fue acompañado por la palabra LIBERTAD, una rama de laurel y la fecha en el exergo"; "mientras el reverso (de escaso valor artístico) mostraba el valor grande entre dos líneas verticales", "flanqueado por una espiga de trigo y una cabeza de toro". p. 16: los cuños "habían sido confeccionados en la Monnaie de París" y, "transportados en el vapor 'Cabo de Hornos' llegaron al país en setiembre de 1941"; no fueron a depósito: la cabeza de Bazor "se difundió a través de las emisiones corrientes de 5, 10 y 20 centavos desde 1942"; nota 20: Memoria Anual del BCRA, Octavo Ejercicio 1942, p. 83: "El empleo del níquel en la industria bélica hacía imposible obtener del extranjero la provisión de cospeles"; "Era necesario recurrir a discos que pudieran fabricarse en el país con metales que hubiera en existencia". p. 12: modelos del 50 c "aprobados el 11 de setiembre" (1940, por el orden del relato) "y se telegrafió a Francia"; p. 13: "serios entorpecimientos y tardanzas por la guerra". p. 14: el ensayo de 50 c de Bazor, remitido por la Monnaie de Paris el 26/09/1940, fue rechazado por el BCRA, y el Decreto 76.714 (12/11/1940) dispuso que la Casa de Moneda adaptara los diseños de 5, 10 y 20 c: "formará con ellas un sistema de acuñación en serie"; el 50 c de 1941 se acuñó desde el 10/01/1941 con elementos hechos por la Casa de Moneda adaptando esos diseños (paráfrasis del lector). p. 17: Cunietti-Ferrando, diseñada para un 50 c "que no llegó a acuñarse"; p. 18: conjetura del autor de que Bazor se basó en el busto de los 5 francos franceses de 1933; "Imagen 11. KM#40, 5 centavos 1950". No da fecha de fin del tipo ni menciona la San Martín de 1950. Usada también en serie 14.
 - Revisión 2026-11-30 (serie 16, investigación 1; agentes de la ronda 1 y 2, por resumen): no menciona las monedas de 1957–1962; la Libertad de Oudiné tuvo "más de cuatro décadas de vigencia" hasta su reemplazo por la de Bazor en 1942. Constancia para la serie 16.
 - Nota 2026-12-18 (serie 21, investigación 2, agente de nivel 2, por resumen): la Libertad con gorro frigio modelada por Lucien Bazor, con cuños de la Monnaie de Paris llegados en 1941, "se difundió a través de las emisiones corrientes de 5, 10 y 20 centavos desde 1942"; el PDF no menciona las monedas de 1957–1962 ni las de 1970–1976. Usada en serie 21 solo como pista.
+- Revisión 2026-12-22 (serie 26, revisión; agente de nivel 2, por resumen): Oudiné, grabador francés nacido en 1810, Premio de Roma de grabado de medallas en 1831; autor de la Libertad de las monedas de la Ley 1130 (1881), contratado después de la muerte de Barré (1878); ese diseño se usó hasta 1942. No menciona el 50 c de austral.
+- Usada también en: serie 26 (biografía de Oudiné)
 
 ### F-0025
 - Título: Unidad monetaria, vertebración territorial y conformación nacional: el caso de la República Argentina — Anales de Historia Contemporánea 20 (2004), pp. 439–461
@@ -1471,6 +1473,7 @@ Formato de cada entrada:
 
 - Revisión 2026-12-21 (serie 25, revisión; dos agentes, caracteres 0–100.000 y 100.000–final de ≈285.000, por resumen, no literal; el PDF volvió a abrirse desde un resultado de búsqueda): capítulo del peso argentino. Tiradas iguales a las de F-0240 en las diez combinaciones (1 peso 184.691.379; 5 pesos 11.205.971 y 14.617.609) y 50 pesos 1985 "3.300.000" más 500 de "fondo espejo". Metal de los centavos "Al 96 / Mn 4" según la lectura (¿Mg?); 1 c 1,097 g, 18 mm, 1,098 mm (la misma lectura da también 1,229 g, 19 mm y 1,6 mm); 5 c 1,229 g, 19 mm, 1,6 mm; 10 c 1,670 g, "2,1" (21) mm, 1,995 mm; 50 c 1,518 g, 20 mm, 1,986 mm (10 y 50 c parecen invertidos); 1 peso aluminio, 2,22 g, 23 mm, 2,245 mm; 5 pesos 1984 Cu 92 / Al 8, 3,630 g, 19,5 mm, 1,710 mm; 10 pesos bronce-aluminio, 3,930 g, 20,5 mm, 1,97 mm; 50 pesos bronce-aluminio, 5 g, 23 mm, 1,5 mm, canto "estriado" en una lectura y "liso" en otra. Variantes: 1 peso 1984 "con ventanas" y "sin ventanas" en el Congreso; 5 pesos 1985 con diferencias en el Cabildo y en las letras "AR", fecha gruesa o fina; 10 pesos 1984 fecha fina o gruesa. Libertad de "André Oudiné"; ningún grabador para 1983–1985; Nicastro solo en 1996, 1997 y 2000. Una lectura de los primeros 100.000 caracteres trae que a Carlos Rodríguez Dufour "le debemos el diseño de la mayoría de las monedas desde 1978" (la otra lectura no la halló en el tramo posterior). Sin ensayos de 1983–1987 en el tramo leído. A Rodríguez Dufour le atribuye piezas de 1991 en adelante (1.000 australes Iberoamericana 1991; Constitución 1994; ONU 1995; UNICEF 1996; voto femenino 1997; Güemes y San Martín 2000; 25 pesos Doma Criolla 2000; Urquiza 2001; Eva Perón 2002). Solo pista. Usada también en serie 25.
 - Nota 2026-12-22 (serie 26, investigación 2; dos agentes, por resumen, caracteres 0–285.000): centavos de austral: "c) 5.000 piezas, metal alpaca. No salieron a circulación." (sin peso); 1 c 1986 "118.934.000" sin peso en la fila y una nota "c) Tiene un peso menor 3,2 g" de fila incierta; 1 c: "Peso: 4 g. y 3,2 g. Módulo 20,5 mm… Espesor 1,407 mm"; 1 c 1987 "87.314.996 peso 3,2 g."; 5 c 1986 "66.414.000 peso 5 g." con "a)1986 Peso 4 g."; 5 c 1987 "56.181.021 peso 4 g."; 5 c 1988 23.889.410; 10 c 1988 173.998.471; 50 c 1986 56.073.902; 50 c 1988 62.386.246; ½ c 7.915.129, 3,6 g, 19,5 mm, 1,763 mm, "Comienzo de la fauna en nuestra amonedación"; 50 c "busto de la Libertad, diseñada por el artista Francés Oudiné", ficha en bronce de aluminio bajo un encabezado "MONEDAS DE ALUMINIO al MANGANESO"; ceca "C. M. R. A." (50 c: "Casa de Moneda de la Nación Argentina"); variantes: ½ c a–e, 1 c 1985 a y b (posición de "CE" y "C"), 5 c 1985 A y B (imágenes), 10 c 1985 "Fecha con defectos en la acuñación" y 1986–88 fecha fina o gruesa (no variantes de cuño), 50 c ninguna; desmonetización 1/3/1992. Notas finales (p. 191): agradece "su cooperación a la Sección de Emisión"; p. 184, trabajo del autor "Variantes de cuño de Medio Centavo Línea Austral 1985"; p. 181, "El Hornero".
+- Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, tercera lectura por resumen del texto extraído, tramo 100.000–200.000): mismas tiradas de la línea austral; en la ficha del 1 c el texto sale desordenado (letras de notas antes del encabezado, notas entre filas). El extractor ubica "c) Tiene un peso menor 3,2 g" junto a 1986 y "c) 5.000 piezas, metal alpaca. No salieron a circulación." junto a 1987; notas a) "La letra CE de centavos en línea, caída con respecto a las otras" y b) "La letra C más caída que la letra E de centavo" (1985, repetidas en 1986 y 1987). Asignación verosímil, no probada: hace falta ver la página como imagen.
 
 ### F-0135
 - Título: Eliasberg Prices Stun Numismatic World (22/04/2005)
@@ -2549,6 +2552,7 @@ Formato de cada entrada:
 - Revisión 2026-12-20 (serie 24, revisión; agente de la ronda 2, caracteres 300.000–500.000, por resumen): ninguna ficha de 1976–1981 (sin 20, 50 ni 100 pesos, San Martín, Conquista del Desierto, acero ni laurel); la última pieza de la línea es un peso de 1975. El texto introductorio dice que se acuñaron monedas "de 1, 5, 10, 50 y hasta 100 pesos Ley 18.188" y que el diseño pasó de la Libertad y el Sol de Mayo al busto de San Martín (paráfrasis). El lector corta en 500.000 caracteres. Usada también en serie 24.
 - Revisión 2026-12-21 (serie 25, investigación 1; tres agentes, caracteres 0–300.000, y sesión principal, 300.000–500.000, todo por resumen): ninguna ficha de ensayo o prueba fechada de 1982 a 1985 ni de la línea "peso argentino" · constancia. Las más cercanas son dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm (fichas 14–15, línea austral; clave para la serie 26). Usada también en serie 25.
 - Nota 2026-12-22 (serie 26, investigación 2; releída por la sesión principal y un agente, por resumen): fichas 14 y 15, "Australes", S. E. Casa de Moneda, 1987, alpaca, 4,6 g, 20,63 mm, canto liso; anverso ñandú y "REPUBLICA ARGENTINA"; reverso "1 / CENTAVO", símbolo del austral y año; observación "Ensayo para un posible diseño de moneda para la línea monetaria Austral"; estados "Excelente" (14) y "Muy Bueno" (15); alta 01/01/1995, motivo "Otros"; bóveda del Museo Janson; bibliografía: Janson 2020.
+- Revisión 2026-12-22 (serie 26, revisión; agente de mercado, por resumen): leídos los primeros 200.000 de unos 500.000 caracteres; en ese tramo no hay ensayos de ½, 5, 10 ni 50 centavos de austral; el resto no se leyó.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -2673,6 +2677,7 @@ Formato de cada entrada:
 - Usada también en serie 19 (2026-12-16).
 - Usada también en serie 20 (2026-12-17).
 - Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, caracteres 0–100.000, por resumen): capítulo "PESOS ARGENTINOS (1983–1985)". 1 c 19.959.318; 5 c 59.869.688; 10 c 307.512.776; 50 c 243.909.043 (1983; "700 Al + 300 Mg"; 1,1 / 1,2 / 1,5 / 1,7 g; 18 / 19 / 20 / 21 mm); 1 peso 1984 184.691.379 (2,2 g, 23 mm); 5 pesos 1984 11.205.971 y 1985 14.617.609 (920 Cu + 80 Al, 3,6 g, 19,5 mm); 10 pesos 1984 16.528.343 y 1985 9.898.717 (4 g, 20,6 mm); 50 pesos 1985 3.300.000 (5 g, 23 mm). Grabador Jorge Nicastro en el 1, el 10 y el 50 pesos. Todas R1, sin variantes; la bibliografía es general (Janson, Cohen, Gancedo, sitio del BCRA) y no se liga a ninguna cifra. Solo pista. Usada también en serie 25.
+- Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, dos lecturas por resumen con las mismas cifras): filas textuales de la línea austral, p. ej. "AU 1C 2A 1986 118.934.000 4 gr. R1", "AU 1C 2B 1986 Inc. 3,2 gr. R1", "AU 5C 4 1988 23.895.700 4 gr. R1", "AU 10C 4 1988 174.003.000 R1", "AU 50C 2 1986 59.073.902 R1", "AU 50C 4 1988 61.888.088 R1"; ½ c 19,6 mm y 3,6 g; 1 c 20,6 mm; 5 c 23,1 mm; 10 c 21,7 mm y 4,5 g; 50 c 24,6 mm y 5,4 g; todas "920 Cu + 80 Al", canto liso.
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -2879,6 +2884,7 @@ Formato de cada entrada:
 - Usada también en serie 24 (2026-12-20): emisión de 50 y 100 pesos 01/08/1978 (errata "01/0871978" en la del 100), cese 02/01/1984 y desmonetización 30/03/1984 (sobre la lectura del 2026-12-18).
 - Revisión 2026-12-20 (serie 24, revisión; sesión principal, por resumen, en la versión en inglés https://www.bcra.gob.ar/en/?page_id=47432): peso ley, billetes: 50 $, 15/03/1972 – 01/04/1981 – 01/04/1982; 100 $, 15/02/1971 – 01/04/1981 – 01/04/1982; 500 y 1.000 $, cese 02/04/1984, desmonetización 29/06/1984; 5.000 $, cese 02/04/1984, desmonetización 26/06/1984; 10.000 y 1.000.000 $, 19/07/1985 y 11/10/1985. Monedas de 1, 5, 10, 50 y 100 $: cese 02/01/1984, desmonetización 30/03/1984; emisión de 50 y 100, 01/08/1978 (la de 100, impresa "01/0871978").
 - Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 1 y sesión principal, por resumen con las filas): monedas del peso argentino (emisión / cese / desmonetización): 1 c 01/07/1983; 5, 10 y 50 c 01/06/1983; 1 $a 06/07/1984, todas 19/07/1985 y 11/10/1985; 5 y 10 $a 03/12/1984 y 50 $a 31/05/1985, las tres 31/07/1991 y 30/09/1991. Billetes: 1 $a 01/06/1983, 19/07/1985, 11/10/1985; 5, 10, 50 y 100 $a 01/06/1983, 31/05/1987, 01/12/1987. Monedas de austral: ½, 1 y 5 c 23/09/1985, 10 y 50 c 14/10/1985; cese 31/12/1991, desmonetización 01/03/1992. La página llama "Decreto PEN 22.707" a la Ley 22.707. Usada también en serie 25.
+- Revisión 2026-12-22 (serie 26, revisión; releída por la sesión principal, por resumen, copia guardada del 22/12/2026): tabla de monedas de la línea austral con encabezado "Denominación / Emisión / Cese curso legal / Desmonetización": ½, 1 y 5 c, 23/09/1985; 10 y 50 c, 14/10/1985; las cinco, cese 31/12/1991 y desmonetización 01/03/1992; A 1, 27/03/1989; A 5, 22/05/1989; A 10, 26/06/1989 (mismo cese y desmonetización); A 100 y A 1.000, 28/11/1990, y A 500, 01/11/1990 (cese 31/10/1993, desmonetización 31/12/1993). La tabla no cita normas.
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -8962,6 +8968,7 @@ Formato de cada entrada:
 - Cita clave: 1 peso = 10.000 australes desde el 1/01/1992; firman Menem y Cavallo. No trata el cese ni la desmonetización de las monedas de 5, 10 y 50 pesos argentinos (constancia).
 - Revisión 2026-12-21 (serie 26, investigación 1; agente de nivel 1, por resumen): art. 4, reglamentación a cargo del BCRA; no trata el cese ni la desmonetización de las monedas de austral (constancia).
 - Usada en: serie 25; serie 26
+- Revisión 2026-12-22 (serie 26, revisión; agente de nivel 1, por resumen de la versión norma-7384): no fija plazos de desmonetización de las piezas en australes; faculta al BCRA a reglamentar.
 
 ### F-0844
 - Título: Historia de la moneda metálica argentina, cap. 13
@@ -9158,6 +9165,7 @@ Formato de cada entrada:
 - Cita clave: circulares CIRMO 1 de 1984–1985: "A0557 27.11.1984 … CIRMO 1 - 11." (verificado por el auditor); "A0559 29.11.1984 Circular Circulación Monetaria - CIRMO 1 - 12."; A 616 (01/04/1985, 1-13); A 657 (27/05/1985, 1-14); A 707 (12/07/1985, 1-15); A 730 (29/07/1985, 1-16, "Línea monetaria Austral"); A 768 (19/09/1985, 1-17, monedas de ½, 1 y 5 centavos); A 783 (10/10/1985, 1-18, monedas de 10 y 50 centavos); A 792 (30/10/1985, 1-19, billetes de A 1). El índice no describe el contenido de las cuatro primeras.
 - Revisión 2026-12-21 (serie 26, investigación 1; agentes de nivel 1 y de la ronda 2, tramo A 744 a 1992, por resumen): "A" 730 (29/07/1985, CIRMO 1-16) «Línea monetaria Austral (A)»; "A" 768 (CIRMO 1-17) «Emisión de monedas de 1/2, 1 y 5 centavos»; "A" 783 (10/10/1985, CIRMO 1-18) «Emisión de monedas de 10 y 50 centavos»; ninguna comunicación de monedas nuevas de centavos entre 1986 y 1988 (las CIRMO de esos años son de billetes y procedimientos: A 854, 898, 939, 992, 1086, 1170, 1179, 1265); "A" 1380 (22/03/1989) moneda de A 1; "A" 1428 (19/05/1989) A 5; "A" 1468 (23/06/1989) A 10; "A" 1755 (31/10/1990) A 500; "A" 1781 (28/11/1990) A 100 y A 1.000; "A" 1914 (20/12/1991, CIRMO 1-53): cese del curso legal de las monedas de la línea austral menores a A 50 y del billete de A 50 (título parafraseado por el lector); ninguna comunicación titulada como desmonetización de monedas entre 1989 y 1992. "A" 1562 y "A" 1757 son de billetes.
 - Usada en: serie 25; serie 26
+- Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, tres tramos por resumen): títulos completos: "A" 768 (CIRMO 1-17), "Línea monetaria Austral (A). Emisión de monedas de 1/2, 1 y 5 centavos"; "A" 783 (CIRMO 1-18), "Línea monetaria Austral (A). Emisión de monedas de 10 y 50 centavos"; "A" 1914 (CIRMO 1-53), "Cese de curso legal de las monedas de la línea Austral inferiores a A 50 y los billetes de A 50"; "A" 1862 (25/07/1991, CIRMO 1-51), cese de los billetes de A 1, 5 y 10 y de los transitorios; "A" 1429 (CIRMO 1-32), emisión del billete de A 5.000; "A" 1523 (1-38) y "A" 1562 (1-39), billetes de A 10.000 y A 50.000. Entre la "A" 744 y la "A" 1386 (08/1985–04/1989) no hay ceses de monedas de austral.
 
 ### F-0863
 - Título: Moneda Peso Argentino
@@ -9380,3 +9388,73 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 26, investigación 2; agente de la ronda 2, por resumen)
 - Cita clave: creador "S.E. Casa de Moneda"; fecha 1990; lugar Buenos Aires; material "Aluminio al magnesio"; sin técnica, medidas ni autor. No hay fichas de los centavos en los resultados.
 - Usada en: serie 26 (para la serie 27)
+
+### F-0885
+- Título: Comunicación "A" 1429 (24/05/1989, CIRMO 1-32), hoja del texto ordenado de la Circular CIRMO-1
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a1429.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 1, dos lecturas por resumen)
+- Cita clave: "Las monedas de ½, 1 y 5 centavos de austral - de forma circular - y las de 10 y 50 centavos - dodecagonales -" ... "son acuñadas en cospeles de cobre-aluminio (92/8)"; remite a lo "dado a conocer por la Circular CIRMO - 1". No da medidas, pesos ni motivos. Según el índice [F-0862], su objeto principal es la emisión del billete de A 5.000.
+- Usada en: serie 26
+
+### F-0886
+- Título: "Variante medio 1/2 centavo austral 1985 trazo inf débil" (aviso)
+- Autor / institución: vendedor "ruedapiedra", todocoleccion
+- URL: https://www.todocoleccion.net/monedas-antiguas-america/variante-medio-12-centavo-austral-1985-trazo-inf-debil~x299937553
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (aviso de venta)
+- Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 4, por resumen)
+- Cita clave: título del aviso; 31 €, pieza usada; no dice qué trazo ni el peso.
+- Usada en: serie 26
+
+### F-0887
+- Título: "León de montaña" (CoNuVi, 23/07/2016)
+- Autor / institución: Marcelo Gryckiewicz, blog CoNuVi
+- URL: https://conuvi.net/2016/07/23/leon-de-montana/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 4, por resumen)
+- Cita clave: "El puma estaba representado en las monedas de 5 centavos de austral." KM#97, acuñada de 1985 a 1988 en la Casa de Moneda; sin medidas ni variantes.
+- Usada en: serie 26
+
+### F-0888
+- Título: "½ Centavo - Argentina" (Numista, pieces5243)
+- Autor / institución: Numista (catálogo colaborativo; solo pista)
+- URL: https://en.numista.com/catalogue/pieces5243.html
+- Archivo (Internet Archive): a buscar
+- Nivel: catálogo (pista)
+- Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 4, por resumen)
+- Cita clave: "Previously KM#70."; 3,6 g, 19,6 mm, 1,8 mm, tirada 7.915.129; sin variantes ni comentarios.
+- Usada en: serie 26 (pista)
+
+### F-0889
+- Título: "Austral: la historia de la moneda argentina que duró pocos años" (Billiken, 12/05/2026)
+- Autor / institución: Ignacio Risso, Billiken
+- URL: https://billiken.lat/saber-mas/austral-la-historia-de-la-moneda-argentina-que-duro-pocos-anos/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (divulgación)
+- Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 2, por resumen)
+- Cita clave: "circularon monedas desde ½ centavo hasta 1.000 australes"; no trata diseño, tiradas ni falta de cambio.
+- Usada en: serie 26
+
+### F-0890
+- Título: "Historia de la moneda argentina" (blog Pía Martinotti, 25/09/2012)
+- Autor / institución: blog piamartinotti.blogspot.com
+- URL: https://piamartinotti.blogspot.com/2012/09/historia-de-la-moneda-argentina_25.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 4, por resumen)
+- Cita clave: generalidades del austral; lista las denominaciones ½, 1, 5, 10 y 50 centavos; sin datos propios.
+- Usada en: serie 26 (constancia)
+
+### F-0891
+- Título: Texto ordenado "Circulación monetaria", versión v-cirmo3_17-07-23 (constancia)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_17-07-23.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-22 (serie 26, revisión; agentes de nivel 1 y de la ronda 2, por resumen, caracteres 0–200.000 de 209.612)
+- Cita clave: sin mención a la línea austral ni a las "A" 730, 768, 783, 1429, 1523, 1562 o 1914; la tabla de origen de las disposiciones empieza por la "A" 1919. Los últimos 9.612 caracteres no se leyeron.
+- Usada en: serie 26 (constancia)

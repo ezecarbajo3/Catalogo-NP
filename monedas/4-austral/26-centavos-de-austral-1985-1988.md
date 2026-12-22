@@ -6,8 +6,8 @@ anios: "1985–1988"
 denominaciones: [½ centavo, 1 centavo, 5 centavos, 10 centavos, 50 centavos]
 metal: "Cobre-aluminio 92/8 en los cinco valores (BCRA); los catálogos lo llaman latón o bronce de aluminio"
 km: [KM 96.1 y 96.2 (1 c), KM 97.1 y 97.2 (5 c), KM 98 (10 c), KM 99 (50 c); CJ 381–384 (50 c) y CJ 390.2, 391 y 392 (5 c liviano) según Numista; todos de catálogo, pista]
-estado: a revisar
-sesiones: [i1 2026-12-21, i2 2026-12-22]
+estado: completa
+sesiones: [i1 2026-12-21, i2 2026-12-22, r 2026-12-22]
 ultima_actualizacion: "2026-12-22"
 ---
 
@@ -26,16 +26,16 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Decreto 1096/1985 (14/06/1985):** crea el austral, "UN (1) AUSTRAL equivalente a Mil (1.000) Pesos Argentinos", desde el 15/06/1985; dispone el cese del curso legal del peso ley 18.188 y del peso argentino, cuyos billetes y monedas valen su equivalente en australes; art. 13: no se computan las fracciones menores a medio centavo de austral. Texto transcripto en la Comunicación "A" 674 (15/06/1985) [F-0842] · confirmado. Gancedo lo cita en la ficha del ½ c, con su vigencia desde el 15/06/1985 [F-0134] · pista.
 - **Comunicación "A" 730 (29/07/1985, CIRMO 1-16):** "Línea monetaria Austral (A)" [F-0862] · confirmado (número, fecha y título); texto no leído.
 - **Comunicación "A" 768 (19/09/1985, CIRMO 1-17):** emisión de las monedas de ½ (hornero), 1 (ñandú) y 5 centavos (puma), de cobre-aluminio 92/8, circulares, canto liso, 1,5 mm de espesor, 19,5, 20,5 y 23,0 mm, con "República Argentina" en el anverso; mantiene el curso legal de las monedas "de igual equivalencia" de la línea pesos argentinos ($a 5, 10 y 50). Firman Roberto C. Riccardi (Gerente del Tesoro) y Germán R. Pampillo (Subgerente General) [F-0860] · confirmado.
-- **Comunicación "A" 783 (10/10/1985, CIRMO 1-18):** "Emisión de monedas de 10 y 50 centavos" [F-0862] · confirmado (número, fecha y título); texto no leído: diseño, metal y medidas oficiales del 10 y del 50 c siguen sin fuente.
-- **Fechas de emisión:** ½, 1 y 5 c, 23/09/1985; 10 y 50 c, 14/10/1985 [F-0257, F-0453] · confirmado (las repiten la página de emisiones anteriores y la tabla de la Memoria Institucional del BCRA, que vincula la línea solo al Decreto 1096/1985).
+- **Comunicación "A" 783 (10/10/1985, CIRMO 1-18):** "Línea monetaria Austral (A). Emisión de monedas de 10 y 50 centavos" [F-0862] · confirmado (número, fecha y título, releídos en la revisión); texto no leído: diseño y medidas oficiales del 10 y del 50 c siguen sin fuente (el metal y la forma, sí, por los textos ordenados de 1989–1990). La "A" 768 lleva el título paralelo "Emisión de monedas de 1/2, 1 y 5 centavos" [F-0862] · confirmado.
+- **Fechas de emisión:** ½, 1 y 5 c, 23/09/1985; 10 y 50 c, 14/10/1985 [F-0257, F-0453] · confirmado (las repiten la página de emisiones anteriores y la tabla de la Memoria Institucional del BCRA, que vincula la línea solo al Decreto 1096/1985; la sesión principal releyó la página del BCRA en la revisión: misma tabla, sin normas citadas).
 - **1986–1988, sin comunicaciones de monedas:** en el índice del BCRA, las circulares de circulación monetaria de esos años (A 854, 898, 939, 992, 1086, 1170, 1179, 1265) tratan billetes y procedimientos; ninguna emite monedas nuevas ni cambia las existentes [F-0862] · probable (filtro hecho por el lector sobre los títulos; un cambio de peso sin comunicación propia no se vería).
-- **Texto ordenado de 1989–1990:** la "A" 1523 (24/08/1989) da el ½, 1 y 5 c en cobre-aluminio 92/8 y el 10 y 50 c dodecagonales, en el mismo metal [F-0840]; la "A" 1562 (07/11/1989, CIRMO 1-39), punto 3: las de ½, 1 y 5 c, circulares, y las de 10 y 50 c, dodecagonales, todas "en cospeles de cobre-aluminio (92/8)"; firman Juan C. Domínguez y Roberto C. Riccardi [F-0861]; la "A" 1757 (02/11/1990) repite el metal [F-0867] · confirmado.
+- **Texto ordenado de 1989–1990:** la "A" 1429 (24/05/1989, CIRMO 1-32), la más temprana de las halladas, ya dice que las de ½, 1 y 5 c, "de forma circular", y las de 10 y 50 c, "dodecagonales", "son acuñadas en cospeles de cobre-aluminio (92/8)", y remite a lo "dado a conocer por la Circular CIRMO - 1"; no da medidas, pesos ni motivos [F-0885] · confirmado (por resumen). Como la "A" 1523 y la "A" 1562, es una comunicación de emisión de billetes (la de A 5.000) que reemplaza hojas del texto ordenado [F-0862] · confirmado (títulos). La "A" 1523 (24/08/1989) da el ½, 1 y 5 c en cobre-aluminio 92/8 y el 10 y 50 c dodecagonales, en el mismo metal [F-0840]; la "A" 1562 (07/11/1989, CIRMO 1-39), punto 3: las de ½, 1 y 5 c, circulares, y las de 10 y 50 c, dodecagonales, todas "en cospeles de cobre-aluminio (92/8)"; firman Juan C. Domínguez y Roberto C. Riccardi [F-0861]; la "A" 1757 (02/11/1990) repite el metal [F-0867] · confirmado.
 - **Convivencia con los pesos argentinos:** las monedas de $a 5, 10 y 50 mantuvieron el curso legal por su equivalente en australes (½, 1 y 5 centavos) [F-0860, F-0840, F-0861] · confirmado.
-- **Cese:** Comunicación "A" 1914 (20/12/1991, CIRMO 1-53): cese del curso legal de las monedas de la línea austral menores a A 50 y del billete de A 50 [F-0862] · confirmado (número y fecha; el objeto, por el título parafraseado por el lector; texto no leído). Fecha efectiva del cese: 31/12/1991 [F-0257, F-0453] · confirmado.
+- **Cese:** Comunicación "A" 1914 (20/12/1991, CIRMO 1-53): "Cese de curso legal de las monedas de la línea Austral inferiores a A 50 y los billetes de A 50" [F-0862] · confirmado (número, fecha y título, releído en la revisión; texto no leído: el título no da las fechas de cese ni de desmonetización). Cinco meses antes, la "A" 1862 (25/07/1991, CIRMO 1-51) había hecho cesar los billetes de A 1, 5 y 10 y los transitorios [F-0862] · confirmado (título). Entre la "A" 744 y la "A" 1386 (agosto de 1985 a abril de 1989) no hay ceses de monedas de austral [F-0862] · probable (filtro del lector sobre los títulos). Fecha efectiva del cese: 31/12/1991 [F-0257, F-0453] · confirmado.
 - **Desmonetización:** 01/03/1992 [F-0257, F-0453] · confirmado; Gancedo da la misma fecha [F-0134] · pista. La norma que la fija no aparece en el índice entre 1989 y 1992 [F-0862] · constancia. Según la Memoria Institucional, todas las monedas y billetes de la línea austral están desmonetizados y ya no se pueden canjear por la línea vigente [F-0453] · confirmado (por resumen).
 - **Retiro de billetes, 1992:** la "A" 2014 (06/11/1992, CIRMO 1-63; firman Rubén O. Berti, Gerente del Tesoro, y Raúl Planes, Subgerente General) trata el retiro de los billetes de la línea austral y no menciona monedas [F-0883] · constancia (por resumen).
 - **Casa de Moneda:** su línea de tiempo marca 1985 (austral, Decreto 1096/1985) y 1992 (Decreto 2128/1991) sin mencionar la acuñación de estas monedas [F-0004] · constancia.
-- **Fin del austral:** Decreto 2128/1991 (10/10/1991, BO 17/10/1991): peso desde el 01/01/1992, 1 peso = A 10.000; firman Menem y Cavallo; no trata el cese de las monedas de austral [F-0843] · confirmado.
+- **Fin del austral:** Decreto 2128/1991 (10/10/1991, BO 17/10/1991): peso desde el 01/01/1992, 1 peso = A 10.000; firman Menem y Cavallo; no trata el cese de las monedas de austral ni fija plazos de desmonetización, y faculta al BCRA a reglamentar [F-0843] · confirmado (lo último, por resumen).
 - **Otras monedas de la línea, para las series vecinas:** "A" 1380 (22/03/1989), moneda de A 1; "A" 1428 (19/05/1989), A 5; "A" 1468 (23/06/1989), A 10; "A" 1755 (31/10/1990), A 500; "A" 1781 (28/11/1990), A 100 y A 1.000 [F-0862] · confirmado (títulos). Las de A 1, 5 y 10 salieron el 27/03, el 22/05 y el 26/06/1989 [F-0257] · confirmado, y son de aluminio-magnesio 96/4 [F-0861] · confirmado. Las de A 1, 5 y 10 cesaron el 31/12/1991 y se desmonetizaron el 01/03/1992, como los centavos; las de A 100, 500 y 1.000, emitidas en noviembre de 1990, cesaron el 31/10/1993 y se desmonetizaron el 31/12/1993 [F-0453] · confirmado.
 - La ficha del museo del BCRA en Google Arts & Culture da la moneda de A 1 como obra de la "S.E. Casa de Moneda", 1990, Buenos Aires, en aluminio al magnesio [F-0884] · confirmado (para la serie 27).
 - No tratan estas monedas: Decreto 2128/1991 [F-0843], "A" 992 (02/03/1987, billetes de pesos argentinos) [F-0801] y "A" 1915 (24/12/1991, línea peso; firman Ruben O. Berti y Jorge Rodríguez) [F-0858] · constancia.
@@ -53,9 +53,10 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 ## Diseño y grabadores
 - **½ c:** hornero; **1 c:** ñandú; **5 c:** puma; "República Argentina" en el anverso [F-0860] · confirmado.
 - **10 c:** Escudo Nacional [F-0134, F-0240, F-0874, F-0877] · probable (catálogos, comercio y foro coinciden; falta la "A" 783).
-- **50 c:** cabeza de la Libertad con gorro frigio, de Eugène Oudiné [F-0134, F-0240, F-0868, F-0874, F-0877] · probable (mismo motivo).
+- **50 c:** cabeza de la Libertad con gorro frigio, de Eugène Oudiné [F-0134, F-0240, F-0868, F-0874, F-0877] · probable (mismo motivo; el estudio de IFINRA sobre las dos Libertades [F-0024] documenta el modelo de 1881, pero no menciona el 50 c de austral).
 - **Forma:** ½, 1 y 5 c circulares; 10 y 50 c dodecagonales [F-0861] · confirmado.
 - **Títulos de catálogo:** "El Hornero", "El Ñandú", "El Puma", "Escudo Nacional", "Cabeza de la Libertad" [F-0134] · pista.
+- **Puma del 5 c:** un blog de divulgación sobre el puma lo recuerda en las monedas de 5 centavos de austral, acuñadas de 1985 a 1988 [F-0887] · probable (coincide con la "A" 768 [F-0860]).
 - **Origen de la fauna:** artistas del BCRA habrían diseñado una serie con fauna autóctona para el peso argentino, que se dejó de lado; las monedas de ½, 1 y 5 centavos de austral tomaron "la iconografía faunística propuesta anteriormente" [F-0844] · a confirmar (fuente única).
 - **"Comienzo de la fauna":** Gancedo presenta el ½ c como el comienzo de la fauna en la amonedación argentina [F-0134] · a confirmar (catálogo).
 - **Oudiné, "artista francés":** así lo llama Gancedo en la ficha del 50 c [F-0134] · a confirmar (catálogo).
@@ -79,13 +80,13 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Nombre del metal:** "latón" [F-0868, F-0869, F-0871, F-0874, F-0875], "bronce de aluminio" [F-0134], "bronce y aluminio" [F-0877], "920 Cu + 80 Al" [F-0240]; todos describen la misma aleación oficial · confirmado (la aleación) / pista (los nombres).
 
 ## Acuñación y tiradas
-Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emisión de la Sección Emisión del BCRA, sin atribuir cifra por cifra, y le agradece su cooperación en las notas finales [F-0134]. Un nuevo cotejo de Gancedo (2026-12-22, por resumen) repite sus cifras de las cuatro tiradas en discrepancia (23.889.410; 173.998.471; 56.073.902; 62.386.246), así que la diferencia no parece un error de lectura de Gancedo (Aguirre Horn no se releyó) [F-0134].
+Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emisión de la Sección Emisión del BCRA, sin atribuir cifra por cifra, y le agradece su cooperación en las notas finales [F-0134]. Un nuevo cotejo de Gancedo (2026-12-22, por resumen) repite sus cifras de las cuatro tiradas en discrepancia (23.889.410; 173.998.471; 56.073.902; 62.386.246), así que la diferencia no parece un error de lectura de Gancedo [F-0134]. En la revisión (2026-12-22) se releyó Aguirre Horn en dos lecturas: repite sus cuatro cifras (23.895.700; 174.003.000; 59.073.902; 61.888.088) y numera los subtipos de 1986 como "2A" (pesado, con la tirada) y "2B" (liviano, "Inc.") [F-0240]. Las cuatro discrepancias son, por lo tanto, diferencias reales entre los dos catálogos, no errores de transcripción de esta base · confirmado (lo que dicen los catálogos).
 
 | Valor y año | Gancedo [F-0134] | Aguirre Horn [F-0240] | Otras [F-0868, F-0869, F-0875] | Confianza | Nota |
 |---|---|---|---|---|---|
 | ½ c 1985 | 7.915.129 | 7.915.129 | ≈7,5 millones (foro) | a confirmar | único año |
 | 1 c 1985 | 76.081.568 | 76.081.568 | — | a confirmar | 4 g |
-| 1 c 1986 | 118.934.000 (fila sin peso; la nota "c) tiene un peso menor 3,2 g" no se sabe a qué fila va) | 118.934.000 (4 g; 3,2 g "Inc.") | 118.934.000 (foro [F-0880]) | a confirmar | dos pesos |
+| 1 c 1986 | 118.934.000 (fila sin peso; la nota "c) tiene un peso menor 3,2 g" iría con 1986 según la tercera lectura, sobre texto desordenado) | 118.934.000 ("AU 1C 2A", 4 g; "2B", 3,2 g, "Inc.") | 118.934.000 (foro [F-0880]) | a confirmar | dos pesos |
 | 1 c 1987 | 87.314.996 | 87.314.996 | 87.314.996 | a confirmar | 3,2 g; más 5.000 en alpaca según Gancedo |
 | 5 c 1985 | 36.924.469 | 36.924.469 | — | a confirmar | 5 g |
 | 5 c 1986 | 66.414.000 ("peso 5 g", con la variante "a) 1986 Peso 4 g") | 66.414.000 | — | a confirmar | 5 g y 4 g ("Inc.") |
@@ -110,7 +111,7 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 - Circularon junto con las monedas de $a 5, 10 y 50, que valían ½, 1 y 5 centavos [F-0860, F-0840, F-0861] · confirmado.
 - En noviembre de 1989 y 1990 seguían descriptas como monedas en circulación en el texto ordenado del BCRA [F-0861, F-0867] · confirmado.
 - Cesaron por la "A" 1914, junto con las demás monedas de austral menores a A 50 [F-0862] · confirmado (título).
-- Fundiciones, retiros por cantidad o canje: sin datos · constancia.
+- Fundiciones, retiros por cantidad o canje: sin datos · constancia. La tabla del BCRA, releída en la revisión, no cita la norma del cese ni la de la desmonetización [F-0257] · constancia.
 
 ## Rareza real y supervivencia
 - El ½ c tiene la tirada más baja de la serie (7,9 millones según los catálogos) y un solo año [F-0134, F-0240] · a confirmar; Aguirre Horn le da rareza "R1", el grado más común de su escala (en ese catálogo, R4 es extremadamente raro) [F-0240] · pista.
@@ -125,7 +126,7 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 ### 1986
 - 1 c, 5 c, 10 c y 50 c; el 1 y el 5 c en dos pesos (4 y 3,2 g; 5 y 4 g) [F-0134, F-0240, F-0868] · a confirmar.
 ### 1987
-- 1 c (último año), 5 c, 10 c y 50 c, livianos [F-0134, F-0240] · a confirmar. 5.000 piezas de 1 c en alpaca que no salieron a circulación ("c) 5.000 piezas, metal alpaca. No salieron a circulación."; sin peso) [F-0134] · a confirmar; dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm, canto liso, en el Museo del BCRA [F-0231] · confirmado; serían las únicas piezas de prueba de esta línea en su inventario [F-0231] · constancia (lectura parcial, por resumen). Fichas n.º 14 y 15, ceca "S. E. Casa de Moneda", estados "Excelente" y "Muy Bueno", alta en el museo el 01/01/1995 (motivo "Otros"), con la observación "Ensayo para un posible diseño de moneda para la línea monetaria Austral" [F-0231] · confirmado (releído por la sesión principal, por resumen).
+- 1 c (último año), 5 c, 10 c y 50 c, livianos [F-0134, F-0240] · a confirmar. 5.000 piezas de 1 c en alpaca que no salieron a circulación ("c) 5.000 piezas, metal alpaca. No salieron a circulación."; sin peso) [F-0134] · a confirmar; dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm, canto liso, en el Museo del BCRA [F-0231] · confirmado; serían las únicas piezas de prueba de esta línea en su inventario [F-0231] · constancia (lectura parcial, por resumen: en la revisión se leyeron los primeros 200.000 de unos 500.000 caracteres, sin otros ensayos de ½, 5, 10 ni 50 c). Fichas n.º 14 y 15, ceca "S. E. Casa de Moneda", estados "Excelente" y "Muy Bueno", alta en el museo el 01/01/1995 (motivo "Otros"), con la observación "Ensayo para un posible diseño de moneda para la línea monetaria Austral" [F-0231] · confirmado (releído por la sesión principal, por resumen).
 ### 1988
 - 5 c, 10 c y 50 c, último año de la serie [F-0134, F-0240] · a confirmar.
 
@@ -135,17 +136,18 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 | 1 c de 4 g y de 3,2 g (1986) | peso; espesor 1,8 o 1,6 mm según Numista | Gancedo, Aguirre Horn, Numista (KM 96.1 y 96.2), NGC, un forista de 2009 [F-0134, F-0240, F-0868, F-0870, F-0880] | a confirmar |
 | 5 c de 5 g y de 4 g (1986) | peso | Gancedo, Aguirre Horn, Numista (KM 97.1 y 97.2) [F-0134, F-0240, F-0868, F-0869] | a confirmar |
 | 5 c 1986 grueso, creído del tipo liviano | un coleccionista muestra un 5 c 1986 que él creía KM 97.2 y que tiene el grosor del 97.1, y pregunta si es un error; nadie lo resuelve (1986 tiene los dos pesos, así que sin pesarla no se puede saber) | CoinTalk, 2015 [F-0882] | a confirmar |
-| 1 c 1985, variantes a y b | posición de "CE" y de la "C" | Gancedo [F-0134] | a confirmar |
+| 1 c 1985 (y 1986–1987), variantes a y b | a) "La letra CE de centavos en línea, caída con respecto a las otras"; b) "La letra C más caída que la letra E de centavo" | Gancedo [F-0134] | a confirmar |
 | 5 c 1985, variantes A y B | solo imágenes, sin texto | Gancedo [F-0134] | a confirmar |
 | 10 c 1985 "fecha con defectos en la acuñación"; 10 c 1986–1988 fecha fina y fecha gruesa | fecha; Gancedo aclara que no son variantes de cuño | Gancedo [F-0134] | a confirmar |
+| ½ c 1985 "trazo inferior débil" | sin explicar cuál trazo; aviso de venta de una pieza usada (31 €) | todocoleccion [F-0886] | a confirmar |
 | ½ c 1985, variantes de cuño a–e | letras finas o gruesas en la "R" de Argentina; letras gruesas; "C" de centavo gruesa o fina; apóstrofo sobre la "R" de República | Gancedo [F-0134], que además lista entre sus trabajos uno titulado "Variantes de cuño de Medio Centavo Línea Austral 1985" | a confirmar |
 | 1 c 1987 en alpaca | metal blanco; 5.000 piezas, no circularon | Gancedo [F-0134]; ensayos en el museo [F-0231] | a confirmar (cantidad y relación) |
 
 - El 50 c no tiene variantes en Gancedo [F-0134] · constancia.
-- Errores de acuñación: ninguno documentado; hay avisos de "monedas australes error" en Mercado Libre, sin leer · constancia.
+- Errores de acuñación: ninguno documentado; hay avisos de "monedas australes error" en Mercado Libre, sin leer (bloqueo, `pendientes-chrome.md` #264); en la revisión se buscaron descentradas, cospel equivocado, doble golpe, cuño girado y cospeles sin acuñar en castellano, inglés y francés, sin una sola pieza confirmada · constancia.
 
 ## Falsificaciones conocidas
-- Ninguna documentada · constancia (buscado en foros y mercado).
+- Ninguna documentada · constancia (buscado en foros y mercado en las tres sesiones; tampoco piezas de fantasía).
 
 ## Personajes
 - **Juan Vital Sourrouille:** ministro de Economía que lanzó el austral [F-0852] · probable.
@@ -154,7 +156,7 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 - **Juan C. Domínguez:** Subgerente del Tesoro, firma la "A" 1562 [F-0861] · confirmado. **José J. López** firma la "A" 1523 [F-0840] · confirmado.
 - **Ruben O. Berti y Jorge Rodríguez:** firman la "A" 1915 (24/12/1991), de la línea peso [F-0858] · confirmado. Berti, como Gerente del Tesoro, firma también con **Raúl Planes** (Subgerente General) la "A" 2014 (06/11/1992), del retiro de los billetes de austral [F-0883] · confirmado (por resumen).
 - **Carlos Menem y Domingo Cavallo:** firman el Decreto 2128/1991 [F-0843] · confirmado.
-- **Eugène Oudiné:** autor de la cabeza de la Libertad que lleva el 50 c [F-0134, F-0240, F-0877] · probable.
+- **Eugène Oudiné:** autor de la cabeza de la Libertad que lleva el 50 c [F-0134, F-0240, F-0877] · probable. Grabador francés nacido en 1810, Premio de Roma de grabado de medallas en 1831; hizo la Libertad de las monedas de la Ley 1130 (1881), contratado después de la muerte de Barré (1878); ese diseño se usó hasta 1942 [F-0024] · confirmado (estudio de IFINRA, por resumen).
 - **Rubén Horacio Gancedo:** autor del catálogo de 2005, que agradece a la Sección de Emisión del BCRA y escribió un trabajo sobre las variantes del ½ c [F-0134] · confirmado (lo que dice el catálogo).
 - **Roberto Cortés Conde y Mario Rapoport:** historiadores económicos citados sobre el plan [F-0852] · probable.
 
@@ -163,7 +165,8 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 - 1 c de 1987 en alpaca: 5.000 piezas [F-0134] · a confirmar; ensayos en alpaca de 4,6 g y 20,63 mm, hechos por la S. E. Casa de Moneda "para un posible diseño" de la línea austral [F-0231] · confirmado.
 
 ## La voz de la época (prensa, debates, testimonios)
-- Prensa de 1985–1988 sobre las monedas: no hallada, ni en diarios argentinos ni en agencias o diarios en inglés (buscada en las dos investigaciones) · constancia.
+- Prensa de 1985–1988 sobre las monedas: no hallada, ni en diarios argentinos ni en agencias o diarios en inglés (World Coin News, Coin World, New York Times), buscada en las tres sesiones · constancia.
+- Billiken (12/05/2026) recuerda que con el austral circularon monedas desde el ½ centavo hasta los 1.000 australes; no trata diseño ni tiradas [F-0889] · probable. Un blog de 2012 lista las cinco denominaciones sin datos propios [F-0890] · constancia.
 - Anécdota de foro (2012), en tono de broma: la gente se enojaba al recibir el ½ c y lo tiraba [F-0875] · a confirmar.
 - Gancedo: el ½ c, llamado "cariñosamente" "El Hornero" [F-0134] · a confirmar.
 - Coleccionistas en 2009, sobre el 1 c de 1986: una moneda "fea", de material "muy pobre, de mala calidad", sencilla y poco trabajada; y la broma de no hacer más monedas con animales porque "ya tenemos un montón en el Gobierno" [F-0880] · a confirmar (opiniones de un solo hilo, no hechos).
@@ -178,19 +181,20 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 - Los diámetros oficiales del ½, 1 y 5 c (19,5, 20,5 y 23 mm) son, con una décima de diferencia en el de 10 $a (20,5 o 20,6 mm), los que los catálogos dan a los $a 5, 10 y 50 que valían lo mismo (ver serie 25 y Supuestos) [F-0860, F-0134, F-0240] · confirmado (las medidas de austral) / a confirmar (las de pesos argentinos).
 - Un coleccionista: "Me faltan casi todas" [F-0874] · detalle.
 - Dos notas de divulgación (2023 y 2025) dan al ½ c 16 mm, contra los 19,5 mm oficiales, y El Cronista confunde qué va en cada cara [F-0872, F-0873, F-0860] · confirmado (el error).
-- KM#70 para el ½ c en un foro [F-0875] · pista (no coincide con la numeración KM 96–99 de los otros valores en Numista [F-0868]).
+- KM#70 para el ½ c en un foro [F-0875] · pista. Resuelto en la revisión: Numista anota en la ficha del ½ c "Previously KM#70", es decir, una numeración anterior del Krause [F-0888] · pista (catálogo).
 
 ## Observaciones de mercado
-- Sin resultados de subasta, censos de NGC o PCGS, sets, blísters, rollos ni ejemplares notables hallados, después de buscar en las dos investigaciones (Río de la Plata, Heritage, Stack's, casas españolas, eBay, NGC y PCGS) · constancia.
+- Sin resultados de subasta, censos de NGC o PCGS, sets, blísters, rollos ni ejemplares notables hallados, después de buscar en las tres sesiones (Río de la Plata, Heritage, Stack's, casas españolas, eBay, NGC y PCGS; en la revisión, además, Catawiki, Delcampe, Sixbid, MA-Shops, CoinArchives, acsearch, Spink, Cayón, Numismática Montevideo y Numismática Popper) · constancia. Ninguna venta de las piezas de alpaca de 1987 · constancia. El único "essai" de 1 centavo argentino hallado en Spink es de 1878, ajeno a esta serie · constancia.
+- Un ½ c 1985 usado ofrecido en todocoleccion a 31 € como variante "trazo inferior débil" [F-0886] · detalle.
 - Un lector del blog numismatica10 ofreció un ½ c a la venta en un comentario de 2024 [F-0881] · detalle.
 - NGC tiene ficha de precio para el 1 c "KM 96.2 1986-1987" [F-0870] · probable (solo el título).
 - Avisos: 10 c 1987 en todocolección [F-0871]; lotes de 50 c y "monedas australes error" en Mercado Libre, sin leer · constancia.
 
 ## Graduación: puntos de desgaste y problemas típicos
-- Ninguna fuente lo describe · constancia.
+- Ninguna fuente lo describe · constancia (en la revisión se buscaron testimonios sobre las plumas del hornero, la cabeza del puma, el gorro de la Libertad, el oscurecimiento o el verdín del cobre-aluminio y la acuñación débil, sin resultado; una nota de CoNuVi sobre el "cáncer" de las monedas trata el bronce y el cobre, no esta aleación).
 
 ## Discrepancias
-- **Tiradas:** 5 c 1988 (23.889.410 Gancedo / 23.895.700 Aguirre Horn / 23.895.000 Numista); 10 c 1988 (173.998.471 / 174.003.000); 50 c 1986 (56.073.902 / 59.073.902 / 59.074.000); 50 c 1988 (62.386.246 / 61.888.088 / 62.388.000) [F-0134, F-0240, F-0868].
+- **Tiradas:** 5 c 1988 (23.889.410 Gancedo / 23.895.700 Aguirre Horn / 23.895.000 Numista); 10 c 1988 (173.998.471 / 174.003.000); 50 c 1986 (56.073.902 / 59.073.902 / 59.074.000); 50 c 1988 (62.386.246 / 61.888.088 / 62.388.000) [F-0134, F-0240, F-0868]. Releídos los dos catálogos en las tres sesiones, las cifras se mantienen: es una diferencia entre catálogos, que solo una fuente oficial puede zanjar.
 - **Espesor de los valores bajos:** 1,5 mm oficial [F-0860] frente a 1,763 / 1,407 / 1,640 mm (Gancedo) [F-0134] y 1,8 / 1,6 mm (Numista) [F-0868].
 - **Diámetro del ½ c:** 19,5 mm oficial [F-0860]; 19,6 [F-0240]; 18 [F-0875]; 16 [F-0872, F-0873].
 - **10 c:** 4,5 g y 21,5 o 21,7 mm [F-0134, F-0240] frente a 4,35 g y 21,5 mm [F-0871, F-0877].
@@ -198,25 +202,26 @@ Ninguna tirada tiene fuente oficial. Gancedo dice haber tomado los datos de emis
 - **Nombre de la fila del índice ("fauna y próceres")** frente a lo hallado: fauna en ½, 1 y 5 c y símbolos patrios en 10 y 50 c [F-0860, F-0134, F-0874].
 - **Rareza del ½ c:** "rareza" acuñada poco [F-0876, F-0881] frente a 7,9 millones [F-0134, F-0240].
 - **Año de la encuesta del hornero:** 1927 [F-0875] frente a 1928 [F-0879].
-- **1 c 1986:** Aguirre Horn pone los 118.934.000 en el tipo de 4 g, con el de 3,2 g incluido [F-0240]; en Gancedo la asignación es incierta: la lectura de la investigación 1 los ponía en el tipo de 3,2 g y la de la investigación 2 encuentra la fila sin peso y una nota "c)" de peso menor que no se sabe a qué fila corresponde [F-0134].
+- **1 c 1986:** Aguirre Horn pone los 118.934.000 en el tipo de 4 g ("2A"), con el de 3,2 g ("2B") incluido [F-0240] (releído en la revisión); en Gancedo la asignación es incierta: la lectura de la investigación 1 los ponía en el tipo de 3,2 g, la de la investigación 2 encuentra la fila sin peso y una nota "c)" de peso menor sin fila clara, y la de la revisión ubica esa nota junto a 1986 y la de la alpaca junto a 1987, sobre un texto extraído desordenado [F-0134]. Si la tercera lectura es la buena, Gancedo diría lo mismo que Aguirre Horn (la tirada en la fila de 1986 y el peso menor como nota), pero hace falta ver la página.
 - **Metal del 50 c en Gancedo:** la ficha dice bronce de aluminio y el encabezado de la sección, "monedas de aluminio al manganeso" [F-0134] (posible errata del catálogo; el BCRA da cobre-aluminio [F-0861]).
 - **Paridad en la línea de tiempo de la Casa de Moneda:** el lector de la página resumió "un peso ($1) equivalente a mil australes" [F-0004], contra los 10.000 del Decreto 2128/1991 [F-0843]; puede ser un error de la página o de la lectura · a confirmar.
 
 ## Pistas para la próxima sesión
-- Textos de las "A" 730, 783 y 1914: siguen sin aparecer en búsquedas, ni por número ni por título (`pendientes-chrome.md` #255 y #256). La "A" 783 daría la ficha oficial del 10 y del 50 c.
-- "A" 973 (12/01/1987), aparecida al buscar la línea austral en la investigación 1; tema desconocido; tampoco apareció por número en esta sesión.
-- "A" 967 (salió en un resultado de otro agente, no en los de quien debía abrirla; tema desconocido).
-- Norma de la desmonetización del 01/03/1992: la Memoria Institucional del BCRA [F-0453] da la fecha pero no la norma.
-- Memorias anuales del BCRA de 1985 a 1988: no aparecen en el sitio del BCRA (salen 1982–1984 y 1989) ni en HathiTrust o Internet Archive. Probar la Biblioteca Digital del BCRA y la Biblioteca del Congreso.
-- Textos ordenados de Circulación Monetaria: v-cirmo3_22-08-04 leído hasta el carácter 200.000 (sin la línea austral); faltan 200.000–242.876 y la versión v-cirmo3_08-04-07, que no apareció en búsquedas.
-- Gancedo: la ficha del 1 c sigue ambigua (a qué fila va la nota del peso menor); haría falta ver la página, no un resumen. Su trabajo "Variantes de cuño de Medio Centavo Línea Austral 1985" (p. 184).
-- Museo de la Cámara de Diputados, "Monedas de centavos de australes": las dos direcciones bloquean robots (#257).
-- Blogs: historiaymonedas, "Monedas: serie austral 1985 a 1991" (2010; redirección en bucle, #260); bicentenarioamericano (2010); lasociedaddelpaquete, "El cementerio de las monedas"; curiosidadesnumismaticas (2013), piamartinotti (2012), "Las monedas bastardas" (2011) y conuvi ("León de montaña", 2016), que no aparecieron en los resultados de esta sesión.
-- Foros: Imperio Numismático, "Exposición para errores y variantes" (t72962); Foronum, categoría austral; página 2 del hilo de CoinTalk de 2015.
-- Billiken, "Austral: la historia de la moneda argentina que duró pocos años"; El Cronista, nota sobre la moneda "valuada en más de 100.000" (solo título).
-- Contexto: CEPAL S8600020 (1986) y RedNIE DT 396 (salieron en resultados, no se abrieron por cupo).
-- Mercado: Río de la Plata 20 (dic. 2024) y 24 (dic. 2025) en NumisBids, y la venta 2 (#259); NGC KM 96.2 (#258); uCoin, 1 c 1985–1987 (bloqueo, #261); fichas de Numisquare de los tipos de 5 g, 4 g y 3 g (solo títulos, espejo de Numista); avisos de eBay (1 c 1987, 10 c 1986) y de Mercado Libre de "monedas australes error".
-- Diseñadores y grabadores de la fauna y del escudo: cuadernillos "BCRA y Vos" distintos del de 2006, artistas del BCRA de 1983–1985 (vínculo con la fauna descartada del peso argentino, serie 25).
+Estado al cerrar la revisión (2026-12-22). Lo que sigue queda para una eventual r2 o para una sesión de Chrome.
+- Textos de las "A" 730, 783 y 1914: tres sesiones sin que aparezcan en resultados de búsqueda, ni por número, ni por título, ni por circular CIRMO (`pendientes-chrome.md` #255 y #256). La "A" 783 daría la ficha oficial del 10 y del 50 c; la "A" 1914, quizá las fechas del cese y de la desmonetización. Probablemente haga falta pedirlas a la Biblioteca "Raúl Prebisch" del BCRA.
+- Norma de la desmonetización del 01/03/1992: ni la página del BCRA [F-0257], ni la Memoria Institucional [F-0453], ni el Decreto 2128/1991 [F-0843] la nombran. Candidatas sin leer: la "A" 1914, la "A" 2022 (por su título trataría el retiro o los excedentes de la línea austral) y la versión antigua de la página de emisiones (#262).
+- Memorias anuales del BCRA de 1985 a 1988: no están en línea (sitio del BCRA, HathiTrust, Internet Archive, Google Books en fragmentos; #263).
+- Gancedo, ficha del 1 c: ver la página como imagen para fijar a qué fila van las notas "c)" (#46); su trabajo "Variantes de cuño de Medio Centavo Línea Austral 1985" (p. 184).
+- Museo del BCRA, ficha de ensayos [F-0231]: leer el tramo final (desde el carácter 200.000) para descartar otros ensayos de la línea austral.
+- Texto ordenado v-cirmo3_17-07-23 [F-0891]: últimos 9.612 caracteres; v-cirmo3_22-08-04: tramo 200.000–242.876.
+- Museo de la Cámara de Diputados, "Monedas de centavos de australes" (#257, robots).
+- Blogs con redirección en bucle: historiaymonedas (#260), "Las monedas bastardas" (#266), curiosidadesnumismaticas (#267); no aparecieron en resultados: bicentenarioamericano, lasociedaddelpaquete ("El cementerio de las monedas").
+- Centro Numismático Buenos Aires: índice general de los Cuadernos de Numismática (https://cnba.org.ar/producto/cuadernos-de-numismatica-y-ciencias-historicas-000-indice-general/, salió en resultados y no se abrió por cupo) para ubicar artículos de 1985–1992 sobre la línea austral y sus diseñadores.
+- Numista, ficha de artista de Carlos Pedro Rodríguez Dufour (es.numista.com/catalogue/artist.php?id=2005; catálogo, solo pista) para ver si le atribuye piezas de esta serie.
+- Foros: Imperio Numismático "Exposición para errores y variantes" (t72962); Foronum, categoría austral; página 2 del hilo de CoinTalk de 2015 (ninguno apareció en resultados en la revisión).
+- Mercado: Río de la Plata (#259), NGC KM 96.2 (#258), uCoin (#261), Mercado Libre (#264), MA-Shops (#265); Colnect "1 Centavo (Thin)" KM 96.2 (salió en resultados; catálogo, pista).
+- Contexto: CEPAL S8600020 (1986) y RedNIE DT 396, todavía sin abrir.
+- Diseñadores y grabadores de la fauna y del escudo: cuadernillos "BCRA y Vos" distintos del de 2006 (por ejemplo el institucional de 2011, que salió en resultados), artistas del BCRA de 1983–1985.
 
 ## Supuestos
 - **Mismos cospeles que los pesos argentinos.** Los $a 5, 10 y 50 y el ½, 1 y 5 c de austral valían lo mismo, y los catálogos dan a los primeros el mismo metal (Cu 92 / Al 8) y los mismos diámetros (19,5, 20,5–20,6 y 23 mm) que el BCRA da a los segundos [F-0860, F-0134, F-0240]. Se habrían usado los mismos discos. Haría falta una fuente de la Casa de Moneda.
