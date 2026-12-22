@@ -1475,6 +1475,7 @@ Formato de cada entrada:
 - Revisión 2026-12-21 (serie 25, revisión; dos agentes, caracteres 0–100.000 y 100.000–final de ≈285.000, por resumen, no literal; el PDF volvió a abrirse desde un resultado de búsqueda): capítulo del peso argentino. Tiradas iguales a las de F-0240 en las diez combinaciones (1 peso 184.691.379; 5 pesos 11.205.971 y 14.617.609) y 50 pesos 1985 "3.300.000" más 500 de "fondo espejo". Metal de los centavos "Al 96 / Mn 4" según la lectura (¿Mg?); 1 c 1,097 g, 18 mm, 1,098 mm (la misma lectura da también 1,229 g, 19 mm y 1,6 mm); 5 c 1,229 g, 19 mm, 1,6 mm; 10 c 1,670 g, "2,1" (21) mm, 1,995 mm; 50 c 1,518 g, 20 mm, 1,986 mm (10 y 50 c parecen invertidos); 1 peso aluminio, 2,22 g, 23 mm, 2,245 mm; 5 pesos 1984 Cu 92 / Al 8, 3,630 g, 19,5 mm, 1,710 mm; 10 pesos bronce-aluminio, 3,930 g, 20,5 mm, 1,97 mm; 50 pesos bronce-aluminio, 5 g, 23 mm, 1,5 mm, canto "estriado" en una lectura y "liso" en otra. Variantes: 1 peso 1984 "con ventanas" y "sin ventanas" en el Congreso; 5 pesos 1985 con diferencias en el Cabildo y en las letras "AR", fecha gruesa o fina; 10 pesos 1984 fecha fina o gruesa. Libertad de "André Oudiné"; ningún grabador para 1983–1985; Nicastro solo en 1996, 1997 y 2000. Una lectura de los primeros 100.000 caracteres trae que a Carlos Rodríguez Dufour "le debemos el diseño de la mayoría de las monedas desde 1978" (la otra lectura no la halló en el tramo posterior). Sin ensayos de 1983–1987 en el tramo leído. A Rodríguez Dufour le atribuye piezas de 1991 en adelante (1.000 australes Iberoamericana 1991; Constitución 1994; ONU 1995; UNICEF 1996; voto femenino 1997; Güemes y San Martín 2000; 25 pesos Doma Criolla 2000; Urquiza 2001; Eva Perón 2002). Solo pista. Usada también en serie 25.
 - Nota 2026-12-22 (serie 26, investigación 2; dos agentes, por resumen, caracteres 0–285.000): centavos de austral: "c) 5.000 piezas, metal alpaca. No salieron a circulación." (sin peso); 1 c 1986 "118.934.000" sin peso en la fila y una nota "c) Tiene un peso menor 3,2 g" de fila incierta; 1 c: "Peso: 4 g. y 3,2 g. Módulo 20,5 mm… Espesor 1,407 mm"; 1 c 1987 "87.314.996 peso 3,2 g."; 5 c 1986 "66.414.000 peso 5 g." con "a)1986 Peso 4 g."; 5 c 1987 "56.181.021 peso 4 g."; 5 c 1988 23.889.410; 10 c 1988 173.998.471; 50 c 1986 56.073.902; 50 c 1988 62.386.246; ½ c 7.915.129, 3,6 g, 19,5 mm, 1,763 mm, "Comienzo de la fauna en nuestra amonedación"; 50 c "busto de la Libertad, diseñada por el artista Francés Oudiné", ficha en bronce de aluminio bajo un encabezado "MONEDAS DE ALUMINIO al MANGANESO"; ceca "C. M. R. A." (50 c: "Casa de Moneda de la Nación Argentina"); variantes: ½ c a–e, 1 c 1985 a y b (posición de "CE" y "C"), 5 c 1985 A y B (imágenes), 10 c 1985 "Fecha con defectos en la acuñación" y 1986–88 fecha fina o gruesa (no variantes de cuño), 50 c ninguna; desmonetización 1/3/1992. Notas finales (p. 191): agradece "su cooperación a la Sección de Emisión"; p. 184, trabajo del autor "Variantes de cuño de Medio Centavo Línea Austral 1985"; p. 181, "El Hornero".
 - Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, tercera lectura por resumen del texto extraído, tramo 100.000–200.000): mismas tiradas de la línea austral; en la ficha del 1 c el texto sale desordenado (letras de notas antes del encabezado, notas entre filas). El extractor ubica "c) Tiene un peso menor 3,2 g" junto a 1986 y "c) 5.000 piezas, metal alpaca. No salieron a circulación." junto a 1987; notas a) "La letra CE de centavos en línea, caída con respecto a las otras" y b) "La letra C más caída que la letra E de centavo" (1985, repetidas en 1986 y 1987). Asignación verosímil, no probada: hace falta ver la página como imagen.
+- Revisión 2026-12-22 (serie 27, investigación 1; agente de nivel 2, cuatro tramos por resumen, sin los últimos ≈25.000 caracteres; páginas 126/127–130 según la extracción): 1 A 1989 57.142.000, 1,5 g, 20 mm, 1,993 mm, Cabildo; 5 A 1989 46.272.000, 1,8 g, 21,5 mm, 1,908 mm, Casa de Tucumán, emisión 22/05/1989 y también 27/03/1989 (posible errata); 10 A 1989 99.567.000, 2 g, 23 mm, Casa del Acuerdo, variante a) "reverso medalla" y puntos sobre el 1 (no variante de cuño); 100 A 1990 18.003.500 y 1991 31.996.500, 1,6 g, 21 mm, 1,787 mm; 500 A 1990 29.312.000 y 1991 50.087.100, 23 mm, 1,770 mm (peso no extraído); 1000 A 1990 8.282.000 y 1991 91.618.000, 2 g, 24 mm, 1,770 mm; escudo en 100, 500 y 1.000; canto liso; "aluminio-manganeso" (extracción, a cotejar); Casa de Moneda de la Nación; sin grabador; la inflación impidió acuñar 50 australes. Usada en serie 27 (pista).
 
 ### F-0135
 - Título: Eliasberg Prices Stun Numismatic World (22/04/2005)
@@ -2291,6 +2292,8 @@ Formato de cada entrada:
 - Revisión 2026-11-13 (serie 05, revisión; agente de nivel 3): en la consulta del 13/11/2026 figura Heritage Showcase 61665 (1/11/2026), lote 24006, "Argentina Republic 20 Centavos 1882 MS62 NGC, KM27", USD 85 (sin indicar si incluye comisión). Ningún 1881 ni 1883 en los primeros 100 de 1.961 resultados.
 
 - Revisión 2026-11-16 (serie 05, cierre de la revisión): (agente de nivel 3) Katz Coins Notes & Supplies Europe, E-Auction 225 (30/10/2026), lote 2232: 20 c 1882 sin certificar, "Silver (.900) 5.00 g.; UNC with mint luster", salida 5 €, realizó 48 €.
+- Revisión 2026-12-22 (serie 27, investigación 1; agente de nivel 3): sin australes de aluminio en los primeros 100 de 2.494 lotes de "argentina". Usada en serie 27 (constancia).
+
 ### F-0212
 - Título: Sedwick, Treasure, World & U.S. Coin & Paper Money Auction 26, lote 597 (1882 NGC AU58, J-13.1.1)
 - Autor / institución: Daniel Frank Sedwick
@@ -2679,6 +2682,7 @@ Formato de cada entrada:
 - Usada también en serie 20 (2026-12-17).
 - Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, caracteres 0–100.000, por resumen): capítulo "PESOS ARGENTINOS (1983–1985)". 1 c 19.959.318; 5 c 59.869.688; 10 c 307.512.776; 50 c 243.909.043 (1983; "700 Al + 300 Mg"; 1,1 / 1,2 / 1,5 / 1,7 g; 18 / 19 / 20 / 21 mm); 1 peso 1984 184.691.379 (2,2 g, 23 mm); 5 pesos 1984 11.205.971 y 1985 14.617.609 (920 Cu + 80 Al, 3,6 g, 19,5 mm); 10 pesos 1984 16.528.343 y 1985 9.898.717 (4 g, 20,6 mm); 50 pesos 1985 3.300.000 (5 g, 23 mm). Grabador Jorge Nicastro en el 1, el 10 y el 50 pesos. Todas R1, sin variantes; la bibliografía es general (Janson, Cohen, Gancedo, sitio del BCRA) y no se liga a ninguna cifra. Solo pista. Usada también en serie 25.
 - Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, dos lecturas por resumen con las mismas cifras): filas textuales de la línea austral, p. ej. "AU 1C 2A 1986 118.934.000 4 gr. R1", "AU 1C 2B 1986 Inc. 3,2 gr. R1", "AU 5C 4 1988 23.895.700 4 gr. R1", "AU 10C 4 1988 174.003.000 R1", "AU 50C 2 1986 59.073.902 R1", "AU 50C 4 1988 61.888.088 R1"; ½ c 19,6 mm y 3,6 g; 1 c 20,6 mm; 5 c 23,1 mm; 10 c 21,7 mm y 4,5 g; 50 c 24,6 mm y 5,4 g; todas "920 Cu + 80 Al", canto liso.
+- Revisión 2026-12-22 (serie 27, investigación 1; agentes de niveles 2 y 3, por resumen, sin los últimos ≈6.000 caracteres): pp. 49–51: 1 A 1989 57.400.000, 1,5 g, 20 mm; 5 A 1989 46.894.977, 1,8 g, 21,7 mm; 10 A 1989 99.600.000, 2 g, 23 mm; 100 A 1990 18.003.500 (R1) y 1991 31.996.500 (R2), 1,5 g, 21 mm; 500 A 1990 29.312.000 y 1991 50.087.100, 1,9 g, 23 mm; 1000 A 1990 8.282.000 y 1991 91.618.000, 2 g, 24 mm; todo R1 salvo el 100 A 1991; canto liso; fechas de emisión y desmonetización iguales al BCRA; aleación "700 Al + 300 Mg" (extracción dudosa); capítulo de defectos "Disponible al llegar a los 10.000 coleccionistas diferentes". Usada en serie 27 (pista).
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -8938,6 +8942,7 @@ Formato de cada entrada:
 - Revisión 2026-12-21 (serie 26, investigación 1; auditor, lectura web por resumen): la "A" 1523 da también las monedas de 10 y 50 centavos de austral, dodecagonales, en cobre-aluminio 92/8; las firmas de López y Riccardi aparecen en la parte de billetes. Usada también en serie 26.
 - Usada en: serie 24 (constancia); la "A" 398 y la "A" 1523, útiles para las series 25 a 27
 - Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen con cita): "A" 1523, 24/08/1989: "Asimismo, mantienen un curso legal por su equivalente en australes las monedas de 5,10 y 50 pesos argentinos." Firman José J. López y Roberto C. Riccardi; las monedas de austral de ½, 1 y 5 c son de cobre-aluminio 92/8 y las de A 1, 5 y 10, de aluminio-magnesio 96/4. Usada también en serie 25.
+- Revisión 2026-12-22 (serie 27, investigación 1; "A" 1523 releída por la sesión principal desde un resultado de búsqueda, copia guardada, por resumen con citas): "las piezas metálicas de A 1, A 5 y A 10 que coexisten con los billetes de igual denominación, se estampan en cospeles de aluminio - magnesio (96/4), presentando un contorno circular que enmarca un perímetro interno octogonal"; sin medidas, pesos ni curso legal propio; CIRMO 1-38; firman José J. López, Subgerente del Tesoro, y Roberto C. Riccardi, Gerente Principal. Usada en serie 27.
 
 ### F-0841
 - Título: BCRA, Comunicación "A" 335 (17/06/1983), línea monetaria "peso argentino"; CIRMO 1-6
@@ -9218,6 +9223,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-21 (serie 26, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: repite que las monedas de ½, 1, 5, 10 y 50 centavos de austral se acuñan en cospeles de cobre-aluminio 92/8 (paráfrasis del lector); sin medidas ni pesos.
 - Usada en: serie 26
+- Revisión 2026-12-22 (serie 27, investigación 1; agente de nivel 1, por resumen): las piezas de A 1, A 5, A 10 y A 500 son de aluminio-magnesio 96/4 y coexisten con los billetes de igual valor; A 100 y A 1.000 no figuran; sin forma de la A 500, medidas ni diseño. Usada en serie 27.
 
 ### F-0868
 - Título: Numista, fichas de centavos de austral: 50 centavos (pieces3261), 1 centavo de 3 g (pieces367101), 5 centavos de 4 g (pieces367103) y hilo del foro sobre separar el 1 centavo (topic85403) (catálogo, pista)
@@ -9289,6 +9295,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-21 (serie 26, investigación 1; agentes de niveles 2 y 4, por resumen)
 - Cita clave: "Los diseños de las cinco monedas, aunque no demasiado complejos, fueron todos diferentes": hornero, ñandú, puma, escudo nacional (10 c) y "una cabeza femenina con el gorro frigio" (50 c); las cinco, "de latón"; "la de ½ centavo solo se acuñó en 1985"; caramanchada: "Me faltan casi todas."
 - Usada en: serie 26
+- Revisión 2026-12-22 (serie 27, investigación 1; agentes de niveles 2 y 4, por resumen): 1, 5 y 10 australes con el Cabildo, la Casa de Tucumán y la Casa del Acuerdo, "solo se acuñaron ese año" (1989); 100, 500 y 1.000 (1990 y 1991) con escudo y valor, "diseños iguales y muy simples"; aluminio "mucho más barato que el latón"; las de 1990–91 "prácticamente carecían de utilidad práctica"; las de 100 y 500 del tamaño de las de 1 y 5, la de 1.000 algo mayor. Usada en serie 27.
 
 ### F-0875
 - Título: "1/2 Centavo de Austral. Argentina. 1985" (hilo, 10/12/2012)
@@ -9319,6 +9326,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-21 (serie 26, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: 10 c, Escudo Nacional, "bronce y aluminio", 4,35 g, 21,5 mm, "dodecagonal liso"; 50 c, "Cabeza de la Libertad de Oudiné", 5,5 g, 24,5 mm, dodecagonal liso; emisión 1985, vigencia hasta el 31/12/1991; sin comunicaciones ni diseñadores.
 - Usada en: serie 26
+- Revisión 2026-12-22 (serie 27, investigación 1; agente de nivel 4, por resumen): "En 1989 se emitieron monedas de 1, 5 y 10 australes, seguidas en 1990 y 1991 por las de 100, 500 y 1000"; aluminio, canto liso; 1 A 1,6 g, 20 mm, Cabildo; 5 A 1,8 g, 21,5 mm, Casa de Tucumán; 10 A 2 g, 23 mm, Casa del Acuerdo; 100 A 1,5 g, 21 mm; 500 A 1,8 g, 23 mm; 1000 A 1,95 g, 24 mm, las tres con escudo; vigencia hasta 31/12/1991 y 31/10/1993. Usada en serie 27.
 
 ### F-0878
 - Título: "Hace 20 años los pesos se convertían en australes" (16/06/2005) (constancia)
@@ -9389,6 +9397,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 26, investigación 2; agente de la ronda 2, por resumen)
 - Cita clave: creador "S.E. Casa de Moneda"; fecha 1990; lugar Buenos Aires; material "Aluminio al magnesio"; sin técnica, medidas ni autor. No hay fichas de los centavos en los resultados.
 - Usada en: serie 26 (para la serie 27)
+- Revisión 2026-12-22 (serie 27, investigación 1; agente de nivel 2, por resumen): la ficha, titulada "1 austral", daría Escudo Nacional y fecha 1990, incoherente con el A 1 (1989, Cabildo); custodia: Museo Histórico y Numismático Héctor Carlos Janson. Usada en serie 27.
 
 ### F-0885
 - Título: Comunicación "A" 1429 (24/05/1989, CIRMO 1-32), hoja del texto ordenado de la Circular CIRMO-1
@@ -9399,6 +9408,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 26, revisión; agente de nivel 1, dos lecturas por resumen)
 - Cita clave: "Las monedas de ½, 1 y 5 centavos de austral - de forma circular - y las de 10 y 50 centavos - dodecagonales -" ... "son acuñadas en cospeles de cobre-aluminio (92/8)"; remite a lo "dado a conocer por la Circular CIRMO - 1". No da medidas, pesos ni motivos. Según el índice [F-0862], su objeto principal es la emisión del billete de A 5.000.
 - Usada en: serie 26
+- Revisión 2026-12-22 (serie 27, investigación 1; agente de la ronda 2, por resumen): las piezas de A 1 y A 5, de aluminio-magnesio 96/4, contorno circular que enmarca un perímetro interno octogonal, coexisten con los billetes de igual valor; la de A 10 no figura. Firmantes de la hoja (R. O. Berti, R. C. Riccardi) ligados al billete de A 5.000. Usada en serie 27.
 
 ### F-0886
 - Título: "Variante medio 1/2 centavo austral 1985 trazo inf débil" (aviso)
@@ -9460,3 +9470,83 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 26, revisión; agentes de nivel 1 y de la ronda 2, por resumen, caracteres 0–200.000 de 209.612)
 - Cita clave: sin mención a la línea austral ni a las "A" 730, 768, 783, 1429, 1523, 1562 o 1914; la tabla de origen de las disposiciones empieza por la "A" 1919. Los últimos 9.612 caracteres no se leyeron.
 - Usada en: serie 26 (constancia)
+
+### F-0892
+- Título: "ARGENTINA COIN 10 AUSTRALES 1989 ERROR MEDAL ALIGMENT ALUMINIUM CJ# 378.2"
+- Autor / institución: Numismática Cameroni (comercio)
+- URL: https://numismaticacameroni.com/shop/coins/argentina-coin-10-australes-1989-error-medal-aligment-aluminium-cj-378-2/
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-22 (serie 27, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: "The obverse and reverse are in medal alignment."; precio pedido USD 10; no dice si es escasa ni cuál es la alineación normal.
+- Usada en: serie 27
+
+### F-0893
+- Título: "La moneda más valiosa que tenés en tu casa: hasta cuánto se paga por los 100 australes de aluminio" (17/11/2021)
+- Autor / institución: Infobae, sección Economía (sin firma)
+- URL: https://www.infobae.com/economia/2021/11/17/la-moneda-mas-valiosa-que-tenes-en-tu-casa-hasta-cuanto-se-paga-por-los-100-australes-de-aluminio/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-22 (serie 27, investigación 1; agente de la ronda 2, por resumen; citas a verificar literalmente)
+- Cita clave: Ariel Dabbah (IFINRA): "una moneda sin mucho brillo estético"; "Se ha pagado USD 10 o un poco más, de acuerdo al momento"; el 100 A se acuñó solo en 1990 y 1991 (según el BCRA); el de 1991, en muy poca cantidad, es el buscado, aunque "razonablemente hallable"; Mercado Libre $950–1.520 (≈USD 7,60), numismáticas ≈$1.000, 1990 ≈$160; valía ≈USD 1,70 a comienzos de 1991; inflación (INDEC) 1.343,9 % en 1990 y 84,0 % en 1991.
+- Usada en: serie 27
+
+### F-0894
+- Título: "Esta moneda que vale más de lo que pensás: hasta cuánto se paga por los 100 australes de aluminio" (18/11/2021; modificada 12/09/2025)
+- Autor / institución: El Cronista (Redacción)
+- URL: https://www.cronista.com/economia-politica/esta-moneda-que-vale-mas-de-lo-que-pensas-hasta-cuanto-se-paga-por-los-100-australes-de-aluminio
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-22 (serie 27, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: precios iguales a F-0893 ($1.520 ≈ u$s 7,60; $950; ≈$1.000 en numismáticas); acuñadas "en 1991 y 1992" y emitidas desde noviembre de 1990 (atribuido al BCRA); las de 1991, "tan pocos". Parece derivada de F-0893.
+- Usada en: serie 27
+
+### F-0895
+- Título: "Austral of Argentina: A Short-Lived Currency and Coin" (09/2021)
+- Autor / institución: dema-coins (blog de coleccionista)
+- URL: https://www.dema-coins.com/2021/09/austral-coin-of-argentine-republic-1989.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-22 (serie 27, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen)
+- Cita clave: 5 australes 1989: anverso "5", ₳ y año; reverso "REPUBLICA ARGENTINA — CASA DE TUCUMAN" con la fachada; aluminio, 1,8 g, 21,6 mm; "a refined version of an earlier motif used on the 10 pesos commemorative coin of 1966" (sin fuente).
+- Usada en: serie 27
+
+### F-0896
+- Título: MA-Shops, búsqueda "Australes" (USD), página 1 de 4
+- Autor / institución: MA-Shops (plataforma; ficha de Coins NB)
+- URL: https://www.ma-shops.com/shops/search.php?searchstr=Australes&curr=USD
+- Archivo (Internet Archive): no aplica (página dinámica)
+- Nivel: 3
+- Consultada: 2026-12-22 (serie 27, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: 10 australes 1989 UNC, aluminio, 1,99 g, KM 102, US$ 3,53 + 16,05 de envío (precio pedido); casi todo lo demás son billetes; el único NGC argentino de la página es el 1.000 A 1991 de plata.
+- Usada en: serie 27
+
+### F-0897
+- Título: Títulos de resultados de búsqueda de comercios (presencia; constancia): Numismática Stanic, "Argentina 10 australes reverso medalla CJ318.2 SC"; El Griego 72, "Argentina 10 australes reverso medalla CJ 378.2"; NumisCorner, 1000 australes 1990 (#925099) y 100 australes 1990 "AU(55-58)" KM 103; todocolección, 100 A 1990, 500 A 1990, 1000 A 1991; eBay, 10 A 1989 "UNC 1 year type ... in box"; Mercado Libre, "6 Monedas Antiguas Argentinas - Australes 1989-1990-1991"; Hobby of Kings, "Set 6 coins Argentina 1 5 10 100 500 1000 australes 1989-1991"
+- Autor / institución: varios comercios
+- URL: https://numismaticastanic.com.ar/producto/argentina-10-australes-reverso-medalla-cj318-2-sc/ ; https://elgriego72.com/tienda/argentina-10-australes-reverso-medalla-cj-378-2/ ; https://www.numiscorner.com/products/925099-coin-argentina-1000-australes-1990 ; https://www.numiscorner.com/products/468350-coin-argentina-100-australes-1990-au-55-58-aluminum-km-103 ; https://www.todocoleccion.net/monedas-antiguas-america/moneda-argentina-100-australes-ano-1990~x244287870 ; https://www.todocoleccion.net/monedas-antiguas-america/moneda-500-australes-argentina-1990~x404068574 ; https://en.todocoleccion.net/old-coins-america/moneda-argentina-1000-australes-ano-1991~x404298299 ; https://www.ebay.com/itm/333356564944 ; https://www.mercadolibre.com.ar/6-monedas-antiguas-argentinas--australes-198919901991/up/MLAU247272892 ; https://www.hobbyofkings.com/products/set-6-coins-argentina-1-5-10-100-500-1000-australes-1989-1991
+- Archivo (Internet Archive): no aplica
+- Nivel: 3
+- Consultada: 2026-12-22 (serie 27, investigación 1; agentes de niveles 2 y 3 y de la ronda 2; solo títulos de resultados, páginas no abiertas)
+- Cita clave: solo los títulos citados; sin precios ni grados verificados.
+- Usada en: serie 27 (constancia)
+
+### F-0898
+- Título: NGC, guías de precios "Argentina Austral KM 100 1989", "100 Australes KM 103 1990-1991", "500 Australes KM 104 1990-1991", "1000 Australes KM 105 1990-1991" (títulos; catálogo, pista)
+- Autor / institución: NGC (Numismatic Guaranty Company)
+- URL: https://www.ngccoin.com/price-guide/world/argentina-austral-km-100-1989-cuid-1038173-duid-1214822 ; https://www.ngccoin.com/price-guide/world/argentina-100-australes-km-103-1990-1991-cuid-1039140-duid-1213300 ; https://www.ngccoin.com/price-guide/world/argentina-500-australes-km-104-1990-1991-cuid-1039087-duid-1213166 ; https://www.ngccoin.com/price-guide/world/argentina-1000-australes-km-105-1990-1991-cuid-1038175-duid-1213048
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-22 (serie 27, investigación 1; agentes de nivel 3 y de la ronda 2; KM 103 y KM 105 dieron client_error, las otras no se intentaron)
+- Cita clave: solo los títulos (números KM y años); sin precios ni población.
+- Usada en: serie 27 (pista)
+
+### F-0899
+- Título: BCRA, lecturas sin datos de la línea austral (constancia): texto ordenado "Circulación monetaria" v-cirmo3_10-05-30 (caracteres 0–100.000 de 169.536); Boletín Estadístico de diciembre de 1993, boldat199312 (0–100.000 de 217.143); Comunicación "A" 3208
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_10-05-30.pdf ; https://bcra.gob.ar/Pdfs/PublicacionesEstadisticas/BoletinEstadistico/boldat199312.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a3208.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-22 (serie 27, investigación 1; agentes de nivel 1 y de la ronda 2, por resumen)
+- Cita clave: en los tramos leídos, sin datos de las monedas de australes ni de su cese o desmonetización; la "A" 3208 trata de la línea peso. Quedan por leer los tramos desde el carácter 100.000 de los dos primeros.
+- Usada en: serie 27 (constancia)
