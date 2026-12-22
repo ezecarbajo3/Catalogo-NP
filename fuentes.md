@@ -9489,6 +9489,7 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-12-22 (serie 27, investigación 1; agente de la ronda 2, por resumen; citas a verificar literalmente)
 - Cita clave: Ariel Dabbah (IFINRA): "una moneda sin mucho brillo estético"; "Se ha pagado USD 10 o un poco más, de acuerdo al momento"; el 100 A se acuñó solo en 1990 y 1991 (según el BCRA); el de 1991, en muy poca cantidad, es el buscado, aunque "razonablemente hallable"; Mercado Libre $950–1.520 (≈USD 7,60), numismáticas ≈$1.000, 1990 ≈$160; valía ≈USD 1,70 a comienzos de 1991; inflación (INDEC) 1.343,9 % en 1990 y 84,0 % en 1991.
+- Revisión 2026-12-22 (serie 27, investigación 1; auditor, relectura por resumen): confirma los datos anteriores; la nota ubica la fecha en el reverso (la cara "seca"); Dabbah: "terminaron siendo muy pocas las que salieron a circular"; no aparece en el resumen la frase de que muchos coleccionistas ya la tienen (quitada de la serie).
 - Usada en: serie 27
 
 ### F-0894
