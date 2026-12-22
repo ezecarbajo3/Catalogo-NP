@@ -58,7 +58,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 
 | # | Serie | Años | Ref. orden (CJ) | Plan | Hechas | Estado | Archivo |
 |---|---|---|---|---|---|---|---|
-| 26 | 50, 10, 5, 1 y ½ centavos de austral (fauna y próceres) | 1985–1988 | 381–396 | 2i+1r | 1i | en investigación | monedas/4-austral/26-centavos-de-austral-1985-1988.md |
+| 26 | 50, 10, 5, 1 y ½ centavos de austral (fauna y próceres) | 1985–1988 | 381–396 | 2i+1r | 2i | a revisar | monedas/4-austral/26-centavos-de-austral-1985-1988.md |
 | 27 | 1, 5, 10, 100, 500 y 1000 australes (aluminio) | 1989–1991 | 372–380 | 1i+1r | — | pendiente | monedas/4-austral/27-australes-aluminio-1989-1991.md |
 
 ## 5. Peso (1992–hoy)
