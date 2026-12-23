@@ -2525,7 +2525,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-09 (agentes de las rondas 1, niveles 2 y 4; leídos los primeros 100.000–200.000 de ≈500.000 caracteres)
 - Cita clave: "piezas menores en dicho metal de 50 centavos conocido como 'medio patacón' de 12,5 gramos" (fichas 7, 8 y 26, altas del 1/01/1995). Ensayos belgas de 1879 de 80, 40 y 20 centavos fuertes y "Un patacón" (fichas 43–46); los "1880" de plata de 1 peso son "copias realizadas con posterioridad con cuños originales modificando la fecha"; ficha 55: ensayo de níquel de 1936 con la Libertad de Oudiné, "CINCUENTA CENTAVOS". No se vio ningún ensayo de 50 c de la Ley 1130. Revisión 2026-11-28 (tarde, serie 14; agente de la ronda 2, fichas 31–99 leídas por resumen con frases literales): ficha 51, 20 centavos 1942, Tipo "Acuñación", Metal "Cobre Aluminio", 5 g, 24 mm; "cabeza de ganado" y "espiga de trigo" a los lados de "20 / CENTAVOS", "REPUBLICA ARGENTINA" en arco; la Libertad de Bazor con rama de laurel, "LIBERTAD" y "1942" en el exergo, descripta como reverso; "Grafila de puntos borrosa. Canto estriado recto." En las fichas 31–99 no hay ensayos de 1941–1950 de 5, 10 ni 20 c; el tramo desde ≈300.000 caracteres sigue sin leer.
 - Revisión 2026-12-21 (serie 26, investigación 1; sin nueva lectura): los dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm (fichas 14–15), son los únicos de la línea austral fraccionaria en el inventario.
-- Usada en: serie 04, serie 09, serie 14; serie 26
+- Usada en: serie 04, serie 09, serie 14; serie 26; serie 29
 - Revisión 2026-11-19 (serie 07; lectura de agente, primeros 100.000 de ≈500.000 caracteres): sin ensayos de 1 o 2 c de 1882–1896; ensayos de 1935 en cobre: reg. 27, 2 centavos, 3,3 g, 20,2 mm; reg. 28, 1 centavo, 1,5 g, 16,1 mm ("Ensayo presentado por Casa de Moneda de la Nación", paráfrasis). Usada también en serie 07.
 - Revisión 2026-11-20 (serie 07, investigación 3; dos lecturas de agente, ficha 26): "En cobre se acuñaron piezas de 2 centavos de 10 gramos y 1 centavo de 5 gramos"; el texto cita como fuente a Janson, *La moneda circulante en el territorio argentino 1574-2019* (2020), sin página. La tabla de la Ley 1130 del PDF no se renderiza en la lectura automática.
 - Revisión 2026-11-21 (serie 07, investigación 4; lectura de agente, caracteres 100.000–200.000): ficha 47, ensayo "PMN 1881" en cobre, 19,8 g, 37,3 mm, "corresponde a las primeras emisiones que realizó Casa de Moneda en 1881"; fichas 52 y 53, ensayos de cobre de la ley del 25/09/1878 (pesos fuertes): 2 centavos de 9,5 g y 30,5 mm con "CT" y "ESSAI", y 1 centavo de 4,7 g y 25,2 mm; ficha 61, 1 centavo de cobre "19.." (siglo XX). Sin ensayos, cuadros ni decretos del cobre de 1882–1896 en ese tramo; quedan sin leer los caracteres 200.000–500.000.
@@ -2560,7 +2560,7 @@ Formato de cada entrada:
 - Nota 2026-12-22 (serie 26, investigación 2; releída por la sesión principal y un agente, por resumen): fichas 14 y 15, "Australes", S. E. Casa de Moneda, 1987, alpaca, 4,6 g, 20,63 mm, canto liso; anverso ñandú y "REPUBLICA ARGENTINA"; reverso "1 / CENTAVO", símbolo del austral y año; observación "Ensayo para un posible diseño de moneda para la línea monetaria Austral"; estados "Excelente" (14) y "Muy Bueno" (15); alta 01/01/1995, motivo "Otros"; bóveda del Museo Janson; bibliografía: Janson 2020.
 - Revisión 2026-12-22 (serie 26, revisión; agente de mercado, por resumen): leídos los primeros 200.000 de unos 500.000 caracteres; en ese tramo no hay ensayos de ½, 5, 10 ni 50 centavos de austral; el resto no se leyó.
 - Revisión 2026-12-23 (serie 28, investigación 1; tres lecturas de agentes por resumen, caracteres 0–200.000; números de ficha asignados por los lectores): ensayos de 1 centavo de 1992, Casa de Moneda de Chile, en oro ("ORO 900", 4,1 g, 16,59 mm, canto liso) y en plata ("AG 999", 2,4 g, 16,59 mm, canto liso): "Este ensayo forma parte de los nuevos diseños para la línea monetaria peso convertible de un centavo."; ensayo de 1 centavo de 1995, South African Mint, oro proof, 4,4 g, 16,49 mm, canto estriado recto: "Este ensayo forma parte del obsequio entregado por la Casa de Moneda de Sudáfrica"; ensayos chilenos también de 5, 10, 25 y 50 centavos (a confirmar); "sol figurado Inti" en el ensayo de 5 centavos; la ficha remite al libro de Janson (2020). Ficha de cobre, 1,5 g, 11,2 mm, "1 / CENTAVO", fecha "19..", Casa de Moneda de la Nación, sin relación probada con esta serie.
-
+- Revisión 2026-12-23 (serie 29, investigación 1; agentes de niveles 1 y 2, caracteres 0–100.000, por resumen): pieza 20, ensayo 5 centavos 1992, Casa de Moneda de Chile, "AG 999", 2,6 g, 17,25 mm, canto estriado recto, gráfila de puntos, sol "Inti" de rayos rectos y flamígeros (la nota dice Sol Patrio de 32 rayos), "nuevos diseños para la línea monetaria peso convertible de 5 centavos"; pieza 4, 5 centavos 1995, South African Mint, oro proof, 4,9 g, 17,25 mm, gráfila granetí. Sin grabador.
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
 - Autor / institución: Daniel A. Rey (Museo Janson, BCRA) — IFINRA
@@ -5278,14 +5278,14 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-11-25 (agente de la ronda 2, investigación 2; primeros 100.000 de 245.991 caracteres, por resumen)
 - Cita clave: constancia negativa: norma vigente (Com. "A" 8132 de 2024 y otras); en el tramo leído no aparecen 1965, 1966, 1967, "cuproníquel" ni "cese de curso legal".
-- Usada en: serie 10 (constancia)
+- Usada en: serie 10 (constancia); serie 29
 - Nota 2026-12-18 (serie 21, revisión; agente de la ronda 2, tramo 100.000–246.059, por resumen): constancia negativa: el historial de normas de origen cita la Circular CIRMO-2 (B 6560, C 7777, C 8260, C 8304, C 9955, C 11696) y las "A" 2131 y 3208, pero no los centavos de 1970–1979, el 31/10/1979 ni su desmonetización; "$ Ley 18.188" solo aparece en el apartado 7.16 (conmemorativas del Mundial 1978). Usada también en serie 21 (constancia).
 - Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, tramos 0–200.000, por resumen): índice de la sección 7 "Emisiones conmemorativas" con el apartado "7.16. Monedas alusivas al Campeonato Mundial de Fútbol"; el texto del 7.16 (versión 2a, Comunicación "A" 7572, vigencia 06/08/2022, p. 11): se acuñaron en la Casa de Moneda de Chile piezas de plata proof y de circulación en metales comunes; el BCRA tenía un remanente atesorado, lo clasificó y presentó las piezas en buen estado en estuches de cartulina y blísters, y el resto sueltas. No apareció fila de historial de normas para el 7.16 en el tramo leído. Usada en serie 23.
 - Usada también en serie 24 (2026-12-20; agente de la ronda 2, caracteres 0–100.000, por resumen): sección 7 (7.1–7.52) sin entrada de 1979; "Conquista del Desierto" solo como motivo del reverso del billete de $100 con Roca · constancia.
 - Revisión 2026-12-22 (serie 27, revisión; agentes de la ronda 1 —tramos 0–100.000 y 200.000–246.059— y de la ronda 2 —100.000–200.000—, por resumen): leído entero sin menciones de la línea austral, de su cese (31/10/1993) ni de su desmonetización; la lista de antecedentes da la "A" 2099 como "Línea monetaria Peso. Modificación en los billetes de $ 100."; única coincidencia con "1.000", la moneda conmemorativa de 1991 del V Centenario (sección 7.1). Usada también en serie 27 (constancia).
 - Revisión 2026-12-23 (serie 28, investigación 1; sesión principal, tramos 0–100.000 y 146.000–246.000, por resumen con citas, y un agente de nivel 2): p. 20 ("A" 8132, vigencia 14/11/2024), punto 1.3.1: $ 0,01 en Cu/Al 92/8, dorado, 1,77 g, 16,20 mm, canto liso, y Cu/Sn/Zn 97/0,5/2,5, rojizo, 2,00 g, canto estriado (diámetro de la segunda fila no leído con claridad); "Las piezas de $ 0,01 tuvieron una acuñación original de formato octogonal y canto liso."; anverso con ramas de laurel unidas y "En Unión y Libertad"; reverso común con el valor, "centavos" y el año. Tabla de origen: "1.3.1. 'A' 2062 I 3° Según Com. 'A' 2131, 2219, 2239, 5258, 6400, 6614 y 'B' 10255."; "A" 2062: "Línea Monetaria Peso. Modificaciones en los billetes de $ 1.- y monedas de $ 0,01."; "A" 2219: "Emisión de monedas de $0,05 y $0,25 de cuproníquel."; "A" 2239: "Emisión de la moneda de $ 1 y cambio en la aleación de la pieza de $ 0,01." Sin fechas de emisión, cese ni desmonetización del 1 centavo y sin "redondeo".
 - Revisión 2026-12-23 (serie 28, revisión; auditor, por resumen; leídos 100.000 de 246.059 caracteres): punto 1.3.1, $ 0,01 Cu/Al 92/8 dorado, canto liso (una sola fila, sin distinguir octogonal de circular); Cu/Sn/Zn 97/0,5/2,5 rojizo, canto estriado.
-
+- Revisión 2026-12-23 (serie 29, investigación 1; sesión principal y dos agentes, por resumen, caracteres 0–100.000 y tabla de origen): punto 1.3.1: "el Sol Patrio de 32 rayos para $ 0,05"; tres variantes de $0,05: Cu/Al 92/8 dorada 2,02 g estriado; Cu/Ni 75/25 plateada 2,25 g estriado; "acero electrodepositado con latón" dorada 2,00 g liso; 17,20 mm (asignación por fila dudosa en la extracción). Tabla de origen: "“A” 2062 I 3° Según Com. “A” 2131, 2219, 2239, 5258, 6400, 6614 y “B” 10255."; títulos: A 2219 "Emisión de monedas de $0,05 y $0,25 de cuproníquel."; A 5258, $2 Bicentenario; A 6400, $1 y $5 Árboles; A 6614, $2 y $10 Árboles; B 10255, "Moneda de $ 2. Difusión". Última incorporada: A 8439.
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
 - Autor / institución: Dilmarks (comercio), vía MA-Shops
@@ -5942,7 +5942,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 2, por resumen; lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda, citas literales)
 - Cita clave: nota 12 (p. 22): "El escultor y grabador italiano Mario Baiardi nació en Valenza en 1909. Ingresó en la Casa de Moneda Argentina en 1948"; "Trabajó en nuestro país hasta 1953, año en que regresó a Italia, donde falleció en 1972." p. 15: tras la muerte de Eva Perón en 1952 la Casa de Moneda diseñó cuños con su rostro, "que no llegaron a utilizarse" por el derrocamiento de 1955; los cuños eran del "maestro de grabadores Mario Baiardi". Nota 13: Pietro Nicastro vino en el contingente de 1948; su hijo Jorge Nicastro llegó a Gerente Técnico de la Casa de Moneda. No menciona las monedas de San Martín de 1950–1956, el "Año del Libertador" ni a Cerichelli o Garrasi.
 - Revisión 2026-11-30 (tarde, serie 16): releída entera por una lectura web-fetch pedida por la sesión principal desde un resultado de su propia búsqueda (citas literales en fragmentos). p. 12: "En 1960, la línea Pesos Moneda Nacional emitió monedas de valor de 1 Peso en adelante," "complementando las monedas expresadas en centavos que ya venían circulando." "También se agregaron los billetes de 5.000 y 10.000 Pesos Moneda Nacional," "para agilizar la demanda de circulante de mayor valor por la incipiente inflación económica." pp. 12–13: "Hacia 1962 comenzó a emitirse la moneda de 10 Pesos m/n, acuñada en cospeles de acero enchapados en níquel," con El Resero de Emilio J. Sarniguet. p. 13: "El billete de 5.000 Pesos m/n se emitió desde octubre de 1962,". p. 19: "la alegoría de la Libertad de Oudiné, reutilizada casi constantemente en la historia de nuestro circulante." No menciona monedas de 1957, 1958, 1959 ni 1961, ni una Libertad posterior a 1942. Por resumen de WebFetch del agente de la ronda 2 (misma sesión): nota 10, p. 13, reverso del billete de 5.000 m$n de 1962 "realizado por el artista Carlos A. Sánchez de la Casa de Moneda de la Nación".
-- Usada en: serie 15, serie 16
+- Usada en: serie 15, serie 16; serie 29
 - Usada también en serie 17 (2026-12-15).
 - Revisión 2026-12-16 (serie 18, investigación 1; sesión principal, por resumen con citas): no menciona la moneda de 5 pesos ni la fragata. P. 16: iniciales "J.N." "pertenecientes al grabador Jorge Nicastro"; nota 13 (p. 22): "recientemente jubilado de la Casa de Moneda de la Nación", "hijo del maestro italiano Pietro Nicastro". Usada también en serie 18.
 - Revisión 2026-12-16 (serie 18, revisión): la copia https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/LaEsculturaMonedasyBilletes.pdf es la misma edición de mayo de 2006; tampoco nombra la moneda de 5 pesos ni la fragata.
@@ -5956,7 +5956,7 @@ Formato de cada entrada:
 - Nota 2026-12-22 (serie 26, investigación 2; agente de la ronda 2, por resumen): no nombra autores de las monedas de 1985; reverso del billete de 5 pesos argentinos de 1983 "grabado por la artista Adelma Cabrera de la Casa de Moneda de la Nación". Usada también en serie 26 (constancia).
 - Revisión 2026-12-22 (serie 27, revisión; agente de la ronda 2, copia 2006_escultura_mon_bill.pdf, por resumen): no nombra autores ni grabadores de las monedas de australes de 1989–1991 ni sus motivos; menciona el momento "cuando los Australes fueron remplazados por los Pesos Convertibles". Usada también en serie 27 (constancia).
 - Revisión 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 2, copia LaEsculturaMonedasyBilletes.pdf, por resumen con cita): p. 14, la línea actual "comenzó a emitirse en 1992"; pp. 14–15, "En 1993, se cambió la coloración de las monedas" de 1, 5 y 25 centavos; no nombra diseñador ni grabador de los centavos. Usada también en serie 28.
-
+- Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 2, por resumen): repite "En 1993, se cambió la coloración de las monedas de 1, 5 y 25 centavos"; no nombra diseñador ni grabador de la línea 1992.
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
 - Autor / institución: Blanco, S. y Nazarala, D.
@@ -8406,10 +8406,10 @@ Formato de cada entrada:
 - Consultada: 2026-12-20 (serie 23, revisión; abierta por la sesión principal y por un agente de la ronda 2, por resumen)
 - Cita clave: pie de página "Versión: 1a. COMUNICACIÓN 'A' 4137, Vigencia 07/05/2004, Página 17"; el 7.16 repite que las monedas se acuñaron en la Casa de Moneda de Chile y que un remanente "se encontraba atesorado" en el BCRA, clasificado en estuches, blísters y sueltas; precios: plata suelta $4,5, $5 y $6,5; estuche "cuño 77" $50; "cuño 78" $40; bolsita de nylon con 20, 50 y 100 de Cu 92 – Al 6 – Ni 2, $1; nota: cesaron su circulación el 2/1/1984. Sin cantidades. En la tabla de origen: "7.16. 'A' 3383", la misma comunicación que el 7.15; la lista de comunicaciones titula la "A" 3383 "Emisión de monedas conmemorativas del Gral. Justo José de Urquiza. Monedas alusivas al Campeonato Mundial de Fútbol 1978".
 - Verificación del auditor (2026-12-20, en literal, tramo 100.000–200.000): pie de la p. 17 "Versión: 1a. COMUNICACIÓN 'A' 4137 Vigencia: 07/05/2004"; el 7.15 (Urquiza) lleva en la p. 16 "1a. 'A' 3383, vigencia 07/12/2001"; "Un remanente de dichas piezas se encontraba atesorado en esta Institución". La tabla de origen (después del carácter 200.000) la leyó solo la sesión principal, por resumen.
-- Usada en: serie 23
+- Usada en: serie 23; serie 29
 - Nota 2026-12-22 (serie 26, investigación 2; agentes de las rondas 1 y 2, caracteres 0–200.000, por resumen): sin la línea austral, tabla de desmonetizadas ni las "A" 730, 768, 783, 973 o 1914 (constancia); faltan 200.000–242.876.
 - Revisión 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, caracteres 0–100.000 de 259.676, por resumen): "Las piezas de $ 0,01 tuvieron una acuñación original de formato octogonal y canto liso." (igual que el texto ordenado de 2024).
-
+- Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 1, por resumen): $0,05 de Cu/Ni 75/25 plateada, 2,25 g, estriado; depósito de monedas en bolsas de 1.000 unidades (punto 5.1.3).
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
 - Autor / institución: FENyMA; copia en la biblioteca de monedasuruguay.com
@@ -9645,8 +9645,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2 y sesión principal, copia guardada del 22/12/2026, por resumen; página modificada el 03/12/2026, publicada el 13/05/2025)
 - Cita clave: el Decreto 2.128 del 10/10/1991 "dispuso la puesta en vigencia, a partir del 1 de enero de 1992", de la "LÍNEA PESO", con 1 $ = A 10.000. Tabla de monedas: "Moneda de 1 centavo" 10/04/1992; "Moneda de 10 centavos" 01/01/1992; "Moneda de 50 centavos" 10/04/1992; "Moneda de $1" 01/09/1994 (en la lectura no figuran las de 5 ni 25 centavos). Sin aleación, norma, cese ni mención expresa del curso legal de las monedas.
-- Usada en: serie 28
-
+- Usada en: serie 28; serie 29
+- Revisión 2026-12-23 (serie 29, investigación 1; sesión principal, copia guardada del 22/12/2026, por resumen): la tabla no incluye la moneda de 5 centavos (sí 1, 10 y 50 centavos, $1, $2, $5, $10 y conmemorativas).
 ### F-0908
 - Título: "Monedas de un centavo: el valor legal perdido frente a la inflación"
 - Autor / institución: Diario UNO (firma "UNO"), 02/11/2018; reproducida por La Voz de San Justo con crédito de la agencia NA (misma nota, no independiente)
@@ -9666,8 +9666,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: sancionada el 29/11/2006, BO 20/12/2006 (n.º 31.057, p. 3); sustituye el art. 9 bis de la Ley 22.802: si la diferencia es menor de 5 centavos y es imposible dar el vuelto, va a favor del consumidor; cartel de 15 × 21 cm como mínimo. El art. 9 bis original lo incorporó la Ley 25.954 (no leída). En lo leído no menciona la moneda de 1 centavo.
-- Usada en: serie 28
-
+- Usada en: serie 28; serie 29
+- Revisión 2026-12-23 (serie 29, sin nueva lectura): la diferencia "menor de 5 centavos" hace de la moneda de 5 centavos el umbral de la regla.
 ### F-0910
 - Título: "Entró en vigencia la ley de redondeo"
 - Autor / institución: Diario Judicial, 16/07/2010
@@ -9686,8 +9686,8 @@ Formato de cada entrada:
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: "la moneda de 1 centavo es hoy 6 veces más valiosa si se vende como metal"; en el BCRA "prefirieron no hacer comentarios" sobre la fundición; cita a Remo Gionco, "portfolio manager independiente", sobre inflación y metales.
-- Usada en: serie 28
-
+- Usada en: serie 28; serie 29
+- Revisión 2026-12-23 (serie 29, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen): "En el caso de la moneda de 5 centavos, su valor en metálico asciende a $ 0,093" (86 % sobre el facial al dólar oficial, 148 % al paralelo); "el BCRA sumó 49 millones de monedas de 5 centavos" en doce meses; "otro 17% son monedas de 5 centavos" sobre ≈7.136 millones en circulación; nombra cobre, níquel y aluminio.
 ### F-0912
 - Título: Numista — ficha N# 8208, 1 Centavo (Argentina, redondo, bronce) (solo pista)
 - Autor / institución: Numista (catálogo colaborativo)
@@ -9738,8 +9738,8 @@ Formato de cada entrada:
 - Nivel: 3 (mercado)
 - Consultada: 2026-12-23 (serie 28, investigación 1; agentes de nivel 3 y 4, solo títulos de resultados, sin abrir)
 - Cita clave: "ARGENTINIEN 1 CENTAVO 1992 UNC ACHTECKIGE MÜNZE, VIERZEILIGE INSCHRIFT IM KRANZ"; "1998 Argentinien 1 Centavo bewertet MS 67 RD von ANACS"; "1993-2000 Argentina 1 Centavo".
-- Usada en: serie 28 (pista y constancia)
-
+- Usada en: serie 28 (pista y constancia); serie 29
+- Revisión 2026-12-23 (serie 29, investigación 1; agentes de niveles 3 y 4, solo título): "1992 Argentinien 5 Centavos Double Die Fehlermünze" (eBay.de 376416792320).
 ### F-0917
 - Título: Comunicación "A" 2064/1993, ficha "Normas que modifican" (InfoLEG)
 - Autor / institución: Banco Central de la República Argentina / InfoLEG (argentina.gob.ar)
@@ -9758,8 +9758,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 1, y agente de la ronda 2, por resumen, dos lecturas cada uno; la sesión principal no logró que el PDF apareciera en sus búsquedas)
 - Cita clave: "este Banco emitirá, a partir del 1.1.92, billetes y monedas"; "la de un centavo que es octogonal con canto liso". Tabla (columnas leídas por resumen): 1 centavo, 16,50 mm, 1,1 mm, "Ramas de laurel unidas", "En Unión y Libertad"; Cu/Al 92/8; sin peso. Firmantes: Ruben O. Berti (Gerente del Tesoro) y Jorge Rodriguez (Supervisor General del Área Externa).
-- Usada en: serie 28
-
+- Usada en: serie 28; serie 29
+- Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 1, por resumen): fila del 5 centavos: Cu/Al 92/8, 17,00 mm, 1,1 mm, "canto acanalado", Sol Patrio de 32 rayos; circulación desde el 01/01/1992 (Decreto 2128/91); sin peso en lo extraído.
 ### F-0919
 - Título: Comunicación "A" 2239 (Circular CIRMO 2-7), 31/08/1994: emisión de la moneda de $ 1 y cambio en la aleación de la pieza de $ 0,01
 - Autor / institución: Banco Central de la República Argentina
@@ -9768,8 +9768,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 1, y agente de la ronda 2, por resumen, dos lecturas cada uno)
 - Cita clave: "se cambia la aleación de las monedas de $ 0,01 por Cu 97 Sn 0,5 Zn 2,5"; "color rojizo, 2 gr. de peso, 16,20 mm. de diámetro"; tabla: rojiza 1,2 mm, dorada (Cu 92 Al 8) 1,77 g, 16,20 mm, 1,1 mm; nota "en circulación desde: (1) 1.9.94" en la fila rojiza ((2) 17.6.94 para $ 0,05 y $ 0,25; (3) 1.9.94 para $ 1); páginas anexas: "acuñación original de formato octogonal y canto liso". Sin columna de canto. Firmantes: José M. Avilés (Subgerente de Emisión) y Roberto C. Riccardi (Gerente del Tesoro).
-- Usada en: serie 28 (útil también para las series 29, 31 y 33)
-
+- Usada en: serie 28 (útil también para las series 29, 31 y 33); serie 29
+- Revisión 2026-12-23 (serie 29, investigación 1; sin nueva lectura): la nota (2) "17.6.94" fecha la circulación de las de $0,05 y $0,25 plateadas; coincide con la fecha de la "A" 2219 en el índice [F-0926].
 ### F-0920
 - Título: "Comunicación A 2062 / 1993", ficha de resumen (InfoLEG, norma 65845)
 - Autor / institución: Banco Central de la República Argentina / InfoLEG (argentina.gob.ar)
@@ -9809,3 +9809,113 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 28, revisión; agente de nivel 3, una lectura y títulos de resultados)
 - Cita clave: Todocoleccion: octogonal usada, 24,00 € pedidos, sin fecha; 1992 "bc+", 13,14 € pedidos; Mercado Shops: "1992 Octogonal Sin Circular - $ 1.539,11"; Greysheet: "round top of \"9\" Mexico City Mint" (KM 113 en la URL).
 - Usada en: serie 28
+
+### F-0924
+- Título: "Moneda de 5 centavos" (ficha oficial de la línea peso)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/moneda-de-5-centavos/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 1; agente de nivel 1 y agente de la ronda 2, por resumen; no apareció en la búsqueda de la sesión principal; metadatos: modificada el 24/11/2026)
+- Cita clave: emisión "1 January 1992" (extracto en inglés); anverso "REPUBLICA ARGENTINA", "EN UNION Y LIBERTAD", Sol Patrio de 32 rayos; reverso: valor, "centavos", año. Bloques rotulados: "1992" Cu 92/Al 8, 2,02 g, 17,2 mm, 1,4 mm, estriado; "1998" acero electrodepositado con latón, 2,00 g, 17,2 mm, 1,4 mm, liso; "2005" acero con latón, 2,20 g, 18,2 mm, 1,3 mm, liso. Habla de dos variantes por composición aunque muestra tres bloques; no muestra la de cuproníquel ni colores.
+- Usada en: serie 29
+
+### F-0925
+- Título: Comunicación "A" 7572 (Circular CIRMO 3-110), 05/08/2022: "Circulación Monetaria. Actualización"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a7572.pdf ; texto compilado: https://www.bcra.gob.ar/archivos/Pdfs/texord/texcomp/A7572n-ci.pdf (no leído)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 1; sesión principal desde un resultado de su propia búsqueda, por resumen, caracteres 0–100.000 de 125.569)
+- Cita clave: reemplaza las secciones 1 y 7; quita de la sección 1.2 los billetes de $1, $2 y $5, sin circulación legal; punto 1.3.1: fila "0,05", Cu/Al 92/8, dorada, 2,02, 17,20, estriado; "el Sol Patrio de 32 rayos para $ 0,05"; "5, 10, 25 y 50 centavos son de forma circular". Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
+- Usada en: serie 29
+
+### F-0926
+- Título: Índice de comunicaciones del BCRA hasta 12/2007 (indhasta1207.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/SistemasFinancierosYdePagos/Comunicaciones/indhasta1207.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 1; agente de la ronda 2, tres tramos por resumen hasta el carácter ≈470.000 de 3.183.257)
+- Cita clave: "A2219, 17.06.1994: Emisión de monedas de $0,50 y $0,25 de cuproníquel" (así en la extracción; el t-cirmo3 dice $0,05); A 2062 = 02.02.1993; A 2131 = 11.08.1993; A 2239 = 31.08.1994. Entre A 2633 (09.12.1997) y A 3323 (22.08.2001), ninguna sobre 0,05, centavos, acero, latón ni aleación; entre A 1846 y A 2632, la única de cuproníquel es la A 2219.
+- Usada en: serie 29
+
+### F-0927
+- Título: Numista — fichas N# 3246 (5 centavos 1992–2005, bronce de aluminio), N# 6758 (5 centavos 1993–1995, cuproníquel) y set S708 ("1992-1995 Argentina Mint Set") (solo pista)
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://numista.com/3246 ; https://pl.numista.com/6758 ; https://pl.numista.com/catalogue/set.php?id=708
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agentes de niveles 3 y 4, por resumen; la 6758 en polaco, traducida por el lector)
+- Cita clave: N# 3246: aluminium bronze, 2,02 g, 17,2 mm, 1,4 mm, eje moneda, "Reeded"; "1992, with tail: 50,000,000" (Winnipeg); "1992, without tail: 180,000,000" (Santiago / Brasil); "1993: 20,000,000 (Mexican Mint)"; 2004: 30.000.000; 2005: 76.000.000; proporción de usuarios que la tienen: 37, 46, 17, 20 y 34 %. N# 6758: copper-nickel, 2,25 g, 17,2 mm, 1,4 mm, estriado, ceca Buenos Aires; 1993 "fine lettering, round top of 9" 90.000.000; "bold lettering, oval top of 9" 155.500.000; 1994 5.000.000; "1994, bold lettering, magnetic" sin tirada; 1995 25.000.000; "two sub-types and a die error". S708: 1 c 1993, 5 c 1995, 10 c 1992, 25 c 1994, 50 c 1994, 1 peso 1995, sin emisor.
+- Usada en: serie 29
+
+### F-0928
+- Título: Foronum — ficha "5 centavos" n-991 (1992) y títulos de las fichas n-1563 (2006–2011), n-8248 y n-8249 (1993–1995) (solo pista)
+- Autor / institución: Foronum (catálogo colaborativo)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-991-5-centavos/1992 ; https://en.foronum.com/coins-catalog/argentina/n-1563-5-centavos (no leída; título "Login Sign up") ; https://en.foronum.com/coins-catalog/argentina/n-1563-5-centavos/img/register (solo título)
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agente de nivel 4, por resumen; títulos de resultados de la ronda 2)
+- Cita clave: 1992: 180.000.000, Santiago de Chile, "Borde estrecho", 2,20 g, 17,20 mm; título "5 centavos 2006-2011 of Argentina", con fichas por año 2006, 2007, 2008, 2010 y 2011.
+- Usada en: serie 29
+
+### F-0929
+- Título: Coinvarieties — "Argentina 1992 5 centavos" (solo pista)
+- Autor / institución: coinvarieties.com (wiki); cita como fuentes a Janson, La moneda circulante en el territorio argentino 1574-2015, y al Standard Catalog of World Coins, 47.ª ed.
+- URL: https://coinvarieties.com/index.php/Argentina_1992_5_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen)
+- Cita clave: un solo tipo "1992-93", 230.000.000, 2,02 g, bronce de aluminio; sin variantes.
+- Usada en: serie 29
+
+### F-0930
+- Título: coinscatalog.net — Argentine 5 Centavos "Radiant Sunface" 2006-2011 KM# 109b (solo pista)
+- Autor / institución: coinscatalog.net
+- URL: https://coinscatalog.net/argentina/coin-5-centavos-radiant-sunface-km-109b-republic-reform-coinage-since-1992 ; https://coinscatalog.net/argentina/5-centavos-2011 (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "Brass plated steel", canto "Plain", 2 g; 2006 = 23.800.000; 2007 = 183.000.000; 2008 = 114.000.000; 2009, 2010 y 2011 "-".
+- Usada en: serie 29
+
+### F-0931
+- Título: LastDodo — "Argentina 5 centavos 1992 (type 2)" (solo pista)
+- Autor / institución: LastDodo (catálogo colaborativo)
+- URL: https://www.lastdodo.com/en/items/8874731-argentina-5-centavos-1992-type-2 ; "type 1": https://www.lastdodo.com/en/items/2150387-argentina-5-centavos-1992-type-1 (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "There are 2 variants: type 1 / type 2"; type 2: 50.000.000, 2,02, 17,2 mm, estriado, KM 109; no explica la diferencia.
+- Usada en: serie 29
+
+### F-0932
+- Título: NGC Price Guide — "Argentina 5 Centavos KM# 109" (1992–2005) (solo pista)
+- Autor / institución: Numismatic Guaranty Company (NGC)
+- URL: https://ngccoin.com/price-guide/world/argentina-5-centavos-km-109-1992-2005-cuid-1038869-duid-1213249
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (guía de graduadora; tiradas solo pista)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agente de nivel 3, copia almacenada sin fecha, por resumen; precios ilegibles)
+- Cita clave: años 1992, 1993, 2004 y 2005; 1992 = 230.000.000; 1993 = 20.000.000; 2004 = 30.000.000; 2005 = 76.000.000; sin población de censo.
+- Usada en: serie 29
+
+### F-0933
+- Título: eBay, "Argentina coin set 1 5 10 25 50 centavos 2000 2007 2009 Sun Shield blue" (aviso 175474500938)
+- Autor / institución: vendedor RFCQUEIROZ (Reino Unido)
+- URL: https://www.ebay.com/itm/175474500938
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado; precio pedido)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agente de nivel 3, por resumen; página actualizada el 04/12/2026)
+- Cita clave: set de 1 c 2000, 5 c 2007, 10 c, 25 c y 50 c 2009, GBP 1,89, 22 disponibles, 15 vendidos; "UNC - Uncirculated new coins removed from mint bank bags."
+- Usada en: serie 29
+
+### F-0934
+- Título: avisos y fichas del 5 centavos 1992–2011 (solo títulos de resultados): eBay.de 144633859283 (KM109 1992–2005) y 144330825730 (KM109a 1993–1995); numisquare "5 centavos smooth edge magnetic 2006 2011"; coin-identifier "5 Centavos smooth edge, magnetic, Argentina 2006-2011"; LastDodo "5 centavos 1993 copper-nickel type 1 / type 2"
+- Autor / institución: vendedores sin identificar; numisquare.com; coin-identifier.com; LastDodo
+- URL: https://www.ebay.de/itm/144633859283 ; https://www.ebay.de/itm/144330825730 ; https://www.numisquare.com/5-centavos-smooth-edge-magnetic-2006-2011-5036019800.html ; https://coin-identifier.com/coins/5-centavos-smooth-edge-magnetic-argentina-2006-2011-1558 ; https://www.lastdodo.com/en/items/8874169-argentina-5-centavos-1993-copper-nickel-type-1 ; https://www.lastdodo.com/en/items/1311607-argentina-5-centavos-1993-copper-nikkel-type-2
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (mercado y catálogos; solo títulos, pista)
+- Consultada: 2026-12-23 (serie 29, investigación 1; agentes de niveles 3 y 4, sin abrir)
+- Cita clave: "5 centavos smooth edge magnetic 2006 2011"; "1993 copper-nickel type 1".
+- Usada en: serie 29
