@@ -5,16 +5,16 @@ sistema: "austral"
 anios: "1989–1991"
 denominaciones: [1 austral, 5 australes, 10 australes, 100 australes, 500 australes, 1000 australes]
 metal: "Aluminio-magnesio 96/4 (BCRA, para A 1, 5, 10 y 500; A 100 y 1.000 sin texto oficial leído)"
-km: [KM 100 (A 1, según el título de NGC), KM 102 (A 10, según un comercio), KM 103 (A 100), KM 104 (A 500), KM 105 (A 1.000); CJ 378.2 (A 10 reverso medalla, según comercios); todos de catálogo, pista]
-estado: en investigación
-sesiones: [i1 2026-12-22]
+km: [KM 100 (A 1, según el título de NGC), KM 102 (A 10, según un comercio), KM 103 (A 100), KM 104 (A 500), KM 105 (A 1.000); CJ 378.1 y 378.2 (A 10, alineación moneda y medalla, según Numista y comercios); todos de catálogo, pista]
+estado: completa
+sesiones: [i1 2026-12-22, r 2026-12-22]
 ultima_actualizacion: "2026-12-22"
 ---
 
 # Australes de aluminio: 1, 5, 10, 100, 500 y 1.000 australes (1989–1991)
 
 ## Resumen
-Las seis monedas de australes enteros, acuñadas en aluminio-magnesio en plena carrera inflacionaria. Las de 1, 5 y 10 australes, circulares con un perímetro interno octogonal y, según catálogos y coleccionistas, con el Cabildo, la Casa de Tucumán y la Casa del Acuerdo de San Nicolás, salieron entre marzo y junio de 1989 y llevan solo esa fecha; las de 100, 500 y 1.000 australes, con el Escudo Nacional, salieron en noviembre de 1990 y llevan fechas 1990 y 1991. Las primeras dejaron de valer el 31 de diciembre de 1991; las otras, convertidas de hecho en centavos del peso nuevo (A 100 = 1 centavo, A 500 = 5, A 1.000 = 10), duraron hasta el 31 de octubre de 1993. Las fechas de emisión y retiro, y el metal de cuatro de los seis valores, tienen respaldo del Banco Central; las tiradas salen solo de catálogos, y los pesos y medidas, de catálogos, comercios y un blog; y la rareza del 100 australes de 1991, que la prensa presenta como la fecha buscada, choca con las tiradas de esos catálogos.
+Las seis monedas de australes enteros, acuñadas en aluminio-magnesio en plena carrera inflacionaria. Las de 1, 5 y 10 australes, circulares con un perímetro interno octogonal y con el Cabildo, la Casa de Tucumán y la Casa del Acuerdo de San Nicolás (motivos que confirma una publicación del museo del Banco Central), salieron entre marzo y junio de 1989 y llevan solo esa fecha; las de 100, 500 y 1.000 australes, con el Escudo Nacional, salieron en noviembre de 1990 y llevan fechas 1990 y 1991. Las primeras dejaron de valer el 31 de diciembre de 1991; las otras, convertidas de hecho en centavos del peso nuevo (A 100 = 1 centavo, A 500 = 5, A 1.000 = 10), duraron hasta el 31 de octubre de 1993. Las fechas de emisión y retiro, el metal de cuatro de los seis valores y los motivos de las de 1989 tienen respaldo del Banco Central; las tiradas salen solo de catálogos (que además discrepan en el 1.000 australes de 1991), y los pesos y medidas, de catálogos, comercios y un blog; y la rareza del 100 australes de 1991, que la prensa presenta como la fecha buscada, choca con las tiradas de esos catálogos.
 
 ---
 
@@ -35,29 +35,30 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Cese de las monedas menores a A 50:** "A" 1914 (20/12/1991, CIRMO 1-53), "Cese de curso legal de las monedas de la línea Austral inferiores a A 50 y los billetes de A 50" [F-0862] · confirmado (título; texto no leído). Alcanza a las de A 1, 5 y 10.
 - **Billetes de igual valor:** la "A" 1862 (25/07/1991) hizo cesar los billetes de A 1, 5 y 10 [F-0862] · confirmado. Las monedas siguieron hasta el 31/12/1991 [F-0257] · confirmado.
 - **Paso al peso:** Decreto 2128/1991 (10/10/1991): peso desde el 01/01/1992, 1 peso = 10.000 australes; sin plazos de desmonetización para las piezas en australes [F-0843] · confirmado. La "A" 1915 (24/12/1991) mantiene el curso legal de los billetes de A 100 a 500.000 y no menciona monedas [F-0858] · confirmado.
-- **Norma del cese de 1993 y de las desmonetizaciones:** no encontrada. Se buscó en el Boletín Oficial (sumario del 01/11/1993, no abierto), en el texto ordenado viejo de Circulación Monetaria (v-cirmo3_10-05-30, primeros 100.000 de 169.536 caracteres) y en el Boletín Estadístico de diciembre de 1993 (primeros 100.000 de 217.143 caracteres), sin menciones [F-0899] · constancia. La "A" 2014 (06/11/1992) retiró los billetes de la línea austral sin mencionar monedas [F-0883] · confirmado.
+- **Norma del cese de 1993 y de las desmonetizaciones:** no encontrada. Se buscó en el Boletín Oficial (sumario del 01/11/1993, no abierto), en el texto ordenado viejo de Circulación Monetaria (v-cirmo3_10-05-30, primeros 100.000 de 169.536 caracteres) y en el Boletín Estadístico de diciembre de 1993 (primeros 100.000 de 217.143 caracteres), sin menciones [F-0899] · constancia. En la revisión se leyó entero el texto ordenado vigente de Circulación Monetaria (t-cirmo3, en tres tramos), sin menciones de la línea austral, de su cese ni de su desmonetización [F-0489] · constancia; la "A" 2099, candidata por número, figura allí como "Línea monetaria Peso. Modificación en los billetes de $ 100" [F-0489] · probable (por resumen), y no es la norma buscada. La "A" 2022 (27/11/1992, CIRMO 1-64) trata solo de billetes de la línea austral (fin de su reciclaje desde el 01/12/1992 y declaración de excedentes) [F-0905] · confirmado (por resumen). La "A" 2131 (11/08/1993, Circular CIRMO 2, BO 26/08/1993) es de los meses previos al cese, pero su ficha oficial no trae el texto; la modifican la "A" 3208 y otras posteriores sobre billetes [F-0906] · confirmado (ficha); contenido sin leer. La "A" 2014 (06/11/1992) retiró los billetes de la línea austral sin mencionar monedas [F-0883] · confirmado.
 - **Canje hoy:** ninguna moneda ni billete del austral puede canjearse [F-0453] · confirmado.
 
 ## Contexto histórico y económico
 - Equivalencias: 1 peso = 10.000 australes [F-0843]; por cálculo, A 100 = 1 centavo, A 500 = 5 centavos y A 1.000 = 10 centavos del peso de 1992 · confirmado (cálculo sobre la norma).
 - Inflación citada por Infobae con datos del INDEC: 1.343,9 % en 1990 (a diciembre) y 84,0 % en 1991 [F-0893] · probable.
-- Según Gancedo, la inflación impidió acuñar una moneda de 50 australes [F-0134] · pista.
+- Según Gancedo, "No se acuñaron monedas de 50 australes debido a la inflación que sufría el país" (cuarto cotejo) [F-0134] · pista.
+- UPI (08/01/1990): la inflación de 1989 fue récord, de 4.923,3 % [F-0904] · probable (agencia de prensa; sin mención de monedas).
 - Según un coleccionista en un foro, el aluminio era "mucho más barato que el latón" de las monedas anteriores [F-0874] · a confirmar.
 - Según el mismo foro, las de 1990–1991 "prácticamente carecían de utilidad práctica" [F-0874] · a confirmar (opinión).
 - La Nación (nota sin fecha registrada): el austral habría tenido 11 monedas y 12 billetes [F-0852] · probable. Billiken (2026): circularon monedas desde ½ centavo hasta 1.000 australes [F-0889] · probable.
 
 ## Diseño y grabadores
-- **A 1:** Cabildo de Buenos Aires [F-0874, F-0877] · probable; también Gancedo y Aguirre Horn [F-0134, F-0240] · pista.
-- **A 5:** Casa de Tucumán [F-0874, F-0877, F-0895] · probable; leyenda "REPUBLICA ARGENTINA – CASA DE TUCUMAN" [F-0895] · a confirmar; Gancedo da "República Argentina" y "Casa de Tucumán" [F-0134] · pista.
-- **A 10:** Casa del Acuerdo de San Nicolás [F-0874, F-0877] · probable; [F-0134, F-0240] · pista.
+- **A 1:** Cabildo de Buenos Aires: la publicación del museo del BCRA sobre arquitectura en la numismática (2006) dice que el motivo "también fue utilizado en las monedas de 5 pesos argentinos (1984) y 1 austral (1989)" [F-0611] · confirmado (abierta por la sesión principal, por resumen con cita); antes, catálogos y coleccionistas [F-0874, F-0877; F-0134, F-0240 · pista].
+- **A 5:** Casa de Tucumán, "en 1989, en el anverso de la moneda de 5 australes" [F-0611] · confirmado; también [F-0874, F-0877, F-0895]; leyenda "REPUBLICA ARGENTINA – CASA DE TUCUMAN" [F-0895] · a confirmar; Gancedo da "República Argentina" y "Casa de Tucumán" [F-0134] · pista.
+- **A 10:** Casa del Acuerdo de San Nicolás: "En la línea monetaria de los australes, se emitió en 1989 una moneda de 10 australes" con ese motivo; epígrafe "Moneda de 10 australes de 1989" [F-0611] · confirmado; también [F-0874, F-0877; F-0134, F-0240 · pista].
 - **Otra cara de A 1, 5 y 10:** el valor en número con el signo ₳ y el año [F-0895] · a confirmar (solo descrito para el 5).
 - **A 100, 500 y 1.000:** Escudo Nacional en una cara; en la otra, valor, signo austral y año [F-0874, F-0877; F-0134 · pista] · probable. "Diseños iguales y muy simples" [F-0874] · a confirmar (opinión). Ariel Dabbah (IFINRA), sobre el 100: "una moneda sin mucho brillo estético"; la nota ubica la fecha en el reverso, la cara "seca" [F-0893] · probable.
 - Según un blog, la Casa de Tucumán del 5 sería una versión refinada del motivo del 10 pesos conmemorativo de 1966 (serie 19) [F-0895] · a confirmar (sin prueba).
-- **Anverso y reverso:** catálogos y billetesargentinos llaman anverso a la cara del edificio [F-0134, F-0877]; el blog dema-coins, a la del valor [F-0895] · discrepancia de nomenclatura; no se leyó la descripción oficial.
-- **Diseñador y grabador:** sin dato; Gancedo no nombra grabador para ninguna de las seis [F-0134] · constancia.
+- **Anverso y reverso:** el museo del BCRA llama anverso a la cara de la Casa de Tucumán en el A 5 [F-0611] · confirmado, como catálogos y billetesargentinos para la cara del edificio [F-0134, F-0877]; el blog dema-coins llama anverso a la del valor [F-0895] · discrepancia resuelta a favor de la nomenclatura del BCRA (para las de 1989; en las de escudo, Infobae pone la fecha en el reverso [F-0893]).
+- **Diseñador y grabador:** sin dato; Gancedo no nombra grabador para ninguna de las seis (los nombres de Jorge Nicastro y Moriyasu Kohakura que aparecen más adelante en el libro son del 1 peso UNICEF) [F-0134] · constancia. La publicación del museo del BCRA sobre escultura en monedas y billetes (2006) tampoco nombra autores de estas monedas ni sus motivos; solo menciona el momento en que los australes fueron reemplazados por los pesos convertibles [F-0552] · constancia (por resumen).
 
 ## Ficha técnica
-Metal oficial: aluminio-magnesio 96/4 para A 1, 5, 10 [F-0885, F-0840, F-0861] y A 500 [F-0867] · confirmado; A 100 y A 1.000 sin texto oficial leído (los catálogos las dan de aluminio [F-0134, F-0240] · pista). Forma oficial de A 1, 5 y 10: contorno circular con perímetro interno octogonal [F-0840] · confirmado. Ceca: el museo del BCRA atribuye una moneda de la línea a la "S.E. Casa de Moneda" [F-0884] · confirmado; Gancedo, "Casa de Moneda de la Nación" [F-0134] · pista. Canto liso en las seis [F-0877] · a confirmar (un solo sitio; los catálogos lo repiten [F-0134, F-0240] · pista). Eje: sin dato oficial (ver variante "reverso medalla").
+Metal oficial: aluminio-magnesio 96/4 para A 1, 5, 10 [F-0885, F-0840, F-0861] y A 500 [F-0867] · confirmado; A 100 y A 1.000 sin texto oficial leído (los catálogos las dan de aluminio [F-0134, F-0240] · pista). Forma oficial de A 1, 5 y 10: contorno circular con perímetro interno octogonal [F-0840] · confirmado. Ceca: el museo del BCRA atribuye una moneda de la línea a la "S.E. Casa de Moneda" [F-0884] · confirmado; Gancedo, "Casa de Moneda de la Nación" [F-0134] · pista. Canto liso en las seis [F-0877] · a confirmar (un solo sitio; los catálogos lo repiten [F-0134, F-0240] · pista). Eje: sin dato oficial. Numista da alineación de moneda (↑↓) para el A 10, el A 100, el A 500 y el A 1.000 [F-0900] · a confirmar (catálogo, pista); ver variante "reverso medalla".
 
 | Valor | Peso | Diámetro | Espesor | Fuente | Confianza |
 |---|---|---|---|---|---|
@@ -70,9 +71,11 @@ Metal oficial: aluminio-magnesio 96/4 para A 1, 5, 10 [F-0885, F-0840, F-0861] y
 
 - Composición en las lecturas de catálogos: Gancedo "aluminio-manganeso" y Aguirre Horn "700 Al + 300 Mg", ambas por extracción automática y contra el 96/4 oficial [F-0134, F-0240] · a confirmar (probable error de lectura o del catálogo; prevalece el BCRA).
 - El foro dice que las de 100 y 500 tienen el tamaño de las de 1 y 5 y que la de 1.000 es algo mayor [F-0874] · a confirmar: no coincide con los diámetros de los catálogos.
+- Numista da para el A 500 2 g, 23 mm y 2,2 mm de espesor, y para el A 1.000 2 g, 24,1 mm y 1,9 mm; foronum, 2 g y 24,10 mm para el A 1.000 [F-0900, F-0901] · pista (catálogos; los espesores no coinciden con los de Gancedo).
+- Un cuarto cotejo de Gancedo devolvió "Metal aluminio al manganeso Canto liso" y no halló el peso del A 500 [F-0134] · pista (confirma que la palabra "manganeso" está en el catálogo, no es un error de extracción; prevalece el 96/4 del BCRA).
 
 ## Acuñación y tiradas
-Ninguna tirada tiene fuente oficial todavía. Cifras de los dos catálogos (pista, por extracción automática):
+Ninguna tirada tiene fuente oficial todavía. Cifras de los dos catálogos (pista, por extracción automática). En la revisión, un cuarto cotejo de Gancedo repitió las nueve cifras [F-0134] · pista.
 
 | Valor y año | Gancedo [F-0134] | Aguirre Horn [F-0240] | Confianza | Nota |
 |---|---|---|---|---|
@@ -84,12 +87,14 @@ Ninguna tirada tiene fuente oficial todavía. Cifras de los dos catálogos (pist
 | A 500 1990 | 29.312.000 | 29.312.000 | a confirmar | coinciden |
 | A 500 1991 | 50.087.100 | 50.087.100 | a confirmar | coinciden |
 | A 1.000 1990 | 8.282.000 | 8.282.000 | a confirmar | coinciden; menor tirada de la serie |
-| A 1.000 1991 | 91.618.000 | 91.618.000 | a confirmar | coinciden |
+| A 1.000 1991 | 91.618.000 | 91.618.000 | a confirmar | coinciden; Numista y foronum dan 41.618.000 [F-0900, F-0901] |
 
 - Años: A 1, 5 y 10, solo 1989; A 100, 500 y 1.000, 1990 y 1991 [F-0134, F-0240 · pista; F-0874, F-0877] · probable. Infobae: el 100 se acuñó solo en 1990 y 1991, según el BCRA [F-0893] · probable. El Cronista dice "en 1991 y 1992" [F-0894] · a confirmar (contradice al resto; probable error).
-- Las sumas de 100 A (18.003.500 + 31.996.500 = 50.000.000) y de 1.000 A (8.282.000 + 91.618.000 = 99.900.000) dan cifras redondas o casi redondas · cálculo sobre catálogos (ver Supuestos).
+- Las sumas de 100 A (18.003.500 + 31.996.500 = 50.000.000) y de 1.000 A (8.282.000 + 91.618.000 = 99.900.000) dan cifras redondas o casi redondas · cálculo sobre catálogos (ver Supuestos). Con la cifra de Numista y foronum para el 1.000 A 1991, el total sería 49.900.000 · cálculo.
+- Numista da 99.600.000 para el A 10 (como Aguirre Horn) y las mismas cifras de los catálogos para el A 100 y el A 500 [F-0900] · pista.
 - Presentaciones: ninguna oficial conocida. Un "set" de seis monedas de 1989–1991 lo arma un comercio [F-0897], y un 10 A 1989 "en caja" en eBay parece estuche del vendedor [F-0897] · constancia.
-- Memorias anuales del BCRA de 1989–1993 y memorias de la Casa de Moneda: buscadas, no aparecieron [constancia].
+- Memorias anuales del BCRA de 1989–1993, memorias de la Casa de Moneda y boletines estadísticos de 1990–1993 con monedas por denominación: buscados otra vez en la revisión, no aparecieron [constancia].
+- Set oficial, carterita o estuche del BCRA o de la Casa de Moneda: buscados en la revisión, sin resultado; un lote de Delcampe "1 Centavo bis 10 Australes" sin circular (≈USD 24,55) es armado del vendedor [F-0902] · constancia.
 
 ## Circulación, retiro, desmonetización y fundiciones
 - A 1, 5 y 10 convivieron con los billetes de igual valor [F-0885, F-0840] · confirmado; los billetes cesaron el 25/07/1991 y las monedas, el 31/12/1991 [F-0862, F-0257] · confirmado.
@@ -99,6 +104,7 @@ Ninguna tirada tiene fuente oficial todavía. Cifras de los dos catálogos (pist
 
 ## Rareza real y supervivencia
 - Por tirada de catálogo, la fecha más baja es el 1.000 A 1990 (8.282.000), seguida del 100 A 1990 (18.003.500) [F-0134, F-0240] · pista.
+- Numista da al A 100 un índice de rareza de 8 sobre 100 y las tiradas de los catálogos, con la de 1991 mayor [F-0900] · pista. En foros y comunidades no se halló ningún coleccionista que sostenga que el de 1991 es más escaso que el de 1990 (revisión) [constancia].
 - Aguirre Horn da R1 (su grado más común) a todas, salvo el 100 A 1991, R2 [F-0240] · pista.
 - Infobae: el 100 A 1991 se habría hecho en muy poca cantidad y es el que se busca, porque la hiperinflación llevó pronto a la de 1.000 y circularon pocas de 100; a la vez, los especialistas lo consideran "razonablemente hallable" [F-0893] · a confirmar; Dabbah: "terminaron siendo muy pocas las que salieron a circular" [F-0893] · a confirmar. Choca con las tiradas de catálogo (1991 mayor que 1990): ver Discrepancias.
 - El Cronista repite que las de 1991 fueron "tan pocos" [F-0894] · a confirmar (parece derivada de Infobae).
@@ -118,14 +124,14 @@ Ninguna tirada tiene fuente oficial todavía. Cifras de los dos catálogos (pist
 ## Variantes y errores
 | Variante | Cómo se identifica | Documentada por | Estado |
 |---|---|---|---|
-| 10 A 1989 "reverso medalla" | Al girar la moneda sobre su eje vertical, las dos caras quedan derechas (alineación de medalla) | Gancedo, variante a) [F-0134 · pista]; Numismática Cameroni, "error medal alignment", CJ 378.2, USD 10 [F-0892]; títulos de Numismática Stanic ("CJ318.2") y El Griego 72 ("CJ 378.2") [F-0897] | a confirmar |
-| 10 A 1989 con puntos sobre el "1" | Puntos junto al 1 en algunas piezas; Gancedo no lo considera variante de cuño | Gancedo [F-0134 · pista], de una extracción confusa | a confirmar |
+| 10 A 1989 "reverso medalla" | Al girar la moneda sobre su eje vertical, las dos caras quedan derechas (alineación de medalla) | Gancedo, variante a) "Reverso medalla" (cuarto cotejo) [F-0134 · pista]; Numismática Cameroni, "error medal alignment", CJ 378.2, USD 10 [F-0892]; títulos de Numismática Stanic ("CJ318.2"), El Griego 72 ("CJ 378.2") [F-0897] y Numismática Rosario ("Cj #378.2 - R. Medalla", $ 34.000) [F-0903]; Numista registra CJ 378.1 (moneda) y 378.2 (medalla), y la tienen alrededor del 4 % de sus usuarios que poseen el tipo, frente a ≈98 % la normal [F-0900 · pista] | probable (cuatro comercios y dos catálogos coinciden; ninguna fuente oficial) |
+| 10 A 1989 con punto sobre el "1" | "Existen piezas que tienen un punto arriba del número 1", observadas por un numismático cuyo nombre no se recuperó; Gancedo no lo considera variante de cuño | Gancedo [F-0134 · pista]; la extracción la ubica junto a una ficha rotulada "5 A, Casa del Acuerdo", que por el motivo sería la del 10 | a confirmar |
 
 - Aguirre Horn no documenta errores: su capítulo de defectos figura como no disponible [F-0240] · constancia.
-- Errores (descentradas, cospel, doble golpe, rotaciones distintas): buscados en comercio y comunidad, sin piezas confirmadas [constancia].
+- Errores (descentradas, cospel, doble golpe, rotaciones distintas): buscados en comercio y comunidad, sin piezas confirmadas; en la revisión, otra vez en subastas, comercios y foros en castellano e inglés, sin resultado [constancia]. Pruebas o ensayos de la serie: no aparecieron [constancia].
 
 ## Falsificaciones conocidas
-- Ninguna documentada; se buscaron en comunidad y mercado [constancia].
+- Ninguna documentada; se buscaron en comunidad y mercado, y otra vez en la revisión (tampoco rumores) [constancia].
 
 ## Personajes
 - José J. López, Subgerente del Tesoro, y Roberto C. Riccardi, Gerente Principal, firman la "A" 1523 (1989), que describe las monedas de A 1, 5 y 10 [F-0840] · confirmado.
@@ -140,7 +146,8 @@ Ninguna tirada tiene fuente oficial todavía. Cifras de los dos catálogos (pist
 - La Casa de Moneda (S.E.) figura como autora en la ficha del museo del BCRA [F-0884] · confirmado (para la pieza de esa ficha).
 
 ## La voz de la época (prensa, debates, testimonios)
-- No se halló prensa de 1989–1993 sobre estas monedas; una nota del Washington Post del 29/04/1989 sobre la falta de billetes no se pudo leer (`pendientes-chrome.md`) [constancia].
+- No se halló prensa de 1989–1993 sobre estas monedas; una nota del Washington Post del 29/04/1989 sobre la falta de billetes no se pudo leer (`pendientes-chrome.md`) [constancia]. En la revisión se buscó en UPI, AP, Washington Post, NYT, LA Times, Chicago Tribune, Clarín, La Nación, Página/12, Perfil, Ámbito y TN, y en boletines de FENyMA (el n.º 126, de 2010, no trata la línea), sin notas sobre las monedas; la de UPI del 30/12/1991 sobre el peso nuevo no se pudo leer [constancia].
+- Testimonios de uso (si se doblaban, si parecían de juguete, si circularon como centavos del peso en 1992–1993): buscados en Reddit, foros y blogs en la revisión, sin resultado [constancia].
 - Opiniones retrospectivas de coleccionistas: casi sin utilidad práctica las de 1990–1991 [F-0874] · a confirmar.
 
 ## Vida posterior (existencias guardadas, ventas oficiales, tesoros, colecciones célebres)
@@ -148,48 +155,50 @@ Ninguna tirada tiene fuente oficial todavía. Cifras de los dos catálogos (pist
 
 ## Historias y curiosidades
 - Infobae (2021): el 100 A de 1991 valía unos USD 1,70 a comienzos de su año de acuñación [F-0893] · a confirmar (cifra sin otra fuente).
-- Las tres monedas de 1989 son las únicas de la serie con edificios históricos; las de 1990–1991 comparten el escudo [F-0874, F-0877] · probable.
+- Las tres monedas de 1989 son las únicas de la serie con edificios históricos [F-0611] · confirmado; las de 1990–1991 comparten el escudo [F-0874, F-0877] · probable.
+- El Cabildo del A 1 repetía el motivo de la moneda de 5 pesos argentinos de 1984, y la Casa de Tucumán del A 5 volvió desde 1992 al anverso de la moneda de 50 centavos del peso [F-0611] · confirmado.
 
 ## Observaciones de mercado
 - 100 A 1991: "Se ha pagado USD 10 o un poco más, de acuerdo al momento" (Dabbah); Mercado Libre, $950 a $1.520 (≈USD 7,60, precios pedidos); numismáticas del centro porteño, ≈$1.000; 100 A 1990, ≈$160 en Mercado Libre (noviembre de 2021) [F-0893, F-0894] · probable (precios pedidos y declarados, no realizados).
 - 10 A 1989 UNC, 1,99 g, US$ 3,53 más envío en MA-Shops (precio pedido) [F-0896] · probable.
 - 10 A 1989 reverso medalla, USD 10 en Numismática Cameroni [F-0892] · probable (precio pedido).
 - Presencia: 1.000 A 1990 y 100 A 1990 (título "AU 55-58") en NumisCorner; 100 y 500 A 1990 y 1.000 A 1991 en todocolección; lotes en eBay y Mercado Libre [F-0897] · constancia.
-- Sin resultados de subasta ni censos de NGC o PCGS; NGC tiene páginas de guía de precios para KM 100, 103, 104 y 105; las de 103 y 105 no se pudieron leer y las otras no se intentaron [F-0898] · constancia. En los primeros 100 lotes de CoinArchives para "argentina" no hay australes de aluminio [F-0211] · constancia.
+- Delcampe (primera de 50 páginas de la categoría Argentina, diciembre de 2026): 1.000 A 1990 "KM 105 TTB" (≈USD 1,61) y 10 A 1989 "UNC" (≈USD 2,59), precios pedidos [F-0902] · probable.
+- Sin resultados de subasta ni censos de NGC o PCGS (revisión: otra vez sin lotes legibles en NumisBids, Stack's Bowers, Heritage, Soler y Llach, Áureo, Roldán, Bavastro y Catawiki; las guías de NGC de KM 100 y 104 dieron client_error); NGC tiene páginas de guía de precios para KM 100, 103, 104 y 105; las de 103 y 105 no se pudieron leer y las otras no se intentaron [F-0898] · constancia. En los primeros 100 lotes de CoinArchives para "argentina" no hay australes de aluminio [F-0211] · constancia.
 
 ## Graduación: puntos de desgaste y problemas típicos
-- Ninguna fuente describe el desgaste de estas monedas [constancia].
+- Ninguna fuente describe el desgaste de estas monedas; buscado otra vez en la revisión en foros y descripciones de lotes (también golpes y corrosión del aluminio), sin resultado [constancia].
 
 ## Discrepancias
-- **Tiradas de A 1, 5 y 10:** Gancedo 57.142.000, 46.272.000 y 99.567.000; Aguirre Horn 57.400.000, 46.894.977 y 99.600.000 [F-0134, F-0240].
+- **Tiradas de A 1, 5 y 10:** Gancedo 57.142.000, 46.272.000 y 99.567.000 (cuarto cotejo, mismas cifras); Aguirre Horn 57.400.000, 46.894.977 y 99.600.000 [F-0134, F-0240].
+- **Tirada del 1.000 A 1991:** 91.618.000 (Gancedo y Aguirre Horn) frente a 41.618.000 (Numista y foronum, que pueden copiarse entre sí) [F-0134, F-0240, F-0900, F-0901]. Difieren en un solo dígito.
+- **Medidas del A 500 y del A 1.000 en Numista** (2 g, 2,2 mm; 24,1 mm, 1,9 mm) frente a los catálogos argentinos [F-0900, F-0134, F-0240].
 - **Rareza del 100 A:** Infobae y El Cronista hacen escaso el de 1991 y Aguirre Horn le da R2 [F-0893, F-0894, F-0240]; los dos catálogos le dan al de 1991 casi el doble de tirada que al de 1990 [F-0134, F-0240].
 - **Años del 100 A:** 1990 y 1991 (Infobae, catálogos) frente a "1991 y 1992" (El Cronista) [F-0893, F-0894].
 - **Pesos:** A 1 1,5 / 1,6 g; A 100 1,5 / 1,6 g; A 500 1,8 / 1,9 g; A 1.000 1,95 / 2 g; diámetro del A 5 21,5 / 21,6 / 21,7 mm [F-0134, F-0240, F-0877, F-0895].
-- **Aleación:** 96/4 aluminio-magnesio (BCRA) frente a "aluminio-manganeso" y "700 Al + 300 Mg" en lecturas de catálogos [F-0840, F-0134, F-0240].
+- **Aleación:** 96/4 aluminio-magnesio (BCRA) frente a "aluminio al manganeso" (Gancedo, confirmado en el cuarto cotejo) y "700 Al + 300 Mg" (lectura de Aguirre Horn) [F-0840, F-0134, F-0240].
 - **Tamaños según el foro** frente a los catálogos [F-0874].
 - **Fecha de emisión del A 5 en Gancedo** (22/05 y 27/03/1989) frente al BCRA (22/05) [F-0134, F-0257].
 - **Ficha del museo del BCRA:** "1 austral" con fecha 1990 y escudo [F-0884].
-- **Anverso y reverso** según catálogos y según un blog [F-0134, F-0877, F-0895].
+- **Anverso y reverso** según catálogos y según un blog [F-0134, F-0877, F-0895]: resuelta en la revisión, el BCRA llama anverso a la cara del edificio en el A 5 [F-0611].
 
 ## Pistas para la próxima sesión
-- Textos de las "A" 1380, 1428, 1468, 1755 y 1781 (diseño y medidas oficiales) y de la "A" 1914: probar otras formulaciones o el índice de la Biblioteca Prebisch; si siguen sin aparecer, consulta directa al BCRA.
-- Norma del cese del 31/10/1993: sumario del Boletín Oficial del 01/11/1993 (https://www.boletinoficial.gob.ar/seccion/primera/19931101?rubro=10009, apareció en una búsqueda), comunicaciones "A" de 1993 (la "A" 2099 apareció en una búsqueda, sin abrir), resto del v-cirmo3_10-05-30 (desde el carácter 100.000), t-cirmo3.pdf y resto del Boletín Estadístico de diciembre de 1993 (desde 100.000).
-- Memorias anuales del BCRA 1989–1993 y de la Casa de Moneda (tiradas oficiales).
-- Museo de Diputados: fichas "Moneda de 1 y 10 australes" y "Moneda de 500 y 1000 australes" (robots; `pendientes-chrome.md`).
-- Washington Post 29/04/1989 y prensa argentina de 1989–1990 (Clarín, La Nación, Página/12) sobre las monedas nuevas y la falta de cambio; Time ("Argentina: run for the money") y CS Monitor (27/12/1989) aparecieron en búsquedas sin abrir.
-- NGC: guías de precios de KM 103 y 105 (client_error) y de KM 100 y 104 (sin intentar); acsearch, NumisBids, Heritage y Soler y Llach con búsquedas por dominio.
-- Gancedo: cotejo de las páginas 126–130 (tiradas de A 1, 5 y 10, peso del A 500, aleación, puntos sobre el 1) y los últimos 25.000 caracteres; Aguirre Horn, últimos 6.000.
-- Infobae: verificar la frase de los USD 1,70 y la base de la afirmación sobre la escasez del 100 A 1991.
-- Comunidad: blogs historiaymonedas (#260), arielpablo.net (recuerdos), Taringa, foronum, bicentenarioamericano; hilo de la hiperinflación en vivalabolsa (tapatalk).
-- Publicaciones de FENyMA alojadas en cnba.org.ar (wp-content/uploads/2023/07, varios PDF aparecidos en búsquedas) y el índice de trabajos de FENyMA 2018.
-- Alineación normal de las monedas (moneda o medalla) para describir bien la variante del 10 A.
+Para una eventual revisión de segunda ronda (r2). Lo intentado en la investigación 1 y en la revisión sin éxito por vía automática queda anotado.
+- Textos de las "A" 1380, 1428, 1468, 1755, 1781 y 1914: dos sesiones los buscaron por título, número, circular y nombre de archivo sin que aparecieran; lo más directo sería una consulta a la Biblioteca "Dr. Raúl Prebisch" o al museo del BCRA (decisión del dueño).
+- Norma del cese del 31/10/1993: sumario del Boletín Oficial del 01/11/1993 (https://www.boletinoficial.gob.ar/seccion/primera/19931101?rubro=10009); texto de la "A" 2131 (11/08/1993, CIRMO 2); "A" 2126, 2133 y 2136 (aparecieron en búsquedas, sin abrir); resto del v-cirmo3_10-05-30 y del boldat199312 (desde el carácter 100.000). El t-cirmo3 ya se leyó entero.
+- Memorias anuales del BCRA 1989–1993 y de la Casa de Moneda (tiradas oficiales), y la tirada del 1.000 A 1991 (91.618.000 o 41.618.000).
+- Museo de Diputados: fichas "Moneda de 1 y 10 australes" y "Moneda de 500 y 1000 australes" (#268, robots; siguen siendo la mejor pista para medidas y forma de las de escudo).
+- Prensa: Washington Post 29/04/1989 (#269), UPI 30/12/1991 (#276), UPI "News at a glance" 10/07/1989 (sin abrir), Time y CS Monitor (27/12/1989); boletines de FENyMA de cnba.org.ar/wp-content/uploads/2023/07 (001, 008, 020, 058, 080, 100, 107, 165, sin abrir).
+- Mercado: NGC KM 100, 103, 104 y 105 (#270), NumisBids (#274), worldcoinsinfo (#275); acsearch, Sixbid, Künker, Numismática Buenos Aires y Río de la Plata sin búsqueda dirigida.
+- Gancedo: ver la página como imagen para fijar el peso del A 500, a qué moneda corresponde la nota del punto sobre el 1 y el nombre del numismático que lo observó, y las dos fechas del A 5.
+- Comunidad: blogs historiaymonedas (#260), arielpablo.net (#271), "Las monedas bastardas" (#266); fichas de Numista del A 1 y del A 5 (alineación) y de foronum n-1013 a n-1015.
 - Si la Casa de Tucumán del 5 A deriva del 10 pesos de 1966 (cotejo con la serie 19).
 
 ## Supuestos
 - Las monedas de 100, 500 y 1.000 australes habrían durado hasta 1993 porque, al cambio del Decreto 2128, valían exactamente 1, 5 y 10 centavos del peso y suplían la falta de monedas nuevas. Se apoya en las equivalencias [F-0843] y en el calendario [F-0257, F-0453]; ninguna fuente leída da el motivo. · supuesto
 - La escasez del 100 A 1991 que afirma la prensa podría deberse a que parte de esa tirada no se distribuyó, o a que las cifras de 1990 y 1991 estén invertidas en los catálogos. Se apoya en la contradicción entre Infobae y el R2 de Aguirre Horn, por un lado, y las tiradas de los dos catálogos, por otro [F-0893, F-0240, F-0134]. Haría falta la tirada oficial por año. · supuesto
-- Los totales redondos de 100 A (50.000.000) y 1.000 A (99.900.000) sugieren que se encargó una cantidad total por valor que se repartió entre las dos fechas. Se apoya solo en la aritmética de las cifras de catálogo [F-0134, F-0240]. · supuesto
-- Si el "reverso medalla" del 10 A es la variante, la alineación normal de la serie sería la de moneda (caras invertidas). Se apoya en el nombre que le dan Gancedo y los comercios [F-0134, F-0892]; ninguna fuente lo dice. · supuesto
+- Los totales redondos de 100 A (50.000.000) y 1.000 A (99.900.000, o 49.900.000 con la cifra de Numista y foronum para 1991) sugieren que se encargó una cantidad total por valor que se repartió entre las dos fechas. Se apoya solo en la aritmética de las cifras de catálogo [F-0134, F-0240, F-0900, F-0901]. · supuesto
+- Si el "reverso medalla" del 10 A es la variante, la alineación normal de la serie sería la de moneda (caras invertidas). Se apoya en el nombre que le dan Gancedo y los comercios [F-0134, F-0892] y en que Numista da alineación de moneda al A 10, al A 100, al A 500 y al A 1.000 [F-0900]; ninguna fuente oficial lo dice. · supuesto
 
 ---
 

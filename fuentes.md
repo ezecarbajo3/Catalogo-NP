@@ -1476,6 +1476,7 @@ Formato de cada entrada:
 - Nota 2026-12-22 (serie 26, investigación 2; dos agentes, por resumen, caracteres 0–285.000): centavos de austral: "c) 5.000 piezas, metal alpaca. No salieron a circulación." (sin peso); 1 c 1986 "118.934.000" sin peso en la fila y una nota "c) Tiene un peso menor 3,2 g" de fila incierta; 1 c: "Peso: 4 g. y 3,2 g. Módulo 20,5 mm… Espesor 1,407 mm"; 1 c 1987 "87.314.996 peso 3,2 g."; 5 c 1986 "66.414.000 peso 5 g." con "a)1986 Peso 4 g."; 5 c 1987 "56.181.021 peso 4 g."; 5 c 1988 23.889.410; 10 c 1988 173.998.471; 50 c 1986 56.073.902; 50 c 1988 62.386.246; ½ c 7.915.129, 3,6 g, 19,5 mm, 1,763 mm, "Comienzo de la fauna en nuestra amonedación"; 50 c "busto de la Libertad, diseñada por el artista Francés Oudiné", ficha en bronce de aluminio bajo un encabezado "MONEDAS DE ALUMINIO al MANGANESO"; ceca "C. M. R. A." (50 c: "Casa de Moneda de la Nación Argentina"); variantes: ½ c a–e, 1 c 1985 a y b (posición de "CE" y "C"), 5 c 1985 A y B (imágenes), 10 c 1985 "Fecha con defectos en la acuñación" y 1986–88 fecha fina o gruesa (no variantes de cuño), 50 c ninguna; desmonetización 1/3/1992. Notas finales (p. 191): agradece "su cooperación a la Sección de Emisión"; p. 184, trabajo del autor "Variantes de cuño de Medio Centavo Línea Austral 1985"; p. 181, "El Hornero".
 - Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, tercera lectura por resumen del texto extraído, tramo 100.000–200.000): mismas tiradas de la línea austral; en la ficha del 1 c el texto sale desordenado (letras de notas antes del encabezado, notas entre filas). El extractor ubica "c) Tiene un peso menor 3,2 g" junto a 1986 y "c) 5.000 piezas, metal alpaca. No salieron a circulación." junto a 1987; notas a) "La letra CE de centavos en línea, caída con respecto a las otras" y b) "La letra C más caída que la letra E de centavo" (1985, repetidas en 1986 y 1987). Asignación verosímil, no probada: hace falta ver la página como imagen.
 - Revisión 2026-12-22 (serie 27, investigación 1; agente de nivel 2, cuatro tramos por resumen, sin los últimos ≈25.000 caracteres; páginas 126/127–130 según la extracción): 1 A 1989 57.142.000, 1,5 g, 20 mm, 1,993 mm, Cabildo; 5 A 1989 46.272.000, 1,8 g, 21,5 mm, 1,908 mm, Casa de Tucumán, emisión 22/05/1989 y también 27/03/1989 (posible errata); 10 A 1989 99.567.000, 2 g, 23 mm, Casa del Acuerdo, variante a) "reverso medalla" y puntos sobre el 1 (no variante de cuño); 100 A 1990 18.003.500 y 1991 31.996.500, 1,6 g, 21 mm, 1,787 mm; 500 A 1990 29.312.000 y 1991 50.087.100, 23 mm, 1,770 mm (peso no extraído); 1000 A 1990 8.282.000 y 1991 91.618.000, 2 g, 24 mm, 1,770 mm; escudo en 100, 500 y 1.000; canto liso; "aluminio-manganeso" (extracción, a cotejar); Casa de Moneda de la Nación; sin grabador; la inflación impidió acuñar 50 australes. Usada en serie 27 (pista).
+- Revisión 2026-12-22 (serie 27, revisión; agente de nivel 2, cuarto cotejo, offsets 160.000–178.000 de 285.126 caracteres, por resumen): australes de aluminio: tiradas de A 1, 5 y 10 iguales a las lecturas previas (57.142.000, 46.272.000, 99.567.000) y de A 100, 500 y 1.000 iguales (la del 1.000 en una sola pasada); "Metal aluminio al manganeso Canto liso"; "No se acuñaron monedas de 50 australes debido a la inflación que sufría el país"; "Existen piezas que tienen un punto arriba del número 1, las que fueron observadas por el numismático" (nombre no recuperado; junto a una ficha rotulada "5 A, Casa del Acuerdo"); "10 A 989 a) 1989 Reverso medalla"; peso del A 500 no hallado; fechas 27/03 y 22/05/1989 sin asignación clara; sin grabador (Jorge Nicastro y Moriyasu Kohakura, hacia la p. 158, son del 1 peso UNICEF). Usada también en serie 27 (pista).
 
 ### F-0135
 - Título: Eliasberg Prices Stun Numismatic World (22/04/2005)
@@ -5278,6 +5279,7 @@ Formato de cada entrada:
 - Nota 2026-12-18 (serie 21, revisión; agente de la ronda 2, tramo 100.000–246.059, por resumen): constancia negativa: el historial de normas de origen cita la Circular CIRMO-2 (B 6560, C 7777, C 8260, C 8304, C 9955, C 11696) y las "A" 2131 y 3208, pero no los centavos de 1970–1979, el 31/10/1979 ni su desmonetización; "$ Ley 18.188" solo aparece en el apartado 7.16 (conmemorativas del Mundial 1978). Usada también en serie 21 (constancia).
 - Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, tramos 0–200.000, por resumen): índice de la sección 7 "Emisiones conmemorativas" con el apartado "7.16. Monedas alusivas al Campeonato Mundial de Fútbol"; el texto del 7.16 (versión 2a, Comunicación "A" 7572, vigencia 06/08/2022, p. 11): se acuñaron en la Casa de Moneda de Chile piezas de plata proof y de circulación en metales comunes; el BCRA tenía un remanente atesorado, lo clasificó y presentó las piezas en buen estado en estuches de cartulina y blísters, y el resto sueltas. No apareció fila de historial de normas para el 7.16 en el tramo leído. Usada en serie 23.
 - Usada también en serie 24 (2026-12-20; agente de la ronda 2, caracteres 0–100.000, por resumen): sección 7 (7.1–7.52) sin entrada de 1979; "Conquista del Desierto" solo como motivo del reverso del billete de $100 con Roca · constancia.
+- Revisión 2026-12-22 (serie 27, revisión; agentes de la ronda 1 —tramos 0–100.000 y 200.000–246.059— y de la ronda 2 —100.000–200.000—, por resumen): leído entero sin menciones de la línea austral, de su cese (31/10/1993) ni de su desmonetización; la lista de antecedentes da la "A" 2099 como "Línea monetaria Peso. Modificación en los billetes de $ 100."; única coincidencia con "1.000", la moneda conmemorativa de 1991 del V Centenario (sección 7.1). Usada también en serie 27 (constancia).
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -5947,6 +5949,7 @@ Formato de cada entrada:
 
 - Revisión 2026-12-21 (serie 25, revisión; agente de la ronda 1, nivel 2, copia LaEsculturaMonedasyBilletes.pdf, por resumen): "En junio de 1983 los Pesos Ley 18.188 dieron lugar a los Pesos Argentinos"; nada sobre las monedas de 1983–1985 ni sus grabadores.
 - Nota 2026-12-22 (serie 26, investigación 2; agente de la ronda 2, por resumen): no nombra autores de las monedas de 1985; reverso del billete de 5 pesos argentinos de 1983 "grabado por la artista Adelma Cabrera de la Casa de Moneda de la Nación". Usada también en serie 26 (constancia).
+- Revisión 2026-12-22 (serie 27, revisión; agente de la ronda 2, copia 2006_escultura_mon_bill.pdf, por resumen): no nombra autores ni grabadores de las monedas de australes de 1989–1991 ni sus motivos; menciona el momento "cuando los Australes fueron remplazados por los Pesos Convertibles". Usada también en serie 27 (constancia).
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6583,6 +6586,7 @@ Formato de cada entrada:
 - Usada en: serie 17
 - Revisión 2026-12-16 (serie 19, investigación 1; sesión principal y agente, por resumen): p. 7: la Casa, "en el reverso de la moneda de 10 pesos m/n, al cumplirse los 150 años de la Declaración"; 1984, 10 pesos argentinos; 1989, 5 australes; p. 8: 50 centavos desde 1992; billetes de 1888 (p. 6) y de 1 m$n (1951 según este texto). Casa de la década de 1760, dote de Francisca Bazán, casada con Miguel Laguna; en 1903 Roca dispuso el templete, "demoliendo el resto de la propiedad"; reconstrucción de Buschiazzo con "los antiguos planos" y el portón replicado de una foto. Usada también en serie 19 (clave para las series 25, 27 y 32).
 - Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, por resumen con citas): p. 18: "También el Congreso Nacional ilustró el anverso de la moneda de 1 peso argentino acuñada en 1984"; pp. 17–18: palacio propuesto por Juárez Celman en 1889, concurso de 1895 ganado por Víctor Meano, cúpula inspirada en el Capitolio, muerte de Meano en 1904, obra terminada por Julio Dormal, inauguración en 1906; p. 5: 5 pesos argentinos (1984); p. 7: 10 pesos argentinos (1984); pp. 3–4: Prímoli y Blanqui, autores del Cabildo, restaurado por Buschiazzo en 1940. Sin metal ni grabador. Usada también en serie 25.
+- Revisión 2026-12-22 (serie 27, revisión; agente de nivel 1 en la copia Publicaciones/ArquitecturaNumismatica.pdf y sesión principal en 2006_arquitectura.pdf, por resumen con citas): p. 5, el Cabildo "también fue utilizado en las monedas de 5 pesos argentinos (1984) y 1 austral (1989)"; pp. 7–8, la Casa de Tucumán "en 1989, en el anverso de la moneda de 5 australes, y desde 1992, figura en el anverso de la moneda de 50 centavos"; p. 11, "En la línea monetaria de los australes, se emitió en 1989 una moneda de 10 australes" con la Casa del Acuerdo; epígrafe "Moneda de 10 australes de 1989". No menciona las de 100, 500 y 1.000 ni da datos técnicos. Copia: https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/ArquitecturaNumismatica.pdf. Usada también en serie 27.
 
 ### F-0612
 - Título: El sesquicentenario de Mayo: algunas miradas historiográficas (XI Jornadas Interescuelas/Departamentos de Historia, Tucumán, 2007)
@@ -9541,6 +9545,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 27, investigación 1; agentes de nivel 3 y de la ronda 2; KM 103 y KM 105 dieron client_error, las otras no se intentaron)
 - Cita clave: solo los títulos (números KM y años); sin precios ni población.
 - Usada en: serie 27 (pista)
+- Revisión 2026-12-22 (serie 27, revisión; agente de nivel 3): las guías de KM 100 (https://www.ngccoin.com/price-guide/world/argentina-austral-km-100-1989-cuid-1038173-duid-1214822) y KM 104 (https://www.ngccoin.com/price-guide/world/argentina-500-australes-km-104-1990-1991-cuid-1039087-duid-1213166) dieron client_error.
 
 ### F-0899
 - Título: BCRA, lecturas sin datos de la línea austral (constancia): texto ordenado "Circulación monetaria" v-cirmo3_10-05-30 (caracteres 0–100.000 de 169.536); Boletín Estadístico de diciembre de 1993, boldat199312 (0–100.000 de 217.143); Comunicación "A" 3208
@@ -9551,3 +9556,73 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 27, investigación 1; agentes de nivel 1 y de la ronda 2, por resumen)
 - Cita clave: en los tramos leídos, sin datos de las monedas de australes ni de su cese o desmonetización; la "A" 3208 trata de la línea peso. Quedan por leer los tramos desde el carácter 100.000 de los dos primeros.
 - Usada en: serie 27 (constancia)
+
+### F-0900
+- Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
+- Autor / institución: Numista (catálogo colaborativo; solo pista)
+- URL: https://en.numista.com/catalogue/pieces5245.html ; https://en.numista.com/catalogue/pieces5246.html ; https://en.numista.com/catalogue/pieces5247.html ; https://en.numista.com/catalogue/pieces5248.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo, pista)
+- Consultada: 2026-12-22 (serie 27, revisión; agentes de nivel 3, nivel 4 y de la ronda 2, por resumen)
+- Cita clave: alineación "Coin alignment ↑↓" en el A 10, el A 100, el A 500 y el A 1.000; A 10: CJ 378.1 y "CJ# 378.2, medal alignment" (≈98 % y ≈4 % de los usuarios que tienen el tipo), tirada 99.600.000; A 100: 1990 18.003.500, 1991 31.996.500, índice de rareza 8; A 500: 1990 29.312.000, 1991 50.087.100, 2 g, 23 mm, 2,2 mm; A 1.000: 1990 8.282.000, 1991 41.618.000, 2 g, 24,1 mm, 1,9 mm; desmonetización 31/12/1993. El canto salió contradictorio en el resumen (no usar).
+- Usada en: serie 27 (pista)
+
+### F-0901
+- Título: foronum, "Coin 1.000 australes of Argentina" (ficha de catálogo n-1016)
+- Autor / institución: foronum (catálogo de foro; solo pista)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1016-1000-australes
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo, pista)
+- Consultada: 2026-12-22 (serie 27, revisión; agentes de nivel 4 y de la ronda 2, dos lecturas coincidentes, por resumen)
+- Cita clave: "1991: 41.618.000"; 1990: 8.282.000; 2 g; 24,10 mm; sin alineación ni variantes.
+- Usada en: serie 27 (pista)
+
+### F-0902
+- Título: Delcampe, búsqueda en la categoría "Argentina" (monedas), primera de 50 páginas
+- Autor / institución: Delcampe (plataforma de venta; vendedores varios)
+- URL: https://www.delcampe.net/en_GB/collectables/coins-banknotes/coins/argentina/
+- Archivo (Internet Archive): no aplica (listado rotativo)
+- Nivel: 3
+- Consultada: 2026-12-22 (serie 27, revisión; agente de nivel 3, por resumen; página leída en parte)
+- Cita clave: "ARGENITNE : 1000 AUSTRALES 1990 KM 105 TTB" (≈USD 1,61, vendedor profesional); "10 AUSTRALES 1989 ARGENTINE ARGENTINA Pièce UNC #M10264" (≈USD 2,59); lote "1 Centavo bis 10 Australes" sin circular (≈USD 24,55), armado del vendedor. Precios pedidos.
+- Usada en: serie 27
+
+### F-0903
+- Título: Numismática Rosario, "Argentina - 10 Australes - Año 1989 - Cj #378.2 - R. Medalla" (título de resultado de búsqueda)
+- Autor / institución: Numismática Rosario (comercio)
+- URL: https://www.numismaticarosario.com.ar/argentina-10-australes-ano-1989-cj-3782-r-medalla/p/MLA2045899431
+- Archivo (Internet Archive): no aplica
+- Nivel: 3
+- Consultada: 2026-12-22 (serie 27, revisión; agente de nivel 4; solo el título y el precio del resultado, sin abrir)
+- Cita clave: "Cj #378.2 - R. Medalla - $ 34.000" (precio pedido).
+- Usada en: serie 27 (presencia)
+
+### F-0904
+- Título: "Argentina's record inflation in 1989" (UPI Archives, 08/01/1990)
+- Autor / institución: United Press International (sin firma)
+- URL: https://www.upi.com/Archives/1990/01/08/Argentinas-record-inflation-in-1989/1808631774800/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-22 (serie 27, revisión; agente de la ronda 2, por resumen; la fecha sale de la URL)
+- Cita clave: "Argentina had a record inflation last year of 4,923.3 percent"; no menciona monedas ni falta de cambio.
+- Usada en: serie 27 (contexto)
+
+### F-0905
+- Título: Comunicación "A" 2022 (27/11/1992, CIRMO 1-64)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A2022.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-22 (serie 27, revisión; agente de la ronda 2, por resumen)
+- Cita clave: "Valores que deberán declararse como excedentes de la línea austral." Suspende el reciclaje de billetes de la línea austral desde el 01/12/1992 y regula la declaración de excedentes (billetes de A 100.000 y A 500.000, formulario 3486); no trata monedas, cese ni desmonetización.
+- Usada en: serie 27 (constancia)
+
+### F-0906
+- Título: "RESUMEN - Comunicación A 2131/1993" y "Normas que modifican" (ficha de InfoLEG en argentina.gob.ar)
+- Autor / institución: Banco Central de la República Argentina / Ministerio de Justicia (InfoLEG)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-65841 ; https://www.argentina.gob.ar/normativa/nacional/norma-65841/normas-modifican
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-22 (serie 27, revisión; agentes de nivel 1 y de la ronda 2, por resumen)
+- Cita clave: "REF.: CIRCULAR CIRMO 2.-"; sanción 11/08/1993, BO 26/08/1993 (n.º 27.709, p. 30); sin texto dispositivo; la modifican o complementan las "A" 3208 (2001), 5153, 5811, 6001 y 6087 (billetes posteriores).
+- Usada en: serie 27 (constancia; contenido sin leer)
