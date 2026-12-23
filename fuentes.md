@@ -9688,6 +9688,7 @@ Formato de cada entrada:
 - Cita clave: "la moneda de 1 centavo es hoy 6 veces más valiosa si se vende como metal"; en el BCRA "prefirieron no hacer comentarios" sobre la fundición; cita a Remo Gionco, "portfolio manager independiente", sobre inflación y metales.
 - Usada en: serie 28; serie 29
 - Revisión 2026-12-23 (serie 29, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen): "En el caso de la moneda de 5 centavos, su valor en metálico asciende a $ 0,093" (86 % sobre el facial al dólar oficial, 148 % al paralelo); "el BCRA sumó 49 millones de monedas de 5 centavos" en doce meses; "otro 17% son monedas de 5 centavos" sobre ≈7.136 millones en circulación; nombra cobre, níquel y aluminio.
+- Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 2, por resumen, sin cita textual; el auditor no lo pudo verificar en la reproducción de Agrofy): el BCRA habría respondido que entrega monedas, pero que mucha gente las guarda o las usa menos por la tarjeta SUBE (a confirmar). Reproducción: https://news.agrofy.com.ar/noticia/121041/falta-de-monedas-advierten-que-las-funden-porque-el-metal-representa-seis-veces-mas-que-su (leída por el auditor; confirma 08/11/2012, $0,093, 86 %, 148 % y 49 millones).
 ### F-0912
 - Título: Numista — ficha N# 8208, 1 Centavo (Argentina, redondo, bronce) (solo pista)
 - Autor / institución: Numista (catálogo colaborativo)
@@ -9827,7 +9828,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 29, investigación 1; sesión principal desde un resultado de su propia búsqueda, por resumen, caracteres 0–100.000 de 125.569)
-- Cita clave: reemplaza las secciones 1 y 7; quita de la sección 1.2 los billetes de $1, $2 y $5, sin circulación legal; punto 1.3.1: fila "0,05", Cu/Al 92/8, dorada, 2,02, 17,20, estriado; "el Sol Patrio de 32 rayos para $ 0,05"; "5, 10, 25 y 50 centavos son de forma circular". Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
+- Cita clave: reemplaza las secciones 1 y 7; quita de la sección 1.2 los billetes de $1, $2 y $5, sin circulación legal; punto 1.3.1: fila "0,05", Cu/Al 92/8, dorada, 2,02, 17,20, estriado; "el Sol Patrio de 32 rayos para $ 0,05"; "5, 10, 25 y 50 centavos son de forma circular". El auditor de la sesión verificó en el PDF tres filas de $0,05: Cu/Al 92/8 dorada 2,02 g 17,20 estriado; Cu/Ni 75/25 plateada 2,25 g estriado; acero electrodepositado con latón dorada 2,00 g liso. La sección 1.2 suprime el texto de los billetes de $1, $2 y $5, ya desmonetizados por comunicaciones anteriores. Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
 - Usada en: serie 29
 
 ### F-0926
