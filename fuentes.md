@@ -2558,6 +2558,7 @@ Formato de cada entrada:
 - Revisión 2026-12-21 (serie 25, investigación 1; tres agentes, caracteres 0–300.000, y sesión principal, 300.000–500.000, todo por resumen): ninguna ficha de ensayo o prueba fechada de 1982 a 1985 ni de la línea "peso argentino" · constancia. Las más cercanas son dos ensayos de 1987 con el ñandú, en alpaca, 4,6 g y 20,63 mm (fichas 14–15, línea austral; clave para la serie 26). Usada también en serie 25.
 - Nota 2026-12-22 (serie 26, investigación 2; releída por la sesión principal y un agente, por resumen): fichas 14 y 15, "Australes", S. E. Casa de Moneda, 1987, alpaca, 4,6 g, 20,63 mm, canto liso; anverso ñandú y "REPUBLICA ARGENTINA"; reverso "1 / CENTAVO", símbolo del austral y año; observación "Ensayo para un posible diseño de moneda para la línea monetaria Austral"; estados "Excelente" (14) y "Muy Bueno" (15); alta 01/01/1995, motivo "Otros"; bóveda del Museo Janson; bibliografía: Janson 2020.
 - Revisión 2026-12-22 (serie 26, revisión; agente de mercado, por resumen): leídos los primeros 200.000 de unos 500.000 caracteres; en ese tramo no hay ensayos de ½, 5, 10 ni 50 centavos de austral; el resto no se leyó.
+- Revisión 2026-12-23 (serie 28, investigación 1; tres lecturas de agentes por resumen, caracteres 0–200.000; números de ficha asignados por los lectores): ensayos de 1 centavo de 1992, Casa de Moneda de Chile, en oro ("ORO 900", 4,1 g, 16,59 mm, canto liso) y en plata ("AG 999", 2,4 g, 16,59 mm, canto liso): "Este ensayo forma parte de los nuevos diseños para la línea monetaria peso convertible de un centavo."; ensayo de 1 centavo de 1995, South African Mint, oro proof, 4,4 g, 16,49 mm, canto estriado recto: "Este ensayo forma parte del obsequio entregado por la Casa de Moneda de Sudáfrica"; ensayos chilenos también de 5, 10, 25 y 50 centavos (a confirmar); "sol figurado Inti" en el ensayo de 5 centavos; la ficha remite al libro de Janson (2020). Ficha de cobre, 1,5 g, 11,2 mm, "1 / CENTAVO", fecha "19..", Casa de Moneda de la Nación, sin relación probada con esta serie.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -5280,6 +5281,7 @@ Formato de cada entrada:
 - Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, tramos 0–200.000, por resumen): índice de la sección 7 "Emisiones conmemorativas" con el apartado "7.16. Monedas alusivas al Campeonato Mundial de Fútbol"; el texto del 7.16 (versión 2a, Comunicación "A" 7572, vigencia 06/08/2022, p. 11): se acuñaron en la Casa de Moneda de Chile piezas de plata proof y de circulación en metales comunes; el BCRA tenía un remanente atesorado, lo clasificó y presentó las piezas en buen estado en estuches de cartulina y blísters, y el resto sueltas. No apareció fila de historial de normas para el 7.16 en el tramo leído. Usada en serie 23.
 - Usada también en serie 24 (2026-12-20; agente de la ronda 2, caracteres 0–100.000, por resumen): sección 7 (7.1–7.52) sin entrada de 1979; "Conquista del Desierto" solo como motivo del reverso del billete de $100 con Roca · constancia.
 - Revisión 2026-12-22 (serie 27, revisión; agentes de la ronda 1 —tramos 0–100.000 y 200.000–246.059— y de la ronda 2 —100.000–200.000—, por resumen): leído entero sin menciones de la línea austral, de su cese (31/10/1993) ni de su desmonetización; la lista de antecedentes da la "A" 2099 como "Línea monetaria Peso. Modificación en los billetes de $ 100."; única coincidencia con "1.000", la moneda conmemorativa de 1991 del V Centenario (sección 7.1). Usada también en serie 27 (constancia).
+- Revisión 2026-12-23 (serie 28, investigación 1; sesión principal, tramos 0–100.000 y 146.000–246.000, por resumen con citas, y un agente de nivel 2): p. 20 ("A" 8132, vigencia 14/11/2024), punto 1.3.1: $ 0,01 en Cu/Al 92/8, dorado, 1,77 g, 16,20 mm, canto liso, y Cu/Sn/Zn 97/0,5/2,5, rojizo, 2,00 g, canto estriado (diámetro de la segunda fila no leído con claridad); "Las piezas de $ 0,01 tuvieron una acuñación original de formato octogonal y canto liso."; anverso con ramas de laurel unidas y "En Unión y Libertad"; reverso común con el valor, "centavos" y el año. Tabla de origen: "1.3.1. 'A' 2062 I 3° Según Com. 'A' 2131, 2219, 2239, 5258, 6400, 6614 y 'B' 10255."; "A" 2062: "Línea Monetaria Peso. Modificaciones en los billetes de $ 1.- y monedas de $ 0,01."; "A" 2219: "Emisión de monedas de $0,05 y $0,25 de cuproníquel."; "A" 2239: "Emisión de la moneda de $ 1 y cambio en la aleación de la pieza de $ 0,01." Sin fechas de emisión, cese ni desmonetización del 1 centavo y sin "redondeo".
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -6471,6 +6473,7 @@ Formato de cada entrada:
 - Revisión 2026-12-15 (serie 17, agente, por resumen): no menciona el 1 peso ni el 5 pesos de 1960, ni grabadores de esos años (constancia).
 - Usada también en serie 19 (2026-12-16).
 - Nota 2026-12-22 (serie 26, investigación 2, por resumen): no menciona los centavos de austral ni sus diseños (constancia).
+- Revisión 2026-12-23 (serie 28, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen): nada sobre las monedas de la línea peso de 1992 (constancia).
 
 ### F-0601
 - Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
@@ -8163,6 +8166,7 @@ Formato de cada entrada:
 - Usada en: serie 22
 - Usada también en serie 23 (2026-12-19): cese de circulación "2/1/1984" y ceca chilena.
 - Nota del auditor 2026-12-19 (serie 23; tramo 0–100.000, por resumen): la frase es "Estos valores cesaron su circulación el 2/1/1984", nota puesta después de la fila de las de 20, 50 y 100 pesos (no nombra la plata); el texto compilado muestra tachados los precios de 2001 ($4,5–6,5 la plata suelta, $50 y $40 los estuches, $1 la bolsita).
+- Revisión 2026-12-23 (serie 28, investigación 1; agente de nivel 1, caracteres 0–127.611, por resumen sin citas): punto 1.3.1, $ 0,01 en Cu/Al (dorada) o Cu/Sn/Zn (rojiza), 1,77 o 2,00 g, 16,20 mm, canto liso o estriado; acuñación original octogonal de canto liso; anverso con laurel y "En Unión y Libertad". Sin mención de retiro del 1 centavo en el tramo 100.000–127.611.
 
 ### F-0765
 - Título: Numisquare, fichas "1 peso" (1974–1976), "10 pesos 1976 1978" y "10 pesos Admiral G. Brown 1977"
@@ -8400,6 +8404,7 @@ Formato de cada entrada:
 - Verificación del auditor (2026-12-20, en literal, tramo 100.000–200.000): pie de la p. 17 "Versión: 1a. COMUNICACIÓN 'A' 4137 Vigencia: 07/05/2004"; el 7.15 (Urquiza) lleva en la p. 16 "1a. 'A' 3383, vigencia 07/12/2001"; "Un remanente de dichas piezas se encontraba atesorado en esta Institución". La tabla de origen (después del carácter 200.000) la leyó solo la sesión principal, por resumen.
 - Usada en: serie 23
 - Nota 2026-12-22 (serie 26, investigación 2; agentes de las rondas 1 y 2, caracteres 0–200.000, por resumen): sin la línea austral, tabla de desmonetizadas ni las "A" 730, 768, 783, 973 o 1914 (constancia); faltan 200.000–242.876.
+- Revisión 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, caracteres 0–100.000 de 259.676, por resumen): "Las piezas de $ 0,01 tuvieron una acuñación original de formato octogonal y canto liso." (igual que el texto ordenado de 2024).
 
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
@@ -8979,6 +8984,7 @@ Formato de cada entrada:
 - Revisión 2026-12-21 (serie 26, investigación 1; agente de nivel 1, por resumen): art. 4, reglamentación a cargo del BCRA; no trata el cese ni la desmonetización de las monedas de austral (constancia).
 - Usada en: serie 25; serie 26
 - Revisión 2026-12-22 (serie 26, revisión; agente de nivel 1, por resumen de la versión norma-7384): no fija plazos de desmonetización de las piezas en australes; faculta al BCRA a reglamentar.
+- Revisión 2026-12-23 (serie 28, investigación 1; sin nueva lectura): la página "Billetes y monedas en vigencia" del BCRA [F-0907] resume el decreto con la misma fecha y paridad.
 
 ### F-0844
 - Título: Historia de la moneda metálica argentina, cap. 13
@@ -9626,3 +9632,113 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 27, revisión; agentes de nivel 1 y de la ronda 2, por resumen)
 - Cita clave: "REF.: CIRCULAR CIRMO 2.-"; sanción 11/08/1993, BO 26/08/1993 (n.º 27.709, p. 30); sin texto dispositivo; la modifican o complementan las "A" 3208 (2001), 5153, 5811, 6001 y 6087 (billetes posteriores).
 - Usada en: serie 27 (constancia; contenido sin leer)
+
+### F-0907
+- Título: Billetes y monedas en vigencia
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/billetes-y-monedas-en-vigencia/ ; en inglés: https://www.bcra.gob.ar/en/?page_id=47235 (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2 y sesión principal, copia guardada del 22/12/2026, por resumen; página modificada el 03/12/2026, publicada el 13/05/2025)
+- Cita clave: el Decreto 2.128 del 10/10/1991 "dispuso la puesta en vigencia, a partir del 1 de enero de 1992", de la "LÍNEA PESO", con 1 $ = A 10.000. Tabla de monedas: "Moneda de 1 centavo" 10/04/1992; "Moneda de 10 centavos" 01/01/1992; "Moneda de 50 centavos" 10/04/1992; "Moneda de $1" 01/09/1994 (en la lectura no figuran las de 5 ni 25 centavos). Sin aleación, norma, cese ni mención expresa del curso legal de las monedas.
+- Usada en: serie 28
+
+### F-0908
+- Título: "Monedas de un centavo: el valor legal perdido frente a la inflación"
+- Autor / institución: Diario UNO (firma "UNO"), 02/11/2018; reproducida por La Voz de San Justo con crédito de la agencia NA (misma nota, no independiente)
+- URL: https://www.diariouno.com.ar/pais/monedas-de-un-centavo-el-valor-legal-perdido-frente-a-la-inflacion-02112018_HJGa-d7A8M ; https://www.lavozdesanjusto.com.ar/monedas-de-un-centavo-el-valor-legal-perdido-frente-a-la-inflacion---33643
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-23 (serie 28, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen; un lector fechó la reproducción el 11/02/2018, probablemente por leer al revés 02/11)
+- Cita clave: "comenzaron a circular el 10 de abril de 1992"; "famosas por ser vuelto en casas de comida rápida en esa época"; "eran de una determinada cantidad de pesos con 99 centavos"; "una acuñado en una mezcla de cobre y aluminio y otra hecha en cobre, estaño y zinc"; "la inflación sufrida ha hecho que prácticamente haya desaparecido de circulación"; "siguen teniendo curso legal"; precios en línea "entre los 25 y los 50 pesos", hasta 300 con error de acuñación. Sin entrevistados.
+- Usada en: serie 28
+
+### F-0909
+- Título: Ley 26.179 (Lealtad Comercial; redondeo de vueltos), texto original
+- Autor / institución: Congreso de la Nación / InfoLEG (argentina.gob.ar)
+- URL: https://www.argentina.gob.ar/normativa/nacional/ley-26179-123276/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: sancionada el 29/11/2006, BO 20/12/2006 (n.º 31.057, p. 3); sustituye el art. 9 bis de la Ley 22.802: si la diferencia es menor de 5 centavos y es imposible dar el vuelto, va a favor del consumidor; cartel de 15 × 21 cm como mínimo. El art. 9 bis original lo incorporó la Ley 25.954 (no leída). En lo leído no menciona la moneda de 1 centavo.
+- Usada en: serie 28
+
+### F-0910
+- Título: "Entró en vigencia la ley de redondeo"
+- Autor / institución: Diario Judicial, 16/07/2010
+- URL: https://www.diariojudicial.com/news-19163-entro-en-vigencia-la-ley-de-redondeo
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa jurídica)
+- Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: Ley 2.013 de la Ciudad de Buenos Aires; "la diferencia será siempre a favor del consumidor"; sanción "el 29 de junio del año pasado" (2009), frente al título "Ley 2013 2006" del digesto porteño (https://boletinoficial.buenosaires.gob.ar/normativaba/norma/88032, no leído).
+- Usada en: serie 28
+
+### F-0911
+- Título: "Falta de monedas: advierten que las funden porque el metal representa seis veces más que su valor nominal"
+- Autor / institución: Julián Guarino, El Cronista, 08/11/2012
+- URL: https://www.cronista.com/finanzas-mercados/falta-de-monedas-advierten-que-las-funden-porque-el-metal-representa-seis-veces-mas-que-su-valor-nominal
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "la moneda de 1 centavo es hoy 6 veces más valiosa si se vende como metal"; en el BCRA "prefirieron no hacer comentarios" sobre la fundición; cita a Remo Gionco, "portfolio manager independiente", sobre inflación y metales.
+- Usada en: serie 28
+
+### F-0912
+- Título: Numista — ficha N# 8208, 1 Centavo (Argentina, redondo, bronce) (solo pista)
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/8208 ; ficha del octogonal: https://numista.com/3237 (redirige a en.numista.com/3237: PROVENANCE_REQUIRED)
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-23 (serie 28, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: "[Bronze] (Cu 97 Sn 0.5 Zn 2.5)"; "Reeded"; 2 g, 16,2 mm; tiradas 1993: 48.000.000 ("Casa do Moneda Rio de Janeiro"); 1997: 50.000.000; 1998: 50.000.000; 1999: 70.000.000; 2000: 37.000.000 (Buenos Aires); sin diseñador.
+- Usada en: serie 28 (pista)
+
+### F-0913
+- Título: Foronum — fichas "1 centavo" n-1571 (KM 113a, 1993–2000) y n-989 (1992, "Tipo redondo") (solo pista)
+- Autor / institución: Foronum (catálogo colaborativo)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1571-1-centavo ; https://en.foronum.com/coins-catalog/argentina/n-989-1-centavo/1992 ; https://en.foronum.com/coins-catalog/argentina/n-989-1-centavo/1993 (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-23 (serie 28, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen)
+- Cita clave: n-1571: "5 issues minted between 1993 and 2000", "Bronze", 2,00 g; 1993 Río de Janeiro 48 M; 1997, 1998, 1999 y 2000 Buenos Aires 50, 50, 70 y 37 M (iguales a Numista, no independientes); sin 1994–1996. n-989/1992: "Tipo redondo", "Aluminium-bronze", 1,77 g, 16,20 mm, 30.000.000.
+- Usada en: serie 28 (pista)
+
+### F-0914
+- Título: "Peso Convertible" (monedas)
+- Autor / institución: billetesargentinos.com.ar (sitio de coleccionista)
+- URL: https://billetesargentinos.com.ar/monedas/en_peso_convertible.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo de coleccionista; pista)
+- Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen, traducido por el lector)
+- Cita clave: 1 centavo tipo 1: 1,77 g, 16,2 mm, espesor 1,4 mm (octogonal) o 1,5 mm (circular), 92/8 con aluminio, canto liso; tipo 2: 2 g, 16,2 mm, 1,5 mm, 97 % cobre y 3 % zinc, canto estriado. Sin años, tiradas ni ceca.
+- Usada en: serie 28 (pista)
+
+### F-0915
+- Título: Agregadores de catálogo del 1 centavo 1992–2000 (solo pista): Numisquare, "1 centavo octagonal type smooth edge 1992"; coin-identifier, "1 Centavo octagonal type, smooth edge" (1992) y "1 Centavo Pattern, Argentina" (1993); coinscatalog, KM 108 (1992) y KM 113a (1993–2000); uCoin, "1 centavo, 1992" (tid=9986) y "1 centavo, 1992 - 1993" (tid=9995)
+- Autor / institución: varios (catálogos en línea)
+- URL: https://www.numisquare.com/1-centavo-octagonal-type-smooth-edge-1992-1832423230.html ; https://coin-identifier.com/coins/1-centavo-octagonal-type-smooth-edge-argentina-1992-1552 ; https://coin-identifier.com/coins/1-centavo-pattern-argentina-1993-1554 ; https://coinscatalog.net/argentina/coin-centavo-en-union-y-libertad-km-108-reform-coinage-since1992 ; https://coinscatalog.net/argentina/coin-centavo-en-union-y-libertad-km-113a-reform-coinage-since1992 ; https://en.ucoin.net/coin/argentina-1-centavo-1992/?tid=9986 ; https://en.ucoin.net/coin/argentina-1-centavo-1992-1993/?tid=9995
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogos; solo pista)
+- Consultada: 2026-12-23 (serie 28, investigación 1; Numisquare leída por resumen —16,2 mm, reverso con campo octogonal; canto, metal y tirada tras login—; el resto, solo títulos de resultados; uCoin bloqueó la IP)
+- Cita clave: "1992 KM# 108"; "1993 - 2000 KM# 113a"; "1 Centavo Pattern, Argentina".
+- Usada en: serie 28 (pista)
+
+### F-0916
+- Título: Avisos de venta del 1 centavo 1992–2000 (solo títulos): eBay.de 333355322465 (1992 octogonal), eBay.de 226313678660 (1998, ANACS MS 67 RD), eBay.de 376416792320 (5 centavos 1992, doble cuño), Littleton Coin "1993-2000 Argentina 1 Centavo"
+- Autor / institución: vendedores sin identificar; Littleton Coin Company
+- URL: https://www.ebay.de/itm/333355322465 ; https://www.ebay.de/itm/226313678660 ; https://www.ebay.de/itm/376416792320 ; https://www.littletoncoin.com/shop/1993-2000-argentina-1-centavo-atk113-wc
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado)
+- Consultada: 2026-12-23 (serie 28, investigación 1; agentes de nivel 3 y 4, solo títulos de resultados, sin abrir)
+- Cita clave: "ARGENTINIEN 1 CENTAVO 1992 UNC ACHTECKIGE MÜNZE, VIERZEILIGE INSCHRIFT IM KRANZ"; "1998 Argentinien 1 Centavo bewertet MS 67 RD von ANACS"; "1993-2000 Argentina 1 Centavo".
+- Usada en: serie 28 (pista y constancia)
+
+### F-0917
+- Título: Comunicación "A" 2064/1993, ficha "Normas que modifican" (InfoLEG)
+- Autor / institución: Banco Central de la República Argentina / InfoLEG (argentina.gob.ar)
+- URL: https://www.argentina.gob.ar/normativa/nacional/comunicaci%C3%B3n-2064-1993-61871/normas-modifican
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "Sanción: 05-02-1993" (BO 19-03-1993); tema: encaje en moneda extranjera. Sirve solo para acotar la fecha de la "A" 2062 (supuesto).
+- Usada en: serie 28 (constancia)
