@@ -1477,6 +1477,7 @@ Formato de cada entrada:
 - Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, tercera lectura por resumen del texto extraído, tramo 100.000–200.000): mismas tiradas de la línea austral; en la ficha del 1 c el texto sale desordenado (letras de notas antes del encabezado, notas entre filas). El extractor ubica "c) Tiene un peso menor 3,2 g" junto a 1986 y "c) 5.000 piezas, metal alpaca. No salieron a circulación." junto a 1987; notas a) "La letra CE de centavos en línea, caída con respecto a las otras" y b) "La letra C más caída que la letra E de centavo" (1985, repetidas en 1986 y 1987). Asignación verosímil, no probada: hace falta ver la página como imagen.
 - Revisión 2026-12-22 (serie 27, investigación 1; agente de nivel 2, cuatro tramos por resumen, sin los últimos ≈25.000 caracteres; páginas 126/127–130 según la extracción): 1 A 1989 57.142.000, 1,5 g, 20 mm, 1,993 mm, Cabildo; 5 A 1989 46.272.000, 1,8 g, 21,5 mm, 1,908 mm, Casa de Tucumán, emisión 22/05/1989 y también 27/03/1989 (posible errata); 10 A 1989 99.567.000, 2 g, 23 mm, Casa del Acuerdo, variante a) "reverso medalla" y puntos sobre el 1 (no variante de cuño); 100 A 1990 18.003.500 y 1991 31.996.500, 1,6 g, 21 mm, 1,787 mm; 500 A 1990 29.312.000 y 1991 50.087.100, 23 mm, 1,770 mm (peso no extraído); 1000 A 1990 8.282.000 y 1991 91.618.000, 2 g, 24 mm, 1,770 mm; escudo en 100, 500 y 1.000; canto liso; "aluminio-manganeso" (extracción, a cotejar); Casa de Moneda de la Nación; sin grabador; la inflación impidió acuñar 50 australes. Usada en serie 27 (pista).
 - Revisión 2026-12-22 (serie 27, revisión; agente de nivel 2, cuarto cotejo, offsets 160.000–178.000 de 285.126 caracteres, por resumen): australes de aluminio: tiradas de A 1, 5 y 10 iguales a las lecturas previas (57.142.000, 46.272.000, 99.567.000) y de A 100, 500 y 1.000 iguales (la del 1.000 en una sola pasada); "Metal aluminio al manganeso Canto liso"; "No se acuñaron monedas de 50 australes debido a la inflación que sufría el país"; "Existen piezas que tienen un punto arriba del número 1, las que fueron observadas por el numismático" (nombre no recuperado; junto a una ficha rotulada "5 A, Casa del Acuerdo"); "10 A 989 a) 1989 Reverso medalla"; peso del A 500 no hallado; fechas 27/03 y 22/05/1989 sin asignación clara; para las de escudo, emisión 28/11/1990 (100 y 1.000 A; para el 500, 01/11 o 28/11/1990), cese 31/10/1993 y desmonetización 31/12/1993, con asignación dudosa en la extracción; sin grabador (Jorge Nicastro y Moriyasu Kohakura, hacia la p. 158, son del 1 peso UNICEF). Usada también en serie 27 (pista).
+- Revisión 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 2, por resumen; OCR desordenado, sin citas literales): p. 138, "Pedidos 1992" y "Pedidos 1993" del 1 centavo: Armat (Chile) 30 M, Casa de Moneda de México 20 M, Royal Canadian Mint 30 M, Casa da Moeda do Brasil 48 M (Cu 97, Sn 0,5, Zn 2,5), South African Mint 59 M (no se distingue qué cifra va bajo cada año); p. 139, variantes 1 C 992a (Chile, "Diseño octogonal"), 992c (Canadá, "Diseño redondo"), 993a (México, "números finos"), 993b (Sudáfrica), 993c (Brasil), 997 a 000 (C.M.S.E.) y una pieza chilena con reverso medalla; p. 175, estuche de 1995 con los seis valores de circulación; p. 191, 1 centavo fechado 2001 encargado a la C.M.S.E., circulado en 2002. Las especificaciones de p. 138 salieron mezcladas y no se usan. Usada también en serie 28 (pista).
 
 ### F-0135
 - Título: Eliasberg Prices Stun Numismatic World (22/04/2005)
@@ -2685,6 +2686,7 @@ Formato de cada entrada:
 - Revisión 2026-12-21 (serie 25, investigación 1; sesión principal, caracteres 0–100.000, por resumen): capítulo "PESOS ARGENTINOS (1983–1985)". 1 c 19.959.318; 5 c 59.869.688; 10 c 307.512.776; 50 c 243.909.043 (1983; "700 Al + 300 Mg"; 1,1 / 1,2 / 1,5 / 1,7 g; 18 / 19 / 20 / 21 mm); 1 peso 1984 184.691.379 (2,2 g, 23 mm); 5 pesos 1984 11.205.971 y 1985 14.617.609 (920 Cu + 80 Al, 3,6 g, 19,5 mm); 10 pesos 1984 16.528.343 y 1985 9.898.717 (4 g, 20,6 mm); 50 pesos 1985 3.300.000 (5 g, 23 mm). Grabador Jorge Nicastro en el 1, el 10 y el 50 pesos. Todas R1, sin variantes; la bibliografía es general (Janson, Cohen, Gancedo, sitio del BCRA) y no se liga a ninguna cifra. Solo pista. Usada también en serie 25.
 - Revisión 2026-12-22 (serie 26, revisión; agente de la ronda 2, dos lecturas por resumen con las mismas cifras): filas textuales de la línea austral, p. ej. "AU 1C 2A 1986 118.934.000 4 gr. R1", "AU 1C 2B 1986 Inc. 3,2 gr. R1", "AU 5C 4 1988 23.895.700 4 gr. R1", "AU 10C 4 1988 174.003.000 R1", "AU 50C 2 1986 59.073.902 R1", "AU 50C 4 1988 61.888.088 R1"; ½ c 19,6 mm y 3,6 g; 1 c 20,6 mm; 5 c 23,1 mm; 10 c 21,7 mm y 4,5 g; 50 c 24,6 mm y 5,4 g; todas "920 Cu + 80 Al", canto liso.
 - Revisión 2026-12-22 (serie 27, investigación 1; agentes de niveles 2 y 3, por resumen, sin los últimos ≈6.000 caracteres): pp. 49–51: 1 A 1989 57.400.000, 1,5 g, 20 mm; 5 A 1989 46.894.977, 1,8 g, 21,7 mm; 10 A 1989 99.600.000, 2 g, 23 mm; 100 A 1990 18.003.500 (R1) y 1991 31.996.500 (R2), 1,5 g, 21 mm; 500 A 1990 29.312.000 y 1991 50.087.100, 1,9 g, 23 mm; 1000 A 1990 8.282.000 y 1991 91.618.000, 2 g, 24 mm; todo R1 salvo el 100 A 1991; canto liso; fechas de emisión y desmonetización iguales al BCRA; aleación "700 Al + 300 Mg" (extracción dudosa); capítulo de defectos "Disponible al llegar a los 10.000 coleccionistas diferentes". Usada en serie 27 (pista).
+- Revisión 2026-12-23 (serie 28, revisión; agentes de la ronda 1, niveles 2 y 4, por resumen; leídos 100.000 de 106.203 caracteres): 1 centavo PS 1C 1A (1992, octogonal, canto liso, Chile, 30.000.000), 1B (1992, redonda, estriado 24 e/cm, Canadá, 30.000.000), 2A (1993, México, 20.000.000, "Números finos"), 2B (1993, Sudáfrica, 59.000.000, "Números gruesos"), 2C (1993, Brasil, 48.000.000, bronce, 21 e/cm), 3 a 6 (1997–2000, Argentina, 50, 50, 70 y 37,1 millones); Cu/Al 920/80, 1,77 g, 16,2 mm, alineación moneda, emisión 10/04/1992; bronce 970/5/25, 2 g, 16,2 mm, emisión 01/09/1994; rareza R1 en todas. Usada también en serie 28 (pista).
 
 ### F-0241
 - Título: 50 centavos (½ patacón), Argentina (ficha n-1588)
@@ -5952,6 +5954,7 @@ Formato de cada entrada:
 - Revisión 2026-12-21 (serie 25, revisión; agente de la ronda 1, nivel 2, copia LaEsculturaMonedasyBilletes.pdf, por resumen): "En junio de 1983 los Pesos Ley 18.188 dieron lugar a los Pesos Argentinos"; nada sobre las monedas de 1983–1985 ni sus grabadores.
 - Nota 2026-12-22 (serie 26, investigación 2; agente de la ronda 2, por resumen): no nombra autores de las monedas de 1985; reverso del billete de 5 pesos argentinos de 1983 "grabado por la artista Adelma Cabrera de la Casa de Moneda de la Nación". Usada también en serie 26 (constancia).
 - Revisión 2026-12-22 (serie 27, revisión; agente de la ronda 2, copia 2006_escultura_mon_bill.pdf, por resumen): no nombra autores ni grabadores de las monedas de australes de 1989–1991 ni sus motivos; menciona el momento "cuando los Australes fueron remplazados por los Pesos Convertibles". Usada también en serie 27 (constancia).
+- Revisión 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 2, copia LaEsculturaMonedasyBilletes.pdf, por resumen con cita): p. 14, la línea actual "comenzó a emitirse en 1992"; pp. 14–15, "En 1993, se cambió la coloración de las monedas" de 1, 5 y 25 centavos; no nombra diseñador ni grabador de los centavos. Usada también en serie 28.
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -9652,6 +9655,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 28, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen; un lector fechó la reproducción el 11/02/2018, probablemente por leer al revés 02/11)
 - Cita clave: "comenzaron a circular el 10 de abril de 1992"; "famosas por ser vuelto en casas de comida rápida en esa época"; "eran de una determinada cantidad de pesos con 99 centavos"; "una acuñado en una mezcla de cobre y aluminio y otra hecha en cobre, estaño y zinc"; "la inflación sufrida ha hecho que prácticamente haya desaparecido de circulación"; "siguen teniendo curso legal"; precios en línea "entre los 25 y los 50 pesos", hasta 300 con error de acuñación. Sin entrevistados.
 - Usada en: serie 28
+- Revisión 2026-12-23 (serie 28, revisión; agentes de nivel 4 y de la ronda 2, por resumen): la misma nota de la agencia NA salió en La Nueva (https://www.lanueva.com/nota/2018-2-11-18-42-0-monedas-de-un-centavo-el-valor-legal-perdido-frente-a-la-inflacion, fechada 11/02/2018 en la URL) y en El Ciudadano de Rosario ("Las monedas de un centavo: sólo un recuerdo de viejas épocas", 11/02/2018, https://elciudadanoweb.com/las-monedas-de-un-centavo-solo-un-recuerdo-de-viejas-epocas/). Corrección: la fecha es 11/02/2018 (el "02112018" de la URL de Diario UNO es mes-día-año), no 02/11/2018. La cuenta de fundición de la nota (500 monedas ≈ 5 pesos de cobre, a unos 45 pesos el kilo) es incoherente y no se usa.
 
 ### F-0909
 - Título: Ley 26.179 (Lealtad Comercial; redondeo de vueltos), texto original
@@ -9692,6 +9696,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 28, investigación 1; agente de nivel 4, por resumen)
 - Cita clave: "[Bronze] (Cu 97 Sn 0.5 Zn 2.5)"; "Reeded"; 2 g, 16,2 mm; tiradas 1993: 48.000.000 ("Casa do Moneda Rio de Janeiro"); 1997: 50.000.000; 1998: 50.000.000; 1999: 70.000.000; 2000: 37.000.000 (Buenos Aires); sin diseñador.
 - Usada en: serie 28 (pista)
+- Revisión 2026-12-23 (serie 28, revisión; agente de la ronda 2, por resumen): la ficha 8208 registra la venta de un 2000 UNC anotado "Error: Medal Reverse" e incluye el tipo en un "1992-1995 Argentina Mint Set"; no lista 2001.
 
 ### F-0913
 - Título: Foronum — fichas "1 centavo" n-1571 (KM 113a, 1993–2000) y n-989 (1992, "Tipo redondo") (solo pista)
@@ -9702,6 +9707,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 28, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen)
 - Cita clave: n-1571: "5 issues minted between 1993 and 2000", "Bronze", 2,00 g; 1993 Río de Janeiro 48 M; 1997, 1998, 1999 y 2000 Buenos Aires 50, 50, 70 y 37 M (iguales a Numista, no independientes); sin 1994–1996. n-989/1992: "Tipo redondo", "Aluminium-bronze", 1,77 g, 16,20 mm, 30.000.000.
 - Usada en: serie 28 (pista)
+- Revisión 2026-12-23 (serie 28, revisión; agente de la ronda 2, por resumen): n-989/1993 leída: "Tipo redondo - parte superior de \"9\" redonda.", ceca de Ciudad de México, 20.000.000, 1,77 g.
 
 ### F-0914
 - Título: "Peso Convertible" (monedas)
@@ -9742,3 +9748,63 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: "Sanción: 05-02-1993" (BO 19-03-1993); tema: encaje en moneda extranjera. Sirve solo para acotar la fecha de la "A" 2062 (supuesto).
 - Usada en: serie 28 (constancia)
+
+### F-0918
+- Título: Comunicación "A" 1915 (Circular CIRMO 1-54), 24/12/1991: línea monetaria peso, billetes y monedas
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A1915.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 1, y agente de la ronda 2, por resumen, dos lecturas cada uno; la sesión principal no logró que el PDF apareciera en sus búsquedas)
+- Cita clave: "este Banco emitirá, a partir del 1.1.92, billetes y monedas"; "la de un centavo que es octogonal con canto liso". Tabla (columnas leídas por resumen): 1 centavo, 16,50 mm, 1,1 mm, "Ramas de laurel unidas", "En Unión y Libertad"; Cu/Al 92/8; sin peso. Firmantes: Ruben O. Berti (Gerente del Tesoro) y Jorge Rodriguez (Supervisor General del Área Externa).
+- Usada en: serie 28
+
+### F-0919
+- Título: Comunicación "A" 2239 (Circular CIRMO 2-7), 31/08/1994: emisión de la moneda de $ 1 y cambio en la aleación de la pieza de $ 0,01
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/pdfs/comytexord/a2239.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 1, y agente de la ronda 2, por resumen, dos lecturas cada uno)
+- Cita clave: "se cambia la aleación de las monedas de $ 0,01 por Cu 97 Sn 0,5 Zn 2,5"; "color rojizo, 2 gr. de peso, 16,20 mm. de diámetro"; tabla: rojiza 1,2 mm, dorada (Cu 92 Al 8) 1,77 g, 16,20 mm, 1,1 mm; nota "en circulación desde: (1) 1.9.94" en la fila rojiza ((2) 17.6.94 para $ 0,05 y $ 0,25; (3) 1.9.94 para $ 1); páginas anexas: "acuñación original de formato octogonal y canto liso". Sin columna de canto. Firmantes: José M. Avilés (Subgerente de Emisión) y Roberto C. Riccardi (Gerente del Tesoro).
+- Usada en: serie 28 (útil también para las series 29, 31 y 33)
+
+### F-0920
+- Título: "Comunicación A 2062 / 1993", ficha de resumen (InfoLEG, norma 65845)
+- Autor / institución: Banco Central de la República Argentina / InfoLEG (argentina.gob.ar)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-65845 ; pestaña https://www.argentina.gob.ar/normativa/nacional/norma-65845/normas-modifican (no abierta)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 28, revisión; agente de la ronda 2, por resumen; antes, RATE_LIMIT para el agente de la ronda 1)
+- Cita clave: sanción 02-02-1993; B.O. 22-02-1993, n.º 27582, p. 12; "CIRCULAR CIRMO 1- 68. LINEA MONETARIA PESO. MODIFICACION" "EN LOS BILLETES DE $ 1 PESO.- Y MONEDAS DE $ 0,01.-"; "modificada o complementada por estas 3 normas". No dice en qué consiste la modificación.
+- Usada en: serie 28
+
+### F-0921
+- Título: "Moneda de 1 centavo" (ficha oficial de la línea peso)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/moneda-de-1-centavo/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 28, revisión; agente de la ronda 2 y sesión principal desde un resultado de su propia búsqueda, por resumen; en la investigación 1 había dado robots)
+- Cita clave: emisión "10.4.92"; tres variantes: Cu 92/Al 8 circular y octogonal, 1,77 g, 16,2 mm, espesor 1,5 mm (circular) o 1,4 mm (octogonal); Cu 97/Sn 0,5/Zn 2,5 circular, 2,00 g, 16,2 mm, 1,5 mm; anverso: ramas de laurel que rodean "EN UNION Y LIBERTAD"; reverso: valor, la palabra "centavo" y el año de acuñación. No informa canto, normas, curso legal, ceca ni grabador.
+- Usada en: serie 28
+
+### F-0922
+- Título: "Correo de las Diagonales", Edición Especial N.º 1 (noviembre de 2020), pp. 4–5 (monedas de la línea peso)
+- Autor / institución: Asociación Numismática La Plata (ANUMLP); editores Alfredo Omar Ale y Julio César Arellano (sin firma por artículo)
+- URL: https://monedasuruguay.com/bib/diag/diag01e.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (publicación de centro numismático; para tiradas, pista: puede compartir origen con los catálogos)
+- Consultada: 2026-12-23 (serie 28, revisión; agente de nivel 4, por resumen; leídos 100.000 de 138.736 caracteres)
+- Cita clave: "tres variantes, dos cuya composición es Cu 92/Al 8"; "Emisión 1992 (octogonal), 1992 y 1993 (circular)"; tiradas por ceca: Chile 30 M, Canadá 30 M, México 20 M, Sudáfrica 59 M, Brasil 48 M, Argentina 207,1 M; rojiza Cu 97/Sn 0,5/Zn 2,5.
+- Usada en: serie 28
+
+### F-0923
+- Título: avisos y fichas de mercado del 1 centavo 1992–1993 (solo pista o precios pedidos): Todocoleccion "moneda 1 centavo 1992 octogonal" (x404056984, leída) y "[#741151] moneda, argentina, centavo, 1992, bc+" (x221316496, título); Mercado Shops Coleccionables Tucumán "Argentina Moneda 1 Centavo 1992 Octogonal Sin Circular - $ 1.539,11" (título); eBay.com 266728474940 "Argentina 1993 Bronze 1 Centavo. Rio de Janeiro Mint" (título); Greysheet gsid 236123 "1993 Argentina CJ# 1.2.1 round top of "9" Mexico City Mint" (título)
+- Autor / institución: vendedor "ruedapiedra" (Todocoleccion); vendedores sin identificar; CDN Greysheet
+- URL: https://www.todocoleccion.net/monedas-antiguas-america/moneda-1-centavo-1992-octogonal~x404056984 ; https://www.todocoleccion.net/monedas-antiguas-america/741151-moneda-argentina-centavo-1992-bc-aluminio-bronce-km-108~x221316496 ; https://tiendacoleccionablestucuman.mercadoshops.com.ar/MLA-1365666002-argentina-moneda-1-centavo-1992-octogonal-sin-circular-_JM ; https://www.ebay.com/itm/266728474940 ; https://www.greysheet.com/prices/item/1993-1-centavo-world-coins-km-113-236123/gsid/236123
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado)
+- Consultada: 2026-12-23 (serie 28, revisión; agente de nivel 3, una lectura y títulos de resultados)
+- Cita clave: Todocoleccion: octogonal usada, 24,00 € pedidos, sin fecha; 1992 "bc+", 13,14 € pedidos; Mercado Shops: "1992 Octogonal Sin Circular - $ 1.539,11"; Greysheet: "round top of \"9\" Mexico City Mint" (KM 113 en la URL).
+- Usada en: serie 28
