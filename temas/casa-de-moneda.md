@@ -52,6 +52,9 @@
 - 1983–1985: monedas del peso argentino: centavos (1983) y 1 peso con el Congreso (1984) en aluminio 96 / magnesio 4 [F-0829, F-0628] · confirmado; 5 y 10 pesos (Cabildo y Casa de Tucumán, 1984–1985) y 50 pesos del cincuentenario del BCRA (1985) [F-0257, F-0611] · confirmado (valores, fechas y motivos de los edificios). La ceca de Buenos Aires la dan solo los catálogos [F-0846], igual que la autoría de Jorge Nicastro en el 1, el 10 y el 50 pesos [F-0240] · a confirmar (serie 25).
 - 1961–1968, cospeles aprovechados: los de 20 y 50 centavos, "convertidos de circulares en dodecagonales", para los 5 y 10 pesos [F-0222] · a confirmar (divulgación sin fuente); los del peso de 1957–1962, para los 25 [F-0632] · probable (series 18, 19 y 20).
 
+## 2008
+- Resolución 142/2008 del Ministerio de Economía y Producción (13/03/2008, BO 19/03/2008): aprueba el plan de acción y presupuesto 2008 de Casa de Moneda S.E., con 650 millones de monedas previstas para 2008 y un contrato hasta 2011, sin desglose por denominación [F-0941] · confirmado como previsión (lectura por resumen; ver serie 29 y `escasez-de-monedas-2007-2008.md`).
+
 ## Pistas
 - Suplemento del Boletín Estadístico del BCRA n.º 12 (diciembre de 1967): descripción oficial de las monedas del peso moneda nacional, citada por Pezzano [F-0629, F-0632]; no encontrada en línea (pendientes-chrome #173). *El Reverso* (monedasuruguay.com/bib/rev) trae artículos sobre los 25 pesos [F-0632], el billete de 5 pesos [F-0631] y los 25 centavos con el Cabildo [F-0630].
 - Memorias de Casa de Moneda 1881–1910 (citadas en F-0006 y F-0025): fuente oficial de tiradas para todo el primer cono. Memorias de Hacienda en cdi.mecon.gob.ar (colección memoria2).

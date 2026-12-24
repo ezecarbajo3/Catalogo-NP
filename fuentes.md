@@ -9859,6 +9859,7 @@ Formato de cada entrada:
 - Nivel: 4 (catálogo; solo pista)
 - Consultada: 2026-12-23 (serie 29, investigación 1; agente de nivel 4, por resumen; títulos de resultados de la ronda 2)
 - Cita clave: 1992: 180.000.000, Santiago de Chile, "Borde estrecho", 2,20 g, 17,20 mm; título "5 centavos 2006-2011 of Argentina", con fichas por año 2006, 2007, 2008, 2010 y 2011.
+- Nota (serie 29, investigación 2, agente de nivel 4, por resumen): la ficha n-1563 "5 centavos 2006-2011" se leyó: 2006 23.800.000 (Scarce), 2007 183.000.000 (Common), 2008 114.100.000 (Medium), 2009 180.400.000 (Common), 2010 67.000.000 (Medium), 2011 43.000.000 (Scarce), todas de Buenos Aires; sin variantes ni fuente de las cifras.
 - Usada en: serie 29
 
 ### F-0929
@@ -9919,4 +9920,194 @@ Formato de cada entrada:
 - Nivel: 4 (mercado y catálogos; solo títulos, pista)
 - Consultada: 2026-12-23 (serie 29, investigación 1; agentes de niveles 3 y 4, sin abrir)
 - Cita clave: "5 centavos smooth edge magnetic 2006 2011"; "1993 copper-nickel type 1".
+- Usada en: serie 29
+
+### F-0935
+- Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_08-04-07 (última comunicación incorporada "A" 4770)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_08-04-07.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 1, por resumen, primeros 100.000 caracteres)
+- Cita clave: punto 1.3.1, $0,05 solo en "Cu:92 Al:8" dorada 2,02 g y "Cu:75 Ni:25" plateada 2,25 g; nota (2) "en circulación desde 17.6.94"; pie de la tabla "A" 3208, vigencia 02/01/01. Sin "acero" ni "latón" en lo leído.
+- Usada en: serie 29
+
+### F-0936
+- Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_10-12-06 (última comunicación incorporada "A" 5130)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_10-12-06.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 1, por resumen, primeros 100.000 caracteres; la sesión principal no consiguió que apareciera en su búsqueda)
+- Cita clave: "Cu:92 Al:8 | Dorada | 2,02 | 17,20 | 1,4" y "Cu:75 Ni:25 | plateada (2) | 2,25 | 1,5". Sin acero.
+- Usada en: serie 29
+
+### F-0937
+- Título: BCRA, Comunicación "A" 5454 (Circular CIRMO 3-52), 01/07/2013, "Emisión de un nuevo billete de circulación de $ 100."
+- Autor / institución: Banco Central de la República Argentina (firman Marta Elisabet Azzaretti, gerente de Planeamiento Estratégico de Tesoro, y Cecilia Mabel Scalise, gerente principal de Tesoro)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5454.pdf ; versión del texto ordenado de la misma fecha: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_13-07-22.pdf (leída por un agente, por resumen)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; sesión principal, por resumen)
+- Cita clave: la tabla 1.3.1 da para $0,05 "Cu:75 Ni:25", "Plateada", "2,25", "17,20", "1,5" y una línea "Cu:92 Al:8 Dorada 2,02 1,4"; según el lector, "acero" y "latón" no aparecen en el documento.
+- Usada en: serie 29
+
+### F-0938
+- Título: BCRA, Comunicación "A" 5941, 04/04/2016, "Nuevo billete de $ 10 alusivo al General Manuel Belgrano."
+- Autor / institución: Banco Central de la República Argentina (firman René Luis Gracia, gerente principal de Tesoro, y Julio César Pando, subgerente general de Medios de Pago)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5941.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; sesión principal y agente de ronda 2, por resumen)
+- Cita clave: tabla 1.3.1 con "Cu:92 Al:8 Dorada 2,02 1,4" y "0,05 / Cu:75 Ni:25 / Plateada / (2) / 2,25 / 17,20 / 1,5"; según el lector, ni "acero" ni "latón" ni "electrodepositado" aparecen en el documento.
+- Usada en: serie 29
+
+### F-0939
+- Título: BCRA, Comunicación "A" 6614 (Circular CIRMO 3-93), 18/12/2018, "Emisión de las monedas de $2 y $10 de la Familia Árboles de la República Argentina."
+- Autor / institución: Banco Central de la República Argentina (firman René Luis Gracia, gerente principal de Tesoro, y Julio César Pando, subgerente general de Medios de Pago)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a6614.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; sesión principal y agente de ronda 2, por resumen; copia guardada del 22/12/2026)
+- Cita clave: tabla 1.3.1 de $0,05: "Cu/Al 92/8 | Dorada | 2,02 | 17,20 | Estriado"; "Cu/Ni 75/25 | Plateada | 2,25 | Estriado"; "Acero electrodepositado con latón | Dorada | 2,00 | Liso"; sin columna de espesor; pie "Versión: 3a. COMUNICACIÓN "A" 6614 Vigencia: 18/12/2018 Página 17". La prosa no explica la variante de acero.
+- Usada en: serie 29
+
+### F-0940
+- Título: BCRA, Comunicación "A" 5722, 02/03/2015 (vigencia 03/03/2015), billete nuevo
+- Autor / institución: Banco Central de la República Argentina (firman Marta Elisabet Azzaretti y Julio César Pando)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5722.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen; lectura de la tabla incompleta)
+- Cita clave: el lector solo devolvió para $0,05 "Cu:75 Ni:25, Plateada, 2,25, 17,20, 1,5" y no vio acero (no prueba la ausencia).
+- Usada en: serie 29
+
+### F-0941
+- Título: Resolución 142/2008 del Ministerio de Economía y Producción (13/03/2008, BO 19/03/2008): plan de acción y presupuesto 2008 de Casa de Moneda S.E.
+- Autor / institución: Ministerio de Economía y Producción
+- URL: https://www.argentina.gob.ar/normativa/nacional/resolución-142-2008-138807/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 1, por resumen, sin cita textual)
+- Cita clave: prevé la acuñación de 650 millones de monedas en 2008, con un contrato que llega hasta 2011; sin desglose por denominación ni mención del metal (según el resumen del lector).
+- Usada en: serie 29; temas/casa-de-moneda.md
+
+### F-0942
+- Título: BCRA, "Pliego cospeles" (pliego de venta de monedas deterioradas y material, expediente sin número completo; año no leído)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/Institucional/Pliego_cospeles.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 1, por resumen)
+- Cita clave: incluye monedas de $0,05 deterioradas, 119.703 piezas, de "Metales varios", y 2.232 piezas de A 0,05 de Cu/Al 92/8.
+- Usada en: serie 29
+
+### F-0943
+- Título: BCRA, Informe al Congreso de la Nación, año 2006 (inf2006.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2006.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen, tramo 200.000–300.000)
+- Cita clave: "4.198,9 millones de unidades en circulación" (monedas, fin de 2006; +160 millones, +4 %); 238,0 millones pagadas a bancos y 104,6 millones procesadas. Sin desglose por denominación en lo leído.
+- Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+
+### F-0944
+- Título: BCRA, Informe al Congreso de la Nación, año 2007 (inf2007.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2007.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen, tramo 0–100.000 y otro parcial)
+- Cita clave (paráfrasis del lector): en 2007 la circulación de monedas creció 465,3 millones de unidades (+11,1 %); el BCRA recibió 422 millones de monedas de un proveedor (no nombrado en lo leído) y controló en laboratorio 36 entregas de cospeles.
+- Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+
+### F-0945
+- Título: BCRA, Informe al Congreso de la Nación, año 2008 (inf2008.pdf), punto VI.1.5
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2008.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen)
+- Cita clave: "las piezas metálicas aumentaron un 11,2% (524 millones de unidades)"; monedas en circulación 4.664,2 millones (dic. 2007) y 5.188,2 millones (dic. 2008); "se abasteció a las entidades bancarias... con 429 millones de monedas"; "69 entregas de cospeles para la acuñación de monedas"; 32,9 millones canjeadas en Retiro, Once y Constitución; TBA entregó 5,9 millones y Grupo Plaza 9,2 millones; "Operativo Monedas" con línea 0800; existencias del BCRA 57,7 / 52,9 / 32,8 millones (2006–2008).
+- Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+
+### F-0946
+- Título: El Litoral (Santa Fe), nota sobre la falta de monedas, 29/01/2008 (sin firma)
+- Autor / institución: El Litoral
+- URL: https://www.ellitoral.com/edicion-online/central-centro_0_gSHLHINZzD.amp.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 2, por resumen)
+- Cita clave: "en 2007, se inyectaron 462,9 millones de unidades, el triple que en 2006"; fuentes del BCRA, anónimas: "Es un tema cultural, la gente retiene las monedas".
+- Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+
+### F-0947
+- Título: "Argentina sufre escasez de monedas", AP, en Expansión (México), 17/10/2008
+- Autor / institución: Associated Press / Expansión
+- URL: https://expansion.mx/economia-insolita/argentina-sufre-escasez-de-monedas
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 2, por resumen)
+- Cita clave: "Conseguir cambio chico en Argentina es una misión imposible." Unas 5.000 denuncias por reventa en la línea del BCRA; investigación a Maco S.A. por acopiar "cerca de cinco millones de pesos en monedas" (la empresa lo negaba); subte gratis dos días; canje en tres terminales con tope de 20 pesos; multas bonaerenses de 2.000 pesos a empresas de colectivos que revendieran monedas (07/10/2008); el BCRA estimaba un mínimo de 125 monedas por habitante.
+- Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+
+### F-0948
+- Título: Royal Canadian Mint, "2007 Annual Report: In anticipation of profit"
+- Autor / institución: Royal Canadian Mint
+- URL: https://www.mint.ca/globalassets/about/company/reports/2007/2007-annual-report_in-anticipation-of-profit.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (de la ceca; no argentina)
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 2, por resumen, 100.000 de ≈163.000 caracteres)
+- Cita clave: "Produced 2.2 billion coins for 12 countries"; nombra como usuarios de su acero multicapa a Papúa Nueva Guinea, Nueva Zelanda, Ghana, Omán, Paraguay, Barbados y Bahamas; Argentina no aparece en lo leído.
+- Usada en: serie 29
+
+### F-0949
+- Título: "List of foreign countries with coinage struck at the Royal Canadian Mint" (Wikipedia en inglés)
+- Autor / institución: Wikipedia
+- URL: https://en.wikipedia.org/wiki/List_of_foreign_countries_with_coinage_struck_at_the_Royal_Canadian_Mint
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (enciclopedia colaborativa; pista)
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 2, copia del 04/09/2026)
+- Cita clave: Argentina figura en la lista, sin año, valor ni cantidad.
+- Usada en: serie 29
+
+### F-0950
+- Título: foro de Numista, "Changes to Argentine coins" (topic3192), mensajes de abril y mayo de 2011
+- Autor / institución: usuarios kissoffire, Enlilninlil y Makake77
+- URL: https://es.numista.com/forum/topic3192.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: kissoffire (29/04 y 03/05/2011): las piezas nuevas "need to be given new KM numbers as they are made of a different material"; "the 5 Centavos is KM# 109b". Enlilninlil (08/05/2011): "They are Steel electrodeposited on brass for both." Makake77 (08/05/2011): "it seems it started in 2008 (not 2006)" con el acero de canto liso.
+- Usada en: serie 29
+
+### F-0951
+- Título: worldcoinsinfo, "Argentina 5 centavos monedas" (catálogo; solo pista)
+- Autor / institución: worldcoinsinfo.com
+- URL: https://worldcoinsinfo.com/es/paginas/argentina-5-centavos-monedas.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; pista)
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: KM 109 bronce de aluminio, 17,2 mm, 2,02 g, estriado (1992, 1993, 2004, 2005); KM 109a cuproníquel, 17,2 mm, 2,00 g, canto liso (1993–1995); KM 109b "copper-plated steel", 18,2 mm, 2,20 g, liso (2006–2011). Sin tiradas.
+- Usada en: serie 29
+
+### F-0952
+- Título: "Revisá si la tenés: así son las monedas de 5 centavos que se compran por más de $250.000", Canal 26, 18/12/2024 (modificada 04/05/2025); y "Estas monedas de 5 centavos se venden por 80.000", Cholila Online, 22/07/2024
+- Autor / institución: Canal 26 (sin firma); Cholila Online ("Editor principal")
+- URL: https://www.canal26.com/general/revisa-si-la-tenes-asi-son-las-monedas-de-5-centavos-que-se-compran-por-mas-de-250000--404359 ; https://cholilaonline.ar/2024/07/estas-monedas-de-5-centavos-se-venden-por-80-000.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (prensa viral; rumor)
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: Canal 26: "puede llegar a valer entre 250 mil y 300 mil pesos" (precios de avisos de Mercado Libre); Cholila Online: "son aquellas que presentan un error de acuñación en su canto." Ninguna da año ni describe el error.
+- Usada en: serie 29
+
+### F-0953
+- Título: avisos del 5 centavos (solo títulos de resultados): latinafy "5 centavos 2009 imantada numismatica"; Hobby of Kings "set 6 coins argentina 1 5 10 25 50 centavos 1 peso 1992 2016"
+- Autor / institución: latinafy.com; Hobby of Kings
+- URL: https://latinafy.com/products/5-centavos-2009-imantada-numismatica ; https://www.hobbyofkings.com/products/set-6-coins-argentina-1-5-10-25-50-centavos-1-peso-1992-2016
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado; solo títulos, sin abrir)
+- Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 3)
+- Cita clave: "5 centavos 2009 imantada".
 - Usada en: serie 29
