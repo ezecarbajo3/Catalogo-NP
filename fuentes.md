@@ -5280,6 +5280,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-11-25 (agente de la ronda 2, investigación 2; primeros 100.000 de 245.991 caracteres, por resumen)
 - Cita clave: constancia negativa: norma vigente (Com. "A" 8132 de 2024 y otras); en el tramo leído no aparecen 1965, 1966, 1967, "cuproníquel" ni "cese de curso legal".
+- Nota (auditor de la serie 30, investigación 2, 2026-12-24): el encabezado de la versión vigente dice "Versión: 18a" con vigencia 23/12/2026 y última comunicación incorporada "A" 8530; la página 20 sigue siendo de la "A" 8132.
 - Usada en: serie 10 (constancia); serie 29
 - Nota 2026-12-18 (serie 21, revisión; agente de la ronda 2, tramo 100.000–246.059, por resumen): constancia negativa: el historial de normas de origen cita la Circular CIRMO-2 (B 6560, C 7777, C 8260, C 8304, C 9955, C 11696) y las "A" 2131 y 3208, pero no los centavos de 1970–1979, el 31/10/1979 ni su desmonetización; "$ Ley 18.188" solo aparece en el apartado 7.16 (conmemorativas del Mundial 1978). Usada también en serie 21 (constancia).
 - Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, tramos 0–200.000, por resumen): índice de la sección 7 "Emisiones conmemorativas" con el apartado "7.16. Monedas alusivas al Campeonato Mundial de Fútbol"; el texto del 7.16 (versión 2a, Comunicación "A" 7572, vigencia 06/08/2022, p. 11): se acuñaron en la Casa de Moneda de Chile piezas de plata proof y de circulación en metales comunes; el BCRA tenía un remanente atesorado, lo clasificó y presentó las piezas en buen estado en estuches de cartulina y blísters, y el resto sueltas. No apareció fila de historial de normas para el 7.16 en el tramo leído. Usada en serie 23.
@@ -9807,13 +9808,14 @@ Formato de cada entrada:
 
 ### F-0922
 - Título: "Correo de las Diagonales", Edición Especial N.º 1 (noviembre de 2020), pp. 4–5 (monedas de la línea peso)
-- Autor / institución: Asociación Numismática La Plata (ANUMLP); editores Alfredo Omar Ale y Julio César Arellano (sin firma por artículo)
+- Autor / institución: Asociación Numismática y Medallística de La Plata (ANUMLP; "Asociación Numismática La Plata" en el registro original); editores Alfredo Omar Ale y Julio César Arellano (sin firma por artículo)
 - URL: https://monedasuruguay.com/bib/diag/diag01e.pdf
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (publicación de centro numismático; para tiradas, pista: puede compartir origen con los catálogos)
 - Consultada: 2026-12-23 (serie 28, revisión; agente de nivel 4, por resumen; leídos 100.000 de 138.736 caracteres)
 - Cita clave: "tres variantes, dos cuya composición es Cu 92/Al 8"; "Emisión 1992 (octogonal), 1992 y 1993 (circular)"; tiradas por ceca: Chile 30 M, Canadá 30 M, México 20 M, Sudáfrica 59 M, Brasil 48 M, Argentina 207,1 M; rojiza Cu 97/Sn 0,5/Zn 2,5.
-- Usada en: serie 28
+- Nota (serie 30, investigación 2, 2026-12-24; dos agentes y el auditor, por resumen, la segunda lectura con la parte final): 10 c convertible: "Emisión 1992, 1993 y 1994"; "Ceca Chile, Brasil, México, Corea y Argentina"; "Se acuñaron 494.842.000 unidades en Chile, 155.158.000 en Brasil," "100.000.000 en México, 400.000.000 en Corea y 235.500.000 en Argentina." Sin desglose por año ni fuente junto al dato. Cu 92/Al 8, 2,25 g, 18,2 mm, estriado, Decreto 2128/91, emisiones 1992–94 y 2004–06; acero electrodepositado en latón 2006–2011, 2,20 g, 18,2 mm, canto liso, Casa de Moneda S.E. Bibliografía: Janson (2019), Arriete, "El Peso. Reseña Histórica" (1997), BCRA "La Línea Peso – Bajo la lupa", InfoLEG. Nombra a Rodríguez Dufour, Garrasi, Baiardi y González Llanos solo para otras piezas.
+- Usada en: serie 28, serie 30
 
 ### F-0923
 - Título: avisos y fichas de mercado del 1 centavo 1992–1993 (solo pista o precios pedidos): Todocoleccion "moneda 1 centavo 1992 octogonal" (x404056984, leída) y "[#741151] moneda, argentina, centavo, 1992, bc+" (x221316496, título); Mercado Shops Coleccionables Tucumán "Argentina Moneda 1 Centavo 1992 Octogonal Sin Circular - $ 1.539,11" (título); eBay.com 266728474940 "Argentina 1993 Bronze 1 Centavo. Rio de Janeiro Mint" (título); Greysheet gsid 236123 "1993 Argentina CJ# 1.2.1 round top of "9" Mexico City Mint" (título)
@@ -9998,8 +10000,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen; lectura de la tabla incompleta)
 - Cita clave: el lector solo devolvió para $0,05 "Cu:75 Ni:25, Plateada, 2,25, 17,20, 1,5" y no vio acero (no prueba la ausencia).
-- Nota (serie 30, investigación 2, 2026-12-24; dos agentes, por resumen, la segunda lectura con la parte final): 10 c convertible: "Emisión 1992, 1993 y 1994"; "Ceca Chile, Brasil, México, Corea y Argentina"; "Se acuñaron 494.842.000 unidades en Chile, 155.158.000 en Brasil," "100.000.000 en México, 400.000.000 en Corea y 235.500.000 en Argentina." Sin desglose por año ni fuente junto al dato. Cu 92/Al 8, 2,25 g, 18,2 mm, estriado, Decreto 2128/91, emisiones 1992–94 y 2004–06; acero electrodepositado en latón 2006–2011, 2,20 g, 18,2 mm, canto liso, Casa de Moneda S.E. Bibliografía: Janson (2019), Arriete, "El Peso. Reseña Histórica" (1997), BCRA "La Línea Peso – Bajo la lupa", InfoLEG. Nombra a Rodríguez Dufour, Garrasi, Baiardi y González Llanos solo para otras piezas.
-- Usada en: — (consultada para la serie 29, sin dato utilizable); serie 30
+- Usada en: — (consultada para la serie 29, sin dato utilizable)
 
 ### F-0941
 - Título: Resolución 142/2008 del Ministerio de Economía y Producción (13/03/2008, BO 19/03/2008): plan de acción y presupuesto 2008 de Casa de Moneda S.E.
@@ -10284,6 +10285,7 @@ Formato de cada entrada:
 - Nivel: pista (catálogo)
 - Consultada: 2026-12-24 (serie 30, investigación 1; agentes de niveles 3 y 4, por resumen; copia del 21/12/2026)
 - Cita clave: KM# 107, CJ# 3, Schön# 110; 2,25 g, 18,2 mm, 1,4 mm, estriado, eje ↑↓; 1992 650.000.000 "24 reeds; 19 sunrays (Santiago de Chile Mint)" y 155.500.000 "27 reeds; 21 sunrays"; 1993 100.000.000 "Closed \"3\", Mexico" y 400.000.000 "open and elongated \"3\", Korea"; 1994 80.000.000; 2004 190.000.000; 2005 114.400.000; 2006 36.200.000; cecas listadas: Buenos Aires, Santiago, Corea (KOMSCO), México, Brasil; no menciona Canadá.
+- Nota (serie 30, investigación 2, 2026-12-24): la base cita precios de catálogo de USD 0,43 a 1,10 en UNC atribuidos a esta ficha en la investigación 1; no están en la cita clave y no se verificaron (pista).
 - Usada en: serie 30
 
 ### F-0969
@@ -10396,6 +10398,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-24 (serie 30, investigación 2; agente de nivel 1, por resumen, dos lecturas; copia almacenada del 11/10/2026; la sesión principal no logró que apareciera en tres búsquedas)
 - Cita clave: fecha de emisión "1.1.92"; anverso con el Escudo y "REPUBLICA ARGENTINA"; bloques Cu 92/Al 8, 2,02 g, 17,2 mm, 1,4 mm, estriado, y acero electrodepositado en latón, 2,00 g, 17,2 mm, 1,4 mm, liso (peso y diámetro del 5 c); imágenes "moneda-10-centavos-03-1992-dr.jpg" y "moneda-10-centavos-03-2007-electro.jpg"; sin cecas.
+- Nota (auditor, 2026-12-24): tercera lectura, misma copia; trae las dos leyendas ("REPUBLICA ARGENTINA" y "EN UNION Y LIBERTAD"), publicación 03/10/2025 y modificación 11/11/2025; la página apareció con una búsqueda limitada a bcra.gob.ar: BCRA "Moneda de 10 centavos" ficha emisión 1.1.92 acero electrodepositado en latón.
 - Usada en: serie 30
 
 ### F-0980
