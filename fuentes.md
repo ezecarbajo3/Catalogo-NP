@@ -2561,6 +2561,8 @@ Formato de cada entrada:
 - Revisión 2026-12-22 (serie 26, revisión; agente de mercado, por resumen): leídos los primeros 200.000 de unos 500.000 caracteres; en ese tramo no hay ensayos de ½, 5, 10 ni 50 centavos de austral; el resto no se leyó.
 - Revisión 2026-12-23 (serie 28, investigación 1; tres lecturas de agentes por resumen, caracteres 0–200.000; números de ficha asignados por los lectores): ensayos de 1 centavo de 1992, Casa de Moneda de Chile, en oro ("ORO 900", 4,1 g, 16,59 mm, canto liso) y en plata ("AG 999", 2,4 g, 16,59 mm, canto liso): "Este ensayo forma parte de los nuevos diseños para la línea monetaria peso convertible de un centavo."; ensayo de 1 centavo de 1995, South African Mint, oro proof, 4,4 g, 16,49 mm, canto estriado recto: "Este ensayo forma parte del obsequio entregado por la Casa de Moneda de Sudáfrica"; ensayos chilenos también de 5, 10, 25 y 50 centavos (a confirmar); "sol figurado Inti" en el ensayo de 5 centavos; la ficha remite al libro de Janson (2020). Ficha de cobre, 1,5 g, 11,2 mm, "1 / CENTAVO", fecha "19..", Casa de Moneda de la Nación, sin relación probada con esta serie.
 - Revisión 2026-12-23 (serie 29, investigación 1; agentes de niveles 1 y 2, caracteres 0–100.000, por resumen): pieza 20, ensayo 5 centavos 1992, Casa de Moneda de Chile, "AG 999", 2,6 g, 17,25 mm, canto estriado recto, gráfila de puntos, sol "Inti" de rayos rectos y flamígeros (la nota dice Sol Patrio de 32 rayos), "nuevos diseños para la línea monetaria peso convertible de 5 centavos"; pieza 4, 5 centavos 1995, South African Mint, oro proof, 4,9 g, 17,25 mm, gráfila granetí. Sin grabador.
+- Nota 2026-12-24 (serie 30, investigación 1; dos agentes, por resumen, caracteres 0–100.000): ficha 21, ensayo de 10 c 1992 en plata "AG 999", Casa de Moneda de Chile, 2,9 g, 18,25 mm, Escudo y "REPUBLICA ARGENTINA / EN UNION Y LIBERTAD", reverso "10 / CENTAVOS" 1992: "Este ensayo forma parte de los nuevos diseños para la línea monetaria peso convertible de diez centavos" (cita según el resumen); ficha 2, 10 c 1995 "Oro Proof", South African Mint, obsequio, 5,8 g, 18,25 mm, con el Escudo. Sin grabador ni diseñador. Usada también en serie 30.
+
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
 - Autor / institución: Daniel A. Rey (Museo Janson, BCRA) — IFINRA
@@ -5286,6 +5288,8 @@ Formato de cada entrada:
 - Revisión 2026-12-23 (serie 28, investigación 1; sesión principal, tramos 0–100.000 y 146.000–246.000, por resumen con citas, y un agente de nivel 2): p. 20 ("A" 8132, vigencia 14/11/2024), punto 1.3.1: $ 0,01 en Cu/Al 92/8, dorado, 1,77 g, 16,20 mm, canto liso, y Cu/Sn/Zn 97/0,5/2,5, rojizo, 2,00 g, canto estriado (diámetro de la segunda fila no leído con claridad); "Las piezas de $ 0,01 tuvieron una acuñación original de formato octogonal y canto liso."; anverso con ramas de laurel unidas y "En Unión y Libertad"; reverso común con el valor, "centavos" y el año. Tabla de origen: "1.3.1. 'A' 2062 I 3° Según Com. 'A' 2131, 2219, 2239, 5258, 6400, 6614 y 'B' 10255."; "A" 2062: "Línea Monetaria Peso. Modificaciones en los billetes de $ 1.- y monedas de $ 0,01."; "A" 2219: "Emisión de monedas de $0,05 y $0,25 de cuproníquel."; "A" 2239: "Emisión de la moneda de $ 1 y cambio en la aleación de la pieza de $ 0,01." Sin fechas de emisión, cese ni desmonetización del 1 centavo y sin "redondeo".
 - Revisión 2026-12-23 (serie 28, revisión; auditor, por resumen; leídos 100.000 de 246.059 caracteres): punto 1.3.1, $ 0,01 Cu/Al 92/8 dorado, canto liso (una sola fila, sin distinguir octogonal de circular); Cu/Sn/Zn 97/0,5/2,5 rojizo, canto estriado.
 - Revisión 2026-12-23 (serie 29, investigación 1; sesión principal y dos agentes, por resumen, caracteres 0–100.000 y tabla de origen): punto 1.3.1: "el Sol Patrio de 32 rayos para $ 0,05"; tres variantes de $0,05: Cu/Al 92/8 dorada 2,02 g estriado; Cu/Ni 75/25 plateada 2,25 g estriado; "acero electrodepositado con latón" dorada 2,00 g liso; 17,20 mm (asignación por fila dudosa en la extracción). Tabla de origen: "“A” 2062 I 3° Según Com. “A” 2131, 2219, 2239, 5258, 6400, 6614 y “B” 10255."; títulos: A 2219 "Emisión de monedas de $0,05 y $0,25 de cuproníquel."; A 5258, $2 Bicentenario; A 6400, $1 y $5 Árboles; A 6614, $2 y $10 Árboles; B 10255, "Moneda de $ 2. Difusión". Última incorporada: A 8439.
+- Nota 2026-12-24 (serie 30, investigación 1; leído por la sesión principal y por un agente, por resumen, caracteres 0–100.000): $0,10 en dos filas, "Cu/Al 92/8", dorada, 2,25 g, 18,20 mm, estriado, y "Acero electrodepositado con latón", dorada, 2,20 g, liso; 18,20 mm en una sola celda; sin columna de espesor; anverso: "el Escudo Nacional para $ 0,10"; pie de la página 20: "Versión: 2a. COMUNICACIÓN \"A\" 8132 Vigencia: 14/11/2024"; última comunicación incorporada, según el lector, "A" 8530. Usada también en serie 30.
+
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
 - Autor / institución: Dilmarks (comercio), vía MA-Shops
@@ -6478,6 +6482,7 @@ Formato de cada entrada:
 - Usada también en serie 19 (2026-12-16).
 - Nota 2026-12-22 (serie 26, investigación 2, por resumen): no menciona los centavos de austral ni sus diseños (constancia).
 - Revisión 2026-12-23 (serie 28, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen): nada sobre las monedas de la línea peso de 1992 (constancia).
+- Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): nada sobre las monedas de 1992, su diseño, grabador ni cecas; la única mención de 1992 es el billete de $1 (constancia).
 
 ### F-0601
 - Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
@@ -8123,6 +8128,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-19 (serie 22, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: acuñaciones para terceros países entre 1873 y 1922 (Uruguay, Bolivia; p. ej. "Piezas de un Peso $ 500.049,00", Uruguay 1893); nada de la Argentina de 1975–1976 (constancia: el libro es anterior).
 - Usada en: serie 22
+- Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): cubre 1873–1921; nada sobre 1992 (constancia).
 
 ### F-0761
 - Título: Ley 21.622 (Casa de Moneda Sociedad del Estado), texto
@@ -8171,6 +8177,7 @@ Formato de cada entrada:
 - Usada también en serie 23 (2026-12-19): cese de circulación "2/1/1984" y ceca chilena.
 - Nota del auditor 2026-12-19 (serie 23; tramo 0–100.000, por resumen): la frase es "Estos valores cesaron su circulación el 2/1/1984", nota puesta después de la fila de las de 20, 50 y 100 pesos (no nombra la plata); el texto compilado muestra tachados los precios de 2001 ($4,5–6,5 la plata suelta, $50 y $40 los estuches, $1 la bolsita).
 - Revisión 2026-12-23 (serie 28, investigación 1; agente de nivel 1, caracteres 0–127.611, por resumen sin citas): punto 1.3.1, $ 0,01 en Cu/Al (dorada) o Cu/Sn/Zn (rojiza), 1,77 o 2,00 g, 16,20 mm, canto liso o estriado; acuñación original octogonal de canto liso; anverso con laurel y "En Unión y Libertad". Sin mención de retiro del 1 centavo en el tramo 100.000–127.611.
+- Nota 2026-12-24 (serie 30, investigación 1; agente de nivel 2, por resumen, caracteres 0–100.000): "el Sol Patrio de 32 rayos para $ 0,05" / "el Escudo Nacional para $ 0,10"; $0,10 en Cu/Al 92/8 (2,25 g, 18,20 mm) y acero electrodepositado con latón (2,20 g), estriado y liso (tabla desordenada). Usada también en serie 30.
 
 ### F-0765
 - Título: Numisquare, fichas "1 peso" (1974–1976), "10 pesos 1976 1978" y "10 pesos Admiral G. Brown 1977"
@@ -9391,6 +9398,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 26, investigación 2; agente de nivel 4, por resumen; solo la página 1)
 - Cita clave: un 5 c 1986 que debería ser KM 97.2 (cospel fino) pero tiene el grosor del KM 97.1; el autor pregunta si es un cospel grueso; nadie lo resuelve en la primera página. El resto del hilo trata monedas de la línea peso.
 - Usada en: serie 26
+- Nota 2026-12-24 (serie 30, investigación 1; agente de nivel 4, por resumen): paddyman98: "Argentina 10 Centavos 1992 had the 2 varieties. The other years 1993 - 2006 had 21 rays and 27 reeds"; el 1992 se habría acuñado en dos cecas, una en Chile; Seattlite86 y eddiespin dan por bueno un doble cuño (DDO) en un 10 c 1992 KM 107 ("The split serifs cinch it"), un solo ejemplar en fotos; mención de un 10 c de "tipografía rara" sin detalle. Usada también en serie 30.
 
 ### F-0883
 - Título: Comunicación "A" 2014 (06/11/1992, CIRMO 1-63) (constancia)
@@ -9647,6 +9655,8 @@ Formato de cada entrada:
 - Cita clave: el Decreto 2.128 del 10/10/1991 "dispuso la puesta en vigencia, a partir del 1 de enero de 1992", de la "LÍNEA PESO", con 1 $ = A 10.000. Tabla de monedas: "Moneda de 1 centavo" 10/04/1992; "Moneda de 10 centavos" 01/01/1992; "Moneda de 50 centavos" 10/04/1992; "Moneda de $1" 01/09/1994 (en la lectura no figuran las de 5 ni 25 centavos). Sin aleación, norma, cese ni mención expresa del curso legal de las monedas.
 - Usada en: serie 28; serie 29
 - Revisión 2026-12-23 (serie 29, investigación 1; sesión principal, copia guardada del 22/12/2026, por resumen): la tabla no incluye la moneda de 5 centavos (sí 1, 10 y 50 centavos, $1, $2, $5, $10 y conmemorativas).
+- Nota 2026-12-24 (serie 30, investigación 1): la tabla incluye la moneda de 10 centavos, emitida el 01/01/1992 (lectura de la serie 28, reutilizada). Usada también en serie 30.
+
 ### F-0908
 - Título: "Monedas de un centavo: el valor legal perdido frente a la inflación"
 - Autor / institución: Diario UNO (firma "UNO"), 02/11/2018; reproducida por La Voz de San Justo con crédito de la agencia NA (misma nota, no independiente)
@@ -9763,6 +9773,8 @@ Formato de cada entrada:
 - Cita clave: "este Banco emitirá, a partir del 1.1.92, billetes y monedas"; "la de un centavo que es octogonal con canto liso". Tabla (columnas leídas por resumen): 1 centavo, 16,50 mm, 1,1 mm, "Ramas de laurel unidas", "En Unión y Libertad"; Cu/Al 92/8; sin peso. Firmantes: Ruben O. Berti (Gerente del Tesoro) y Jorge Rodriguez (Supervisor General del Área Externa).
 - Usada en: serie 28; serie 29
 - Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 1, por resumen): fila del 5 centavos: Cu/Al 92/8, 17,00 mm, 1,1 mm, "canto acanalado", Sol Patrio de 32 rayos; circulación desde el 01/01/1992 (Decreto 2128/91); sin peso en lo extraído.
+- Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): para el $0,10, "aleación cobre/aluminio (92/8)", 18,00 mm, 1,1 mm, "canto acanalado", anverso "Escudo Nacional"; vigencia "a partir del 1.1.92"; sin peso ni color en lo leído. Usada también en serie 30.
+
 ### F-0919
 - Título: Comunicación "A" 2239 (Circular CIRMO 2-7), 31/08/1994: emisión de la moneda de $ 1 y cambio en la aleación de la pieza de $ 0,01
 - Autor / institución: Banco Central de la República Argentina
@@ -10003,6 +10015,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 1, por resumen)
 - Cita clave: incluye monedas de $0,05 deterioradas, 119.703 piezas, de "Metales varios", y 2.232 piezas de A 0,05 de Cu/Al 92/8.
 - Usada en: serie 29
+- Nota 2026-12-24 (serie 30, investigación 1; agente de nivel 1 y sesión principal, por resumen): "$ 0,10 Cantidad: 325.552 piezas en 2 tambores Metales varios" (deterioradas, de curso legal, para deformar); A 0,10 de austral, 5.924 piezas Cu/Al 92/8 (emisión "14/10/85", desmonetización "1/03/92"); el Anexo I agrupa "Varias ($ 0,01; $ 0,05.- y 0,10)" con 468.440 unidades; encabezado "EXPEDIENTE N° /18", licitación y fechas en blanco. Usada también en serie 30.
 
 ### F-0943
 - Título: BCRA, Informe al Congreso de la Nación, año 2006 (inf2006.pdf)
@@ -10123,6 +10136,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 1 de la ronda 1 (tabla 1.3.1) y agente de la ronda 2 (tabla de correlaciones, desde el carácter 200.000), por resumen; no apareció en las búsquedas de la sesión principal)
 - Cita clave: "Texto ordenado al 22/12/2017"; tabla 1.3.1, p. 15, "Versión: 3a. COMUNICACIÓN 'A' 6400", vigencia 23/12/2017: $0,05 Cu/Al 92/8 dorada 2,02 g estriado; Cu/Ni 75/25 plateada 2,25 g estriado; "Acero electrodepositado con Latón" dorada 2,00 g liso; 17,20 mm una sola vez para las tres filas. Correlaciones: "1.3.1. 'A' 2062 I 3° Según Com. 'A' 2131, 2219, 2239, 5258, 6400 y 'B' 10255."
 - Usada en: serie 29
+- Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): las dos filas del $0,10, la de acero con 18,20 mm; sin espesor. Usada también en serie 30.
 
 ### F-0955
 - Título: "Circulación monetaria", versión archivada del texto ordenado al 03/10/2017 (última comunicación incorporada "A" 6335), archivo v-cirmo3_17-11-29
@@ -10133,6 +10147,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, dos lecturas por resumen, primeros 100.000 caracteres)
 - Cita clave: Pie de la tabla 1.3.1: "Versión: 2a. COMUNICACIÓN 'A' 6335, Vigencia: 04/10/2017, Página 13"; "0,05 Cu: 75 Ni: 25 Plateada (2) 2,25 17,20 1,5" y "Cu: 92 Al: 8 Dorada 2,02 1,4"; según las dos lecturas, "Acero" y "Latón" no aparecen en la tabla.
 - Usada en: serie 29
+- Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): una sola fila del $0,10: Cu 92/Al 8, dorada, 2,25 g, 18,20 mm, espesor 1,4 mm (tabla desordenada en la extracción); sin acero; canto "ranurado" según las notas. Usada también en serie 30.
 
 ### F-0956
 - Título: Comunicación "A" 6400, Circular CIRMO 3-80 (22/12/2017): emisión de las monedas de $1 (jacarandá) y $5 (arrayán) de la familia "Árboles", con hojas de reemplazo del texto ordenado
@@ -10143,6 +10158,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2 y auditor, por resumen; no apareció en tres búsquedas de la sesión principal)
 - Cita clave: Hoja de reemplazo de la sección 1, "Versión 3a", "A" 6400, vigencia 23/12/2017, p. 15, con la fila "Acero electrodepositado con Latón", dorada, 2,00 g, canto liso; según el lector, la parte resolutiva no menciona el 5 centavos; las hojas de reemplazo sí lo nombran fuera de la tabla (1.3.1, Sol Patrio de 32 rayos y forma circular; 1.3.2, juego de monedas: "Contiene una pieza de las siguientes denominaciones: $ 0,01 (rojiza); $ 0,05 (plateada);", lista cortada por el lector), sin explicar la variante de acero. La misma hoja trae para el $0,10 una fila de acero con latón, dorada, de 2,20 g. Firman René Luis Gracia (gerente principal de Tesoro) y Julio César Pando (subgerente general de Medios de Pago). Verificada en la web por el auditor (2026-12-24), por resumen.
 - Usada en: serie 29 (y pista para la serie 30)
+- Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): hoja de reemplazo con dos filas del $0,10: Cu/Al 92/8, dorada, 2,25 g, 18,20 mm, estriado, y acero electrodepositado con latón, dorada, 2,20 g, liso (diámetro no distinguible en la extracción); sin columna de espesor. Usada también en serie 30.
 
 ### F-0957
 - Título: Proyecto de ley 3289-D-04 (Cámara de Diputados, junio de 2004, Trámite Parlamentario 066): retiro de la moneda de 1 centavo y redondeo a múltiplos de 5 centavos
@@ -10173,6 +10189,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 4, por resumen (la fecha la confirma además el resultado de búsqueda del agente de la ronda 2))
 - Cita clave: Testimonio de Marcela Figueroa (locutorio-drugstore): "las de $ 0,10 y las de $ 0,05 son las que más faltan"; vuelto con caramelos; Norma Vázquez (revistería) cobraba $2 o $4 revistas de $2,10 o $4,10 y $9 las de $9,20; Ariel Romano (farmacia): clientes que pedían una aspirina por el vuelto.
 - Usada en: serie 29
+- Usada también en serie 30 (2026-12-24): "las de $ 0,10 y las de $ 0,05 son las que más faltan".
 
 ### F-0960
 - Título: "The Coin Shortage"
@@ -10243,3 +10260,123 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 3, por resumen)
 - Cita clave: la moneda de 1994 "magnética" de la nota es la de 25 centavos, no la de 5. Constancia para la serie 29; pista para la serie 31.
 - Usada en: serie 29 (constancia); pista para la serie 31
+
+### F-0967
+- Título: "Argentina 10 Centavos, 1993 Add 'Open' 3" (foro de Numista, 28/06/2020)
+- Autor / institución: Numista, foro; usuarios cshadis (pedido), Sjoelund y gvaicika (referee de Argentina)
+- URL: https://el.numista.com/forum/topic98470.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: pedido de separar el 1993 de "3" abierto; propuesta "Closed 3, Mexico / Open 3, South Korea"; el referee: "the variant is differentiated by the mint that manufactured it".
+- Usada en: serie 30
+
+### F-0968
+- Título: Numista — ficha N# 2214, 10 centavos 1992–2006 (KM 107) (solo pista)
+- Autor / institución: Numista
+- URL: https://en.numista.com/2214
+- Archivo (Internet Archive): a buscar
+- Nivel: pista (catálogo)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agentes de niveles 3 y 4, por resumen; copia del 21/12/2026)
+- Cita clave: KM# 107, CJ# 3, Schön# 110; 2,25 g, 18,2 mm, 1,4 mm, estriado, eje ↑↓; 1992 650.000.000 "24 reeds; 19 sunrays (Santiago de Chile Mint)" y 155.500.000 "27 reeds; 21 sunrays"; 1993 100.000.000 "Closed \"3\", Mexico" y 400.000.000 "open and elongated \"3\", Korea"; 1994 80.000.000; 2004 190.000.000; 2005 114.400.000; 2006 36.200.000; cecas listadas: Buenos Aires, Santiago, Corea (KOMSCO), México, Brasil; no menciona Canadá.
+- Usada en: serie 30
+
+### F-0969
+- Título: Foronum — 10 centavos 1992 (FO#41) (solo pista)
+- Autor / institución: Foronum
+- URL: https://en.foronum.com/coins-catalog/argentina/n-41-10-centavos/1992
+- Archivo (Internet Archive): a buscar
+- Nivel: pista (catálogo)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: 1992: 650.000.000, ceca Buenos Aires, "21 rayos solares", 2,25 g, 18,20 mm, KM#107; sin variantes; sin registros de subasta, solo ofertas de coleccionistas de USD 0,06–0,17.
+- Usada en: serie 30
+
+### F-0970
+- Título: coinscatalog.net — Argentine 10 Centavos "Coat of Arms" 2006–2011 KM# 107a (solo pista)
+- Autor / institución: coinscatalog.net
+- URL: https://coinscatalog.net/argentina/coin-10-centavos-coat-of-arms-km-107a-republic-reform-coinage-since-1992
+- Archivo (Internet Archive): a buscar
+- Nivel: pista (catálogo)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: "Brass plated Steel"; 2,2 g; 18,2 mm; 1,4 mm; canto liso; eje ↑↓; 2006 99.600.000; 2007 204.000.000; 2008 "Mintage 317,000,000"; 2009–2011 sin cifra; precio de catálogo MS63 USD 0,65, MS65 USD 0,85.
+- Usada en: serie 30
+
+### F-0971
+- Título: Numisquare y coin-identifier — "10 centavos reeded edge; non-magnetic" 1992–2006 y "10 centavos smooth edge; magnetic" (solo títulos; pista)
+- Autor / institución: Numisquare; coin-identifier
+- URL: https://www.numisquare.com/10-centavos-reeded-edge-non-magnetic-1992-2006-7723683510.html ; https://www.numisquare.com/10-centavos-smooth-edge--magnetic-7999240830.html ; https://coin-identifier.com/coins/10-centavos-reeded-edge-non-magnetic-argentina-1992-2006-1559
+- Archivo (Internet Archive): a buscar
+- Nivel: pista (catálogo)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 3, solo títulos)
+- Cita clave: los títulos separan la de canto estriado no magnética (1992–2006) de la de canto liso magnética.
+- Usada en: serie 30
+
+### F-0972
+- Título: Videos de YouTube: "ARGENTINA MONEDAS 10 CENTAVOS 1992 Y 1993 ACUÑADAS EN CHILE, MEXICO Y COREA DEL SUR"; "Variantes Argentina Moneda 10 centavos 1992 Error Coin Value"; "Dez centavos da Argentina do ano 1992 e 1993." (solo títulos)
+- Autor / institución: YouTube, canales no vistos
+- URL: https://www.youtube.com/watch?v=mzkF7KWUix8 ; https://www.youtube.com/watch?v=gD69CF9fsvY ; https://www.youtube.com/watch?v=92FbxSvo8wk
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 4; solo títulos (la lectura del primero falló por límite))
+- Cita clave: los títulos atribuyen las de 1992–1993 a Chile, México y Corea del Sur.
+- Usada en: serie 30
+
+### F-0973
+- Título: LastDodo — "Argentina 10 centavos 1992 type 2" (solo título; pista)
+- Autor / institución: LastDodo
+- URL: https://www.lastdodo.com/en/items/8874799-argentina-10-centavos-1992-type-2
+- Archivo (Internet Archive): a buscar
+- Nivel: pista (catálogo de coleccionistas)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 4, solo título)
+- Cita clave: existe una ficha "type 2" del 10 c 1992 (sin descripción leída).
+- Usada en: serie 30
+
+### F-0974
+- Título: "La muerte de las monedas por la inflación: ya no alcanzan ni para un caramelo" (05/01/2024; modificada 13/09/2025)
+- Autor / institución: Enrique Pizarro, El Cronista
+- URL: https://www.cronista.com/finanzas-mercados/la-muerte-de-las-monedas-por-la-inflacion-ya-no-alcanzan-ni-para-un-caramelo
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa, con datos del BCRA)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
+- Cita clave: "El stock más grande lo tiene la moneda de 10 centavos, que cuenta con 2.713,4 millones de unidades"; dato "al cierre del año pasado" (fines de 2023), según el Banco Central.
+- Usada en: serie 30
+
+### F-0975
+- Título: "Más gente funde monedas porque valen más por el material" (27/10/2021)
+- Autor / institución: Mariano Jaimovich, iProfesional
+- URL: https://www.iprofesional.com/finanzas/350117-mas-gente-funde-monedas-porque-valen-mas-por-el-material
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa, con datos del BCRA)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
+- Cita clave: 9.663 millones de monedas en circulación, "encabezadas por las de 10 centavos, que representan el 28% del total"; hacía más de un año que la Casa de Moneda no emitía fracciones de peso (paráfrasis); no dice que el 10 c se funda ni cuánto vale su metal.
+- Usada en: serie 30
+
+### F-0976
+- Título: Notas virales sobre "monedas de 10 centavos" que se pagarían $150.000–200.000: La Gaceta (28/01/2026) y TodoJujuy (n261063)
+- Autor / institución: La Gaceta; TodoJujuy
+- URL: https://www.lagaceta.com.ar/nota/1122201/sociedad/ofrecen-hasta-150000-esta-moneda-10-centavos-podes-ganar-mas-dinero.html ; https://www.todojujuy.com/pais/pagan-200000-una-moneda-argentina-10-centavos-n261063
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa; notas virales)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 2, por resumen; fecha de TodoJujuy discrepante entre lecturas (18/07/2025 o 07/07/2026))
+- Cita clave: tratan del 10 c de 1946 "con vaca" (defecto "en la boca de la vaca"), no de la línea peso. Constancia para la serie 30.
+- Usada en: serie 30
+
+### F-0977
+- Título: "En la Argentina, fabricar una moneda de 1 peso cuesta más que 1 peso" (17/05/2020)
+- Autor / institución: Fernando Meaños, Infobae
+- URL: https://www.infobae.com/economia/2020/05/17/en-la-argentina-fabricar-una-moneda-de-1-peso-cuesta-mas-que-1-peso/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: nada sobre el 10 c (costo, metal ni retiro); las unidades "10" de la nota son la moneda de $10. Constancia.
+- Usada en: serie 30
+
+### F-0978
+- Título: "Emisiones vigentes" (página en inglés de Medios de Pago del BCRA)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://web2.bcra.gob.ar/MediosPago/Emisiones_vigentes_i.asp
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 1, por resumen)
+- Cita clave: lista la moneda de "10 cents" entre las de curso legal, sin datos técnicos.
+- Usada en: serie 30
