@@ -10340,6 +10340,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
 - Cita clave: "El stock más grande lo tiene la moneda de 10 centavos, que cuenta con 2.713,4 millones de unidades"; dato "al cierre del año pasado" (fines de 2023), según el Banco Central.
 - Usada en: serie 30
+- Nota del auditor 2026-12-24 (serie 30, por resumen): la nota da un total de 9.738 millones de monedas al cierre de 2023.
 
 ### F-0975
 - Título: "Más gente funde monedas porque valen más por el material" (27/10/2021)
