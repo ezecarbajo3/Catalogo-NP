@@ -9676,7 +9676,8 @@ Formato de cada entrada:
 - Nivel: 2 (prensa jurídica)
 - Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: Ley 2.013 de la Ciudad de Buenos Aires; "la diferencia será siempre a favor del consumidor"; sanción "el 29 de junio del año pasado" (2009), frente al título "Ley 2013 2006" del digesto porteño (https://boletinoficial.buenosaires.gob.ar/normativaba/norma/88032, no leído).
-- Usada en: serie 28
+- Revisión 2026-12-24 (serie 29; agente de nivel 2 de la ronda 2, por resumen): esta lectura fecha la nota el 08/06/2007 y da la Ley 2.013 porteña como aprobada el 29/06/2006, con umbral de menos de 5 centavos y obligación de cartel; frente a la fecha 16/07/2010 y la sanción de 2009 de la lectura anterior (discrepancia de lectura, sin resolver).
+- Usada en: serie 28; serie 29
 
 ### F-0911
 - Título: "Falta de monedas: advierten que las funden porque el metal representa seis veces más que su valor nominal"
@@ -9739,6 +9740,7 @@ Formato de cada entrada:
 - Nivel: 3 (mercado)
 - Consultada: 2026-12-23 (serie 28, investigación 1; agentes de nivel 3 y 4, solo títulos de resultados, sin abrir)
 - Cita clave: "ARGENTINIEN 1 CENTAVO 1992 UNC ACHTECKIGE MÜNZE, VIERZEILIGE INSCHRIFT IM KRANZ"; "1998 Argentinien 1 Centavo bewertet MS 67 RD von ANACS"; "1993-2000 Argentina 1 Centavo".
+- Revisión 2026-12-24 (serie 29; agente de nivel 3, página abierta): el aviso eBay.de 376416792320, del vendedor bc-collection (Crozet, Virginia, EE. UU.), ofrece un 5 centavos de 1992 "double die", sin certificar (F–VF), a US$55 (≈ EUR 51,52), marcado vendido el lunes 21/12/2026; el vendedor describe "very dramatic doubling on date and centavos"; las fotos no se vieron.
 - Usada en: serie 28 (pista y constancia); serie 29
 - Revisión 2026-12-23 (serie 29, investigación 1; agentes de niveles 3 y 4, solo título): "1992 Argentinien 5 Centavos Double Die Fehlermünze" (eBay.de 376416792320).
 ### F-0917
@@ -10110,4 +10112,124 @@ Formato de cada entrada:
 - Nivel: 3 (mercado; solo títulos, sin abrir)
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 3)
 - Cita clave: "5 centavos 2009 imantada".
+- Usada en: serie 29
+
+### F-0954
+- Título: "Circulación monetaria", versión archivada del texto ordenado al 22/12/2017 (última comunicación incorporada "A" 6400), archivo v-cirmo3_18-03-05
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_18-03-05.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 1 de la ronda 1 (tabla 1.3.1) y agente de la ronda 2 (tabla de correlaciones, desde el carácter 200.000), por resumen; no apareció en las búsquedas de la sesión principal)
+- Cita clave: "Texto ordenado al 22/12/2017"; tabla 1.3.1, p. 15, "Versión: 3a. COMUNICACIÓN 'A' 6400", vigencia 23/12/2017: $0,05 Cu/Al 92/8 dorada 2,02 g estriado; Cu/Ni 75/25 plateada 2,25 g estriado; "Acero electrodepositado con Latón" dorada 2,00 g liso; 17,20 mm una sola vez para las tres filas. Correlaciones: "1.3.1. 'A' 2062 I 3° Según Com. 'A' 2131, 2219, 2239, 5258, 6400 y 'B' 10255."
+- Usada en: serie 29
+
+### F-0955
+- Título: "Circulación monetaria", versión archivada del texto ordenado al 03/10/2017 (última comunicación incorporada "A" 6335), archivo v-cirmo3_17-11-29
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_17-11-29.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, dos lecturas por resumen, primeros 100.000 caracteres)
+- Cita clave: Pie de la tabla 1.3.1: "Versión: 2a. COMUNICACIÓN 'A' 6335, Vigencia: 04/10/2017, Página 13"; "0,05 Cu: 75 Ni: 25 Plateada (2) 2,25 17,20 1,5" y "Cu: 92 Al: 8 Dorada 2,02 1,4"; según las dos lecturas, "Acero" y "Latón" no aparecen en la tabla.
+- Usada en: serie 29
+
+### F-0956
+- Título: Comunicación "A" 6400, Circular CIRMO 3-80 (22/12/2017): emisión de las monedas de $1 (jacarandá) y $5 (arrayán) de la familia "Árboles", con hojas de reemplazo del texto ordenado
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A6400.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, por resumen; no apareció en tres búsquedas de la sesión principal)
+- Cita clave: Hoja de reemplazo de la sección 1, "Versión 3a", "A" 6400, vigencia 23/12/2017, p. 15, con la fila "Acero electrodepositado con Latón", dorada, 2,00 g, canto liso; según el lector, fuera de la tabla no menciona el 5 centavos. La misma hoja trae para el $0,10 una fila de acero con latón, dorada, de 2,20 g.
+- Usada en: serie 29 (y pista para la serie 30)
+
+### F-0957
+- Título: Proyecto de ley 3289-D-04 (Cámara de Diputados, junio de 2004, Trámite Parlamentario 066): retiro de la moneda de 1 centavo y redondeo a múltiplos de 5 centavos
+- Autor / institución: Honorable Cámara de Diputados de la Nación
+- URL: https://www4.diputados.gov.ar/dependencias/dsecretaria/Periodo2004/PDF2004/TP2004/04junio2004/tp066/3289-D-04.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial; proyecto, no ley)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 2, por resumen (OCR con errores; fecha deducida de la ruta))
+- Cita clave: Proponía sacar de circulación el centavo y redondear: 1–2 y 6–7 centavos hacia abajo, 3–4 y 8–9 hacia arriba, 0 y 5 sin cambio; el BCRA fijaría el canje de las de 1 centavo. No propone cambios en la de 5 centavos. Sin cita textual (OCR).
+- Usada en: serie 29
+
+### F-0958
+- Título: "Lealtad comercial: diferencias menores a $0,05"
+- Autor / institución: Marval O'Farrell Mairal (estudio jurídico), 19/05/2005
+- URL: https://www.marval.com/publicacion/lealtad-comercial-diferencias-menores-a--005-5106
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (estudio jurídico)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, por resumen)
+- Cita clave: La Ley 25.954 modifica la Ley 22.802 e incorpora el art. 9 bis (diferencias menores a 5 centavos a favor del consumidor), "publicada en el Boletín Oficial el 3 de diciembre de 2004"; la ley "no prevé ningún mecanismo específico para su cumplimiento"; multas de $100 a $500.000; no menciona cartel.
+- Usada en: serie 29
+
+### F-0959
+- Título: "Un problema de todos los días" (título según la URL)
+- Autor / institución: La Gaceta (Tucumán), 20/11/2007
+- URL: https://www.lagaceta.com.ar/nota/245679/economia/problema-todos-dias.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 4, por resumen (la fecha la confirma además el resultado de búsqueda del agente de la ronda 2))
+- Cita clave: Testimonio de Marcela Figueroa (locutorio-drugstore): "las de $ 0,10 y las de $ 0,05 son las que más faltan"; vuelto con caramelos; Norma Vázquez (revistería) cobraba $2 o $4 revistas de $2,10 o $4,10 y $9 las de $9,20; Ariel Romano (farmacia): clientes que pedían una aspirina por el vuelto.
+- Usada en: serie 29
+
+### F-0960
+- Título: "The Coin Shortage"
+- Autor / institución: Mike Rizzo, blog Landing Pad BA, 22/07/2009
+- URL: https://landingpadba.com/?p=2554
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (blog)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 4, por resumen)
+- Cita clave: Kioscos sin monedas que daban caramelos, redondeaban a la baja o no vendían; broma sobre los bombones como moneda de curso legal. No nombra el 5 centavos.
+- Usada en: serie 29
+
+### F-0961
+- Título: Nota sobre la escasez de monedas en el transporte (título no devuelto)
+- Autor / institución: Página/12, sección Sociedad, 10/10/2008, sin firma
+- URL: https://www.pagina12.com.ar/diario/sociedad/3-113089-2008-10-10.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, por resumen (versión ?mobile=1))
+- Cita clave: Según la extracción, trata la escasez y la reventa de monedas en colectivos; solo habla de monedas de $1; no menciona el 5 centavos, la Casa de Moneda ni el BCRA. Constancia.
+- Usada en: serie 29
+
+### F-0962
+- Título: Royal Canadian Mint, 2006 Annual Report "External forces, internal strength"
+- Autor / institución: Royal Canadian Mint
+- URL: https://proddep.mint.ca/globalassets/about/company/reports/2006/2006-annual-report_external-forces-internal-strength.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (informe institucional de ceca)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 1, primeros 100.000 de 158.374 caracteres, por resumen)
+- Cita clave: En lo leído no aparece la Argentina; menciona un cliente sin nombre por cerca de 800 millones de piezas, sin base para atribuirlo a la Argentina. Constancia parcial.
+- Usada en: serie 29
+
+### F-0963
+- Título: Royal Canadian Mint, 2008 Annual Report "Making history"
+- Autor / institución: Royal Canadian Mint
+- URL: https://proddep.mint.ca/globalassets/about/company/reports/2008/2008-annual-report_making-history.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (informe institucional de ceca)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, primeros 100.000 de 210.687 caracteres, por resumen)
+- Cita clave: En lo leído no aparece "Argentina"; solo "Latin America 20.6" en gráficos de ingresos. Constancia parcial.
+- Usada en: serie 29
+
+### F-0964
+- Título: Informe al Congreso de la Nación 2010
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2010.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 1, primeros 100.000 de 524.310 caracteres, por resumen)
+- Cita clave: Sin datos de monedas en el tramo leído. Constancia parcial.
+- Usada en: serie 29
+
+### F-0965
+- Título: Informe al Congreso de la Nación 2011
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2011.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, primeros 100.000 de 527.006 caracteres (hasta el apartado III.4), por resumen)
+- Cita clave: Sin cantidades, proveedores ni la denominación de $0,05 en el tramo leído. Constancia parcial.
 - Usada en: serie 29
