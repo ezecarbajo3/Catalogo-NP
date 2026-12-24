@@ -9854,7 +9854,7 @@ Formato de cada entrada:
 ### F-0928
 - Título: Foronum — ficha "5 centavos" n-991 (1992) y títulos de las fichas n-1563 (2006–2011), n-8248 y n-8249 (1993–1995) (solo pista)
 - Autor / institución: Foronum (catálogo colaborativo)
-- URL: https://en.foronum.com/coins-catalog/argentina/n-991-5-centavos/1992 ; https://en.foronum.com/coins-catalog/argentina/n-1563-5-centavos (no leída; título "Login Sign up") ; https://en.foronum.com/coins-catalog/argentina/n-1563-5-centavos/img/register (solo título)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-991-5-centavos/1992 ; https://en.foronum.com/coins-catalog/argentina/n-1563-5-centavos (no leída en la investigación 1; leída en la investigación 2, ver nota) ; https://en.foronum.com/coins-catalog/argentina/n-1563-5-centavos/img/register (solo título)
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 (catálogo; solo pista)
 - Consultada: 2026-12-23 (serie 29, investigación 1; agente de nivel 4, por resumen; títulos de resultados de la ronda 2)
@@ -9949,7 +9949,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 29, investigación 2; sesión principal, por resumen)
-- Cita clave: la tabla 1.3.1 da para $0,05 "Cu:75 Ni:25", "Plateada", "2,25", "17,20", "1,5" y una línea "Cu:92 Al:8 Dorada 2,02 1,4"; según el lector, "acero" y "latón" no aparecen en el documento.
+- Cita clave: la tabla 1.3.1 da para $0,05 "Cu:75 Ni:25", "Plateada", "2,25", "17,20", "1,5" y una línea "Cu:92 Al:8 Dorada 2,02 1,4"; según el lector, "acero" y "latón" no aparecen en el documento. En v-cirmo3_13-07-22 (agente, por resumen): sin "acero" ni "latón" en lo leído.
 - Usada en: serie 29
 
 ### F-0938
@@ -9980,7 +9980,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen; lectura de la tabla incompleta)
 - Cita clave: el lector solo devolvió para $0,05 "Cu:75 Ni:25, Plateada, 2,25, 17,20, 1,5" y no vio acero (no prueba la ausencia).
-- Usada en: serie 29
+- Usada en: — (consultada para la serie 29, sin dato utilizable)
 
 ### F-0941
 - Título: Resolución 142/2008 del Ministerio de Economía y Producción (13/03/2008, BO 19/03/2008): plan de acción y presupuesto 2008 de Casa de Moneda S.E.
@@ -9989,7 +9989,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 1, por resumen, sin cita textual)
-- Cita clave: prevé la acuñación de 650 millones de monedas en 2008, con un contrato que llega hasta 2011; sin desglose por denominación ni mención del metal (según el resumen del lector).
+- Cita clave: "SEISCIENTOS CINCUENTA MILLONES (650.000.000) unidades" de monedas previstas para 2008; el nuevo contrato "se extiende hasta el año 2011"; sin desglose por denominación ni mención del metal (verificado por el auditor).
 - Usada en: serie 29; temas/casa-de-moneda.md
 
 ### F-0942
@@ -10049,7 +10049,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 2, por resumen)
-- Cita clave: "Conseguir cambio chico en Argentina es una misión imposible." Unas 5.000 denuncias por reventa en la línea del BCRA; investigación a Maco S.A. por acopiar "cerca de cinco millones de pesos en monedas" (la empresa lo negaba); subte gratis dos días; canje en tres terminales con tope de 20 pesos; multas bonaerenses de 2.000 pesos a empresas de colectivos que revendieran monedas (07/10/2008); el BCRA estimaba un mínimo de 125 monedas por habitante.
+- Cita clave: "Conseguir cambio chico en Argentina es una misión imposible." Unas 5.000 denuncias por reventa en la línea del BCRA desde febrero; investigación a Maco S.A. por acopiar "cerca de cinco millones de pesos en monedas" (la empresa lo negaba); subte gratis dos días; canje en tres terminales con tope de 20 pesos; multas bonaerenses de 2.000 pesos a empresas de colectivos que revendieran monedas (07/10/2008); el BCRA estimaba un mínimo de 125 monedas por habitante.
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
 
 ### F-0948
