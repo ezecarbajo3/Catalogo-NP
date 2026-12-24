@@ -10233,3 +10233,13 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, primeros 100.000 de 527.006 caracteres (hasta el apartado III.4), por resumen)
 - Cita clave: Sin cantidades, proveedores ni la denominación de $0,05 en el tramo leído. Constancia parcial.
 - Usada en: serie 29
+
+### F-0966
+- Título: "La moneda de 1994 por la que pagan 500 mil" (título según la URL)
+- Autor / institución: TodoJujuy, 01/07/2025
+- URL: https://www.todojujuy.com/pais/la-moneda-1994-la-que-pagan-500-mil-n262612
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa; nota viral)
+- Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 3, por resumen)
+- Cita clave: la moneda de 1994 "magnética" de la nota es la de 25 centavos, no la de 5. Constancia para la serie 29; pista para la serie 31.
+- Usada en: serie 29 (constancia); pista para la serie 31
