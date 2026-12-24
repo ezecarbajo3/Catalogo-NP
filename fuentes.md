@@ -10140,8 +10140,8 @@ Formato de cada entrada:
 - URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A6400.pdf
 - Archivo (Internet Archive): a buscar
 - Nivel: 1 (oficial)
-- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, por resumen; no apareció en tres búsquedas de la sesión principal)
-- Cita clave: Hoja de reemplazo de la sección 1, "Versión 3a", "A" 6400, vigencia 23/12/2017, p. 15, con la fila "Acero electrodepositado con Latón", dorada, 2,00 g, canto liso; según el lector, fuera de la tabla no menciona el 5 centavos. La misma hoja trae para el $0,10 una fila de acero con latón, dorada, de 2,20 g.
+- Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2 y auditor, por resumen; no apareció en tres búsquedas de la sesión principal)
+- Cita clave: Hoja de reemplazo de la sección 1, "Versión 3a", "A" 6400, vigencia 23/12/2017, p. 15, con la fila "Acero electrodepositado con Latón", dorada, 2,00 g, canto liso; según el lector, la parte resolutiva no menciona el 5 centavos; las hojas de reemplazo sí lo nombran fuera de la tabla (1.3.1, Sol Patrio de 32 rayos y forma circular; 1.3.2, juego de monedas: "Contiene una pieza de las siguientes denominaciones: $ 0,01 (rojiza); $ 0,05 (plateada);", lista cortada por el lector), sin explicar la variante de acero. La misma hoja trae para el $0,10 una fila de acero con latón, dorada, de 2,20 g. Firman René Luis Gracia (gerente principal de Tesoro) y Julio César Pando (subgerente general de Medios de Pago). Verificada en la web por el auditor (2026-12-24), por resumen.
 - Usada en: serie 29 (y pista para la serie 30)
 
 ### F-0957

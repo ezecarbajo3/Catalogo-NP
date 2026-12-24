@@ -68,7 +68,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 | # | Serie | Años | Ref. orden (CJ) | Plan | Hechas | Estado | Archivo |
 |---|---|---|---|---|---|---|---|
 | 28 | 1 centavo | 1992–2000 | 1.1–1.6 | 1i+1r | 1i+1r | completa | monedas/5-peso/28-1-centavo-1992-2000.md |
-| 29 | 5 centavos | 1992–2011 | 2.1–2.12 | 2i+1r | 2i | a revisar | monedas/5-peso/29-5-centavos-1992-2011.md |
+| 29 | 5 centavos | 1992–2011 | 2.1–2.12 | 2i+1r | 2i+1r | completa | monedas/5-peso/29-5-centavos-1992-2011.md |
 | 30 | 10 centavos | 1992–2011 | 3.1–3.11 | 2i+1r | — | pendiente | monedas/5-peso/30-10-centavos-1992-2011.md |
 | 31 | 25 centavos (Cabildo; incluye 25 c 2013 no emitida) | 1992–2013 | 4.1–4.7 | 2i+1r | — | pendiente | monedas/5-peso/31-25-centavos-1992-2013.md |
 | 32 | 50 centavos (Casa de Tucumán; incluye 50 c 2013 no emitida) | 1992–2013 | 5.1–5.11 | 2i+1r | — | pendiente | monedas/5-peso/32-50-centavos-1992-2013.md |
