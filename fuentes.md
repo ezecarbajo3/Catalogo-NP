@@ -10831,6 +10831,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-25 (serie 31, revisión; lectura de la sesión principal por resumen, y dos agentes de la ronda 1)
+- Paginación (según el auditor de la revisión, por lectores automáticos): clientes en la p. 15 impresa (16 del PDF), adjudicación en la p. 22 impresa (23 del PDF), tabla en la p. 26 impresa (27 del PDF); la tabla acompaña los ingresos del período (MUS$ 27.988) y no aclara si las unidades son producidas, facturadas o entregadas. Verificada también por el auditor (50.000.000, 46.600.000, 176.600.000, cliente n.º 2).
 - Cita clave: p. 15: "Banco Central de Argentina" es el cliente n.º 2 de la lista. p. 23 (sección "Resultados de Gestión", licitaciones internacionales): "adjudico 2 denominaciones (0,25 y 0,50 pesos) de monedas al Banco Central de Argentina". p. 27, tabla de Especies Valoradas (PRODUCTO / UNIDADES), "Durante Junio a Diciembre del 2009": "$ 0,25 (Argentina) 50.000.000" y "$ 0,50 (Argentina) 46.600.000"; total de monedas extranjeras 176.600.000 (agente). Sin aleación, fecha de cuño ni calendario de entregas. Según un agente, la destructora de monedas se usó "en monedas de contratos internacionales del año 2009".
 - Usada en: serie 31
 
