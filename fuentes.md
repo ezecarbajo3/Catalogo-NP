@@ -10805,7 +10805,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 4 (catálogo de usuarios; solo pista)
 - Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 3, por resumen)
-- Cita clave: un solo ejemplar: 1994, CJ 4.3.4, "(en) magnetic", en colección privada, sin precio.
+- Cita clave: un solo ejemplar: 1994, CJ 4.3.4, "(en) magnetic", en colección privada, sin precio. El título del tipo no se vio en esta lectura; la investigación 1 lo anotó como "25 centavos 1992–2010" por el buscador (sin verificar).
 - Usada en: serie 31
 
 ### F-1017
