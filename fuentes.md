@@ -2564,6 +2564,7 @@ Formato de cada entrada:
 - Revisión 2026-12-23 (serie 29, investigación 1; agentes de niveles 1 y 2, caracteres 0–100.000, por resumen): pieza 20, ensayo 5 centavos 1992, Casa de Moneda de Chile, "AG 999", 2,6 g, 17,25 mm, canto estriado recto, gráfila de puntos, sol "Inti" de rayos rectos y flamígeros (la nota dice Sol Patrio de 32 rayos), "nuevos diseños para la línea monetaria peso convertible de 5 centavos"; pieza 4, 5 centavos 1995, South African Mint, oro proof, 4,9 g, 17,25 mm, gráfila granetí. Sin grabador.
 - Nota 2026-12-24 (serie 30, investigación 1; dos agentes, por resumen, caracteres 0–100.000): ficha 21, ensayo de 10 c 1992 en plata "AG 999", Casa de Moneda de Chile, 2,9 g, 18,25 mm, Escudo y "REPUBLICA ARGENTINA / EN UNION Y LIBERTAD", reverso "10 / CENTAVOS" 1992: "Este ensayo forma parte de los nuevos diseños para la línea monetaria peso convertible de diez centavos" (cita según el resumen); ficha 2, 10 c 1995 "Oro Proof", South African Mint, obsequio, 5,8 g, 18,25 mm, con el Escudo. Sin grabador ni diseñador. Usada también en serie 30.
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de nivel 1, primeros 100.000 de 500.000 caracteres, por resumen): entrada 22, ensayo de 25 centavos 1992 en plata 999, 6 g, 24,25 mm, Casa de Moneda de Chile, anverso Cabildo, "Muy Bueno"; entrada 5, prueba "proof" en oro, 13 g, 24,25 mm, South African Mint, obsequio, cabecera 1995 y reverso "1996". Sin entradas de 2013 hasta la 31. Usada en: serie 31.
+- Revisión 2026-12-25 (serie 31, investigación 2; agentes de nivel 2 y de la ronda 2, primeros 200.000 caracteres, por resumen): ficha 22 (plata 1992, Chile, "AG 999"): "forma parte de los nuevos diseños para la línea monetaria peso convertible"; ficha 5 (oro proof, South African Mint): "obsequio entregado por la Casa de Moneda de Sudáfrica". En las fichas 1–31 y 39–63 no hay otra pieza de 25 c, de 2013 ni de acero; las 32–38 no quedaron revisadas.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -7361,6 +7362,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-16 (serie 19, investigación 1; agente de la ronda 1, nivel 3, por resumen (copia almacenada, sin fecha))
 - Cita clave: solo lista el valor "PESO" (dos piezas de 1962); sin entradas de 10 pesos.
 - Usada en: serie 19
+- Revisión 2026-12-25 (serie 31, investigación 2; agente de nivel 3, copia guardada): la página lista solo la denominación PESO (1881–2016), sin 25 centavos. Usada también en serie 31.
 
 ### F-0686
 - Título: Around Us, "El Resero"
@@ -10273,6 +10275,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 1, primeros 100.000 de 524.310 caracteres, por resumen)
 - Cita clave: Sin datos de monedas en el tramo leído. Constancia parcial.
 - Usada en: serie 29
+- Revisión 2026-12-25 (serie 31, investigación 2; agente de nivel 1, caracteres 300.000–500.000, por resumen): p. 94, nota 4.9.1.1, rubro "Monedas" en circulación 1.907.397 (2010) y 1.569.019 (2009), unidad no vista (probablemente miles de pesos); nada sobre importación de monedas ni el 25 c. Usada también en serie 31.
 
 ### F-0965
 - Título: Informe al Congreso de la Nación 2011
@@ -10552,6 +10555,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, revisión; agente de la ronda 2, por resumen)
 - Cita clave: "Entidades financieras. Circulación monetaria (texto ordenado)"; sanción 02/01/2001; Boletín Oficial 16/01/2001, n.º 29.567, p. 22; modifica o complementa 32 normas de 1993–2000. No trae el texto de la comunicación.
 - Usada en: serie 30
+- Revisión 2026-12-25 (serie 31, investigación 2; agente de nivel 1 y sesión principal, por resumen con cita): fila de la "A" 2219, publicada 06-07-1994, "CIRCULACION MONETARIA - MONEDAS DE $ 0,05 Y 0,25", "REF.: CIRCULAR CIRMO 2 - 6. EMISION DE MONEDAS DE $ 0,05 Y 0,25 DE CUPRONIQUEL.-"; "A" 2131 publicada 26-08-1993 (CIRMO 2); "A" 2062 publicada 22-02-1993 (CIRMO 1-68, billetes de $1 y monedas de $0,01); "A" 2239 publicada 13-09-1994 (CIRMO 2-7); la "A" 1915 no figura. Usada también en serie 31.
 
 ### F-0992
 - Título: Boletín Estadístico del BCRA, marzo de 1994 (boldat199403.pdf) (constancia)
@@ -10672,4 +10676,144 @@ Formato de cada entrada:
 - Nivel: 4 (catálogo; solo pista)
 - Consultada: 2026-12-25 (serie 31, investigación 1; agente de nivel 3, por resumen)
 - Cita clave: numisquare: emisor Casa de Moneda, "25 centavos 2013" en el reverso; sin ventas, precios ni tirada visibles (el resto exige sesión).
+- Usada en: serie 31
+
+### F-1004
+- Título: Informe al Congreso de la Nación 2013
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2013.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de la ronda 2 y sesión principal, caracteres 250.000–350.000 de 578.946, por resumen)
+- Cita clave: p. 70: el 28/08/2013 la Casa de Moneda y el BCRA firmaron un contrato para acuñar 800 millones de monedas de $0,25, $0,50, $1 y $2 (paráfrasis del lector); "se adjudicó la compra de 900.000 cospeles para acuñar monedas bimetálicas de $2". p. 69: 7.790,2 millones de monedas en circulación al cierre de 2013 (+388,1 millones, +5,2 %). p. 71: el Tesoro recibió 305,6 millones de monedas de la Casa de Moneda. Sin acero ni moneda nueva de 25 c en pp. 57–79.
+- Usada en: serie 31
+
+### F-1005
+- Título: Boletín Oficial, primera sección, aviso del 20/11/2013 (n.º 92204/13): Comunicación "A" 5490 del BCRA (30/10/2013, CIRMO 3-54)
+- Autor / institución: Banco Central de la República Argentina; Boletín Oficial de la República Argentina
+- URL: https://www.boletinoficial.gob.ar/detalleAviso/primera/98208/20131120
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (oficial)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 1, por resumen)
+- Cita clave: "COMUNICACION "A" 5490. 30/10/2013." Trata de la moneda de plata de $25 de la IX Serie Iberoamericana; no menciona 25 ni 50 centavos ni cospeles (descarte).
+- Usada en: serie 31
+
+### F-1006
+- Título: "Treinta años del peso", *El Reverso* n.º 74 (febrero de 2022), pp. 3–4
+- Autor / institución: sin firma; Centro Filatélico y Numismático San Francisco (Córdoba)
+- URL: https://monedasuruguay.com/bib/rev/rev074.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (boletín de centro numismático)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 2, por resumen). Es otra nota del mismo número que F-0629.
+- Cita clave: la "A" 1915 anunció cinco valores metálicos "en bronce de aluminio, de 1 a 50 centavos"; "un valor completamente inédito en nuestras monedas: los 25 centavos".
+- Usada en: serie 31
+
+### F-1007
+- Título: "Piden hasta $15.000 en internet por las monedas de 25 centavos que presenten un detalle específico"
+- Autor / institución: La Nación (LN+), sin firma; 02/04/2023 (la página muestra 04/04/2023 y actualización del 24/01/2024)
+- URL: https://www.lanacion.com.ar/lnmas/piden-hasta-15000-en-internet-por-las-monedas-de-25-centavos-que-presenten-un-detalle-especifico-nid02042023/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (diario; nota de tono viral)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agentes de niveles 2 y 4, por resumen)
+- Cita clave: "Y es que son imantadas."; "en estas sí se pegan". Salida del 25 c el 01/01/1992; avisos desde 5.000 pesos, uno a 70.000, promedio 15.000; normalmente llevan cobre y níquel para no ser magnéticas; lo atribuye a una falla. Sin metal, ceca ni explicación técnica.
+- Usada en: serie 31
+
+### F-1008
+- Título: "A buscar esta moneda de 25 centavos: pagan $45.000"
+- Autor / institución: Ámbito (autor en metadatos: "mortega"), 04/01/2024
+- URL: https://www.ambito.com/informacion-general/a-buscar-esta-moneda-25-centavos-pagan-45000-n5913125
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (diario; nota viral)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: "ejemplares antiguos o con errores de impresión"; piezas de 1994 hasta 45.000 pesos en MercadoLibre; no nombra el defecto ni el magnetismo.
+- Usada en: serie 31
+
+### F-1009
+- Título: Foro de Numista, "25 centavos Argentina 1996 [solved]" (topic65153)
+- Autor / institución: usuarios Indomini16, SquareRootLolly, Sjoelund, Essor Prof, adanieluy, gvaicika y Buono (11/12/2017 a 19/05/2026)
+- URL: https://en.numista.com/forum/topic65153.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (foro)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 4, por resumen)
+- Cita clave (paráfrasis del lector): CJ 4.4.1 "opacas" y 4.4.2 "fondo espejado" según el catálogo argentino (Sjoelund); la espejada no es proof (Essor Prof, gvaicika); primeros cuños retrabajados, con reja en el techo inferior y fondo pulido, y 95.000.000 para ambas (adanieluy, 12 y 13/12/2017); falta la de números gruesos (Buono, 19/05/2026); 1996 atribuido a la South African Mint.
+- Usada en: serie 31
+
+### F-1010
+- Título: Foro de Numista, "Argentina, 0,25, 1994, help id mint [solved]" (topic177652)
+- Autor / institución: usuarios juliofcampos y Essor Prof (31/05/2026)
+- URL: https://tr.numista.com/forum/topic177652.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (foro)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 4, por resumen)
+- Cita clave (paráfrasis del lector): en 1994 hay dos cecas, Royal Mint y South African Mint, con dos variedades en la sudafricana; la "O" redonda de CENTAVOS indica la fecha gruesa; la pieza es CJ 4.3.2.
+- Usada en: serie 31
+
+### F-1011
+- Título: Foro de Numista, "Argentina KM# 110.1: merging both 1992 entries?" (topic176768)
+- Autor / institución: usuarios Higuera, rsirian1, tdziemia y gvaicika (06/05/2026 a 24/08/2026)
+- URL: https://es.numista.com/forum/topic176768.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (foro)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: "there's no way to tell them apart" (Higuera, sobre las emisiones de Chile y Brasil de 1992); "not for an interactive catalog like Numista" (rsirian1); gvaicika pide combinarlas (24/08/2026) y tdziemia marca la fusión como hecha.
+- Usada en: serie 31
+
+### F-1012
+- Título: Casa de Moneda de Chile S.A., Estados financieros intermedios al 30 de septiembre de 2010 (2010PDF3)
+- Autor / institución: Casa de Moneda de Chile S.A. (portal de transparencia)
+- URL: https://transparencia.casamoneda.cl/wp-content/uploads/2021/11/2010PDF3.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (estados financieros de una ceca estatal)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: nota 23, p. 33: "Venta de monedas Banco Central de Argentina"; las cifras de la fila salieron ilegibles en la extracción (el total de la tabla, 17.307 en 2010 y 17.019 en 2009, suma todas las filas). Sin denominación.
+- Usada en: serie 31
+
+### F-1013
+- Título: Casa de Moneda de Chile S.A., Memoria 2010
+- Autor / institución: Casa de Moneda de Chile S.A. (portal de transparencia)
+- URL: https://transparencia.casamoneda.cl/wp-content/uploads/2021/11/m2010.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: p. 40, nota 1: "monedas, billetes y otras especies valoradas de Chile, Argentina y Bolivia principalmente". p. 21: fila "Monedas Internacionales" en miles de dólares, sin desglose por país. No nombra el 25 c.
+- Usada en: serie 31
+
+### F-1014
+- Título: Casa de Moneda de Chile S.A., Memoria 2011
+- Autor / institución: Casa de Moneda de Chile S.A. (portal de transparencia)
+- URL: https://transparencia.casamoneda.cl/wp-content/uploads/2021/11/m2011.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de la ronda 2, primeros 100.000 caracteres, por resumen)
+- Cita clave (paráfrasis del lector): p. 16, la Argentina figura entre los clientes con Paraguay, Bolivia, Guatemala y Venezuela; sin cifras ni el 25 c.
+- Usada en: serie 31
+
+### F-1015
+- Título: CGB, ficha "argentine 25 centavos cabildo de buenos aires 2009 spl" (fwo_236297)
+- Autor / institución: CGB Numismatique (París)
+- URL: https://www.cgbfr.com/argentine-25-centavos-cabildo-de-buenos-aires-2009-spl,fwo_236297,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 3; solo el título en el buscador, sin leer)
+- Cita clave: "cabildo de buenos aires 2009 spl" (título). Constancia de presencia del 2009 en el comercio.
+- Usada en: serie 31
+
+### F-1016
+- Título: Numista, ejemplares registrados del tipo N# 2216 (Argentina, 25 centavos)
+- Autor / institución: Numista (datos de usuarios)
+- URL: https://pl.numista.com/catalogue/examples.php?id=2216
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo de usuarios; solo pista)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 3, por resumen)
+- Cita clave: un solo ejemplar: 1994, CJ 4.3.4, "(en) magnetic", en colección privada, sin precio.
+- Usada en: serie 31
+
+### F-1017
+- Título: coinvarieties, "Argentina 1994 25 centavos"
+- Autor / institución: coinvarieties.com (declara como fuentes Janson 2015 y Krause)
+- URL: https://coinvarieties.com/index.php/Argentina_1994_25_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: KM 110a, Cu/Ni, 6,10 g, 24,2 mm, 200.000.000; sin cecas.
 - Usada en: serie 31
