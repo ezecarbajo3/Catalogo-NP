@@ -189,6 +189,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Presentación de las de plata:** sobre de cartulina numerado (página del BCRA) [F-0763]; estuche de cartulina y blíster (Comunicaciones de 2001 y 2022) [F-0786, F-0770]; folleto para las de cobre (vendedor de eBay) [F-0782]; "veinticinco diferentes" formas de presentación según el resumen del trabajo de Tamagnini y Fenoglio [F-0788].
 
 ## Pistas para la próxima sesión
+- Corrección pendiente (anotada el 2026-12-24 por la revisión de la serie 30): el texto ordenado v-cirmo3_22-08-04 [F-0787] no es de 2004 sino del 29/04/2022 (última "A" 7498); "vigencia 07/05/2004" es solo el pie de la página del apartado 7.16. Donde este archivo dice "texto ordenado de 2004" citando F-0787, corregir en una r2.
 (Actualizadas en la revisión del 2026-12-20; la serie queda completa y estas pistas quedan para una r2.)
 - **Fenoglio y Tamagnini, "Monedas del Mundial '78"**, Jornario de las XXXIV Jornadas Nacionales de Numismática (FENyMA), Concordia, pp. 71–89 [F-0771, F-0726, F-0788, F-0789]: sigue sin estar en línea; es la mejor fuente posible sobre norma, tiradas, contrato y las "veinticinco" presentaciones. Pedirlo al Centro Filatélico y Numismático de San Francisco o a la FENyMA (#218).
 - **Memorias del BCRA de 1977, 1978 y 1979** (#201): siguen sin aparecer como resultado (la de 1979 es un escaneo sin texto).

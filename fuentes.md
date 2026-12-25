@@ -79,6 +79,7 @@ Formato de cada entrada:
 - Usada también en serie 11.
 - Revisión 2026-12-21 (serie 25, investigación 2; agente, por resumen): en 1983 solo dice que "cambia el signo monetario a Peso Argentino"; nada de las monedas de 1983–1985 · constancia.
 - Nota 2026-12-22 (serie 26, investigación 2; agente de la ronda 2, por resumen): entre 1980 y 1992 marca 1985 (austral, Decreto 1096/85) y 1992 (Decreto 2128/91); no trata la acuñación, máquinas ni cospeles de las monedas de austral (constancia). El lector citó "Se estableció una paridad de un peso ($1) equivalente a mil australes", contra los 10.000 del Decreto 2128 (a confirmar: error de la página o de la lectura). Usada también en serie 26.
+- Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2, por resumen): 1994: "Se compran dos acuñadoras SCHULER MRH 150", de 750 monedas por minuto cada una; 1992: el peso por el Decreto 2128/91 (la equivalencia salió mal transcripta, "mil australes (A 10.000)"); de 1992 a 2012 no menciona cecas extranjeras, cospeles ni monedas de acero. Usada también en serie 30.
 
 ### F-0005
 - Título: Supuestos ensayos argentinos de 1880
@@ -6484,6 +6485,7 @@ Formato de cada entrada:
 - Nota 2026-12-22 (serie 26, investigación 2, por resumen): no menciona los centavos de austral ni sus diseños (constancia).
 - Revisión 2026-12-23 (serie 28, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen): nada sobre las monedas de la línea peso de 1992 (constancia).
 - Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): nada sobre las monedas de 1992, su diseño, grabador ni cecas; la única mención de 1992 es el billete de $1 (constancia).
+- Revisión 2026-12-24 (serie 30, revisión; agente de nivel 2, por resumen): sin cecas ni cantidades de la línea peso; su bibliografía cita un documento interno del BCRA, "Acuñación de monedas" (2005).
 
 ### F-0601
 - Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
@@ -7976,6 +7978,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-18 (serie 21, revisión; agente de la ronda 1, nivel 4, y sesión principal desde su propia búsqueda, por resumen)
 - Cita clave: Sjoelund pasa los e/cm de Janson a estrías totales con un diámetro de 2,1 cm (perímetro ≈ 6,597 cm): 26 e/cm ≈ 171,5 estrías; 21 ≈ 138,5; 42 ≈ 277,1; 17 ≈ 112,5. Sus monedas miden en promedio 2,083 cm y sus conteos "doen't really correspond to Jansen's findings"; tiene un 50 c de 1975 con 137 estrías y reborde grueso medio ("thick medium rim"); le faltan las tres piezas de Janson que considera raras y pide a otros que las cuenten. ArnoV: su 1974 "seems to be the 21 e/cm, i.e. appr. 137 reeds" (no dice si contó las estrías). En el hilo 133368, BCNumismatics propone hablar de estriado grueso y fino ("Coarse milling" / "Fine milling") porque contar es muy difícil; Sjoelund dice que contar por centímetro es impreciso. La tabla de conteos por año es una imagen (no legible).
 - Usada en: serie 21
+- Revisión 2026-12-24 (serie 30, revisión; agente de nivel 4, por resumen): en topic133368 Sjoelund (11/06/2023) incluye la ficha N# 2215 "10 Centavos" entre las monedas con distinta cantidad de estrías dentro de un año; Compendium (22/08/2023) rechaza la propuesta por "purely formal". No se verificó a qué tipo es la N# 2215. Usada también en serie 30.
 
 ### F-0746
 - Título: Numista, "50 Centavos" (Argentina, 1970–1976), ficha N# 2218
@@ -8406,7 +8409,7 @@ Formato de cada entrada:
 - Usada también en serie 24 (2026-12-20): oferta del remanente del Mundial en 2001 (contexto).
 
 ### F-0787
-- Título: Texto ordenado "Circulación monetaria" vigente al 07/05/2004 (v-cirmo3_22-08-04.pdf), apartado 7.16 "Monedas alusivas al Campeonato Mundial de Fútbol" (p. 17) y tabla de origen de las disposiciones
+- Título: Texto ordenado "Circulación monetaria" al 29/04/2022, última comunicación incorporada "A" 7498 (v-cirmo3_22-08-04.pdf; título corregido el 2026-12-24: antes decía "vigente al 07/05/2004", que es solo el pie de la página del apartado 7.16), apartado 7.16 "Monedas alusivas al Campeonato Mundial de Fútbol" (p. 17) y tabla de origen de las disposiciones
 - Autor / institución: Banco Central de la República Argentina
 - URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_22-08-04.pdf
 - Archivo (Internet Archive): a buscar
@@ -8418,6 +8421,7 @@ Formato de cada entrada:
 - Nota 2026-12-22 (serie 26, investigación 2; agentes de las rondas 1 y 2, caracteres 0–200.000, por resumen): sin la línea austral, tabla de desmonetizadas ni las "A" 730, 768, 783, 973 o 1914 (constancia); faltan 200.000–242.876.
 - Revisión 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, caracteres 0–100.000 de 259.676, por resumen): "Las piezas de $ 0,01 tuvieron una acuñación original de formato octogonal y canto liso." (igual que el texto ordenado de 2024).
 - Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 1, por resumen): $0,05 de Cu/Ni 75/25 plateada, 2,25 g, estriado; depósito de monedas en bolsas de 1.000 unidades (punto 5.1.3).
+- Corrección 2026-12-24 (serie 30, revisión; abierta por la sesión principal, caracteres 0–100.000, por resumen, y por dos agentes): la carátula dice "Texto ordenado al 29/04/2022" y "Última comunicación incorporada: 'A' 7498"; el nombre del archivo va como año-mes-día (2022-08-04). El pie "Versión 1a, 'A' 4137, Vigencia 07/05/2004" es el de la página 17 del apartado 7.16 dentro de esta compilación de 2022, no la fecha del documento. Las series 23 y 28 lo citan como "texto ordenado de 2004": corregir en una r2. Hoja de la tabla 1.3.1: "Versión: 3a. COMUNICACIÓN 'A' 6614 Vigencia: 18/12/2018 Página 17"; "Cu/Al 92/8 Dorada 2,25 Estriado" junto a "0,10" (asociación probable) y filas de acero con latón de canto liso de 2,00 g / 17,20 mm y 2,20 g / 18,20 mm sin asignación segura. Usada también en serie 30.
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
 - Autor / institución: FENyMA; copia en la biblioteca de monedasuruguay.com
@@ -9575,6 +9579,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 27, investigación 1; agentes de nivel 1 y de la ronda 2, por resumen)
 - Cita clave: en los tramos leídos, sin datos de las monedas de australes ni de su cese o desmonetización; la "A" 3208 trata de la línea peso. Quedan por leer los tramos desde el carácter 100.000 de los dos primeros.
 - Usada en: serie 27 (constancia)
+- Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2): boldat199312, caracteres 100.000–200.000, por resumen: sin cuadro por denominación (solo el Cuadro V-2, balance y base monetaria). Usada también en serie 30 (constancia).
 
 ### F-0900
 - Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
@@ -9866,6 +9871,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 1; agentes de niveles 3 y 4, por resumen; la 6758 en polaco, traducida por el lector)
 - Cita clave: N# 3246: aluminium bronze, 2,02 g, 17,2 mm, 1,4 mm, eje moneda, "Reeded"; "1992, with tail: 50,000,000" (Winnipeg); "1992, without tail: 180,000,000" (Santiago / Brasil); "1993: 20,000,000 (Mexican Mint)"; 2004: 30.000.000; 2005: 76.000.000; proporción de usuarios que la tienen: 37, 46, 17, 20 y 34 %. N# 6758: copper-nickel, 2,25 g, 17,2 mm, 1,4 mm, estriado, ceca Buenos Aires; 1993 "fine lettering, round top of 9" 90.000.000; "bold lettering, oval top of 9" 155.500.000; 1994 5.000.000; "1994, bold lettering, magnetic" sin tirada; 1995 25.000.000; "two sub-types and a die error". S708: 1 c 1993, 5 c 1995, 10 c 1992, 25 c 1994, 50 c 1994, 1 peso 1995, sin emisor.
 - Usada en: serie 29
+- Revisión 2026-12-24 (serie 30, revisión; agente de nivel 3, copia polaca pl.numista.com/catalogue/set.php?id=708): el set 708 es de fechas mezcladas: 1 c 1993, 5 c 1995, 10 c 1992 (KM 107), 25 c 1994, 50 c 1994 y 1 peso 1995; sin precios. Usada también en serie 30.
 
 ### F-0928
 - Título: Foronum — ficha "5 centavos" n-991 (1992) y títulos de las fichas n-1563 (2006–2011), n-8248 y n-8249 (1993–1995) (solo pista)
@@ -9959,6 +9965,7 @@ Formato de cada entrada:
 - Cita clave: "Cu:92 Al:8 | Dorada | 2,02 | 17,20 | 1,4" y "Cu:75 Ni:25 | plateada (2) | 2,25 | 1,5". Sin acero.
 - Nota (serie 30, investigación 2, 2026-12-24; agente de nivel 1, por resumen, primeros 100.000 de 168.111 caracteres): texto actualizado al 22/10/2010; sección 1.3 bajo la "A" 3208, vigente desde 02/01/2001; $0,10 con 2,25 g, 18,20 mm, 1,4 mm, canto acanalado; sin fila de acero.
 - Usada en: serie 29, serie 30
+- Revisión 2026-12-24 (serie 30, revisión; agente de nivel 1, caracteres 0–100.000 de 168.111, por resumen): Cu 92/Al 8, dorada, 2,25 g, 18,20 mm, 1,4 mm; sin fila de acero; hoja de la tabla (Sección 1, p. 6) "Versión 1a. Comunicación 'A' 3208, Vigencia 02/01/2001".
 
 ### F-0937
 - Título: BCRA, Comunicación "A" 5454 (Circular CIRMO 3-52), 01/07/2013, "Emisión de un nuevo billete de circulación de $ 100."
@@ -10001,6 +10008,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen; lectura de la tabla incompleta)
 - Cita clave: el lector solo devolvió para $0,05 "Cu:75 Ni:25, Plateada, 2,25, 17,20, 1,5" y no vio acero (no prueba la ausencia).
 - Usada en: — (consultada para la serie 29, sin dato utilizable)
+- Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2, por resumen): fila del $0,10 "Cu:92 Al:8, dorada", 2,25 g, 18,20 mm, 1,4 mm; "En los restantes valores el canto es ranurado."; ninguna fila de acero con latón. Usada en serie 30.
 
 ### F-0941
 - Título: Resolución 142/2008 del Ministerio de Economía y Producción (13/03/2008, BO 19/03/2008): plan de acción y presupuesto 2008 de Casa de Moneda S.E.
@@ -10062,6 +10070,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 2, por resumen)
 - Cita clave: "en 2007, se inyectaron 462,9 millones de unidades, el triple que en 2006"; fuentes del BCRA, anónimas: "Es un tema cultural, la gente retiene las monedas".
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+- Usada también en serie 30 (2026-12-24, revisión: cifra anual de 2007 como contexto).
 
 ### F-0947
 - Título: "Argentina sufre escasez de monedas", AP, en Expansión (México), 17/10/2008
@@ -10102,6 +10111,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 4, por resumen)
 - Cita clave: kissoffire (29/04 y 03/05/2011): las piezas nuevas "need to be given new KM numbers as they are made of a different material"; "the 5 Centavos is KM# 109b". Enlilninlil (08/05/2011): "They are Steel electrodeposited on brass for both." Makake77 (08/05/2011): "it seems it started in 2008 (not 2006)" con el acero de canto liso.
 - Usada en: serie 29
+- Revisión 2026-12-24 (serie 30, revisión; agente de nivel 4, por resumen): sobre el 10 c, el acero lleva KM 107a; Makake77 (08/05/2011): "started in 2008 (not 2006)". Usada también en serie 30.
 
 ### F-0951
 - Título: worldcoinsinfo, "Argentina 5 centavos monedas" (catálogo; solo pista)
@@ -10132,6 +10142,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 3)
 - Cita clave: "5 centavos 2009 imantada".
 - Usada en: serie 29
+- Usada también en serie 30 (2026-12-24, revisión; solo título: juego de 1 c a 1 peso de 1992–2016).
 
 ### F-0954
 - Título: "Circulación monetaria", versión archivada del texto ordenado al 22/12/2017 (última comunicación incorporada "A" 6400), archivo v-cirmo3_18-03-05
@@ -10276,6 +10287,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 4, por resumen)
 - Cita clave: pedido de separar el 1993 de "3" abierto; propuesta "Closed 3, Mexico / Open 3, South Korea"; el referee: "the variant is differentiated by the mint that manufactured it".
 - Usada en: serie 30
+- Revisión 2026-12-24 (serie 30, revisión; agentes de niveles 3 y 4, por resumen, URL el.numista.com/forum/topic98470.html): el árbitro (gvaicika) aceptó la línea por ceca y dijo que hay más variantes dentro de cada ceca; el hilo no explica cómo distinguir los "3".
 
 ### F-0968
 - Título: Numista — ficha N# 2214, 10 centavos 1992–2006 (KM 107) (solo pista)
@@ -10297,6 +10309,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 3, por resumen)
 - Cita clave: 1992: 650.000.000, ceca Buenos Aires, "21 rayos solares", 2,25 g, 18,20 mm, KM#107; sin variantes; sin registros de subasta, solo ofertas de coleccionistas de USD 0,06–0,17.
 - Usada en: serie 30
+- Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2, por resumen): página de 1993: 500.000.000, ceca México, "very common", "3 redondeado y cerrado", sin fila para Corea; 1994: 80.000.000, Buenos Aires, común, "No magnética".
 
 ### F-0970
 - Título: coinscatalog.net — Argentine 10 Centavos "Coat of Arms" 2006–2011 KM# 107a (solo pista)
@@ -10400,6 +10413,7 @@ Formato de cada entrada:
 - Cita clave: fecha de emisión "1.1.92"; anverso con el Escudo y "REPUBLICA ARGENTINA"; bloques Cu 92/Al 8, 2,02 g, 17,2 mm, 1,4 mm, estriado, y acero electrodepositado en latón, 2,00 g, 17,2 mm, 1,4 mm, liso (peso y diámetro del 5 c); imágenes "moneda-10-centavos-03-1992-dr.jpg" y "moneda-10-centavos-03-2007-electro.jpg"; sin cecas.
 - Nota (auditor, 2026-12-24): tercera lectura, misma copia; trae las dos leyendas ("REPUBLICA ARGENTINA" y "EN UNION Y LIBERTAD"), publicación 03/10/2025 y modificación 11/11/2025; la página apareció con una búsqueda limitada a bcra.gob.ar: BCRA "Moneda de 10 centavos" ficha emisión 1.1.92 acero electrodepositado en latón.
 - Usada en: serie 30
+- Revisión 2026-12-24 (serie 30, revisión; agente de nivel 1, por resumen): confirma los dos bloques: "Cu 92/Al 8", 2,02 g, 17,2 mm, 1,4 mm, "Estriado" (imagen 1992) y "Acero electrodepositado en latón", 2,00 g, 17,2 mm, 1,4 mm, "Liso" (imagen 2007); "emitido el 1.1.92"; leyendas solo en el primer bloque; sin color ni comunicación. Cuarta lectura coincidente: el error es de la página.
 
 ### F-0980
 - Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_16-09-29 (última comunicación incorporada "A" 6010; ordenado al 07/07/2016)
@@ -10440,6 +10454,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, investigación 2; agente de nivel 4 y agente de ronda 2, por resumen)
 - Cita clave: Buenos Aires, "Magnética", 2,20 g, 18,20 mm; 2006 36.200.000 "Scarce" (US$ 0,11–0,44, la emisión más rara del tipo); 2007 204 M "Common"; 2008 317 M "Very common"; 2009 118 M, 2010 32,2 M y 2011 142 M "Medium".
 - Usada en: serie 30
+- Revisión 2026-12-24 (serie 30, revisión; agentes de nivel 4 y de la ronda 2, por resumen): 2010: 32.200.000, Buenos Aires, acero latonado; 2009: 118.000.000, Buenos Aires, rareza media, "Magnética"; 2011: 142.000.000, Buenos Aires, rareza media.
 
 ### F-0984
 - Título: Foro de Numista, "Argentina KM#107 10 centavos" (topic8938, 6–7/06/2012)
@@ -10509,4 +10524,34 @@ Formato de cada entrada:
 - Nivel: 2 (prensa numismática; contexto)
 - Consultada: 2026-12-24 (serie 30, investigación 2; agente de nivel 2, por resumen)
 - Cita clave: "Since the first export in 1970, KOMSCO has been supplying coins" a más de 40 países; no menciona la Argentina ni 1993.
+- Usada en: serie 30
+
+### F-0991
+- Título: Comunicación "A" 3208/2001 del BCRA, ficha de normas modificadas (argentina.gob.ar / InfoLEG)
+- Autor / institución: Ministerio de Justicia (argentina.gob.ar, normativa); norma del Banco Central de la República Argentina
+- URL: https://www.argentina.gob.ar/normativa/nacional/comunicación-3208-2001-65832/normas-modificadas
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-24 (serie 30, revisión; agente de la ronda 2, por resumen)
+- Cita clave: "Entidades financieras. Circulación monetaria (texto ordenado)"; sanción 02/01/2001; Boletín Oficial 16/01/2001, n.º 29.567, p. 22; modifica o complementa 32 normas de 1993–2000. No trae el texto de la comunicación.
+- Usada en: serie 30
+
+### F-0992
+- Título: Boletín Estadístico del BCRA, marzo de 1994 (boldat199403.pdf) (constancia)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/BoletinEstadistico/boldat199403.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-24 (serie 30, revisión; agente de la ronda 2, caracteres 100.000–200.000, por resumen)
+- Cita clave: solo agregados en el Cuadro V-2; a diciembre de 1993, circulación monetaria 12.173.206 y fuera del sistema financiero 9.981.972 (miles de pesos); sin cuadro de monedas por denominación en el tramo leído.
+- Usada en: serie 30 (constancia)
+
+### F-0993
+- Título: coinvarieties — "Argentina 1993 10 centavos" (solo pista)
+- Autor / institución: coinvarieties.com (wiki de variedades; cita Janson 2015 y Krause 47.ª ed.)
+- URL: https://coinvarieties.com/index.php/Argentina_1993_10_centavos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; pista)
+- Consultada: 2026-12-24 (serie 30, revisión; agentes de niveles 3 y 4, por resumen)
+- Cita clave: KM 107, "bronce-aluminio", 2,25 g, 18,2 mm, tirada 500.000.000; no lista variantes, errores ni ventas.
 - Usada en: serie 30
