@@ -9580,6 +9580,7 @@ Formato de cada entrada:
 - Cita clave: en los tramos leídos, sin datos de las monedas de australes ni de su cese o desmonetización; la "A" 3208 trata de la línea peso. Quedan por leer los tramos desde el carácter 100.000 de los dos primeros.
 - Usada en: serie 27 (constancia)
 - Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2): boldat199312, caracteres 100.000–200.000, por resumen: sin cuadro por denominación (solo el Cuadro V-2, balance y base monetaria). Usada también en serie 30 (constancia).
+- Revisión 2026-12-24 (serie 30, revisión; auditor, a3208.pdf, dos lecturas por resumen): fila del $0,10 "Cu:92 Al:8 | Dorada | 2,25 | 18,20 | 1,4"; 5 y 10 c "de forma circular con canto acanalado"; "el Escudo Nacional para $0,10"; sin fila de acero; encabezado "Versión 1a. … Vigencia 02/01/01"; firman Ismael A. Salvatore (Gerente del Tesoro) y Héctor O. Biondo (Subgerente General del Área de Operaciones); tabla de origen del 1.3.1: "A" 2062, 2131, 2219 y 2239 (el 1.3 cita la "C" 16869). La sesión principal no logró que la URL apareciera en dos búsquedas. Usada en serie 30.
 
 ### F-0900
 - Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
@@ -10303,7 +10304,7 @@ Formato de cada entrada:
 ### F-0969
 - Título: Foronum — 10 centavos 1992 (FO#41) (solo pista)
 - Autor / institución: Foronum
-- URL: https://en.foronum.com/coins-catalog/argentina/n-41-10-centavos/1992
+- URL: https://en.foronum.com/coins-catalog/argentina/n-41-10-centavos/1992 ; https://en.foronum.com/coins-catalog/argentina/n-41-10-centavos/1993 ; https://en.foronum.com/coins-catalog/argentina/n-41-10-centavos/1994
 - Archivo (Internet Archive): a buscar
 - Nivel: pista (catálogo)
 - Consultada: 2026-12-24 (serie 30, investigación 1; agente de nivel 3, por resumen)
@@ -10555,3 +10556,13 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, revisión; agentes de niveles 3 y 4, por resumen)
 - Cita clave: KM 107, "bronce-aluminio", 2,25 g, 18,2 mm, tirada 500.000.000; no lista variantes, errores ni ventas.
 - Usada en: serie 30
+
+### F-0994
+- Título: foro de Numista, "1992 variants [solved]" (topic148614) (constancia: trata del 25 centavos)
+- Autor / institución: usuarios Buono, smvdbrink, Sjoelund e Ichan (2024–2025)
+- URL: https://pl.numista.com/forum/topic148614.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-24 (serie 30, revisión; agente de nivel 4, por resumen)
+- Cita clave: variantes de 1992 del 25 centavos (KM 110.1), cecas y "narrow tower and a narrow door"; nada sobre rayos ni estrías del 10 c. Pista para la serie 31.
+- Usada en: serie 30 (constancia)
