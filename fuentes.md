@@ -1953,6 +1953,7 @@ Formato de cada entrada:
 - Revisión 2026-12-15 (serie 17, agente de la ronda 1, por resumen): "1960 VICEROY REMOVAL ANNIV. ... PESO | MS | 4"; sin grados asignables. Usada también en serie 17.
 - Revisión 2026-12-19 (serie 22, investigación 1; agente de la ronda 1, nivel 3, por resumen; columnas de grado poco legibles): del peso ley solo dos filas, ambas de 1 peso 1975: "1975 Narrow Rim" 1 (MS) y "1975 Aluminum-Brass Pattern" 1 (MS); ninguna de 5 ni 10 pesos 1976–1978. Usada también en serie 22. (F-0685 es la misma página.)
 - Usada también en serie 24 (2026-12-20; agente de la ronda 1, nivel 3, por resumen): no lista 50 ni 100 pesos de 1978–1981 · constancia.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 3, copia sin fecha, por resumen): "1994 Janson 113.1 Essay" 7 MS; 1995A 1; 1995B "Provincias" 1; 1995B "Provingias" 1; 1995C 1; 2010 1; 2013 1; 2016 25; conmemorativas de 2007 (petróleo) y 2010 (cinco paisajes). Usada en: serie 33.
 
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
@@ -2569,6 +2570,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 31, investigación 2; agentes de nivel 2 y de la ronda 2, primeros 200.000 caracteres, por resumen): ficha 22 (plata 1992, Chile, "AG 999"): "forma parte de los nuevos diseños para la línea monetaria peso convertible"; ficha 5 (oro proof, South African Mint): "obsequio entregado por la Casa de Moneda de Sudáfrica". En las fichas 1–31 y 39–63 no hay otra pieza de 25 c, de 2013 ni de acero; las 32–38 no quedaron revisadas.
 - Revisión 2026-12-25 (serie 32, investigación 1; agentes de niveles 2 y 3 y de las dos rondas, tramos 0–300.000 y 400.000–500.000, por resumen): ficha 17, ensayo de 50 c 1992 en oro ("Oro 900"), Casa de Moneda de Chile, 12,8 g, 25,19 mm, "Excelente"; ficha 19, ensayo de 50 c 1992 en plata ("AG 999"), Chile, 7,7 g, 25,19 mm, "Muy Bueno": "Este ensayo forma parte de los nuevos diseños para la línea monetaria peso convertible de cincuenta centavos" (cita según el resumen); ficha 3, oro proof 1995, South African Mint, obsequio, 14,2 g, 25,19 mm, Casa Histórica (rotula "Reverso" las dos caras); ficha 60, muestra de 50 c de cuproníquel 1996 (UNICEF), 5,8 g, 25,2 mm. Fichas 64–100 (tramo 200.000–300.000): piezas de 1867–1975; tramo 300.000–400.000 sin leer. Usada en: serie 32.
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de nivel 2, tramo 300.000–500.000, por resumen): sin otras piezas de 50 c; el tramo trata de la Ley 18.188 y de un 1 peso de 1975; el valor facial de la ficha 3 (prueba de 1995) sigue sin transcribir.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 3, primeros 100.000 caracteres, por resumen): ítem 1, ensayo proof en oro de la South African Mint, 12 g, 23 mm, anverso con armas y 1813, reverso "UN PESO 1995", "Obsequio" al museo, ensayo de la línea peso convertible; sin ensayos bimetálicos de $1 en ese tramo. Usada en: serie 33.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -5301,6 +5303,7 @@ Formato de cada entrada:
 - Nota 2026-12-24 (serie 30, investigación 1; leído por la sesión principal y por un agente, por resumen, caracteres 0–100.000): $0,10 en dos filas, "Cu/Al 92/8", dorada, 2,25 g, 18,20 mm, estriado, y "Acero electrodepositado con latón", dorada, 2,20 g, liso; 18,20 mm en una sola celda; sin columna de espesor; anverso: "el Escudo Nacional para $ 0,10"; pie de la página 20: "Versión: 2a. COMUNICACIÓN \"A\" 8132 Vigencia: 14/11/2024"; última comunicación incorporada, según el lector, "A" 8530. Usada también en serie 30.
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de nivel 1, primeros 100.000 de 248.699 caracteres, por resumen): "0,25 | Cu/Al 92/8 | Dorada | 5,40 | 24,20 | Estriado"; segunda fila Cu/Ni 75/25 plateada 6,10 g (tabla desalineada); "el Cabildo de Buenos Aires para $ 0,25"; hoja de la "A" 8132 (vigencia 14/11/2024), texto con última "A" 8530; sin otra aleación del 25 c ni columna de espesor en lo leído. Usada en: serie 31.
 - Revisión 2026-12-25 (serie 32, investigación 1; lectura de la sesión principal, primeros 100.000 caracteres): "0,50 Cu/Al 92/8 Dorada 5,80 25,20 Estriado"; "la Casa de Tucumán para $ 0,50"; hoja "Versión: 2a. COMUNICACIÓN “A” 8132 Vigencia: 14/11/2024 Página 20"; sin columna de espesor. Usada en: serie 32.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, primeros 100.000 de 248.699 caracteres, por resumen): versión de la "A" 8530 al 23/12/2026; hoja 2a. de la "A" 8132 (vigencia 14/11/2024): $1 bimetálica, anillo Cu/Ni 75/25 plateado, núcleo Cu/Al/Ni 92/6/2 dorado, 6,35 g, 23 mm, canto liso; "La pieza de $ 1 reproduce la primera moneda histórica". Sin segunda aleación bimetálica ni retiro en lo leído. Usada en: serie 33.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -6505,6 +6508,7 @@ Formato de cada entrada:
 - Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): nada sobre las monedas de 1992, su diseño, grabador ni cecas; la única mención de 1992 es el billete de $1 (constancia).
 - Revisión 2026-12-24 (serie 30, revisión; agente de nivel 2, por resumen): sin cecas ni cantidades de la línea peso; su bibliografía cita un documento interno del BCRA, "Acuñación de monedas" (2005).
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 2, por resumen): desde 1994 el BCRA recurrió a cecas del Reino Unido, España, Francia y México para monedas proof; no trata el 50 c ni las cecas de Chile, Brasil o Sudáfrica (constancia). Usada también en serie 32.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, por resumen): nada del $1 bimetálico de circulación; desde 1994 las monedas proof numismáticas se encargaron a cecas del Reino Unido, España, Francia y México. Usada en: serie 33.
 
 ### F-0601
 - Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
@@ -8446,6 +8450,7 @@ Formato de cada entrada:
 - Corrección 2026-12-24 (serie 30, revisión; abierta por la sesión principal, caracteres 0–100.000, por resumen, y por dos agentes): la carátula dice "Texto ordenado al 29/04/2022" y "Última comunicación incorporada: 'A' 7498"; el nombre del archivo va como año-mes-día (2022-08-04). El pie "Versión 1a, 'A' 4137, Vigencia 07/05/2004" es el de la página 17 del apartado 7.16 dentro de esta compilación de 2022, no la fecha del documento. Las series 23 y 28 lo citan como "texto ordenado de 2004": corregir en una r2. Hoja de la tabla 1.3.1: "Versión: 3a. COMUNICACIÓN 'A' 6614 Vigencia: 18/12/2018 Página 17"; "Cu/Al 92/8 Dorada 2,25 Estriado" junto a "0,10" (asociación probable) y filas de acero con latón de canto liso de 2,00 g / 17,20 mm y 2,20 g / 18,20 mm sin asignación segura. Usada también en serie 30.
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de la ronda 2, 0–100.000 de 242.876 caracteres, por resumen): encabezado "COMUNICACIÓN 'A' 3208 Vigencia: 02/01/2001" y "el Cabildo de Buenos Aires para $ 0,25"; tabla 1.3.1 desordenada, sin filas confiables del 25 c. Usada en: serie 31.
 - Revisión 2026-12-25 (serie 32, investigación 1; agente de nivel 1, por resumen): mismos valores del $0,50 (Cu/Al 92/8, dorada, 5,80 g, 25,20 mm, estriado, Casa de Tucumán), sin espesor. Usada en: serie 32.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, primeros 100.000 de 242.876 caracteres, por resumen): "A" 7498, ordenado al 29/04/2022; fila "Anillo: Cu/Ni 75/25 Núcleo: Cu/Al/Ni 92/6/2 … 6,35 23,00 Liso"; "A partir del 1.9.95 se retiraron de la circulación los billetes de $ 1", canje solo en el BCRA desde el 01/04/1996. Sin retiro de la moneda ni menciones de falsas. Usada en: serie 33.
 
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
@@ -9027,6 +9032,7 @@ Formato de cada entrada:
 - Revisión 2026-12-22 (serie 26, revisión; agente de nivel 1, por resumen de la versión norma-7384): no fija plazos de desmonetización de las piezas en australes; faculta al BCRA a reglamentar.
 - Revisión 2026-12-23 (serie 28, investigación 1; sin nueva lectura): la página "Billetes y monedas en vigencia" del BCRA [F-0907] resume el decreto con la misma fecha y paridad.
 - Revisión 2026-12-25 (serie 32, investigación 1; sin nueva lectura): usada en la serie 32.
+- Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura). Usada también en serie 33.
 
 ### F-0844
 - Título: Historia de la moneda metálica argentina, cap. 13
@@ -9696,6 +9702,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de nivel 1, copia guardada del 24/12/2026, por resumen): la tabla de monedas trae 50, 10 y 1 centavo, sin 25 centavos (coincide con la lectura de la serie 29). Usada en: serie 31.
 - Revisión 2026-12-25 (serie 32, investigación 1; lectura de la sesión principal): tabla de monedas: "Moneda de 50 centavos · 10/04/1992" con enlace a https://www.bcra.gob.ar/moneda-de-50-centavos/; también "Moneda de 1 centavo · 10/04/1992" y "Moneda de 10 centavos · 01/01/1992". La versión inglesa da "04/10/1992" para el 50 c (agente). Usada en: serie 32.
 - Revisión 2026-12-26 (serie 32, revisión; sesión principal desde un resultado de su propia búsqueda, copia del 26/12/2026): sigue en línea; "Moneda de 50 centavos: 10/04/1992", con enlace a https://www.bcra.gob.ar/moneda-de-50-centavos/; centavos: solo 1 c (10/04/1992), 10 c (01/01/1992) y 50 c.
+- Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): "Moneda de $1" 01/09/1994 (lectura de la serie 28). Usada también en serie 33.
 
 ### F-0908
 - Título: "Monedas de un centavo: el valor legal perdido frente a la inflación"
@@ -9741,6 +9748,7 @@ Formato de cada entrada:
 - Revisión 2026-12-23 (serie 29, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen): "En el caso de la moneda de 5 centavos, su valor en metálico asciende a $ 0,093" (86 % sobre el facial al dólar oficial, 148 % al paralelo); "el BCRA sumó 49 millones de monedas de 5 centavos" en doce meses; "otro 17% son monedas de 5 centavos" sobre ≈7.136 millones en circulación; nombra cobre, níquel y aluminio.
 - Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 2, por resumen, sin cita textual; el auditor no lo pudo verificar en la reproducción de Agrofy): el BCRA habría respondido que entrega monedas, pero que mucha gente las guarda o las usa menos por la tarjeta SUBE (a confirmar). Reproducción: https://news.agrofy.com.ar/noticia/121041/falta-de-monedas-advierten-que-las-funden-porque-el-metal-representa-seis-veces-mas-que-su (leída por el auditor; confirma 08/11/2012, $0,093, 86 %, 148 % y 49 millones).
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de nivel 2, por resumen): en la versión de cuproníquel del 25 c el metal supera en 51 % el valor nominal; el BCRA sumó 19 millones de monedas de 25 c en el año previo (223 millones en total); un cajero: hacía tres meses que el BCRA no entregaba monedas. Usada en: serie 31.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 2, por resumen): nota de Julián Guarino, 08/11/2012: según el BCRA, en doce meses se sumaron 43 millones de monedas de $1, el 16 % de las monedas en circulación; un analista: "las próximas monedas serán las de 1 y 2 pesos"; el BCRA culpa al atesoramiento por la SUBE y no comenta la fundición; el "seis veces" del título es del 1 centavo. Usada en: serie 33.
 
 ### F-0912
 - Título: Numista — ficha N# 8208, 1 Centavo (Argentina, redondo, bronce) (solo pista)
@@ -9773,6 +9781,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 28, investigación 1; agente de la ronda 2, por resumen, traducido por el lector)
 - Cita clave: 1 centavo tipo 1: 1,77 g, 16,2 mm, espesor 1,4 mm (octogonal) o 1,5 mm (circular), 92/8 con aluminio, canto liso; tipo 2: 2 g, 16,2 mm, 1,5 mm, 97 % cobre y 3 % zinc, canto estriado. Sin años, tiradas ni ceca.
 - Usada en: serie 28 (pista)
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 4, por resumen): $1 bimetálico: 6,35 g, 23 mm, núcleo de 17 mm, 2,2 mm, canto liso; dos variantes de anverso, sol en sobrerrelieve y sol en bajorrelieve, sin años; PROVINGIAS, "no less than 56 million", error admitido por Inglaterra (según el resumen); las aleaciones salieron mal en el resumen. Usada en: serie 33.
 
 ### F-0915
 - Título: Agregadores de catálogo del 1 centavo 1992–2000 (solo pista): Numisquare, "1 centavo octagonal type smooth edge 1992"; coin-identifier, "1 Centavo octagonal type, smooth edge" (1992) y "1 Centavo Pattern, Argentina" (1993); coinscatalog, KM 108 (1992) y KM 113a (1993–2000); uCoin, "1 centavo, 1992" (tid=9986) y "1 centavo, 1992 - 1993" (tid=9995)
@@ -9831,6 +9840,7 @@ Formato de cada entrada:
 - Revisión 2026-12-23 (serie 29, investigación 1; sin nueva lectura): la nota (2) "17.6.94" fecha la circulación de las de $0,05 y $0,25 plateadas; coincide con la fecha de la "A" 2219 en el índice [F-0926].
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de la ronda 2, por resumen): $0,25 dorada Cu 92/Al 8, 5,40 g; plateada Cu 75/Ni 25, 6,10 g, nota (2) "17.6.94"; diámetro 24,20 mm, espesor 1,5 mm (columna no separada por versión), canto acanalado; anverso con el Cabildo de Buenos Aires; versión anterior citada: "A" 2131 (11/08/93). Usada en: serie 31.
 - Revisión 2026-12-25 (serie 32, investigación 1; agente de nivel 1, por resumen): fila del $0,50: Cu 92/Al 8, dorada, 5,80 g, 25,20 mm, 1,5 mm, estriado, Casa de Tucumán; sin nota de circulación ni segunda versión para el $0,50 (las notas son del $0,01, el $0,05 y el $0,25 plateados y el $1). Usada en: serie 32. Ojo: el lector dio "canto estriado", y la cita clave original dice "Sin columna de canto" (a releer).
+- Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): el PDF no apareció en ninguna búsqueda de esta sesión; se usan el título, la nota (3) "1.9.94" y los firmantes ya registrados. Usada también en serie 33.
 
 ### F-0920
 - Título: "Comunicación A 2062 / 1993", ficha de resumen (InfoLEG, norma 65845)
@@ -9865,6 +9875,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de nivel 2 y agente de la ronda 2, que leyó 0–100.000 y 100.000–final, por resumen, sin cita literal): 25 c dorada Cu 92/Al 8, 5,40 g, 24,2 mm, estriado, 1992 y 1993: Chile 101.635.900, Brasil 48.364.000, Sudáfrica 80.000.000; cuproníquel 75/25, 6,10 g, 1993, 1994 y 1996: Sudáfrica 205.300.000, Corea 90.000.000, Inglaterra 90.000.000 (pp. 6–7 según la segunda lectura); 2009 y 2010, dorada, cecas Chile, Eslovaquia y Argentina, sin cantidades (p. 26); bibliografía general p. 61 (Janson 2019, Arriete 1997, "La Línea Peso, bajo la lupa", Infoleg, web del BCRA, "Billetes Argentinos"). Sin el 25 c 2013 en lo leído. Usada en: serie 31.
 - Revisión 2026-12-25 (serie 32, investigación 1; agente de la ronda 2, primeros 100.000 caracteres, por resumen en inglés, sin cita literal): 50 c circulante 1992–1994, emitido el 10/04/1992, 5,80 g, 25,2 mm, Cu 92/Al 8, estriado, Casa de Tucumán; cecas y cantidades: Chile 332.558.000, Brasil 157.442.000, Sudáfrica 80.000.000, Argentina 144.000.000 (p. 6 del PDF según el lector); 2009–2010: Chile, Eslovaquia y Argentina, sin cantidades (p. 25); entradas de 50 c de 1997, 1998 y 2000 de "Casa de Moneda" (2000, canto estriado y liso; pp. 13, 16, 19) y conmemorativas de 50 c: UNICEF (fechada 1996, emitida 13/05/1997, 1.000.000: 995.000 + 5.000 en sets), Eva Perón (30/12/1997, 2.000.000), Mercosur (24/07/1998, 1.000.000), Güemes (16/06/2000, 1.700.000, 5.000 lisas en sets), San Martín (17/08/2000, 1.000.000, 5.000 lisas) (pp. 12, 14, 15, 18, 19). Sin variantes de letras (remite a Janson). Usada en: serie 32.
 - Revisión 2026-12-26 (serie 32, investigación 2; sesión principal, dos lecturas por resumen, 0–100.000 y 100.000–138.736): la fila común 1992–1994 está en la p. 7 y la de 2009–2010 en la p. 26 ("Chile, Eslovaquia y Argentina", sin cantidades, estriado, Cu 92 Al 8); las filas de 50 c de "Casa de Moneda" de 1997, 1998 y 2000 están junto a las descripciones de UNICEF (1.000.000: 995.000 para canje y 5.000 en estuches), Eva Perón (2.000.000: 1.995.000 y 5.000), Mercosur (1.000.000: 996.500 y 3.500), Güemes (1.700.000: 1.695.000 y 5.000; canto estriado y liso) y San Martín (1.000.000: 995.000 y 5.000; estriado y liso), con "Ver descripción abajo" para el anverso (el lector deduce que son las conmemorativas); sin 50 c de 2011 ni 2013; el tramo 100.000–138.736 (pp. 45–61) no trae ningún 50 c de la línea.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 2 y agente de la ronda 2, dos lecturas por resumen; el lector no transcribió): $1 convertible emitido el 1/9/1994, núcleo Cu92/Al6/Ni2, anillo Cu75/Ni25, 6,35 g, 23 mm, canto estriado (p. 7); 1994–1996: Corea unas 290.000.000, Francia 90.000.000, Inglaterra 64.000.000, sin desglose por año (pp. 7–9); error "PROVINGIAS" en parte de las piezas inglesas; caras como escudo de la Asamblea del Año XIII y Sol Incaico, en discrepancia con el BCRA; 1997 "de circulación", Casa de Moneda (p. 13, pieza no aclarada); 2006, 2007, 2008, 2009, 2010 y 2016 con cecas México, Italia y Argentina, sin cantidades (pp. 27–28); conmemorativas: voto femenino 1.000.000 (p. 14), Mercosur 496.715 (pp. 15–16), Urquiza 1.000.000 (p. 22), Bicentenario canto liso (p. 39), "1813-2013" emitida el 23/07/2013, unos 154.000.000 (p. 43, texto cortado). Usada en: serie 33.
 
 ### F-0923
 - Título: avisos y fichas de mercado del 1 centavo 1992–1993 (solo pista o precios pedidos): Todocoleccion "moneda 1 centavo 1992 octogonal" (x404056984, leída) y "[#741151] moneda, argentina, centavo, 1992, bc+" (x221316496, título); Mercado Shops Coleccionables Tucumán "Argentina Moneda 1 Centavo 1992 Octogonal Sin Circular - $ 1.539,11" (título); eBay.com 266728474940 "Argentina 1993 Bronze 1 Centavo. Rio de Janeiro Mint" (título); Greysheet gsid 236123 "1993 Argentina CJ# 1.2.1 round top of "9" Mexico City Mint" (título)
@@ -9896,6 +9907,7 @@ Formato de cada entrada:
 - Cita clave: reemplaza las secciones 1 y 7; quita de la sección 1.2 los billetes de $1, $2 y $5, sin circulación legal; punto 1.3.1: fila "0,05", Cu/Al 92/8, dorada, 2,02, 17,20, estriado; "el Sol Patrio de 32 rayos para $ 0,05"; "5, 10, 25 y 50 centavos son de forma circular". El auditor de la sesión verificó en el PDF tres filas de $0,05: Cu/Al 92/8 dorada 2,02 g 17,20 estriado; Cu/Ni 75/25 plateada 2,25 g estriado; acero electrodepositado con latón dorada 2,00 g liso. La sección 1.2 suprime el texto de los billetes de $1, $2 y $5, ya desmonetizados por comunicaciones anteriores. Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
 - Usada en: serie 29
 - Revisión 2026-12-26 (serie 32, revisión; sesión principal desde un resultado de su propia búsqueda, caracteres 0–100.000, por resumen): fila del $0,50 de la sección 1: Cu/Al 92/8, dorada, 5,80 g, 25,20 mm, canto estriado, anverso con la Casa de Tucumán; sin retiro ni fecha de cese para el $0,50 (suprime del texto los billetes de $1, $2 y $5, ya desmonetizados por comunicaciones anteriores, según la nota del auditor de la serie 29); en la sección 7, las conmemorativas de $0,50 de 1997–2000 con características "similares" a la ordinaria. Usada también en serie 32.
+- Revisión 2026-12-26 (serie 33, investigación 1; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, primeros 100.000 de 125.569 caracteres, por resumen): tabla 1.3.1, p. 15: $1 bimetálica (anillo Cu 75/Ni 25 plateado, núcleo Cu 92/Al 6/Ni 2 dorado, 6,35 g, 23,00 mm, liso) y $1 de acero electrodepositado con cobre, rojiza, 4,30 g, 20,00 mm, liso; p. 16: el $1 que reproduce la primera moneda histórica ("EN UNION Y LIBERTAD-1813") y el $1 del jacarandá. Conmemorativas de $1: UNICEF 13.5.97 (1.000.000), voto femenino 20.10.97 (1.000.000), Mercosur 24.7.98 (496.715), Borges plata proof 24.8.99 (5.000), Urquiza 7.12.01 (5.000 en estuches numerados y el resto sueltas), Borges 20.° aniversario plata proof 27.10.06 (2.000), Bicentenario 04.6.10 (300 millones en cinco versiones); núcleo de 17 mm en las bimetálicas conmemorativas. Sin retiro del $1 en lo leído. Usada en: serie 33.
 
 ### F-0926
 - Título: Índice de comunicaciones del BCRA hasta 12/2007 (indhasta1207.pdf)
@@ -10064,6 +10076,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 1, por resumen, sin cita textual)
 - Cita clave: "SEISCIENTOS CINCUENTA MILLONES (650.000.000) unidades" de monedas previstas para 2008; el nuevo contrato "se extiende hasta el año 2011"; sin desglose por denominación ni mención del metal (verificado por el auditor).
 - Usada en: serie 29; temas/casa-de-moneda.md
+- Revisión 2026-12-26 (serie 33, ronda 2; agente, por resumen): Anexo I, punto 1.1.b: "la acuñación de SEISCIENTOS CINCUENTA MILLONES (650.000.000) unidades", sin desglose por valor; BO 19/03/2008, n.º 31.369, p. 8; el Anexo II no se publicó. Usada en: serie 33.
 
 ### F-0942
 - Título: BCRA, "Pliego cospeles" (pliego de venta de monedas deterioradas y material, expediente sin número completo; año no leído)
@@ -10078,6 +10091,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 31, investigación 1; sesión principal desde su propia búsqueda, copia guardada del 24/12/2026, y un agente): "$0,25 ( 'deterioradas' ) Cantidad total: 2.442.395"; "'Doradas' 2.200.000 piezas en 22 tambores Metal: Cu/Al – 92/8"; "'Plateadas' 2.000.000 piezas en 2 tambores Metal: Cu/Ni – 75/25"; "'Mezcladas' 42.395 piezas en 1 tambor"; anexo "1.1.2 $ 0,25.- 2.442.395"; "EXPEDIENTE N° /18", fechas en blanco. El agente leyó además 682 falsas "A0,25 ('Australes')". Usada en: serie 31.
 - Revisión 2026-12-26 (serie 32, investigación 2; sesión principal, por resumen, y agente de la ronda 2): pliego de licitación pública del BCRA (Gerencia de Contrataciones) para "vender cospeles, monedas en circulación y desmonetizadas, y otros metales"; "EXPEDIENTE N° /18" (año 2018; número, lugar y fecha en blanco). "$0,50 ( 'deterioradas' ) Cantidad total: 835.550", "835.550 piezas en 9 tambores Metal: Cu/Al – 92/8"; falsas: "$0,50 ( 'Pesos' ) Cantidad: 1.993.712 en 20 tambores" (metales varios); $1 falsas 196.715 en 2 tambores; $5 falsas 1.048; A0,50 sin curso legal 259.416 piezas Cu/Al 92/8; para el renglón con deformación de piezas, la deformación o destrucción se hace in situ ante autoridades del BCRA (art. 6). Discrepancias internas: el subdetalle del $0,25 suma 4.242.395 frente a 2.442.395; $1 deterioradas 689.496 / 698.496 (Anexo I). Usada también en serie 32.
 - Verificación 2026-12-26 (serie 32, investigación 2; auditor, por resumen): confirma 835.550 $0,50 deterioradas en 9 tambores y 1.993.712 falsas en 20; las falsas en pesos son solo de $0,50, $1 (196.715) y $5 (1.048); las de australes, A0,25: 682, A0,50: 226, A1: 62, A2: 56 y A5: 169.
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, por resumen): modelo sin completar ("EXPEDIENTE N° /18", sin número de licitación, fechas ni firmantes); falsas: "$ 1 ("Pesos") Cantidad: 196.715 en 2 tambores", metales varios; deterioradas o deformadas: 689.496 piezas de $1 bimetálicas (anillo 75/25, núcleo 92/6/2) en 7 tambores, que el Anexo I da como 698.496. Usada en: serie 33.
 
 ### F-0943
 - Título: BCRA, Informe al Congreso de la Nación, año 2006 (inf2006.pdf)
@@ -10098,6 +10112,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen, tramo 0–100.000 y otro parcial)
 - Cita clave (paráfrasis del lector): en 2007 la circulación de monedas creció 465,3 millones de unidades (+11,1 %); el BCRA recibió 422 millones de monedas de un proveedor (no nombrado en lo leído) y controló en laboratorio 36 entregas de cospeles.
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+- Revisión 2026-12-26 (serie 33, ronda 2; agente, por resumen): p. 60, circulación de monedas $1.091,7 millones al 31/12/2007, +11,1 % (465,3 millones de unidades), stock de 4.664,2 millones; p. 61, "Se recibieron del proveedor 422 millones de monedas", 36 entregas de cospeles; nada propio del $1. Usada en: serie 33.
 
 ### F-0945
 - Título: BCRA, Informe al Congreso de la Nación, año 2008 (inf2008.pdf), punto VI.1.5
@@ -10108,6 +10123,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen)
 - Cita clave: "las piezas metálicas aumentaron un 11,2% (524 millones de unidades)"; monedas en circulación 4.664,2 millones (dic. 2007) y 5.188,2 millones (dic. 2008); "se abasteció a las entidades bancarias... con 429 millones de monedas"; "69 entregas de cospeles para la acuñación de monedas"; 32,9 millones canjeadas en Retiro, Once y Constitución; TBA entregó 5,9 millones y Grupo Plaza 9,2 millones; "Operativo Monedas" con línea 0800; existencias del BCRA 57,7 / 52,9 / 32,8 millones (2006–2008).
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+- Revisión 2026-12-26 (serie 33, ronda 2; agente, caracteres 260.000–360.000, por resumen): p. 58, abastecimiento a bancos "con 429 millones de monedas", 69 entregas de cospeles; p. 69, la existencia de papel y cospeles bajó $41 millones; sin dato del $1. Usada en: serie 33.
 
 ### F-0946
 - Título: El Litoral (Santa Fe), nota sobre la falta de monedas, 29/01/2008 (sin firma)
@@ -10225,6 +10241,7 @@ Formato de cada entrada:
 - Cita clave: Hoja de reemplazo de la sección 1, "Versión 3a", "A" 6400, vigencia 23/12/2017, p. 15, con la fila "Acero electrodepositado con Latón", dorada, 2,00 g, canto liso; según el lector, la parte resolutiva no menciona el 5 centavos; las hojas de reemplazo sí lo nombran fuera de la tabla (1.3.1, Sol Patrio de 32 rayos y forma circular; 1.3.2, juego de monedas: "Contiene una pieza de las siguientes denominaciones: $ 0,01 (rojiza); $ 0,05 (plateada);", lista cortada por el lector), sin explicar la variante de acero. La misma hoja trae para el $0,10 una fila de acero con latón, dorada, de 2,20 g. Firman René Luis Gracia (gerente principal de Tesoro) y Julio César Pando (subgerente general de Medios de Pago). Verificada en la web por el auditor (2026-12-24), por resumen.
 - Usada en: serie 29 (y pista para la serie 30)
 - Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): hoja de reemplazo con dos filas del $0,10: Cu/Al 92/8, dorada, 2,25 g, 18,20 mm, estriado, y acero electrodepositado con latón, dorada, 2,20 g, liso (diámetro no distinguible en la extracción); sin columna de espesor. Usada también en serie 30.
+- Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): emisión del $1 jacarandá que reemplazó al bimetálico. Usada también en serie 33.
 
 ### F-0957
 - Título: Proyecto de ley 3289-D-04 (Cámara de Diputados, junio de 2004, Trámite Parlamentario 066): retiro de la moneda de 1 centavo y redondeo a múltiplos de 5 centavos
@@ -10448,6 +10465,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: nada sobre el 10 c (costo, metal ni retiro); las unidades "10" de la nota son la moneda de $10. Constancia.
 - Usada en: serie 30
+- Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 2, por resumen): la nota trata el $1 nuevo de acero ("fabricar la todavía nueva moneda de 1 peso... cuesta más que 1 peso"); las de $1 y $2 con cobre y níquel se reemplazaron por su costo (paráfrasis); 1.874,1 millones de monedas de $1 en circulación, sin separar tipos. Usada en: serie 33.
 
 ### F-0978
 - Título: "Emisiones vigentes" (página en inglés de Medios de Pago del BCRA)
@@ -10726,6 +10744,7 @@ Formato de cada entrada:
 - Usada en: serie 31
 - Nota 2026-12-25 (serie 31, revisión; agente de la ronda 2, por resumen): en el tramo 350.000–450.000 (pp. 80–100, normativa y estados contables) no hay nada sobre el contrato del 28/08/2013 ni sobre monedas de 25 c.
 - Revisión 2026-12-25 (serie 32, investigación 1; sin nueva lectura): usada en la serie 32.
+- Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): contrato del 28/08/2013 con $1 entre los valores. Usada también en serie 33.
 
 ### F-1005
 - Título: Boletín Oficial, primera sección, aviso del 20/11/2013 (n.º 92204/13): Comunicación "A" 5490 del BCRA (30/10/2013, CIRMO 3-54)
@@ -10999,6 +11018,7 @@ Formato de cada entrada:
 - Cita clave: p. 88: "en las existencias de papel y cospeles para emisión monetaria", sin denominación. Nada sobre el 25 c en lo leído.
 - Usada en: serie 31
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1 (caracteres 0–100.000 y 300.000–400.000), agente de la ronda 2 y sesión principal (220.000–320.000), por resumen): p. 70: "Durante el año 2012 se adjudicó la compra de 800 millones de cospeles para acuñar monedas de $0,25, $0,5 y $1", sin adjudicatario ni reparto por valor; p. 69: la circulación de monedas creció menos por el servicio de acuñación contratado a la Casa de Moneda y "la compra de monedas terminadas a proveedores del exterior" (sin nombres), junto con la tarjeta SUBE, que redujo la necesidad de monedas en el transporte (el auditor, en el PDF, relaciona esos factores con un crecimiento más lento de la circulación; la relación exacta entre las compras y la desaceleración queda por ver a ojo); Cuadro VI.3 (sin desglose por valor): circulación de 6.649,3, 6.989,7 y 7.402,0 millones de monedas a dic-10, dic-11 y dic-12 y disponibilidades del BCRA de 218,5, 182,0 y 151,7 millones; stock de la moneda de $2, 69,3 millones; p. 71: el Tesoro recibió 477,3 millones de monedas de la Casa de Moneda y pagó 409,1 millones a los bancos. Chile figura solo por billetes de $2 (p. 70). Usada también en serie 32.
+- Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): compra de 800 millones de cospeles para $0,25, $0,5 y $1 en 2012. Usada también en serie 33.
 
 ### F-1031
 - Título: Titulares de notas virales sobre el 25 c de 1994 (solo títulos en el buscador, sin leer)
@@ -11151,3 +11171,123 @@ Formato de cada entrada:
 - Consultada: 2026-12-26 (serie 32, revisión; agente de la ronda 2 (dos lecturas) y sesión principal, por resumen; OCR dañado, sin números de página del PDF)
 - Cita clave: El Mercurio, 30/07/1992, "Chile Exporta Monedas A Argentina y Paraguay": "más de 200 millones de monedas para el nuevo peso argentino que ya fueron entregadas"; nueva partida para el "Banco Central de la República de Argentina" por US$ 8,5 millones. Otro recorte sin cabecera ("Casa de Moneda Logró Contrato De US$ 8.5 Millones en Argentina"): el contrato "implica 200 millones de monedas del nuevo peso argentino"; 250 millones de piezas acuñadas el año anterior y 400 millones más previstas para 1992. La Nación (28/07/1992): pedidos de Argentina, Paraguay, España y Uruguay "cubiertos en conjunto" con Armat. Sin denominaciones.
 - Usada en: serie 32
+
+### F-1227
+- Título: "Moneda de $1" (ficha de la moneda bimetálica en la web del BCRA)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/moneda-de-1/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-26 (serie 33, investigación 1; sesión principal desde un resultado de su propia búsqueda y agentes de niveles 1 y 2, por resumen)
+- Cita clave: emisión "1.9.94"; 6,35 g, 23 mm, 2,2 mm; núcleo Cu 92/Al 6/Ni 2, anillo Cu 75/Ni 25; anverso, núcleo: réplica del reverso de la primera moneda patria, "EN UNION Y LIBERTAD", ceca de Potosí (PTS), J del ensayador José Antonio de la Sierra, "8S", 1813; anillo: "REPUBLICA ARGENTINA" y "PRIMERA MONEDA PATRIA"; reverso, núcleo: Sol de 32 rayos y "PROVINCIAS DEL RIO DE LA PLATA"; anillo: valor en letras, año y dos ramas de laurel. Sin canto, autor, ceca ni norma.
+- Usada en: serie 33
+
+### F-1228
+- Título: Numista, ficha N# 2217, "1 Peso, Argentina 1994-2016"
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/catalogue/pieces2217.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-26 (serie 33, investigación 1; agente de nivel 4, copia del 22/12/2026, por resumen)
+- Cita clave: 6,4 g, 23 mm, 2,2 mm, canto liso, alineación medalla; KM 112.1–112.3; núcleo Cu92 Al6 Ni2, anillo Cu75 Ni25. Tiradas: 1994 A 75.000.000; 1995 A 185.000.000; 1995 B 14.000.000; 1995 B "PROVINGIAS" 56.000.000; 1995 C 90.000.000 ("smaller arms"); 1996 A 30.000.000; 2006 30.000.000; 2007 33.000.000; 2008 68.900.000; 2009 51.000.000; 2009 D 141.000.000; 2010 E 162.000.000; 2016 125.000.000. Tres tipos de 1995 con "different fonts and size of arms"; comentario de un error "huevo frito" en 2010 E.
+- Usada en: serie 33
+
+### F-1229
+- Título: Foronum, "1 peso" (FO#1564, KM 112.1)
+- Autor / institución: Foronum (catálogo colaborativo; última revisión de Jesús Granado Invernón, 01/05/2023)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1564-1-peso
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo; solo pista)
+- Consultada: 2026-12-26 (serie 33, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: 6,35 g, 23 mm; cecas: A = Daejeon (1994, 1995, 1996), B = Llantrisant (1995), Buenos Aires (2006–2008, 2009, 2016), 2009 D = Ciudad de México, 2010 E = Roma; 2008: 89.600.000; demás tiradas como Numista; 1996 A con "Coin alignment" (1994–1995, medalla).
+- Usada en: serie 33
+
+### F-1230
+- Título: "Moneda de 1 peso con error: cuál es y porqué puede resultar casi imperceptible"
+- Autor / institución: Redacción El Cronista
+- URL: https://www.cronista.com/finanzas-mercados/moneda-de-1-peso-con-error-cual-es-y-porque-puede-ser-casi-imperceptible
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-26 (serie 33, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen; nota del 23/09/2021, modificada el 12/09/2025)
+- Cita clave: reverso con "Provingias del Río de la Plata"; unas 56 millones de piezas encargadas a la casa de moneda de Inglaterra en 1995; el error se notó "después de recibido el cargamento", la ceca lo admitió y el gobierno las puso en circulación por urgencia; cita al BCRA con unos 1.963,9 millones de monedas de $1 en circulación; "Esa pequeña falla es precisamente la que las vuelve atractivas".
+- Usada en: serie 33
+
+### F-1231
+- Título: foro de Numista, "Argentina 1 peso - odd font and sun?" (topic97196, 26–28/05/2020)
+- Autor / institución: usuarios smallmetaldiscs, harryg, Sjoelund, jokinen y gonzo
+- URL: https://en.numista.com/forum/topic97196.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-26 (serie 33, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: pieza de 1995 con tipografía y sol raros, peso y diámetro correctos; harryg: acuñadas en Reino Unido, Francia y Corea del Sur en 1994–1996, "It is inconceivable that anyone would bother to fake such a low value coin"; Sjoelund: 1995 con fecha chica y fecha grande, distinguidas por la marca A o C; gonzo (28/05/2020) dice tener muchas de 1 peso de los noventa que cree falsas. Sin conclusión.
+- Usada en: serie 33
+
+### F-1232
+- Título: Heritage Auctions, subasta 65170, lote 99005: "Argentina Republic bi-metallic Pattern Specimen Peso 1994 SP67 PCGS"
+- Autor / institución: Heritage Auctions
+- URL: https://coins.ha.com/itm/argentina/argentina-republic-bi-metallic-pattern-specimen-peso-1994-sp67-pcgs-/a/65170-99005.s
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-26 (serie 33, investigación 1; agente de nivel 3, por resumen; precio oculto sin sesión)
+- Cita clave: 29/10/2023; PCGS SP67; atribuido a "Krupp-VDM mint" (paráfrasis); CJ-118, KM 112.1; núcleo de bronce de aluminio y anillo de cuproníquel.
+- Usada en: serie 33
+
+### F-1233
+- Título: Heritage Auctions, subasta 232401, lote 61218: "Argentina Republic bi-metallic Specimen Pattern Peso 1994 SP65 PCGS"
+- Autor / institución: Heritage Auctions
+- URL: https://coins.ha.com/itm/argentina/argentina-republic-bi-metallic-specimen-pattern-peso-1994-sp65-pcgs-/a/232401-61218.s
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-26 (serie 33, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: vendido el 04/01/2024 en USD 63; PCGS SP65; "Mexico City mint, CJ-113.1."
+- Usada en: serie 33
+
+### F-1234
+- Título: "Royal Mint will supply Argentina with 150 million peso coin blanks" (08/08/2017)
+- Autor / institución: MercoPress
+- URL: https://en.mercopress.com/2017/08/08/royal-mint-will-supply-argentina-with-150-million-peso-coin-blanks
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-26 (serie 33, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: 150 millones de cospeles de 1 peso para la Casa de Moneda argentina, contrato de unos USD 1,7 millones según medios argentinos; "there are no manufacturers of blanks in the country"; Ceco SA y Deutsche Nickel para la moneda de $5. No describe el diseño de la moneda.
+- Usada en: serie 33
+
+### F-1235
+- Título: Casa de Moneda de Chile S.A., Memoria 2013 (m2013.pdf)
+- Autor / institución: Casa de Moneda de Chile S.A.
+- URL: https://transparencia.casamoneda.cl/wp-content/uploads/2021/11/m2013.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-26 (serie 33, investigación 1; agente de nivel 3, primeros 100.000 de 205.693 caracteres, por resumen)
+- Cita clave: p. 31, "100 millones de billetes ARS 2"; nada sobre monedas argentinas de $1 en lo leído (constancia).
+- Usada en: serie 33
+
+### F-1236
+- Título: "De las 70 millones de monedas producidas en 1995, un 80% cuentan con el error 'provingias'" (23/09/2021)
+- Autor / institución: Diario Panorama (Santiago del Estero), sin firma; fuente: Mario Varone, presidente del Círculo Filatélico y Numismático de Santiago del Estero
+- URL: https://www.diariopanorama.com/noticia/393866/de-70-millones-monedas-producidas-1995-80porciento-cuentan-error-provingias
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-26 (serie 33, ronda 2; agente, por resumen)
+- Cita clave: unas 70 millones de piezas de 1995, cerca del 80 % con el error: "un 56 millones de monedas cuentan con este error"; según Varone, lo detectó un coleccionista al empezar la distribución y el BCRA reclamó a la ceca inglesa.
+- Usada en: serie 33
+
+### F-1237
+- Título: "Aseguran que las monedas de $1 con error no tienen ningún valor: hay 56 millones" (23/09/2021)
+- Autor / institución: La Voz de San Justo (cita como fuente a Los Andes)
+- URL: https://www.lavozdesanjusto.com.ar/aseguran-que-las-monedas-de--1-con-error-no-tienen-ningun-valor-hay-56-millones-112196
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa; precios, nivel 3 por vía de prensa)
+- Consultada: 2026-12-26 (serie 33, ronda 2; agente, por resumen)
+- Cita clave: "Provingias del Río de la Plata"; Silvina Masalles (joyería y numismática, Mendoza): se acuñaron 56 millones de esa serie y al menos 10 millones más de otros años, "es un error común", "no tiene ningún valor"; avisos de hasta $15.000 en Mercado Libre, $2.000–9.000 en otros sitios, blíster de 10 por US$50 (ArgCollectibles), US$6–12 en eBay.
+- Usada en: serie 33
+
+### F-1238
+- Título: carta de lector "Monedas falsas" (24/08/2018)
+- Autor / institución: Diario de Cuyo (remitente no visible en la lectura)
+- URL: https://diariodecuyo.com.ar/cartasdellector/Monedas-falsas-20180824-0136.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (testimonio de lector en prensa)
+- Consultada: 2026-12-26 (serie 33, ronda 2; agente, por resumen)
+- Cita clave: "las monedas de un peso falsas las que más circulan"; el lector dice recibirlas de vuelto. Sin rasgos de reconocimiento ni cantidades.
+- Usada en: serie 33
