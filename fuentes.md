@@ -9820,7 +9820,7 @@ Formato de cada entrada:
 - Usada en: serie 28 (útil también para las series 29, 31 y 33); serie 29
 - Revisión 2026-12-23 (serie 29, investigación 1; sin nueva lectura): la nota (2) "17.6.94" fecha la circulación de las de $0,05 y $0,25 plateadas; coincide con la fecha de la "A" 2219 en el índice [F-0926].
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de la ronda 2, por resumen): $0,25 dorada Cu 92/Al 8, 5,40 g; plateada Cu 75/Ni 25, 6,10 g, nota (2) "17.6.94"; diámetro 24,20 mm, espesor 1,5 mm (columna no separada por versión), canto acanalado; anverso con el Cabildo de Buenos Aires; versión anterior citada: "A" 2131 (11/08/93). Usada en: serie 31.
-- Revisión 2026-12-25 (serie 32, investigación 1; agente de nivel 1, por resumen): fila del $0,50: Cu 92/Al 8, dorada, 5,80 g, 25,20 mm, 1,5 mm, estriado, Casa de Tucumán; sin nota de circulación ni segunda versión para el $0,50 (las notas son del $0,01, el $0,05 y el $0,25 plateados y el $1). Usada en: serie 32.
+- Revisión 2026-12-25 (serie 32, investigación 1; agente de nivel 1, por resumen): fila del $0,50: Cu 92/Al 8, dorada, 5,80 g, 25,20 mm, 1,5 mm, estriado, Casa de Tucumán; sin nota de circulación ni segunda versión para el $0,50 (las notas son del $0,01, el $0,05 y el $0,25 plateados y el $1). Usada en: serie 32. Ojo: el lector dio "canto estriado", y la cita clave original dice "Sin columna de canto" (a releer).
 
 ### F-0920
 - Título: "Comunicación A 2062 / 1993", ficha de resumen (InfoLEG, norma 65845)
