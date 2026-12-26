@@ -2903,6 +2903,7 @@ Formato de cada entrada:
 - Revisión 2026-12-20 (serie 24, revisión; sesión principal, por resumen, en la versión en inglés https://www.bcra.gob.ar/en/?page_id=47432): peso ley, billetes: 50 $, 15/03/1972 – 01/04/1981 – 01/04/1982; 100 $, 15/02/1971 – 01/04/1981 – 01/04/1982; 500 y 1.000 $, cese 02/04/1984, desmonetización 29/06/1984; 5.000 $, cese 02/04/1984, desmonetización 26/06/1984; 10.000 y 1.000.000 $, 19/07/1985 y 11/10/1985. Monedas de 1, 5, 10, 50 y 100 $: cese 02/01/1984, desmonetización 30/03/1984; emisión de 50 y 100, 01/08/1978 (la de 100, impresa "01/0871978").
 - Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 1 y sesión principal, por resumen con las filas): monedas del peso argentino (emisión / cese / desmonetización): 1 c 01/07/1983; 5, 10 y 50 c 01/06/1983; 1 $a 06/07/1984, todas 19/07/1985 y 11/10/1985; 5 y 10 $a 03/12/1984 y 50 $a 31/05/1985, las tres 31/07/1991 y 30/09/1991. Billetes: 1 $a 01/06/1983, 19/07/1985, 11/10/1985; 5, 10, 50 y 100 $a 01/06/1983, 31/05/1987, 01/12/1987. Monedas de austral: ½, 1 y 5 c 23/09/1985, 10 y 50 c 14/10/1985; cese 31/12/1991, desmonetización 01/03/1992. La página llama "Decreto PEN 22.707" a la Ley 22.707. Usada también en serie 25.
 - Revisión 2026-12-22 (serie 26, revisión; releída por la sesión principal, por resumen, copia guardada del 22/12/2026): tabla de monedas de la línea austral con encabezado "Denominación / Emisión / Cese curso legal / Desmonetización": ½, 1 y 5 c, 23/09/1985; 10 y 50 c, 14/10/1985; las cinco, cese 31/12/1991 y desmonetización 01/03/1992; A 1, 27/03/1989; A 5, 22/05/1989; A 10, 26/06/1989 (mismo cese y desmonetización); A 100 y A 1.000, 28/11/1990, y A 500, 01/11/1990 (cese 31/10/1993, desmonetización 31/12/1993). La tabla no cita normas.
+- Revisión 2026-12-26 (serie 32, revisión; agente de la ronda 2, copia del 25/12/2026, por resumen): la sección "Peso" no trae tabla de monedas; el 50 c de 1992 no figura (está entre las vigentes, F-0907). Usada también en serie 32 (constancia).
 
 ### F-0258
 - Título: Museo Histórico y Numismático Héctor C. Janson — Documentos Históricos 1 (inventario SENIP)
@@ -6120,6 +6121,7 @@ Formato de cada entrada:
 - Nota 2026-12-25 (serie 31, revisión; agentes de niveles 3 y 4, por resumen): la entrada web del estudio, https://ifinra.org/2022/05/26/monedas-argentinas-no-emitidas-2013-2017/ ("Monedas Argentinas no emitidas 2013-2017", Ariel Dabbah, IFINRA, 26/05/2022), presenta las piezas de 25 y 50 c "de menor diámetro y diferente aleación fechadas en 2013" y enlaza el PDF; no trae cifras. Copia en Scribd (documento 835431476) sin texto visible. El PDF no apareció en búsquedas de esta sesión.
 - Revisión 2026-12-25 (serie 32, investigación 1; agentes de niveles 2, 3 y 4, por resumen con citas cortas): 50 c 2013: "78 millones de $ 0,50, las cuales no fueron acuñadas"; 64.653 acuñadas según el BCRA (sigla "SEDCD M"); "por no resultar aptos los cospeles"; "acero enchapado en níquel (Fe92, Ni8)", 5,51 g según el BCRA; Janson CJ 5.11: 75.000.000, Cu75/Ni25, 25,17 mm, 5,5 g, canto liso; "respetando el diseño del cono monetario vigente"; 64.718 destruidas en 2022; "Algunas de ellas (especialmente las de 50 centavos) presentan daños". Opinión del autor sobre el costo del cuproníquel y la reprogramación de máquinas; primer caso desde 1881 de tipos completos no emitidos. Usada en: serie 32.
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de nivel 2, copia de ifinra.org, por resumen): la campaña y la reprogramación de máquinas aparecen como razonamiento hipotético del autor sobre por qué no se emitió la serie (un tipo nuevo "hubiera requerido una campaña informativa" y "la reprogramación de todas las máquinas de transporte público y expendio"), no como hecho documentado ni como razón de la elección del acero; según el lector, el autor agrega como inferencia que con la devaluación las piezas se habrían fundido al poco de circular. Ficha de Janson citada: CJ 5.11, 25,17 mm, 5,5 g, canto liso, Cu75/Ni25, 75 M. Imagen 3 (25 y 50 c de 2013, foto del autor) e Imagen 5 (todos los tipos no emitidos); Cuadro 2, "Valores metálicos destruidos por el BCRA en 2022" (solicitud 3720), con valores no extraídos. La copia de monedasuruguay.com no apareció en búsquedas.
+- Revisión 2026-12-26 (serie 32, revisión; agente de nivel 3, relectura por resumen): mismas cifras (64.653 acuñadas, 64.718 destruidas, Fe92/Ni8, 5,51 g; Janson 75.000.000, Cu75/Ni25, 25,17 mm, 5,5 g, canto liso) y cospeles "de procedencia chilena"; trituradora en la provincia de Buenos Aires.
 
 ### F-0567
 - Título: Comunicación "A" 20 (22/04/1981), CIRMO 1 - 4, "Circulación monetaria" — hoja del punto I "Billetes y monedas en circulación"
@@ -6501,6 +6503,7 @@ Formato de cada entrada:
 - Revisión 2026-12-23 (serie 28, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen): nada sobre las monedas de la línea peso de 1992 (constancia).
 - Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): nada sobre las monedas de 1992, su diseño, grabador ni cecas; la única mención de 1992 es el billete de $1 (constancia).
 - Revisión 2026-12-24 (serie 30, revisión; agente de nivel 2, por resumen): sin cecas ni cantidades de la línea peso; su bibliografía cita un documento interno del BCRA, "Acuñación de monedas" (2005).
+- Revisión 2026-12-26 (serie 32, revisión; agente de nivel 2, por resumen): desde 1994 el BCRA recurrió a cecas del Reino Unido, España, Francia y México para monedas proof; no trata el 50 c ni las cecas de Chile, Brasil o Sudáfrica (constancia). Usada también en serie 32.
 
 ### F-0601
 - Título: Consecuencias sociales y económicas de la política económica clásica aplicada en Argentina en la posguerra
@@ -9177,6 +9180,7 @@ Formato de cada entrada:
 - Revisión 2026-12-21 (serie 25, revisión; agentes de la ronda 1, por resumen): también descartadas "A" 360 (09/08/1983, índices; leídos 100.000 de 287.997 caracteres), "A" 1796 (28/01/1991, depuración de billetes; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A1796.pdf) y "A" 1915 (24/12/1991, línea peso; https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A1915.pdf): no tratan estas monedas.
 - Revisión 2026-12-21 (serie 26, investigación 1; agente de nivel 1, por resumen): la "A" 1915 (24/12/1991, CIRMO 1-54) firmada por Ruben O. Berti y Jorge Rodríguez; mantiene el curso legal de los billetes de "A 100 hasta 500.000"; no menciona monedas.
 - Usada en: serie 25; serie 26
+- Revisión 2026-12-26 (serie 32, revisión; sesión principal desde un resultado de su propia búsqueda, por resumen con citas): la "A" 2539 (13/05/1997, BO 27/05/1997, CIRMO 2-16) da para el $0,50 UNICEF Cu 92 - Al 8, 25,20 mm, 5,80 g, espesor 1,8 mm y canto ranurado; "En la moneda de $ 0,50 se encuentra el mismo anverso". Usada también en serie 32 (espesor).
 
 ### F-0859
 - Título: Comunicación "A" 557 (27/11/1984), CIRMO-1 (billete de $a 5.000 y hoja del texto ordenado)
@@ -9605,6 +9609,7 @@ Formato de cada entrada:
 - Usada en: serie 27 (constancia)
 - Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2): boldat199312, caracteres 100.000–200.000, por resumen: sin cuadro por denominación (solo el Cuadro V-2, balance y base monetaria). Usada también en serie 30 (constancia).
 - Revisión 2026-12-24 (serie 30, revisión; auditor, a3208.pdf, dos lecturas por resumen): fila del $0,10 "Cu:92 Al:8 | Dorada | 2,25 | 18,20 | 1,4"; 5 y 10 c "de forma circular con canto acanalado"; "el Escudo Nacional para $0,10"; sin fila de acero; encabezado "Versión 1a. … Vigencia 02/01/01"; firman Ismael A. Salvatore (Gerente del Tesoro) y Héctor O. Biondo (Subgerente General del Área de Operaciones); tabla de origen del 1.3.1: "A" 2062, 2131, 2219 y 2239 (el 1.3 cita la "C" 16869). La sesión principal no logró que la URL apareciera en dos búsquedas. Usada en serie 30.
+- Revisión 2026-12-26 (serie 32, revisión; agente de la ronda 2): boldat199312, caracteres 0–100.000: Cuadro 1-2 con billetes y monedas en poder del público en total (8.387.568 miles de $, octubre de 1993, preliminar), sin desglose por valor. Usada también en serie 32 (constancia).
 
 ### F-0900
 - Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
@@ -9689,6 +9694,7 @@ Formato de cada entrada:
 - Nota 2026-12-24 (serie 30, investigación 1): la tabla incluye la moneda de 10 centavos, emitida el 01/01/1992 (lectura de la serie 28, reutilizada). Usada también en serie 30.
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de nivel 1, copia guardada del 24/12/2026, por resumen): la tabla de monedas trae 50, 10 y 1 centavo, sin 25 centavos (coincide con la lectura de la serie 29). Usada en: serie 31.
 - Revisión 2026-12-25 (serie 32, investigación 1; lectura de la sesión principal): tabla de monedas: "Moneda de 50 centavos · 10/04/1992" con enlace a https://www.bcra.gob.ar/moneda-de-50-centavos/; también "Moneda de 1 centavo · 10/04/1992" y "Moneda de 10 centavos · 01/01/1992". La versión inglesa da "04/10/1992" para el 50 c (agente). Usada en: serie 32.
+- Revisión 2026-12-26 (serie 32, revisión; sesión principal desde un resultado de su propia búsqueda, copia del 26/12/2026): sigue en línea; "Moneda de 50 centavos: 10/04/1992", con enlace a https://www.bcra.gob.ar/moneda-de-50-centavos/; centavos: solo 1 c (10/04/1992), 10 c (01/01/1992) y 50 c.
 
 ### F-0908
 - Título: "Monedas de un centavo: el valor legal perdido frente a la inflación"
@@ -9888,6 +9894,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 1; sesión principal desde un resultado de su propia búsqueda, por resumen, caracteres 0–100.000 de 125.569)
 - Cita clave: reemplaza las secciones 1 y 7; quita de la sección 1.2 los billetes de $1, $2 y $5, sin circulación legal; punto 1.3.1: fila "0,05", Cu/Al 92/8, dorada, 2,02, 17,20, estriado; "el Sol Patrio de 32 rayos para $ 0,05"; "5, 10, 25 y 50 centavos son de forma circular". El auditor de la sesión verificó en el PDF tres filas de $0,05: Cu/Al 92/8 dorada 2,02 g 17,20 estriado; Cu/Ni 75/25 plateada 2,25 g estriado; acero electrodepositado con latón dorada 2,00 g liso. La sección 1.2 suprime el texto de los billetes de $1, $2 y $5, ya desmonetizados por comunicaciones anteriores. Firman Myriam Fernández (Gerenta de Planeamiento Estratégico de Tesoro) y René L. Gracia (Gerente Principal de Tesoro).
 - Usada en: serie 29
+- Revisión 2026-12-26 (serie 32, revisión; sesión principal desde un resultado de su propia búsqueda, caracteres 0–100.000, por resumen): fila del $0,50 de la sección 1: Cu/Al 92/8, dorada, 5,80 g, 25,20 mm, canto estriado, anverso con la Casa de Tucumán; sin retiro ni fecha de cese para el $0,50 (la comunicación desmonetiza los billetes de $1, $2 y $5); en la sección 7, las conmemorativas de $0,50 de 1997–2000 con características "similares" a la ordinaria. Usada también en serie 32.
 
 ### F-0926
 - Título: Índice de comunicaciones del BCRA hasta 12/2007 (indhasta1207.pdf)
@@ -10121,6 +10128,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de nivel 2, por resumen)
 - Cita clave: "Conseguir cambio chico en Argentina es una misión imposible." Unas 5.000 denuncias por reventa en la línea del BCRA desde febrero; investigación a Maco S.A. por acopiar "cerca de cinco millones de pesos en monedas" (la empresa lo negaba); subte gratis dos días; canje en tres terminales con tope de 20 pesos; multas bonaerenses de 2.000 pesos a empresas de colectivos que revendieran monedas (07/10/2008); el BCRA estimaba un mínimo de 125 monedas por habitante.
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+- Revisión 2026-12-26 (serie 32, revisión; agente de nivel 2 y sesión principal, por resumen con citas): "Cada moneda de 50 centavos está hecha de 5.3 gramos de cobre y 0.5 gramos de aluminio"; ese metal vale una sexta parte del valor facial, y si la inflación seguía, en unos años valdría menos que el metal salvo que bajara el cobre; Diego Giacomini (Economía & Regiones) habla de fundir monedas de un peso; la nota aclara que "no existe evidencia de que se estén fundiendo monedas". Usada también en serie 32.
 
 ### F-0948
 - Título: Royal Canadian Mint, "2007 Annual Report: In anticipation of profit"
@@ -10300,6 +10308,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 31, investigación 2; agente de nivel 1, caracteres 300.000–500.000, por resumen): p. 94, nota 4.9.1.1, rubro "Monedas" en circulación 1.907.397 (2010) y 1.569.019 (2009), unidad no vista (probablemente miles de pesos); nada sobre importación de monedas ni el 25 c. Usada también en serie 31.
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de la ronda 2 y sesión principal, caracteres 200.000–300.000, por resumen): p. 62, 6.649,3 millones de monedas en circulación al 31/12/2010 (+635,3 millones, 10,6 %) y disponibilidades de monedas del BCRA de 87,8 a 218,5 millones de unidades; p. 63, la moneda de $0,50 tenía un "stock al 30 de diciembre de 2010" que "alcanzó a 40 millones de piezas" (2 millones al 30/12/2009, según el lector); "Durante el año 2010 se dio inicio a los trámites de adquisición de 1.136 millones de cospeles": 110 M de $0,05, 255 M de $0,10, 175 M de $0,25, 146 M de $0,50, 150 M de $1 y 300 M de $2 (desglose según el lector); p. 64, el Tesoro "recibió 372,1 millones de monedas entregadas por la Casa de Moneda de Argentina" y 102,6 millones de "proveedores externos" (sin nombrarlos ni desglosar por valor). Usada también en serie 32.
 - Verificación 2026-12-26 (serie 32, investigación 2; auditor, offset 200.000, por resumen): confirma 40 M al 30/12/2010, 2 M al 30/12/2009, 1.136 M de cospeles con 146 M de $0,50, 372,1 M + 102,6 M recibidas y 6.649,3 M en circulación.
+- Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1, caracteres 300.000–400.000, por resumen): en ese tramo, nada de monedas, cospeles ni proveedores; el destino de los 146 millones de cospeles de $0,50 sigue sin aparecer.
 
 ### F-0965
 - Título: Informe al Congreso de la Nación 2011
@@ -10311,6 +10320,7 @@ Formato de cada entrada:
 - Cita clave: Sin cantidades, proveedores ni la denominación de $0,05 en el tramo leído. Constancia parcial.
 - Usada en: serie 29
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de la ronda 2, caracteres 200.000–300.000, por resumen): p. 66, el Tesoro "recibió 152,4 millones de monedas entregadas por la Casa de Moneda de Argentina"; p. 65, "se adjudicó la compra de 300 millones de cospeles para acuñar monedas de $2" y un stock de 182 millones de piezas (denominación no aclarada en la cita); sin compras de $0,50 ni proveedores extranjeros nombrados en el tramo. Usada también en serie 32.
+- Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1, tramos 215.000–400.000, por resumen): p. 63: 6.989,7 millones de monedas en circulación al 30/12/2011 (+5,1 %); p. 64: stock de monedas del BCRA de 182 millones (218,5 un año antes) y "Las monedas de $0,25; $0,50 y $1 acompañaron" (en bloque, sin cifras propias); 300 millones de cospeles adjudicados para el $2; p. 65: además de las 152,4 millones de la Casa de Moneda, 67,8 millones de $1 del Bicentenario; pagadas 276,8 millones a entidades. El único proveedor externo nombrado es de billetes (UTE de Casa de Moneda y Casa da Moeda do Brasil).
 
 ### F-0966
 - Título: "La moneda de 1994 por la que pagan 500 mil" (título según la URL)
@@ -10987,6 +10997,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-25 (serie 31, revisión; agente de nivel 1, caracteres 0–100.000 y 370.000–470.000 de 588.475, por resumen)
 - Cita clave: p. 88: "en las existencias de papel y cospeles para emisión monetaria", sin denominación. Nada sobre el 25 c en lo leído.
 - Usada en: serie 31
+- Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1 (caracteres 0–100.000 y 300.000–400.000), agente de la ronda 2 y sesión principal (220.000–320.000), por resumen): p. 70: "Durante el año 2012 se adjudicó la compra de 800 millones de cospeles para acuñar monedas de $0,25, $0,5 y $1", sin adjudicatario ni reparto por valor; p. 69: la circulación de monedas creció menos por el servicio de acuñación contratado a la Casa de Moneda y "la compra de monedas terminadas a proveedores del exterior" (sin nombres); Cuadro VI.3 (sin desglose por valor): circulación de 6.649,3, 6.989,7 y 7.402,0 millones de monedas a dic-10, dic-11 y dic-12 y disponibilidades del BCRA de 218,5, 182,0 y 151,7 millones; stock de la moneda de $2, 69,3 millones; p. 71: el Tesoro recibió 477,3 millones de monedas de la Casa de Moneda y pagó 409,1 millones a los bancos. Chile figura solo por billetes de $2 (p. 70). Usada también en serie 32.
 
 ### F-1031
 - Título: Titulares de notas virales sobre el 25 c de 1994 (solo títulos en el buscador, sin leer)
@@ -11128,4 +11139,14 @@ Formato de cada entrada:
 - Nivel: 4 (catálogo colaborativo; solo pista)
 - Consultada: 2026-12-26 (serie 32, investigación 2; agente de nivel 4, por resumen)
 - Cita clave: ceca "Santiago de Chile", tirada 290.000.000, "Letras delgadas", 5,80 g, 25,20 mm, común; lista además 1993, 1994, 2009 y 2010.
+- Usada en: serie 32
+
+### F-1045
+- Título: Expediente de la Presidencia de Chile con el oficio del director de la Casa de Moneda de Chile, Juan Hernández Jara, y recortes de prensa sobre el conflicto con Armat S.A. (acuse de recibo de Presidencia n.º 92/17738, 12/08/1992), documento 106-14-10
+- Autor / institución: Archivo Patrimonial de la Universidad Alberto Hurtado (Santiago de Chile), fondo institucional; recortes de El Mercurio (30/07/1992), La Nación de Chile (28/07/1992) y otros diarios sin cabecera legible
+- URL: https://archivopatrimonial.uahurtado.cl/uploads/r/archivo-institucional-universidad-alberto-hurtado/6/1/f/61f5ae74cb8b7776ea8160d6e73395c7ad35fd794ee59aa4f6f91c1666660b5d/106-14-10.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (expediente oficial chileno; las cifras son de los recortes de prensa, nivel 2)
+- Consultada: 2026-12-26 (serie 32, revisión; agente de la ronda 2 (dos lecturas) y sesión principal, por resumen; OCR dañado, sin números de página del PDF)
+- Cita clave: El Mercurio, 30/07/1992, "Chile Exporta Monedas A Argentina y Paraguay": "más de 200 millones de monedas para el nuevo peso argentino que ya fueron entregadas"; nueva partida para el "Banco Central de la República de Argentina" por US$ 8,5 millones. Otro recorte sin cabecera ("Casa de Moneda Logró Contrato De US$ 8.5 Millones en Argentina"): el contrato "implica 200 millones de monedas del nuevo peso argentino"; 250 millones de piezas acuñadas el año anterior y 400 millones más previstas para 1992. La Nación (28/07/1992): pedidos de Argentina, Paraguay, España y Uruguay "cubiertos en conjunto" con Armat. Sin denominaciones.
 - Usada en: serie 32
