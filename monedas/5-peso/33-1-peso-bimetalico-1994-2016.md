@@ -14,7 +14,7 @@ ultima_actualizacion: "2026-12-26"
 # 1 peso bimetálico (1994–2016)
 
 ## Resumen
-La moneda de 1 peso de dos metales, con núcleo dorado y anillo plateado, salió a la calle el 1 de septiembre de 1994, en plena convertibilidad, y reproduce en sus dos caras la primera moneda patria de 1813: el escudo con "EN UNION Y LIBERTAD" de un lado y el sol de 32 rayos con "PROVINCIAS DEL RIO DE LA PLATA" del otro. Su primera producción se encargó afuera (Corea, Francia e Inglaterra, según un boletín numismático), y de la partida inglesa de 1995 salió el error más conocido del peso moderno, la leyenda "PROVINGIAS". Hubo una segunda etapa de acuñación entre 2006 y 2016, con cecas de México, Italia y la Argentina. No hay tiradas oficiales por año: las cifras por año solo están, por ahora, en catálogos. La línea "Árboles" la reemplazó desde fines de 2017 con un peso de acero, pero el bimetálico sigue en el texto ordenado del BCRA, sin norma de retiro conocida.
+La moneda de 1 peso de dos metales, con núcleo dorado y anillo plateado, salió a la calle el 1 de septiembre de 1994, en plena convertibilidad, y reproduce en sus dos caras la primera moneda patria de 1813: el escudo con "EN UNION Y LIBERTAD" de un lado y el sol de 32 rayos con "PROVINCIAS DEL RIO DE LA PLATA" del otro. Su primera producción se encargó afuera (Corea, Francia e Inglaterra, según un boletín numismático), y de la partida inglesa de 1995 salió un error muy difundido del peso moderno, la leyenda "PROVINGIAS". Hubo una segunda etapa de acuñación entre 2006 y 2016, con cecas de México, Italia y la Argentina. No hay tiradas oficiales por año: las cifras por año solo están, por ahora, en catálogos. La línea "Árboles" la reemplazó desde fines de 2017 con un peso de acero, pero el bimetálico sigue en el texto ordenado del BCRA, sin norma de retiro conocida.
 
 ---
 
@@ -29,6 +29,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Texto ordenado "Circulación monetaria" vigente (t-cirmo3, hoja de la "A" 8132, vigencia 14/11/2024): la pieza bimetálica de $1 figura con anillo Cu/Ni 75/25 plateado, núcleo Cu/Al/Ni 92/6/2 dorado, 6,35 g, 23 mm, canto liso; "La pieza de $ 1 reproduce la primera moneda histórica" [F-0489] · confirmado (agente de nivel 1, primeros 100.000 de 248.699 caracteres, por resumen).
 - Versión archivada del texto ordenado (v-cirmo3_22-08-04, ordenada al 29/04/2022): la misma fila ("Anillo: Cu/Ni 75/25 Núcleo: Cu/Al/Ni 92/6/2 … 6,35 23,00 Liso") [F-0787] · confirmado (agente, por resumen).
 - Comunicación "A" 7572 (05/08/2022), tabla 1.3.1, p. 15: la bimetálica de $1 sigue con los mismos datos y canto liso, junto a la otra pieza de $1, de acero electrodepositado con cobre, rojiza, 4,30 g, 20 mm, canto liso (la del jacarandá, serie 35) [F-0925] · confirmado (lectura de la sesión principal, por resumen). La p. 16 describe el $1 que reproduce la primera moneda histórica ("EN UNION Y LIBERTAD-1813") y el $1 de la familia Árboles [F-0925] · confirmado.
+- Línea de monedas del peso: la página de monedas vigentes fecha el 10 c el 01/01/1992, el 1 c y el 50 c el 10/04/1992 y el $1 el 01/09/1994 [F-0907] · confirmado.
 - Ninguna norma leída da una segunda aleación o un segundo tamaño del $1 bimetálico de circulación (constancia: "A" 7572, t-cirmo3, v-cirmo3, ficha oficial).
 - Retiro: no se encontró comunicación de retiro ni desmonetización de la moneda; la "A" 7572 no trae cese (en los primeros 100.000 de 125.569 caracteres) [F-0925] · confirmado (constancia). La página de vigencia la sigue listando [F-0907] · confirmado.
 - Lo que sí se retiró fue el **billete** de $1: "A partir del 1.9.95 se retiraron de la circulación los billetes de $ 1", y desde el 01/04/1996 su canje quedó solo en el BCRA [F-0787] · confirmado (por resumen del agente).
@@ -39,7 +40,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - La moneda nació en la convertibilidad, con 1 peso = 10.000 australes desde 1992 [F-0843]; a un año de la moneda, el BCRA retiró el billete de $1 (1/9/1995) [F-0787] · confirmado. Supuesto: la moneda vino a reemplazar al billete de $1; se apoya en la secuencia de fechas (moneda el 1/9/1994, retiro del billete el 1/9/1995) [F-0919, F-0787].
 - Informe al Congreso 2007: al 31/12/2007 la circulación de monedas sumaba $1.091,7 millones; las piezas crecieron un 11,1 % (465,3 millones de unidades) hasta unos 4.664,2 millones; se recibieron del proveedor 422 millones de monedas y hubo 36 entregas de cospeles bajo control de calidad (pp. 60–61), sin desglose del $1 [F-0944] · confirmado (agente de la ronda 2, por resumen; sin dato propio del $1).
 - Informe al Congreso 2008: el BCRA abasteció a los bancos con 429 millones de monedas y controló 69 entregas de cospeles (p. 58), sin dato del $1 en el tramo leído [F-0945] · confirmado (para lo leído). Escasez de monedas de 2007–2008: ver `temas/escasez-de-monedas-2007-2008.md`.
-- El Cronista, 08/11/2012 (Julián Guarino): según el BCRA, en doce meses se sumaron 43 millones de monedas de $1, que eran el 16 % de las monedas en circulación; el BCRA atribuía la falta de monedas al atesoramiento por el uso de la tarjeta SUBE y no comentó la fundición; un analista de una casa de cambio pronosticó que "las próximas monedas serán las de 1 y 2 pesos" en fundirse [F-0911] · probable (prensa; la fundición del $1 es un pronóstico, no un hecho). El "seis veces el valor nominal" del título se refiere al 1 centavo [F-0911].
+- El Cronista, 08/11/2012 (Julián Guarino): según el BCRA, en doce meses se sumaron 43 millones de monedas de $1, que eran el 16 % de las monedas en circulación; el BCRA atribuía la falta de monedas al atesoramiento por el uso de la tarjeta SUBE y no comentó la fundición; un analista pronosticó que "las próximas monedas serán las de 1 y 2 pesos" en fundirse [F-0911] · probable (prensa; la fundición del $1 es un pronóstico, no un hecho). El "seis veces el valor nominal" del título se refiere al 1 centavo [F-0911].
 - Infobae, 17/05/2020: la nota sobre el costo del $1 trata la moneda nueva de acero, no la bimetálica; según el lector, las de $1 y $2 con cobre y níquel se reemplazaron por su costo, y había 1.874,1 millones de monedas de $1 en circulación, sin separar bimetálicas y de acero [F-0977] · probable (por resumen).
 - El Cronista, 23/09/2021: cita al BCRA con unos 1.963,9 millones de monedas de $1 en circulación (sin separar tipos) [F-1230] · a confirmar (cifra atribuida, sin la estadística leída).
 
@@ -62,14 +63,16 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Diámetro del núcleo | 17 mm | F-0914 (tipo común); F-0925 (lo da para las conmemorativas de $1 de circulación) | probable |
 | Espesor | 2,2 mm | F-1227, F-0914 | confirmado |
 | Canto | liso (BCRA); estriado (boletín de la ANUMLP) | F-0925, F-0489, F-0787 / F-0922 | confirmado liso por las normas; ver Discrepancias |
-| Eje | no se encontró en fuentes; un catálogo da alineación medalla para 1994–1995 y moneda para 1996 | F-1229 (pista) | a confirmar |
+| Eje | no se encontró en fuentes; Numista da alineación medalla para todo el tipo [F-1228]; Foronum, medalla para 1994–1995 y moneda para 1996 [F-1229] | F-1228, F-1229 (pista) | a confirmar |
 | Ceca | 1994–1996: Corea, Francia e Inglaterra; 2006–2016: México, Italia y Argentina | F-0922 | probable |
 | Grabador | no se encontró | — | — |
+
+- La ficha del BCRA la presenta, junto con la de $2, como una de las dos únicas monedas de la línea hechas con dos metales [F-1227] · confirmado.
 
 ## Acuñación y tiradas
 No hay tiradas oficiales por año. Las cifras por ceca de 1994–1996 vienen de un boletín numismático y las cifras por año, solo de catálogos.
 
-Boletín "Correo de las Diagonales", Ed. Especial n.º 1 (ANUMLP, 2020), pp. 7–9 según el lector [F-0922] · probable (dos lecturas coincidentes por resumen; cifras "aproximadas" y sin desglose por año; el boletín no da fuente propia):
+Boletín "Correo de las Diagonales", Ed. Especial n.º 1 (ANUMLP, 2020), pp. 7–9 según el lector [F-0922] · cecas: probable; cantidades: a confirmar (una sola publicación sin fuente propia, que para tiradas es pista porque puede compartir origen con los catálogos; dos lecturas por resumen; cifras "aproximadas" y sin desglose por año):
 
 | Años | Ceca | Cantidad |
 |---|---|---|
@@ -117,7 +120,7 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 - Primer año, ceca de Corea según el catálogo (75 M) [F-1228, F-1229] · a confirmar. Emisión el 1/9/1994 [F-0919, F-1227] · confirmado.
 - Ensayos bimetálicos "pattern" de 1994 vendidos por Heritage (ver Variantes) [F-1232, F-1233].
 ### 1995
-- Año de tres cecas según catálogos: Corea ("A"), Royal Mint ("B") y una tercera ("C", 90 M, con escudo más chico) [F-1228]; el boletín asigna 90 M a Francia [F-0922] · probable (Francia como tercera ceca); a confirmar (que "C" sea Francia: es un cálculo de coincidencia).
+- Año de tres cecas según catálogos: Corea ("A"), Royal Mint ("B") y una tercera ("C", 90 M, con escudo más chico) [F-1228]; el boletín da 90 M a Francia entre las cecas de 1994–1996 [F-0922] · a confirmar (que "C" sea Francia es un cálculo de coincidencia).
 - Tres tipos de 1995 "con distintas tipografías y tamaño del escudo" según el catálogo [F-1228]; fecha chica y fecha grande según un usuario del foro de Numista [F-1231] · a confirmar.
 - Error PROVINGIAS en la partida inglesa (ver Variantes).
 - Ensayo en oro de la South African Mint fechado "UN PESO 1995" en el museo del BCRA (ver Variantes) [F-0231].
@@ -137,13 +140,12 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 | Sol en sobrerrelieve / bajorrelieve | relieve del sol del reverso | sitio de coleccionista [F-0914] | a confirmar |
 | Tipografía y sol "raros" (1995) | pieza de peso y diámetro correctos, letras distintas | foro de Numista, sin conclusión [F-1231] | a revisar |
 | "Huevo frito" (2010 "E") | comentario de un usuario sobre un error de esa fecha, sin descripción | catálogo (comentario) [F-1228] | a confirmar |
-| Ensayo bimetálico 1994 (Krupp-VDM) | "pattern specimen", núcleo de bronce de aluminio y anillo de cuproníquel; Heritage lo atribuye a Krupp-VDM y cita CJ-118 | Heritage, subasta 65170, lote 99005, 29/10/2023, PCGS SP67 [F-1232] | confirmada (venta); ceca a confirmar |
-| Ensayo bimetálico 1994 (México) | "specimen pattern"; Heritage cita "Mexico City mint, CJ-113.1" | Heritage, subasta 232401, lote 61218, PCGS SP65, USD 63, 04/01/2024 [F-1233] | confirmada (venta); ceca a confirmar |
+| Ensayo bimetálico 1994 (Krupp-VDM) | "pattern specimen", núcleo de bronce de aluminio y anillo de cuproníquel; Heritage lo atribuye a Krupp-VDM y cita CJ-118 | Heritage, subasta 65170, lote 99005, 29/10/2023, PCGS SP67 [F-1232] | probable (venta); ceca a confirmar |
+| Ensayo bimetálico 1994 (México) | "specimen pattern"; Heritage cita "Mexico City mint, CJ-113.1" | Heritage, subasta 232401, lote 61218, PCGS SP65, USD 63, 04/01/2024 [F-1233] | probable (venta); ceca a confirmar |
 | Ensayos 1994 en censo | "1994 Janson 113.1 Essay", 7 piezas MS | NGC [F-0179] | probable |
 | Ensayo en oro 1995 (South African Mint) | proof, 12 g, 23 mm, anverso con armas y 1813, reverso "UN PESO 1995"; obsequio de la ceca sudafricana al museo | inventario del Museo Janson del BCRA [F-0231] | confirmada (pieza de museo) |
 
 - Buscado sin éxito: núcleo descentrado, núcleo faltante o suelto, anillo sin núcleo, núcleo y anillo invertidos, doble acuñación, mulas, letras gruesas y finas, otros cantos (constancia: agentes de niveles 3 y 4).
-- Numisquare lista ensayos de 1994 atribuidos a Sudáfrica, Alemania y Francia, y Colnect una entrada "1 Peso (Prove Trimetalic) 1994" (títulos de resultados, sin leer) · a confirmar (pista; ver Pistas).
 
 ## Falsificaciones conocidas
 - El BCRA juntó 196.715 monedas falsas de $1 para vender como material (pliego modelo, probablemente de 2018) [F-0942] · confirmado (que figuran en el pliego).
@@ -159,8 +161,9 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 
 ## Fabricación
 - Cecas extranjeras en 1994–1996: Corea, Francia e Inglaterra [F-0922] · probable; según catálogo, Daejeon (Corea) y Llantrisant (Royal Mint) [F-1229] · a confirmar.
-- Desde 1994, según el BCRA, las monedas proof numismáticas se encargaron a cecas del Reino Unido, España, Francia y México [F-0600] · probable (no se refiere al tipo común).
+- Desde 1994, según el BCRA, las monedas proof numismáticas se encargaron a cecas del Reino Unido, España, Francia y México [F-0600] · confirmado (no se refiere al tipo común).
 - 2006–2016: México, Italia y Argentina [F-0922] · probable.
+- Un usuario del foro de Numista da Reino Unido, Francia y Corea del Sur para 1994–1996, sin documento [F-1231] · a confirmar.
 - Ensayos de proveedores: Krupp-VDM (Alemania) y la ceca de México según Heritage [F-1232, F-1233] · a confirmar; South African Mint, ensayo en oro de 1995 [F-0231] · confirmado (pieza).
 
 ## La voz de la época (prensa, debates, testimonios)
@@ -177,8 +180,8 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 - La moneda que celebra la primera moneda patria nombra al ensayador de Potosí con una letra: la J de José Antonio de la Sierra [F-1227] · confirmado.
 
 ## Observaciones de mercado
-- Heritage, subasta 232401, lote 61218: ensayo bimetálico de 1994, PCGS SP65, vendido en USD 63 el 04/01/2024 [F-1233] · confirmado.
-- Heritage, subasta 65170, lote 99005, 29/10/2023: ensayo bimetálico de 1994, PCGS SP67 (precio con sesión iniciada) [F-1232] · confirmado (venta).
+- Heritage, subasta 232401, lote 61218: ensayo bimetálico de 1994, PCGS SP65, vendido en USD 63 el 04/01/2024 [F-1233] · probable.
+- Heritage, subasta 65170, lote 99005, 29/10/2023: ensayo bimetálico de 1994, PCGS SP67 (precio con sesión iniciada) [F-1232] · probable.
 - Censo NGC (copia sin fecha): 1994 ensayo 7 piezas; 1995A, 1995B "Provincias", 1995B "Provingias" y 1995C, 1 cada una; 2010, 1; 2013, 1; 2016, 25 [F-0179] · probable (por resumen).
 - PROVINGIAS, 2021: precios pedidos (ver La voz de la época) [F-1237] · probable.
 
@@ -225,9 +228,7 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 
 ## 1. Antes de la moneda
 
-Cuando nació la moneda de 1 peso de dos metales, el peso tenía menos de tres años. El Decreto 2128 de 1991 había puesto en vigencia la nueva unidad desde el 1 de enero de 1992, a razón de 10.000 australes por peso [F-0843, F-0907]. Con la convertibilidad, la unidad dejó de ser una cifra abstracta que la inflación se comía mes a mes y pasó a ser una suma concreta, con poder de compra estable. Hasta 1994 esa unidad circulaba solamente como billete: la línea de monedas del peso había empezado en 1992 con valores fraccionarios, de 1 a 50 centavos (ver series 28 a 32).
-
-Un billete de bajo valor se gasta rápido y cuesta reponerlo; una moneda dura años. La historia que sigue muestra que el Banco Central tomó ese camino con el peso: primero puso en la calle la moneda y, un año después, sacó de circulación el billete.
+Cuando nació la moneda de 1 peso de dos metales, el peso tenía menos de tres años. El Decreto 2128 de 1991 había puesto en vigencia la nueva unidad desde el 1 de enero de 1992, a razón de 10.000 australes por peso [F-0843, F-0907]. La línea de monedas del peso había empezado en 1992 con valores fraccionarios: la página oficial de monedas vigentes fecha el 10 centavos el 01/01/1992 y el 1 y el 50 centavos el 10/04/1992, y la de 1 peso recién el 01/09/1994 [F-0907] (ver series 28 a 32).
 
 ## 2. El nacimiento
 
@@ -241,29 +242,29 @@ No se encontró prensa de septiembre de 1994 sobre el lanzamiento ni declaracion
 
 ## 3. El diseño
 
-La moneda es un homenaje a otra moneda. Sus dos caras copian, en el núcleo, las dos caras de la primera moneda patria, la de 8 escudos acuñada en Potosí en 1813 por orden de la Asamblea del Año XIII. Según la ficha del BCRA, el núcleo del anverso reproduce el *reverso* de aquella pieza: el escudo con la leyenda "EN UNION Y LIBERTAD", la marca de la ceca de Potosí (las letras P, T y S superpuestas), la letra J del ensayador José Antonio de la Sierra, la indicación "8S" y el año 1813. Alrededor, en el anillo, se leen "REPUBLICA ARGENTINA" y "PRIMERA MONEDA PATRIA" [F-1227]. El núcleo del reverso reproduce el *anverso* de 1813: el Sol de 32 rayos rodeado por "PROVINCIAS DEL RIO DE LA PLATA"; el anillo lleva el valor en letras, el año de acuñación y dos ramas de laurel [F-1227]. Las normas del BCRA lo resumen en una frase: la pieza de $1 "reproduce la primera moneda histórica" [F-0489, F-0925].
+La moneda es un homenaje a otra moneda. Sus dos caras copian, en el núcleo, las dos caras de la primera moneda patria, acuñada en Potosí en 1813 [F-1227]. Según la ficha del BCRA, el núcleo del anverso reproduce el *reverso* de aquella pieza: el escudo con la leyenda "EN UNION Y LIBERTAD", la marca de la ceca de Potosí (las letras P, T y S superpuestas), la letra J del ensayador José Antonio de la Sierra, la indicación "8S" y el año 1813. Alrededor, en el anillo, se leen "REPUBLICA ARGENTINA" y "PRIMERA MONEDA PATRIA" [F-1227]. El núcleo del reverso reproduce el *anverso* de 1813: el Sol de 32 rayos rodeado por "PROVINCIAS DEL RIO DE LA PLATA"; el anillo lleva el valor en letras, el año de acuñación y dos ramas de laurel [F-1227]. Las normas del BCRA lo resumen en una frase: la pieza de $1 "reproduce la primera moneda histórica" [F-0489, F-0925].
 
 Hay un detalle que vale la pena notar: según esa descripción, la moneda de 1994 invierte las caras de su modelo. Lo que en 1813 era el reverso (el escudo) pasa a ser el anverso, y el sol, que era el anverso, queda del lado del valor [F-1227]. El boletín "Correo de las Diagonales" de la Asociación Numismática y Medallística de La Plata (ANUMLP) nombra esas caras como escudo de la Asamblea del Año XIII y Sol Incaico, y discrepa de la descripción del BCRA [F-0922 · probable]; el alcance exacto de esa discrepancia hay que verlo en el boletín, porque la lectura se hizo por resumen.
 
-No se encontró quién diseñó la moneda ni quién abrió sus cuños: ni la ficha oficial, ni los textos ordenados, ni el boletín lo dicen. El único nombre propio que lleva la pieza es el de un hombre de 1813, y apenas como una inicial.
+No se encontró quién diseñó la moneda ni quién abrió sus cuños: ni la ficha oficial, ni los textos ordenados, ni el boletín lo dicen.
 
 ## 4. La fabricación y la acuñación, año por año
 
 ### Una moneda de dos metales
 
-Según el BCRA, el peso es, junto con la moneda de 2 pesos, una de las dos únicas monedas de la línea hechas con dos metales [F-1227]. Tiene un núcleo dorado de cobre, aluminio y níquel (92, 6 y 2 por ciento) encajado en un anillo plateado de cuproníquel (75 de cobre y 25 de níquel); pesa 6,35 gramos, mide 23 milímetros de diámetro y 2,2 de espesor [F-1227, F-0489, F-0925]. El texto ordenado vigente y su versión archivada de 2022 dan el canto liso [F-0489, F-0787], igual que la Comunicación "A" 7572 de 2022 [F-0925]. El boletín de la ANUMLP, en cambio, lo describe estriado [F-0922 · probable]: es una de las discrepancias abiertas de la serie, y por ahora las normas pesan más. El núcleo mide 17 milímetros según un sitio de coleccionista [F-0914 · probable], la misma medida que el BCRA da para las bimetálicas conmemorativas de $1 [F-0925].
+Según el BCRA, el peso es, junto con la moneda de 2 pesos, una de las dos únicas monedas de la línea hechas con dos metales [F-1227]. Tiene un núcleo dorado de cobre, aluminio y níquel (92, 6 y 2 por ciento) encajado en un anillo plateado de cuproníquel (75 de cobre y 25 de níquel); pesa 6,35 gramos, mide 23 milímetros de diámetro y 2,2 de espesor [F-1227, F-0489, F-0925]. El texto ordenado vigente y su versión archivada de 2022 dan el canto liso [F-0489, F-0787], igual que la Comunicación "A" 7572 de 2022 [F-0925]. El boletín de la ANUMLP, en cambio, lo describe estriado [F-0922 · a confirmar]: es una de las discrepancias abiertas de la serie, y por ahora las normas pesan más. El núcleo mide 17 milímetros según un sitio de coleccionista [F-0914 · probable], la misma medida que el BCRA da para las bimetálicas conmemorativas de $1 [F-0925].
 
 Ninguna norma leída registra una segunda aleación ni un segundo tamaño: la ficha técnica que el BCRA publica hoy es la misma de las tablas de 2022 y 2024 [F-0925, F-0489, F-0787].
 
 ### 1994–1996: una moneda hecha afuera
 
-No existen tiradas oficiales por año. Lo más cercano es el boletín de la ANUMLP de 2020, que reparte la primera producción entre tres cecas extranjeras: unas 290 millones de piezas en Corea, 90 millones en Francia y 64 millones en Inglaterra, sin desglose por año y con cifras que el propio boletín presenta como aproximadas [F-0922 · probable]. En total, unos 444 millones de monedas en tres años, por cálculo sobre esas cifras. El boletín no dice de dónde las saca.
+No existen tiradas oficiales por año. Lo más cercano es el boletín de la ANUMLP de 2020, que reparte la primera producción entre tres cecas extranjeras: unas 290 millones de piezas en Corea, 90 millones en Francia y 64 millones en Inglaterra, sin desglose por año y con cifras que el propio boletín presenta como aproximadas [F-0922 · a confirmar]. En total, unos 444 millones de monedas en tres años, por cálculo sobre esas cifras. El boletín no dice de dónde las saca, y por eso sus cantidades quedan a confirmar.
 
 Los catálogos colaborativos, que no son fuente pero sirven de pista, dan cifras por año que encajan con el boletín. Según Numista, en 1994 se acuñaron 75 millones en la ceca que marcan "A"; en 1995, 185 millones "A", 14 millones "B" correctas, 56 millones "B" con error y 90 millones "C"; y en 1996, 30 millones "A" [F-1228 · a confirmar]. Foronum identifica la "A" con Daejeon, en Corea, y la "B" con Llantrisant, la sede de la Royal Mint británica [F-1229 · a confirmar]. Las cuentas cierran en dos de las tres cecas: las "A" suman 290 millones, la cifra coreana del boletín, y los 90 millones "C" son la cifra de Francia. La partida inglesa no cierra: el boletín da 64 millones y el catálogo 70 (14 + 56).
 
 > **Supuesto.** La ceca "C" de los catálogos sería la francesa. Se apoya en la coincidencia de los 90 millones del catálogo [F-1228] con los 90 millones que el boletín atribuye a Francia [F-0922]. Para confirmarlo haría falta un documento de la Monnaie de Paris o del BCRA.
 
-1995 fue el año de mayor producción y el más complicado. Tres cecas acuñaron la misma moneda y, como era de esperar, no salieron iguales: Numista distingue tres tipos de 1995 con distintas tipografías y tamaño del escudo, y dice que la "C" lleva el escudo más chico [F-1228 · a confirmar]. Un usuario del foro de Numista agrega que 1995 tiene fecha chica y fecha grande, y que la marca A o C las distingue [F-1231 · a confirmar]. Ese mismo hilo recuerda, sin documento, que las monedas de 1994–1996 se hicieron en el Reino Unido, Francia y Corea del Sur [F-1231 · a confirmar].
+Según las cifras de catálogo, 1995 fue el año de mayor producción, con tres cecas [F-1228 · a confirmar]. Numista distingue tres tipos de 1995 con distintas tipografías y tamaño del escudo, y dice que la "C" lleva el escudo más chico [F-1228 · a confirmar]. Un usuario del foro de Numista agrega que 1995 tiene fecha chica y fecha grande, y que la marca A o C las distingue [F-1231 · a confirmar]. Ese mismo hilo recuerda, sin documento, que las monedas de 1994–1996 se hicieron en el Reino Unido, Francia y Corea del Sur [F-1231 · a confirmar].
 
 Para 1996, los catálogos solo dan la ceca coreana, con 30 millones [F-1228, F-1229 · a confirmar], y Foronum la registra con alineación "moneda" (las caras invertidas una respecto de la otra al girar la pieza sobre su eje vertical), frente a la alineación "medalla" de 1994 y 1995 [F-1229 · a confirmar]. Puede ser una variante real o un error del catálogo.
 
@@ -273,17 +274,17 @@ Entre 1997 y 2005 los catálogos no registran piezas comunes. El boletín de la 
 
 ### Los ensayos: Alemania, México, Sudáfrica
 
-Del tiempo del lanzamiento quedan pruebas de distintos proveedores. Heritage vendió en 2023 y 2024 ensayos bimetálicos fechados 1994, con acabado *specimen* (una terminación cuidada, pensada para mostrar): uno graduado SP67 por PCGS, que la casa atribuye a Krupp-VDM, el fabricante alemán de cospeles, y cataloga como Janson 118 [F-1232]; y otro SP65, vendido en 63 dólares el 4 de enero de 2024, que atribuye a la ceca de la Ciudad de México y cataloga como Janson 113.1 [F-1233]. Las atribuciones de ceca son de la casa de subastas y quedan a confirmar; los dos lotes pueden ser ensayos distintos. El censo de NGC registra siete ensayos "1994 Janson 113.1 Essay" en grados de moneda sin circular [F-0179 · probable].
+Del tiempo del lanzamiento quedan pruebas de distintos proveedores. Heritage vendió en 2023 y 2024 ensayos bimetálicos fechados 1994, con acabado *specimen* (una terminación cuidada, pensada para mostrar): uno graduado SP67 por PCGS, que la casa atribuye a Krupp-VDM, el fabricante alemán de cospeles, y cataloga como Janson 118 [F-1232 · probable]; y otro SP65, vendido en 63 dólares el 4 de enero de 2024, que atribuye a la ceca de la Ciudad de México y cataloga como Janson 113.1 [F-1233 · probable]. Las atribuciones de ceca son de la casa de subastas y quedan a confirmar; los dos lotes pueden ser ensayos distintos. El censo de NGC registra siete ensayos "1994 Janson 113.1 Essay" en grados de moneda sin circular [F-0179 · probable].
 
-El ensayo más vistoso está en el museo del propio BCRA. Su inventario de ensayos registra una pieza en oro, con acabado *proof* (espejado), de 12 gramos y 23 milímetros, con las armas y 1813 en el anverso y "UN PESO 1995" en el reverso, obsequio de la South African Mint como ensayo de la línea peso convertible [F-0231]. La pieza prueba que la ceca sudafricana mostró su trabajo; no prueba que haya acuñado monedas para circular.
+El ensayo más vistoso está en el museo del propio BCRA. Su inventario de ensayos registra una pieza en oro, con acabado *proof* (espejado), de 12 gramos y 23 milímetros, con las armas y 1813 en el anverso y "UN PESO 1995" en el reverso, obsequio de la South African Mint como ensayo de la línea peso convertible [F-0231]. La pieza prueba que la ceca sudafricana mostró su trabajo; no prueba que haya acuñado monedas para circular. Según una publicación del BCRA, desde 1994 las monedas *proof* para coleccionistas se encargaron a cecas del Reino Unido, España, Francia y México [F-0600], un dato que no se refiere al tipo común.
 
 ### 2006–2016: la segunda etapa
 
-Después de una década en la que los catálogos no registran piezas comunes nuevas, la acuñación volvió en 2006 [F-1228 · a confirmar]. El boletín de la ANUMLP da como fechas de esta etapa 2006, 2007, 2008, 2009, 2010 y 2016, con cecas en México, Italia y la Argentina, sin cantidades [F-0922 · probable]. Foronum asigna 2006, 2007, 2008, 2009 y 2016 a Buenos Aires, una segunda partida de 2009 a la Ciudad de México ("D") y la de 2010 a Roma ("E") [F-1229 · a confirmar]. Las cifras de catálogo son 30 millones en 2006, 33 en 2007, 68,9 en 2008 (Foronum dice 89,6), 51 millones de Buenos Aires y 141 de México en 2009, 162 de Roma en 2010 y 125 millones en 2016 [F-1228, F-1229 · a confirmar].
+Después de una década en la que los catálogos no registran piezas comunes nuevas, la acuñación volvió en 2006 [F-0922 · probable]. El boletín de la ANUMLP da como fechas de esta etapa 2006, 2007, 2008, 2009, 2010 y 2016, con cecas en México, Italia y la Argentina, sin cantidades [F-0922 · probable]. Foronum asigna 2006, 2007, 2008, 2009 y 2016 a Buenos Aires, una segunda partida de 2009 a la Ciudad de México ("D") y la de 2010 a Roma ("E") [F-1229 · a confirmar]. Las cifras de catálogo son 30 millones en 2006, 33 en 2007, 68,9 en 2008 (Foronum dice 89,6), 51 millones de Buenos Aires y 141 de México en 2009, 162 de Roma en 2010 y 125 millones en 2016 [F-1228, F-1229 · a confirmar].
 
-Esos años coinciden con la escasez de monedas de 2007–2008 (ver `temas/escasez-de-monedas-2007-2008.md`). Los informes del BCRA al Congreso de esos años hablan de monedas en general y nunca separan el peso: en 2007 la circulación de monedas sumaba 1.091,7 millones de pesos, el número de piezas creció un 11,1 % y se recibieron del proveedor 422 millones de monedas [F-0944]; en 2008 el Banco abasteció a los bancos con 429 millones de monedas y controló 69 entregas de cospeles [F-0945]. La Resolución 142/2008 del Ministerio de Economía aprobó para la Casa de Moneda un plan de 650 millones de monedas en 2008, también sin desglose por valor [F-0941].
+Esos años coinciden con la escasez de monedas de 2007–2008 (ver `temas/escasez-de-monedas-2007-2008.md`). Los informes del BCRA al Congreso de esos años hablan de monedas en general y nunca separan el peso: en 2007 la circulación de monedas sumaba 1.091,7 millones de pesos, el número de piezas creció un 11,1 %, hasta unos 4.664,2 millones, y se recibieron del proveedor 422 millones de monedas [F-0944]; en 2008 el Banco abasteció a los bancos con 429 millones de monedas y controló 69 entregas de cospeles [F-0945]. La Resolución 142/2008 del Ministerio de Economía aprobó para la Casa de Moneda un plan de 650 millones de monedas en 2008, también sin desglose por valor [F-0941].
 
-Para los años siguientes hay compras, pero no reparto. En 2012 el BCRA adjudicó 800 millones de cospeles para monedas de 25 y 50 centavos y de 1 peso [F-1030], y en agosto de 2013 firmó con la Casa de Moneda un contrato por 800 millones de monedas de 25 y 50 centavos, 1 y 2 pesos [F-1004]. La memoria 2013 de la Casa de Moneda de Chile, que había vendido centavos a la Argentina, no menciona pesos: en lo leído, solo billetes de 2 pesos [F-1235].
+Para los años siguientes hay compras, pero no reparto. En 2012 el BCRA adjudicó 800 millones de cospeles para monedas de 25 y 50 centavos y de 1 peso [F-1030], y en agosto de 2013 firmó con la Casa de Moneda un contrato por 800 millones de monedas de 25 y 50 centavos, 1 y 2 pesos [F-1004]. La memoria 2013 de la Casa de Moneda de Chile no menciona pesos: en lo leído, solo billetes de 2 pesos [F-1235].
 
 > **Supuesto.** Los cospeles de 2012 o el contrato de 2013 [F-1030, F-1004] podrían haber alimentado los pesos fechados 2016. Se apoya solo en que son las únicas compras con el $1 conocidas antes de esa fecha. Hacen falta los informes al Congreso de 2014 a 2016 leídos con ese foco.
 
@@ -291,29 +292,29 @@ El censo de NGC registra una pieza fechada 2013 [F-0179 · probable], pero el bo
 
 ## 5. La moneda en la calle
 
-En noviembre de 2012, en plena falta de monedas, El Cronista informaba, con datos del BCRA, que en doce meses se habían sumado 43 millones de monedas de 1 peso, el 16 % de todas las que circulaban; el BCRA atribuía la escasez a que la gente las guardaba por el uso de la tarjeta SUBE y no quiso hablar de fundición, mientras un analista de una casa de cambio pronosticaba que "las próximas monedas serán las de 1 y 2 pesos" en ir al crisol [F-0911 · probable]. Era un pronóstico, no un hecho: ninguna fuente leída documenta fundiciones del peso bimetálico.
+En noviembre de 2012, en plena falta de monedas, El Cronista informaba, con datos del BCRA, que en doce meses se habían sumado 43 millones de monedas de 1 peso, el 16 % de todas las que circulaban; el BCRA atribuía la escasez a que la gente las guardaba por el uso de la tarjeta SUBE y no quiso hablar de fundición, mientras un analista pronosticaba que "las próximas monedas serán las de 1 y 2 pesos" en ir al crisol [F-0911 · probable]. Era un pronóstico, no un hecho: ninguna fuente leída documenta fundiciones del peso bimetálico.
 
 Mucho después, en 2020, Infobae contaba 1.874,1 millones de monedas de 1 peso en circulación, sumando bimetálicas y de acero [F-0977 · probable], y en 2021 El Cronista citaba al BCRA con unos 1.963,9 millones [F-1230 · a confirmar].
 
-Con la moneda llegaron los falsificadores. En 2018, un lector de Diario de Cuyo se quejaba de que las monedas falsas de un peso eran "las que más circulan" y de que se las daban de vuelto [F-1238 · a confirmar]. En un foro internacional, un usuario que dice vivir en la Argentina afirmaba en 2020 tener muchas piezas de 1 peso de los noventa que creía falsas, mientras otro lo dudaba: le parecía inconcebible que alguien se tomara el trabajo de falsificar una moneda de tan poco valor [F-1231 · a confirmar]. El BCRA zanjó la duda con un número: en un pliego para vender material, probablemente de 2018, ofrecía 196.715 monedas falsas de 1 peso, en dos tambores, de metales varios [F-0942].
+De la moneda de 1 peso hay noticias de falsificaciones. En 2018, un lector de Diario de Cuyo se quejaba de que las monedas falsas de un peso eran "las que más circulan" y de que se las daban de vuelto [F-1238 · a confirmar]. En un foro internacional, un usuario que dice vivir en la Argentina afirmaba en 2020 tener muchas piezas de 1 peso de los noventa que creía falsas, mientras otro lo dudaba: le parecía inconcebible que alguien se tomara el trabajo de falsificar una moneda de tan poco valor [F-1231 · a confirmar]. El BCRA, por su parte, registra falsas de 1 peso: un pliego para vender material, probablemente de 2018, incluye 196.715, en dos tambores, de metales varios, sin años ni tipos [F-0942].
 
 ## 6. El destino
 
-El peso bimetálico nunca fue retirado formalmente. La Comunicación "A" 7572, de agosto de 2022, lo mantiene en la tabla de monedas en circulación, sin fecha de cese [F-0925], y la página de monedas vigentes lo sigue listando [F-0907]. Lo que lo sacó del bolsillo fue el reemplazo: el 22 de diciembre de 2017 la Comunicación "A" 6400 emitió el peso de acero con el jacarandá, primera pieza de la familia "Árboles de la República Argentina" [F-0956], y desde entonces la tabla del BCRA muestra dos monedas de 1 peso, la bimetálica y una rojiza de acero recubierto de cobre, de 4,30 gramos y 20 milímetros [F-0925]. Según Infobae, las de 1 y 2 pesos con cobre y níquel se reemplazaron por su costo [F-0977 · probable].
+No se encontró ninguna norma que haya retirado el peso bimetálico. La Comunicación "A" 7572, de agosto de 2022, lo mantiene en la tabla de monedas en circulación, sin fecha de cese [F-0925], y la página de monedas vigentes lo sigue listando [F-0907]. Lo que sí hubo fue un reemplazo: el 22 de diciembre de 2017 la Comunicación "A" 6400 emitió el peso de acero con el jacarandá, primera pieza de la familia "Árboles de la República Argentina" [F-0956], y desde entonces la tabla del BCRA muestra dos monedas de 1 peso, la bimetálica y una rojiza de acero recubierto de cobre, de 4,30 gramos y 20 milímetros [F-0925]. Según Infobae, las de 1 y 2 pesos con cobre y níquel se reemplazaron por su costo [F-0977 · probable].
 
 En agosto de 2017, MercoPress informó que la Royal Mint proveería a la Argentina 150 millones de cospeles de 1 peso, porque en el país no había quien los fabricara [F-1234 · probable].
 
 > **Supuesto.** Esos 150 millones de cospeles [F-1234] eran para el peso nuevo de acero, no para el bimetálico. Se apoya en la fecha (el jacarandá se emitió cuatro meses después [F-0956]) y en que ninguna fuente registra bimetálicos fechados 2017. La nota no describe la moneda.
 
-Parte de lo que volvió al Banco Central terminó como chatarra. El pliego de venta de material del BCRA incluye 689.496 piezas de 1 peso bimetálicas deterioradas o deformadas, en siete tambores, cifra que el anexo del mismo pliego da como 698.496 [F-0942]; el documento es un modelo sin completar, con un número de expediente terminado en "/18", y su año y la diferencia interna quedan a confirmar.
+Parte de lo que volvió al Banco Central figura para vender como material. El pliego de venta de material del BCRA incluye 689.496 piezas de 1 peso bimetálicas deterioradas o deformadas, en siete tambores, cifra que el anexo del mismo pliego da como 698.496 [F-0942]; el documento es un modelo sin completar, con un número de expediente terminado en "/18", y su año y la diferencia interna quedan a confirmar.
 
 ## 7. La vida posterior
 
-La pieza más valiosa vinculada a esta moneda no circuló nunca: el ensayo en oro de la South African Mint que guarda el museo del BCRA [F-0231]. Fuera de eso, el peso bimetálico no tiene, en lo investigado, tesoros, lotes guardados ni ventas oficiales: su vida posterior es la de una moneda común que se fue quedando en los cajones a medida que la inflación le quitaba valor.
+En el museo del BCRA se guarda el ensayo en oro de la South African Mint de 1995, que no circuló [F-0231]. Además, el pliego del BCRA incluye piezas deterioradas y falsas para vender como material [F-0942]; no se sabe si la venta se hizo. No se encontraron tesoros, lotes guardados, sets o carteras oficiales del tipo común ni colecciones célebres; la prensa de 2021 registra, eso sí, un blíster comercial de diez piezas con error [F-1237 · probable].
 
 ## 8. La moneda hoy
 
-En el mercado, el peso común casi no tiene registro. El censo de la graduadora estadounidense NGC muestra apenas una pieza de cada variedad de 1995 (A, B correcta, B con error y C), una de 2010, una de 2013 y 25 de 2016 [F-0179 · probable]. Los ensayos de 1994 se venden en dólares de dos cifras: 63 dólares el SP65 de 2024 [F-1233].
+En el mercado, el peso común casi no tiene registro. El censo de la graduadora estadounidense NGC muestra apenas una pieza de cada variedad de 1995 (A, B correcta, B con error y C), una de 2010, una de 2013 y 25 de 2016 [F-0179 · probable]. De los ensayos de 1994 se conoce un precio: 63 dólares por el SP65 vendido en 2024 [F-1233 · probable].
 
 Por catálogo, la fecha de menor cifra es la 1995 inglesa correcta, con 14 millones [F-1228 · a confirmar]. No hay datos de supervivencia por fecha ni estudios de rareza.
 
@@ -321,13 +322,13 @@ Por catálogo, la fecha de menor cifra es la 1995 inglesa correcta, con 14 millo
 
 ### PROVINGIAS
 
-El error más famoso del peso moderno está en el reverso: en la partida inglesa de 1995, la leyenda del núcleo dice "PROVINGIAS DEL RIO DE LA PLATA", con una G en lugar de la C [F-1230, F-1237 · probable]. El censo de NGC lo registra como variedad propia, "1995B Provingias", junto a la "1995B Provincias" correcta [F-0179 · probable].
+Un error muy difundido del peso moderno está en el reverso: en la partida inglesa de 1995, la leyenda del núcleo dice "PROVINGIAS DEL RIO DE LA PLATA", con una G en lugar de la C [F-1230, F-1237]. El censo de NGC lo registra como variedad propia, "1995B Provingias", junto a la "1995B Provincias" correcta [F-0179 · probable].
 
-La cantidad es discutida. El Cronista habla de unas 56 millones de piezas encargadas a la casa de moneda de Inglaterra en 1995 [F-1230 · probable]; La Voz de San Justo presenta esos 56 millones como la serie entera, y suma, según la comerciante mendocina Silvina Masalles, al menos 10 millones más de otros años con el error [F-1237 · a confirmar]; Diario Panorama, con datos de Mario Varone, presidente del Círculo Filatélico y Numismático de Santiago del Estero, dice que de unas 70 millones de piezas de 1995 cerca del 80 % lleva el error, es decir, unas 56 millones [F-1236 · a confirmar]. Esta última cuenta es la que encaja con el catálogo, que separa 14 millones correctas de 56 millones con error [F-1228 · a confirmar]; la cifra de 64 millones del boletín de la ANUMLP para toda la partida inglesa no encaja con ninguna [F-0922 · probable].
+La cantidad es discutida. El Cronista habla de unas 56 millones de piezas encargadas a la casa de moneda de Inglaterra en 1995 [F-1230 · probable]; La Voz de San Justo presenta esos 56 millones como la serie entera, y suma, según la comerciante mendocina Silvina Masalles, al menos 10 millones más de otros años con el error [F-1237 · a confirmar]; Diario Panorama, con datos de Mario Varone, presidente del Círculo Filatélico y Numismático de Santiago del Estero, dice que de unas 70 millones de piezas encargadas a Inglaterra en 1995 cerca del 80 % lleva el error, es decir, unas 56 millones [F-1236 · a confirmar]. Esta última cuenta es la que encaja con el catálogo, que separa 14 millones correctas de 56 millones con error [F-1228 · a confirmar]; la cifra de 64 millones del boletín de la ANUMLP para toda la partida inglesa no encaja con ninguna [F-0922 · a confirmar].
 
 Sobre cómo se descubrió hay dos versiones. Según El Cronista, el error se notó "después de recibido el cargamento", la ceca inglesa lo admitió y el gobierno puso igual las monedas en circulación, por urgencia [F-1230 · probable]. Según Varone, lo detectó un coleccionista al empezar la distribución y el caso llegó al BCRA, que reclamó a la ceca [F-1236 · a confirmar]. Ninguna fuente oficial lo confirma todavía.
 
-En 2021 el PROVINGIAS se volvió noticia viral. Hubo avisos de hasta 15.000 pesos en Mercado Libre, de 2.000 a 9.000 en otros sitios, de 6 a 12 dólares en eBay y un blíster de diez piezas por 50 dólares; son precios pedidos, no ventas [F-1237 · probable]. El Cronista escribió que esa pequeña falla era "precisamente la que las vuelve atractivas" [F-1230 · probable]; Masalles, más seca, dijo que no tenía "ningún valor" y que era "un error común" [F-1237 · probable]. Con decenas de millones de piezas, las dos cosas pueden ser ciertas a la vez: es una variante buscada, pero no escasa.
+En 2021 el PROVINGIAS se volvió noticia viral. Hubo avisos de hasta 15.000 pesos en Mercado Libre, de 2.000 a 9.000 en otros sitios, de 6 a 12 dólares en eBay y un blíster de diez piezas por 50 dólares; son precios pedidos, no ventas [F-1237 · probable]. El Cronista escribió que esa pequeña falla era "precisamente la que las vuelve atractivas" [F-1230 · probable]; Masalles, más seca, dijo que no tenía "ningún valor" y que era "un error común" [F-1237 · probable].
 
 ### Otras variantes
 
@@ -335,7 +336,7 @@ Además de los tres tipos de 1995 y de la fecha chica y grande ya contados [F-12
 
 ### Pruebas y falsificaciones
 
-Los ensayos de 1994 atribuidos a Krupp-VDM y a México, el censo de siete ensayos "Janson 113.1" y el ensayo de oro sudafricano de 1995 se contaron en el apartado 4 [F-1232, F-1233, F-0179, F-0231]. De las falsificaciones se sabe que existieron en cantidad (196.715 en el pliego del BCRA [F-0942]) y que los usuarios se quejaban de ellas [F-1238 · a confirmar], pero no se encontró ninguna descripción de cómo reconocerlas.
+Los ensayos de 1994 atribuidos a Krupp-VDM y a México, el censo de siete ensayos "Janson 113.1" y el ensayo de oro sudafricano de 1995 se contaron en el apartado 4 [F-1232, F-1233, F-0179, F-0231]. De las falsificaciones se sabe que existieron en cantidad (196.715 en el pliego del BCRA [F-0942]) y que un lector de diario se quejaba de ellas [F-1238 · a confirmar], pero no se encontró ninguna descripción de cómo reconocerlas.
 
 ## 10. Cómo se gasta: guía de graduación
 
@@ -343,7 +344,7 @@ No se encontró ninguna fuente que describa el desgaste de esta moneda ni sus pr
 
 ## 11. Curiosidades
 
-La moneda que homenajea a la primera moneda patria guarda, en una sola letra, el nombre de un funcionario de 1813: la J de José Antonio de la Sierra, ensayador de Potosí [F-1227]. Y la misma leyenda que la moneda copia de 1813, "PROVINCIAS DEL RIO DE LA PLATA", es la que la Royal Mint escribió mal en 1995 [F-1230 · probable].
+La moneda que homenajea a la primera moneda patria guarda, en una sola letra, el nombre de un funcionario de 1813: la J de José Antonio de la Sierra, ensayador de Potosí [F-1227]. Y la misma leyenda que la moneda copia de 1813, "PROVINCIAS DEL RIO DE LA PLATA", es la que la casa de moneda inglesa escribió mal en 1995 [F-1230 · probable].
 
 ## 12. Lo que todavía no sabemos
 
