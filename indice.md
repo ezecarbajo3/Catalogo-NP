@@ -71,7 +71,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 | 29 | 5 centavos | 1992–2011 | 2.1–2.12 | 2i+1r | 2i+1r | completa | monedas/5-peso/29-5-centavos-1992-2011.md |
 | 30 | 10 centavos | 1992–2011 | 3.1–3.11 | 2i+1r | 2i+1r | completa | monedas/5-peso/30-10-centavos-1992-2011.md |
 | 31 | 25 centavos (Cabildo; incluye 25 c 2013 no emitida) | 1992–2013 | 4.1–4.7 | 2i+1r | 2i+1r | completa | monedas/5-peso/31-25-centavos-1992-2013.md |
-| 32 | 50 centavos (Casa de Tucumán; incluye 50 c 2013 no emitida) | 1992–2013 | 5.1–5.11 | 2i+1r | 1i | en investigación | monedas/5-peso/32-50-centavos-1992-2013.md |
+| 32 | 50 centavos (Casa de Tucumán; incluye 50 c 2013 no emitida) | 1992–2013 | 5.1–5.11 | 2i+1r | 2i | a revisar | monedas/5-peso/32-50-centavos-1992-2013.md |
 | 33 | 1 peso bimetálico | 1994–2016 | 6.1–6.24 | 2i+1r | — | pendiente | monedas/5-peso/33-1-peso-bimetalico-1994-2016.md |
 | 34 | 2 pesos bimetálico | 2010–2016 | 7.8–7.13 | 1i+1r | — | pendiente | monedas/5-peso/34-2-pesos-bimetalico-2010-2016.md |
 | 35 | Línea "Árboles de la República Argentina": 1 peso jacarandá, 2 pesos palo borracho, 5 pesos arrayán, 10 pesos caldén | 2017–2019 | 6.31–6.32, 7.18, 8.21, 9.4 | 2i+1r | — | pendiente | monedas/5-peso/35-arboles-2017-2019.md |
