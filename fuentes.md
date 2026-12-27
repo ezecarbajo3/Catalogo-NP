@@ -10056,7 +10056,8 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; sesión principal y agente de ronda 2, por resumen; copia guardada del 22/12/2026)
 - Cita clave: tabla 1.3.1 de $0,05: "Cu/Al 92/8 | Dorada | 2,02 | 17,20 | Estriado"; "Cu/Ni 75/25 | Plateada | 2,25 | Estriado"; "Acero electrodepositado con latón | Dorada | 2,00 | Liso"; sin columna de espesor; pie "Versión: 3a. COMUNICACIÓN "A" 6614 Vigencia: 18/12/2018 Página 17". La prosa no explica la variante de acero.
 - Nota (serie 30, investigación 2, 2026-12-24; agente de nivel 1, por resumen): "Cu/Al 92/8 Dorada 2,25 18,20 Estriado" y "Acero electrodepositado con latón Dorada 2,20 Liso" para el $0,10; sin diámetro en la fila de acero ni columna de espesor.
-- Usada en: serie 29, serie 30
+- Revisión 2026-12-27 (serie 34, investigación 1): citada solo como la emisión de la moneda de $2 de acero de la familia "Árboles" (18/12/2018), sucesora de la bimetálica; no releída.
+- Usada en: serie 29, serie 30, serie 34
 
 ### F-0940
 - Título: BCRA, Comunicación "A" 5722, 02/03/2015 (vigencia 03/03/2015), billete nuevo
@@ -10324,7 +10325,8 @@ Formato de cada entrada:
 - Nivel: 1 (oficial)
 - Consultada: 2026-12-24 (serie 29, revisión; agente de nivel 1, primeros 100.000 de 524.310 caracteres, por resumen)
 - Cita clave: Sin datos de monedas en el tramo leído. Constancia parcial.
-- Usada en: serie 29
+- Revisión 2026-12-27 (serie 34, investigación 1; sesión principal desde un resultado de su propia búsqueda, caracteres 0–100.000 y 270.000–370.000, por resumen): p. 64, "Durante el año 2010 se dio inicio a los trámites de adquisición de 1.136 millones de cospeles", 300 millones de ellos para la moneda de $2 (sin fechas, modalidad ni proveedores); p. 65, el Tesoro recibió 372,1 millones de monedas de la Casa de Moneda y 102,6 millones de proveedores externos; p. 66, moneda conmemorativa de cuproníquel de circulación de $2 lanzada el 31/05/2010 (75° aniversario del BCRA, otra serie).
+- Usada en: serie 29, serie 34
 - Revisión 2026-12-25 (serie 31, investigación 2; agente de nivel 1, caracteres 300.000–500.000, por resumen): p. 94, nota 4.9.1.1, rubro "Monedas" en circulación 1.907.397 (2010) y 1.569.019 (2009), unidad no vista (probablemente miles de pesos); nada sobre importación de monedas ni el 25 c. Usada también en serie 31.
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de la ronda 2 y sesión principal, caracteres 200.000–300.000, por resumen): p. 62, 6.649,3 millones de monedas en circulación al 31/12/2010 (+635,3 millones, 10,6 %) y disponibilidades de monedas del BCRA de 87,8 a 218,5 millones de unidades; p. 63, la moneda de $0,50 tenía un "stock al 30 de diciembre de 2010" que "alcanzó a 40 millones de piezas" (2 millones al 30/12/2009, según el lector); "Durante el año 2010 se dio inicio a los trámites de adquisición de 1.136 millones de cospeles": 110 M de $0,05, 255 M de $0,10, 175 M de $0,25, 146 M de $0,50, 150 M de $1 y 300 M de $2 (desglose según el lector); p. 64, el Tesoro "recibió 372,1 millones de monedas entregadas por la Casa de Moneda de Argentina" y 102,6 millones de "proveedores externos" (sin nombrarlos ni desglosar por valor). Usada también en serie 32.
 - Verificación 2026-12-26 (serie 32, investigación 2; auditor, offset 200.000, por resumen): confirma 40 M al 30/12/2010, 2 M al 30/12/2009, 1.136 M de cospeles con 146 M de $0,50, 372,1 M + 102,6 M recibidas y 6.649,3 M en circulación.
@@ -10338,7 +10340,8 @@ Formato de cada entrada:
 - Nivel: 1 (oficial)
 - Consultada: 2026-12-24 (serie 29, revisión; agente de la ronda 2, primeros 100.000 de 527.006 caracteres (hasta el apartado III.4), por resumen)
 - Cita clave: Sin cantidades, proveedores ni la denominación de $0,05 en el tramo leído. Constancia parcial.
-- Usada en: serie 29
+- Revisión 2026-12-27 (serie 34, investigación 1; agente de nivel 1 y sesión principal desde un resultado de su propia búsqueda, caracteres 270.000–370.000, por resumen): p. 64, "Durante el año 2011 se adjudicó la compra de 300 millones de cospeles para acuñar monedas de $2"; p. 66 (VI.2 Emisiones Numismáticas), "El Directorio del Banco Central aprobó la emisión de una moneda conmemorativa de circulación de $2 bimetálica", emitida el 12/12/2011 y acuñada por Casa de Moneda S.E.; "Se pondrán en circulación 300 millones de unidades, que llevarán sucesivamente los cuños 2010, 2011 y 2012"; apta para máquinas expendedoras; descripción de las caras y del canto (cuatro secciones lisas y cuatro acanaladas, para reconocerla al tacto); p. 67, estuche de colección de la moneda de cuproníquel de $2 del 75° aniversario del BCRA a la venta desde el 17/11/2011 (otra serie).
+- Usada en: serie 29, serie 34
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de la ronda 2, caracteres 200.000–300.000, por resumen): p. 66, el Tesoro "recibió 152,4 millones de monedas entregadas por la Casa de Moneda de Argentina"; p. 65, "se adjudicó la compra de 300 millones de cospeles para acuñar monedas de $2" y un stock de 182 millones de piezas (denominación no aclarada en la cita); sin compras de $0,50 ni proveedores extranjeros nombrados en el tramo. Usada también en serie 32.
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1, tramos 215.000–400.000, por resumen): p. 63: 6.989,7 millones de monedas en circulación al 30/12/2011 (+5,1 %); p. 64: stock de monedas del BCRA de 182 millones (218,5 un año antes) y "Las monedas de $0,25; $0,50 y $1 acompañaron" (en bloque, sin cifras propias); 300 millones de cospeles adjudicados para el $2; p. 65: además de las 152,4 millones de la Casa de Moneda, 67,8 millones de $1 del Bicentenario; pagadas 276,8 millones a entidades. El único proveedor externo nombrado es de billetes (UTE de Casa de Moneda y Casa da Moeda do Brasil).
 
@@ -10743,7 +10746,8 @@ Formato de cada entrada:
 - Nivel: 1 (oficial)
 - Consultada: 2026-12-25 (serie 31, investigación 2; agente de la ronda 2 y sesión principal, caracteres 250.000–350.000 de 578.946, por resumen)
 - Cita clave: p. 70: el 28/08/2013 la Casa de Moneda y el BCRA firmaron un contrato para acuñar 800 millones de monedas de $0,25, $0,50, $1 y $2 (paráfrasis del lector); "se adjudicó la compra de 900.000 cospeles para acuñar monedas bimetálicas de $2". p. 69: 7.790,2 millones de monedas en circulación al cierre de 2013 (+388,1 millones, +5,2 %). p. 71: el Tesoro recibió 305,6 millones de monedas de la Casa de Moneda. Sin acero ni moneda nueva de 25 c en pp. 57–79.
-- Usada en: serie 31
+- Revisión 2026-12-27 (serie 34, investigación 1; agente de la ronda 2, por resumen, tres tramos): p. 70, literal: "Durante 2013 se adjudicó la compra de 900.000 cospeles para acuñar monedas bimetálicas de $2." (la cifra no se corrige; ver supuesto de la serie 34); p. 69, stock de monedas del BCRA 69,2 millones (−54,4 %), sin desglose por denominación; pp. 69–72 sin stock de $2.
+- Usada en: serie 31, serie 34
 - Nota 2026-12-25 (serie 31, revisión; agente de la ronda 2, por resumen): en el tramo 350.000–450.000 (pp. 80–100, normativa y estados contables) no hay nada sobre el contrato del 28/08/2013 ni sobre monedas de 25 c.
 - Revisión 2026-12-25 (serie 32, investigación 1; sin nueva lectura): usada en la serie 32.
 - Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): contrato del 28/08/2013 con $1 entre los valores. Usada también en serie 33.
@@ -11008,7 +11012,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-25 (serie 31, revisión; agentes de nivel 1 y de la ronda 2, caracteres 150.000–350.000 de 637.402, por resumen)
 - Cita clave: p. 75: "122,9 millones de monedas entregadas por la Casa de Moneda de Argentina"; p. 76: "se adjudicó la compra de 400 millones de cospeles" para monedas bimetálicas de $2. Sin mención del 25 c, de Chile ni del contrato de 2013 en lo leído.
-- Usada en: serie 31
+- Revisión 2026-12-27 (serie 34, investigación 1; agente de la ronda 2, por resumen, dos tramos): p. 76, en 2014 se adjudicó la compra de 400 millones de cospeles para monedas bimetálicas de $2 (paráfrasis; sin proveedor); p. 77, el Tesoro recibió 122,9 millones de monedas de la Casa de Moneda y pagó 132,9 millones a los bancos (todas las denominaciones); 37 entregas de cospeles controladas; p. 75 (cuadro VI.3), 7.924,3 millones de monedas en circulación al 31/12/2014 y stock del BCRA de 52,6 millones (−24 %).
+- Usada en: serie 31, serie 34
 
 ### F-1030
 - Título: BCRA, Informe al Congreso de la Nación 2012 (inf2012.pdf)
@@ -11018,7 +11023,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-25 (serie 31, revisión; agente de nivel 1, caracteres 0–100.000 y 370.000–470.000 de 588.475, por resumen)
 - Cita clave: p. 88: "en las existencias de papel y cospeles para emisión monetaria", sin denominación. Nada sobre el 25 c en lo leído.
-- Usada en: serie 31
+- Revisión 2026-12-27 (serie 34, investigación 1; agente de nivel 1, por resumen): p. 70, "las monedas bimetálicas de $2, cuyo stock creció 130,3%", "69,3 millones de piezas metálicas"; p. 71, "el contrato para la prestación del servicio de acuñación de 300 millones de monedas de $2" (fecha no leída); la compra de 800 millones de cospeles de 2012 es para $0,25, $0,50 y $1, sin $2; p. 72, la Casa de Moneda entregó 477,3 millones de monedas en 2012 (todas las denominaciones); p. 73, 5 millones de unidades "con idénticas características" a la $2 de circulación (por el contexto, la conmemorativa de Malvinas, otra serie).
+- Usada en: serie 31, serie 34
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1 (caracteres 0–100.000 y 300.000–400.000), agente de la ronda 2 y sesión principal (220.000–320.000), por resumen): p. 70: "Durante el año 2012 se adjudicó la compra de 800 millones de cospeles para acuñar monedas de $0,25, $0,5 y $1", sin adjudicatario ni reparto por valor; p. 69: la circulación de monedas creció menos por el servicio de acuñación contratado a la Casa de Moneda y "la compra de monedas terminadas a proveedores del exterior" (sin nombres), junto con la tarjeta SUBE, que redujo la necesidad de monedas en el transporte (el auditor, en el PDF, relaciona esos factores con un crecimiento más lento de la circulación; la relación exacta entre las compras y la desaceleración queda por ver a ojo); Cuadro VI.3 (sin desglose por valor): circulación de 6.649,3, 6.989,7 y 7.402,0 millones de monedas a dic-10, dic-11 y dic-12 y disponibilidades del BCRA de 218,5, 182,0 y 151,7 millones; stock de la moneda de $2, 69,3 millones; p. 71: el Tesoro recibió 477,3 millones de monedas de la Casa de Moneda y pagó 409,1 millones a los bancos. Chile figura solo por billetes de $2 (p. 70). Usada también en serie 32.
 - Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): compra de 800 millones de cospeles para $0,25, $0,5 y $1 en 2012. Usada también en serie 33.
 
@@ -11574,3 +11580,183 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 33, revisión; agente de la ronda 2, por resumen; no se verificó que el lector procesara el PDF entero)
 - Cita clave (constancia): el lector no encontró "monedas", "cospeles", "acuñación" ni "Casa de Moneda".
 - Usada en: serie 33
+
+### F-1267
+- Título: Comunicación "A" 5258 (Circular CIRMO 3-45), 07/12/2011: emisión de la moneda bimetálica de $2 (a5258.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a5258.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 1, por resumen)
+- Cita clave: "Ref.: Circular CIRMO 3 - 45."; aprobada por el Directorio "mediante Resolución Nº 117/10"; disponible "a partir del 12 de diciembre próximo"; 7,20 g; 24,50 mm (núcleo 17,00 mm); 2,2 mm; anillo "Cu: 92 Al: 6 Ni: 2" dorado; núcleo "Cu: 75 Ni 25" plateado; canto "Alternado (ranurado y liso)". Según la lectura, firman Cecilia M. Scalise (Gerente Principal de Tesoro) y Benigno A. Vélez (Gerente General); el anexo comunica además un cambio tipográfico de la numeración de los billetes de $100 series "S" y "T".
+- Usada en: serie 34
+
+### F-1268
+- Título: Boletín Oficial, aviso N.º 8597/12 (01/02/2012): Comunicación "A" 5258 del BCRA
+- Autor / institución: Boletín Oficial de la República Argentina / BCRA
+- URL: https://www.boletinoficial.gob.ar/pdf/linkQR/ek9oU0JBc3hIK2s9 (otro aviso del mismo día, no leído: https://www.boletinoficial.gob.ar/detalleAviso/primera/65278/20120201)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, investigación 1; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, por resumen)
+- Cita clave: Resolución del Directorio N.º 117/10; circulación desde el 12 de diciembre; 7,20 g; 24,50 mm exterior y 17,00 mm el núcleo; 2,2 mm; canto alternado con cuatro secciones lisas y cuatro ranuradas; anverso con la identidad visual del Bicentenario y el sol como núcleo, "REPUBLICA ARGENTINA" arriba y "EN UNION Y LIBERTAD" abajo; reverso con "2 Pesos" y el año "2010" en el arco inferior, laureles y perlado. Firman Marta E. Azzaretti (Gerente de Planeamiento Estratégico de Tesoro) y Benigno A. Velez (Gerente General). "e. 01/02/2012 Nº 8597/12".
+- Usada en: serie 34
+
+### F-1269
+- Título: "moneda 2" (ficha de la moneda bimetálica de $2 en la web del BCRA)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/moneda-2/ (en inglés: https://www.bcra.gob.ar/en/moneda-2; hay otra ficha https://www.bcra.gob.ar/moneda-2-2/, no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, investigación 1; sesión principal desde un resultado de su propia búsqueda, por resumen)
+- Cita clave: Conmemorativa del Bicentenario de la Revolución de Mayo; emitida el 12/12/11; año de conmemoración 2010; anillo Cu 92/Al 6/Ni 2 dorado, núcleo Cu 75/Ni 25 plateado; 7,20 g; 24,50 mm (núcleo 17 mm); 2,2 mm; canto estriado y liso alternados; calidad circulación; ceca: Sociedad del Estado Casa de Moneda. La identidad visual del Bicentenario es la "creada por la Presidencia de la Nación"; "las emisiones posteriores" mostrarán el año de acuñación. No nombra diseñadores ni da cantidades.
+- Usada en: serie 34
+
+### F-1270
+- Título: Comunicación "A" 6380, 30/11/2017 (A6380.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A6380.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 1, por resumen)
+- Cita clave: "La moneda de $ 2 presenta, en su anverso, la identidad visual del Bicentenario Argentino"; en el índice, "Moneda conmemorativa de circulación de $ 2". No trata el retiro del billete de $2.
+- Usada en: serie 34
+
+### F-1271
+- Título: Comunicación "A" 6480 (Circular CIRMO 3-84), 03/04/2018: prórroga a los bancos para depositar los billetes de $2
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A6480.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: Resuelve "prorrogar, hasta el 29.06.18, el plazo para que las entidades financieras depositen" en el BCRA los billetes de $2 canjeados al público hasta el 30/04/18. No es la norma que dispuso el retiro.
+- Usada en: serie 34
+
+### F-1272
+- Título: "Los billetes de 2 pesos saldrán de circulación y se reemplazarán por monedas" (noticia, 30/10/2017)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/noticias/los-billetes-de-2-pesos-saldran-de-circulacion-y-se-reemplazaran-por-monedas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: Quedaban 414 millones de billetes de $2; canje o depósito hasta el 30/04/2018 y desde mayo sin validez; los billetes "podrán ser reemplazados en su totalidad por monedas de esa denominación"; el BCRA tenía stock de monedas y entregaba a empresas y cámaras tambores de 100.000 monedas (200 bolsas de 500); el billete de $2 era el de menor valor y el que más rápido se deterioraba; desde comienzos de 2017 se habían destruido más de 900 millones de billetes deteriorados de todas las denominaciones.
+- Usada en: serie 34
+
+### F-1273
+- Título: "Argentina tendrá nueva moneda de 2 pesos, pero bimetálica" (27/01/2011)
+- Autor / institución: Panorama Numismático
+- URL: https://panoramanumismatico.com/noticias/argentina-tendra-nueva-moneda-de-2-pesos-pero-bimetalica/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: Licitación internacional del BCRA por 300 millones de "cospeles de conformación bimetálica con anillo de aleación dorada y núcleo de aleación plateada"; ofertas hasta el jueves 20 de enero; circulación prevista para principios de agosto de 2011. No nombra ceca ni proveedor.
+- Usada en: serie 34
+
+### F-1274
+- Título: "Nuevas Monedas Argentinas de 2 pesos fabricadas en Finlandia" (02/05/2011)
+- Autor / institución: Jorge Coyle, EconoBlog (cita a Clarín)
+- URL: https://www.econoblog.com.ar/11886/nuevas-monedas-argentinas-de-2-pesos-fabricadas-en-finlandia/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-27 (serie 34, investigación 1; agentes de niveles 2 y 4, por resumen)
+- Cita clave: The Mint of Finland "finalmente resulto la ganadora" de la licitación del BCRA de enero de 2011, frente a oferentes de México, Corea e Italia; 300 millones de cospeles por US$ 33 millones (dato atribuido a "Marcos Hayzus"); 100 muestras en 30 días, luego 50.000 cospeles en hasta 120 días y tandas cada 30 días (unidades dudosas); monedas "a partir de agosto próximo"; la Argentina no tiene tecnología para fabricar ese metal.
+- Usada en: serie 34
+
+### F-1275
+- Título: "Empiezan a circular las monedas de dos pesos" (11/12/2011)
+- Autor / institución: Infobae (sin firma)
+- URL: https://www.infobae.com/2011/12/11/621579-empiezan-circular-las-monedas-dos-pesos/?outputType=amp-type
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: Primera serie de 100 millones de unidades distribuida por las entidades financieras; conmemora el Bicentenario de la Revolución de Mayo; 24,5 mm; anillo dorado Cu 92/Al 6/Ni 2 y núcleo plateado Cu 75/Ni 25; canto con cuatro sectores lisos y cuatro acanalados (paráfrasis).
+- Usada en: serie 34
+
+### F-1276
+- Título: "La moneda de $2 circulará junto a los gastados billetes" (08/12/2011)
+- Autor / institución: La Gaceta (Tucumán), con Télam, DyN y NA
+- URL: https://www.lagaceta.com.ar/nota/468618/economia/moneda-2-circulara-junto-gastados-billetes.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: El BCRA anunció la aprobación el 07/12 y la distribución desde el lunes siguiente; primera serie de 100 millones; circula junto al billete de $2 (paráfrasis). La nota repasa monedas de $2 anteriores con un año dudoso (no se usa).
+- Usada en: serie 34
+
+### F-1277
+- Título: "Desde hoy, circulan monedas de 2 pesos" (12/12/2011, actualizada 09/07/2020)
+- Autor / institución: La Nación (sin firma)
+- URL: https://www.lanacion.com.ar/sociedad/desde-hoy-circulan-monedas-de-2-pesos-nid1431923/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: A fines de noviembre de 2011 había 439,4 millones de billetes de $2 (+7,27 % interanual); en los doce meses previos el BCRA había puesto en circulación solo 39 millones de billetes de $2; la primera serie de 100 millones de monedas equivalía al 22,75 % de los billetes de $2; menciona además un "18,53 %" de aumento de monedas de base no aclarada (paráfrasis).
+- Usada en: serie 34
+
+### F-1278
+- Título: "Esperan moneda de 2" (01/09/2010)
+- Autor / institución: Diario de Cuyo (San Juan), sobre lo publicado por la prensa porteña y El Cronista
+- URL: https://www.diariodecuyo.com.ar/economia/Esperan-moneda-de-2-20100901-0082.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: Circulación prevista para agosto o septiembre de 2011; faltaba licitar 300 millones de cospeles (sin proveedor nacional), entregarlos a la Casa de Moneda y definir el diseño, que "puede demorar entre nueve meses y un año"; colores invertidos respecto del $1; el BCRA negaba que la causa fuera la inflación (paráfrasis).
+- Usada en: serie 34
+
+### F-1279
+- Título: "Argentina" (página de las monedas bimetálicas argentinas)
+- Autor / institución: monedas-bimetalicas.com (autor y fecha no informados)
+- URL: https://www.monedas-bimetalicas.com/argentin.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: En agosto de 2010 el BCRA tenía en concurso "la compra de 300 millones de cospeles para monedas bimetalicas de 2 Pesos"; "fue emitida el día 12 de Diciembre de 2011"; 24,5 mm, núcleo de 17,0 mm, 7,20 g (el resumen parecía invertir las aleaciones: no se usa para la composición).
+- Usada en: serie 34
+
+### F-1280
+- Título: "Novedad de Argentina" (08/12/2011)
+- Autor / institución: Blog multicolecciones (usuario "santanaro"), cita a La Nación
+- URL: https://multicolecciones.over-blog.es/article-novedad-de-argentina-91727115.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: Salida por los bancos desde el lunes 12/12; primera serie de 100 millones; circula junto al billete de $2; núcleo plateado y anillo dorado, al revés que la de $1; da 25,5 mm de diámetro (contra 24,50 de la norma); anillo Cu 92/Al 6/Ni 2 y núcleo Cu 75/Ni 25.
+- Usada en: serie 34
+
+### F-1281
+- Título: "La curiosa moneda de $ 2 con errores que podés vender por una fortuna" (16/11/2023, modificada 13/09/2025)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/la-curiosa-moneda-de-2-con-errores-que-podes-vender-por-una-fortuna/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: Un aviso de Mercado Libre pide $140.000 por una $2 de 2016 con un "error" de bajo relieve; la nota no autentica el error (precio pedido, no venta).
+- Usada en: serie 34
+
+### F-1282
+- Título: "La moneda de $2 que podés tener en tu casa y por un error se vende a $5.000.000" (22/12/2023, modificada 13/09/2025)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/la-moneda-de-2-que-podes-tener-en-tu-casa-y-por-un-error-se-vende-a-5000000/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: Aviso de una $2 de 2011 cuyo sol central "salió con un error" (no detalla cuál); precio pedido de $5.000.000 en Mercado Libre. La nota no dice "bimetálica"; el año y el sol son compatibles con ella.
+- Usada en: serie 34
+
+### F-1283
+- Título: "Monedas millonarias: son de $2, tienen estos errores y si las tenés te pueden pagar una fortuna" (15/05/2023)
+- Autor / institución: Kenya Contreras, Minuto Neuquén
+- URL: https://www.minutoneuquen.com/entretenimiento/2023/5/15/monedas-millonarias-son-de-2-tienen-estos-errores-y-si-las-tenes-te-pueden-pagar-una-fortuna-329247.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: Dos $2 de 2011, una con "poco relieve en su diseño, un error inusual en este tipo de impresiones" y otra con el número "casi imperceptible"; la única fuente es una imagen de Instagram; precios sin respaldo.
+- Usada en: serie 34
+
+### F-1284
+- Título: "Esto es lo que pagan los reducidores de metales por el anillo dorado de la moneda de 2 pesos" (19/05/2023)
+- Autor / institución: Los Andes (Mendoza), cita a Infobae
+- URL: https://www.losandes.com.ar/por-las-redes/esto-es-lo-que-pagan-los-reducidores-de-metales-por-el-anillo-dorado-de-la-moneda-de-2-pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: Según un video viral, los reducidores pagaban $12 por el anillo dorado, con 92 % de cobre: "Vale más por el metal que por lo que vale la moneda".
+- Usada en: serie 34
