@@ -6,15 +6,15 @@ anios: "2010–2016"
 denominaciones: [2 pesos]
 metal: "Bimetálica: anillo dorado de cobre-aluminio-níquel 92/6/2 y núcleo plateado de cuproníquel 75/25; 7,20 g; 24,50 mm, según el BCRA"
 km: [KM 165 según catálogos y comercios (pista)]
-estado: a revisar
-sesiones: [i1 2026-12-27]
+estado: completa
+sesiones: [i1 2026-12-27, r 2026-12-27]
 ultima_actualizacion: "2026-12-27"
 ---
 
 # 2 pesos bimetálico 2010–2016
 
 ## Resumen
-La moneda bimetálica de 2 pesos, con el sol de la identidad visual del Bicentenario, fue aprobada por el Directorio del BCRA en 2010 (Resolución 117/10), emitida por la Comunicación "A" 5258 y puesta en circulación el 12 de diciembre de 2011, con la fecha 2010 como año de conmemoración. Es la segunda bimetálica de la línea peso y usa las mismas dos aleaciones que el peso de 1994, pero con los colores al revés: anillo dorado y núcleo plateado. Los cospeles de la primera compra (300 millones adjudicados en 2011) se importaron, según un blog que cita a Clarín de la Casa de Moneda de Finlandia (a confirmar), y en 2014 se compraron 400 millones más (probable) y las monedas las acuñó la Casa de Moneda argentina. Convivió con el billete de 2 pesos hasta que este perdió validez en 2018 y fue sucedida ese año por la moneda de acero de la familia "Árboles". No hay tiradas oficiales por fecha: solo el programa de 300 millones con cuños 2010, 2011 y 2012 y las compras de cospeles.
+La moneda bimetálica de 2 pesos, con el sol de la identidad visual del Bicentenario, fue aprobada por el Directorio del BCRA en 2010 (Resolución 117/10), emitida por la Comunicación "A" 5258 y puesta en circulación el 12 de diciembre de 2011, con la fecha 2010 como año de conmemoración. Es la segunda bimetálica de la línea peso y usa las mismas dos aleaciones que el peso de 1994, pero con los colores al revés: anillo dorado y núcleo plateado. Los cospeles de la primera compra (300 millones adjudicados en 2011) se importaron, probablemente de la Casa de Moneda de Finlandia (un blog que cita a Clarín lo dice y la prensa numismática registra un "proyecto Argentina" de esa ceca), y los Informes al Congreso registran compras de 400 millones más en 2014 (probable) y en 2015; las monedas las acuñó la Casa de Moneda argentina. Hay fechas 2010, 2011, 2015 y 2016 en comercios y una 2014 en un foro; el eje es de medalla (12 h) según los comercios. Convivió con el billete de 2 pesos hasta que el público pudo canjearlo por última vez el 31 de mayo de 2018, y fue sucedida en diciembre de ese año por la moneda de acero de la familia "Árboles"; en 2022 seguía en las normas del BCRA. No hay tiradas oficiales por fecha: solo el programa de 300 millones con cuños 2010, 2011 y 2012, las compras de cospeles y cifras de catálogo sin origen.
 
 ---
 
@@ -30,9 +30,10 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Firmantes: Marta E. Azzaretti (Gerente de Planeamiento Estratégico de Tesoro) y Benigno A. Velez (Gerente General) según el aviso del Boletín Oficial [F-1268] · confirmado; la lectura del PDF de la comunicación dio Cecilia M. Scalise (Gerente Principal de Tesoro) y Vélez [F-1267] · a confirmar (ver Discrepancias).
 - Fecha de puesta en circulación: 12/12/2011 [F-1267, F-1268, F-1269, F-0965] · confirmado; coinciden la prensa [F-1275, F-1277] y un sitio de coleccionistas [F-1279].
 - La ficha del BCRA aclara que las emisiones posteriores a la primera llevan el año de acuñación, no el de conmemoración [F-1269] · confirmado.
-- Retiro del billete de $2: anunciado por el BCRA el 30/10/2017, con canje o depósito hasta el 30/04/2018 y sin validez desde mayo; los billetes "podrán ser reemplazados en su totalidad por monedas" [F-1272] · confirmado. La Comunicación "A" 6480 (03/04/2018) prorrogó hasta el 29/06/2018 el plazo para que los bancos depositaran en el BCRA los billetes canjeados al público hasta el 30/04/2018 [F-1271] · confirmado. No se encontró el número de la norma que dispuso el retiro (constancia: agentes de nivel 1 y ronda 2; texto ordenado al 08/06/2018 leído solo en parte).
+- Retiro del billete de $2: anunciado por el BCRA el 30/10/2017, con canje o depósito hasta el 30/04/2018 y sin validez desde mayo; los billetes "podrán ser reemplazados en su totalidad por monedas" [F-1272] · confirmado. La Comunicación "A" 6480 (03/04/2018) prorrogó hasta el 29/06/2018 el plazo para que los bancos depositaran en el BCRA los billetes canjeados al público hasta el 30/04/2018 [F-1271] · confirmado. El 02/03/2018 el BCRA fijaba el canje y depósito "hasta el próximo 27 de abril" [F-1286] · confirmado; el 14/05/2018 anunció que los billetes se podían canjear hasta el jueves 31 de mayo, por monedas u otros billetes [F-1287] · confirmado. La Comunicación "A" 6524 (14/06/2018, CIRMO 3-88) extendió hasta el 31/08/2018 el plazo para que las entidades depositaran los billetes canjeados al público hasta el 31/05/2018, que conservaban hasta entonces el curso legal en ese circuito [F-1285] · confirmado. No se encontró el número de la norma que dispuso el retiro: la "A" 6480 y la "A" 6524 son prórrogas (constancia: agentes de nivel 1 y de las dos rondas de la revisión).
 - Sucesora: el 18/12/2018 la Comunicación "A" 6614 emitió la moneda de $2 de la familia "Árboles de la República Argentina" [F-0939] · confirmado (serie 35).
-- No se encontró norma que retire la bimetálica de $2: en 2017 seguía vigente [F-1270] · confirmado. (Pista: verificar su fila en la "A" 7572 de 2022 [F-0925].)
+- No se encontró norma que retire la bimetálica de $2: en 2017 seguía vigente [F-1270] · confirmado, y la Comunicación "A" 7572 (05/08/2022), que actualiza CIRMO 3-110, sigue describiendo la moneda de $2 con la identidad visual del Bicentenario, mientras declara desmonetizados los billetes de $1, $2 y $5 [F-0925] · confirmado (por resumen del lector).
+- La ficha "moneda-2-2" del BCRA describe esta misma moneda, sin citar normas [F-1269] · confirmado. Las comunicaciones "A" 5084 (04/06/2010; monedas de $1 del Bicentenario y la $2 del 75° aniversario) [F-1288] y "B" 10773 (01/04/2014; la $2 de Malvinas) [F-1289] no tratan de la bimetálica del Bicentenario · confirmado (constancia).
 
 ## Contexto histórico y económico
 - En 2010 el BCRA inició los trámites para comprar 1.136 millones de cospeles, de los cuales 300 millones eran para la moneda de $2 [F-0964] · confirmado. Ese año el Tesoro del BCRA recibió 372,1 millones de monedas de la Casa de Moneda y 102,6 millones de proveedores externos [F-0964] · confirmado.
@@ -43,6 +44,8 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Motivo declarado: conmemorar el Bicentenario de la Revolución de Mayo [F-1269, F-0965, F-1275] · confirmado. La prensa subraya que circularía junto al billete de $2, ya gastado [F-1276, F-1277] · probable.
 - Billetes de $2 a fines de noviembre de 2011: 439,4 millones (+7,27 % interanual); en los doce meses previos el BCRA había puesto en circulación solo 39 millones de billetes de $2 [F-1277] · probable (prensa, por resumen).
 - En octubre de 2017 quedaban 414 millones de billetes de $2; el BCRA los describía como los de menor valor y los que más rápido se deterioraban, frente a una moneda que dura mucho más; desde comienzos de 2017 se habían destruido más de 900 millones de billetes deteriorados de todas las denominaciones [F-1272] · confirmado.
+- La Nación (11/10/2017), con datos del BCRA: a fines de septiembre de 2017 circulaban 567 millones de monedas de $2 y 415,1 millones de billetes de $2; el economista Nicolás Bridger opinaba que el billete ya tenía poca utilidad; se planeaba una nueva serie de $2, $5 y $10 [F-1291] · probable (prensa, por resumen).
+- Al 31/12/2015 la "$2 bimetálica" era el 25,8 % del valor de las monedas en circulación ($3.306,1 millones), segunda después del $1 (44,3 %); el uso de monedas había caído desde 2012 con la tarjeta SUBE [F-1239] · confirmado. Por cálculo, unos 426 millones de piezas de $2 (cifra propia, no de la fuente).
 
 ## Diseño y grabadores
 - Anverso: en el núcleo, la identidad visual del Bicentenario con el sol en el centro; en el anillo, "REPUBLICA ARGENTINA" en el arco superior y "EN UNION Y LIBERTAD" en el inferior [F-1267, F-1268, F-1269, F-0965] · confirmado.
@@ -58,55 +61,65 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Diámetro | 24,50 mm (núcleo 17,00 mm) | F-1267, F-1268, F-1269 | confirmado (un blog da 25,5 mm [F-1280]: ver Discrepancias) |
 | Espesor | 2,2 mm | F-1267, F-1268, F-1269 | confirmado |
 | Canto | Alternado: cuatro secciones lisas y cuatro ranuradas, para reconocerla al tacto | F-1267, F-1268, F-1269, F-0965 | confirmado |
-| Eje | sin fuente | — | — |
+| Eje | 12 h (de medalla) en ejemplares de 2010, 2011, 2015 y 2016 | F-1296, F-1297, F-1298, F-1299, F-1300 | probable (comercio; ninguna fuente oficial da el eje) |
 | Ceca | Casa de Moneda S.E. (Buenos Aires) | F-1269, F-0965 | confirmado |
-| Cospeles | importados; 2011: según un blog que cita a Clarín, The Mint of Finland | F-1274 | a confirmar |
+| Cospeles | importados; 2011: The Mint of Finland, según un blog que cita a Clarín, con un "proyecto Argentina" de esa ceca registrado por CoinsWeekly | F-1274, F-1290 | probable |
 | Grabador | no nombrado; identidad visual de la Presidencia de la Nación | F-1269 | confirmado (constancia) |
 | KM | KM 165 (catálogos y comercios, solo pista) | — | pista |
 
 - Usa las mismas dos aleaciones que el peso bimetálico de 1994, que tiene el núcleo dorado de Cu 92/Al 6/Ni 2 y el anillo plateado de Cu 75/Ni 25 [F-1227], pero invertidas: anillo dorado y núcleo plateado [F-1267, F-1227] · confirmado; la prensa y los blogs de la época lo señalaron [F-1278, F-1280] · probable.
 - Es, con el peso, una de las dos únicas monedas de la línea hechas con dos metales, según el BCRA [F-1227] · confirmado.
+- Un pliego de venta del BCRA (expediente "/18") repite la composición: anillo Cu/Al/Ni 92/6/2 y núcleo Cu/Ni 75/25 [F-0942] · confirmado.
 
 ## Acuñación y tiradas
 | Año | Tirada | Fuente | Confianza | Nota |
 |---|---|---|---|---|
-| 2010 | — (programa de 300 M para 2010, 2011 y 2012) | F-0965 | confirmado el programa | Fecha de conmemoración; puesta en circulación el 12/12/2011. Primera serie de 100 M según la prensa [F-1275, F-1276, F-1277] · probable |
-| 2011 | — (dentro del programa de 300 M) | F-0965 | confirmado el programa | Existencia de la fecha: dos notas de prensa sobre avisos [F-1282, F-1283] · a confirmar |
-| 2012 | — (dentro del programa de 300 M) | F-0965 | confirmado el programa | Último cuño del programa |
-| 2013 | — | — | — | Contrato de 800 M de monedas de $0,25 a $2 sin desglose [F-1004]; fecha a confirmar en catálogos |
-| 2014 | — | — | — | Compra de 400 M de cospeles de $2 [F-1029 · probable]; no se sabe si existe la fecha |
-| 2015 | — | — | — | Fecha vista en títulos de comercio (pista) |
-| 2016 | — | — | — | Fecha citada por una nota sobre un aviso [F-1281] · a confirmar |
+| 2010 | — (programa de 300 M para 2010, 2011 y 2012) | F-0965 | confirmado el programa | Fecha de conmemoración; puesta en circulación el 12/12/2011. Primera serie de 100 M según la prensa [F-1275, F-1276, F-1277, F-1292] · probable. Fecha vista en dos comercios [F-1295, F-1300] · confirmado. Catálogo: 50 M [F-1301, F-1300]; NumisCorner: 100 M [F-1295] (pistas) |
+| 2011 | — (dentro del programa de 300 M) | F-0965 | confirmado el programa | Fecha vista en CGB [F-1296] y en notas sobre avisos [F-1282, F-1283] · probable. Catálogo: 244 M [F-1301] (pista) |
+| 2012 | — (dentro del programa de 300 M) | F-0965 | confirmado el programa | Último cuño del programa. Sin ejemplar visto; el catálogo no la lista [F-1301]; dos fichas de CGB de 2015 dicen "2012" en la leyenda [F-1297, F-1298] · a confirmar |
+| 2013 | — | — | — | Contrato de 800 M de monedas de $0,25 a $2 sin desglose [F-1004]. Sin ejemplar visto; el catálogo no la lista [F-1301] |
+| 2014 | — | — | — | Compra de 400 M de cospeles de $2 [F-1029 · probable]. Fecha reportada por dos usuarios del foro de Numista (2015) [F-1293] · a confirmar. Catálogo: 45 M [F-1301] (pista) |
+| 2015 | — | — | — | Compra de 400 M de cospeles de $2 [F-1239] · confirmado. Fecha vista en dos lotes de CGB [F-1297, F-1298] · probable. Catálogo: 74.845.100 [F-1301] (pista) |
+| 2016 | — | — | — | Fecha con el diseño de Mayo vista en CGB [F-1299] y citada por una nota sobre un aviso [F-1281] · probable. Catálogo: 399 M [F-1301] (pista) |
 
 - Programa oficial: "Se pondrán en circulación 300 millones de unidades, que llevarán sucesivamente los cuños 2010, 2011 y 2012" [F-0965] · confirmado (como plan).
 - Contrato BCRA–Casa de Moneda para el servicio de acuñación de 300 millones de monedas de $2 firmado el 26/01/2012 [F-1030] · confirmado (releído por la sesión principal).
-- Cospeles: 2010, inicio de la compra de 300 M [F-0964] · confirmado; 2011, "se adjudicó la compra de 300 millones de cospeles para acuñar monedas de $2" [F-0965] · confirmado; 2013, "se adjudicó la compra de 900.000 cospeles para acuñar monedas bimetálicas de $2" [F-1004] · confirmado el texto, cantidad a confirmar (ver Supuestos); 2014, compra adjudicada de 400 millones de cospeles para $2 bimetálicas [F-1029] · probable (paráfrasis del lector, sin proveedor).
+- Cospeles: 2010, inicio de la compra de 300 M [F-0964] · confirmado; 2011, "se adjudicó la compra de 300 millones de cospeles para acuñar monedas de $2" [F-0965] · confirmado; 2013, "se adjudicó la compra de 900.000 cospeles para acuñar monedas bimetálicas de $2" [F-1004] · confirmado el texto, cantidad a confirmar (ver Supuestos); 2014, compra adjudicada de 400 millones de cospeles para $2 bimetálicas [F-1029] · probable (paráfrasis del lector, sin proveedor); 2015, "400 millones de cospeles para la acuñación de monedas de $2 bimetálicas" [F-1239] · confirmado (releído por la sesión principal; sin proveedor ni contrato). No se sabe si 2014 y 2015 son dos compras o la misma informada dos veces (ver Discrepancias).
 - 28/08/2013: contrato Casa de Moneda–BCRA por 800 millones de monedas de $0,25, $0,50, $1 y $2, sin desglose [F-1004] · confirmado.
 - Disponibilidades del BCRA (monedas en su tesoro, no en circulación): las de $2 bimetálicas fueron las únicas que crecieron en 2012, +130,3 %, hasta 69,3 millones de piezas, cuando el stock total del Banco era de 151,7 millones (−16,6 %) [F-1030] · confirmado (releído por la sesión principal y por el auditor). Por cálculo, unos 30 millones a fines de 2011.
 - La compra de 800 millones de cospeles de 2012 no incluye cospeles de $2 [F-1030] · confirmado.
-- 2016: el Informe al Congreso no menciona cospeles ni la Casa de Moneda [F-1257] · confirmado (constancia, lectura de la serie 33). Inf2015 no se releyó para el $2.
-- No hay tiradas oficiales por fecha (constancia: agentes de nivel 1 y ronda 2; Informes al Congreso 2010–2014 leídos por tramos). Las tiradas de catálogo no se obtuvieron (uCoin bloqueado, NGC sin abrir).
+- 2015: el Tesoro recibió 81,2 M de monedas de la Casa de Moneda (todas las denominaciones) [F-1239] · confirmado. 2016: el Informe al Congreso no menciona cospeles ni la Casa de Moneda [F-1257] · confirmado (constancia, lectura de la serie 33).
+- No hay tiradas oficiales por fecha (constancia: agentes de nivel 1 y de las rondas 2; Informes al Congreso 2010–2016 leídos por tramos; Memorias 2011–2015 sin revisar).
+- Tiradas de catálogo, solo como pista y sin origen declarado: 2010, 50.000.000; 2011, 244.000.000; 2014, 45.000.000; 2015, 74.845.100; 2016, 399.000.000; sin 2012 ni 2013 [F-1301]. CGB repite los 50 M de 2010 [F-1300] y NumisCorner da 100 M [F-1295]. Ver Supuestos.
 
 ## Circulación, retiro, desmonetización y fundiciones
 - Llegó al público por las entidades financieras desde el lunes 12/12/2011 [F-1275, F-1277, F-1280] · probable (prensa); apta para máquinas expendedoras y transacciones cotidianas [F-0965] · confirmado.
 - 2012: el BCRA acumulaba en su tesoro 69,3 M de piezas de $2 bimetálicas (+130,3 %), mientras bajaban las existencias de las demás monedas [F-1030] · confirmado. No hay dato de circulación por denominación.
 - Octubre de 2017: el BCRA anunció que reemplazaría los 414 M de billetes de $2 por monedas, de las que decía tener stock, y que entregaba a empresas y cámaras tambores de 100.000 monedas (200 bolsas de 500) [F-1272] · confirmado.
-- Desde mayo de 2018 el billete de $2 dejó de tener validez [F-1272] · confirmado; plazo bancario hasta el 29/06/2018 [F-1271] · confirmado. (Ver Supuestos sobre la pieza de $2 de uso corriente en 2018.)
+- El BCRA anunció que desde mayo de 2018 el billete de $2 dejaría de tener validez [F-1272, F-1286] · confirmado; el canje al público se extendió hasta el 31/05/2018 [F-1287] · confirmado; plazo bancario hasta el 29/06/2018 [F-1271], luego hasta el 31/08/2018 [F-1285] · confirmado. (Ver Supuestos sobre la pieza de $2 de uso corriente en 2018.)
 - 2023: avisos de compra de monedas de $1 y $2 por kilo por su cobre [F-1247] · probable; según un video viral citado por Los Andes, los reducidores pagaban $12 por el anillo dorado, de 92 % de cobre [F-1284] · a confirmar (anécdota de redes).
+- 2015: era el 25,8 % del valor de las monedas en circulación [F-1239] · confirmado. Septiembre de 2017: 567 M de monedas de $2 en circulación [F-1291] · probable.
+- Canje del billete al público extendido hasta el 31/05/2018 [F-1287] y depósito bancario hasta el 31/08/2018 [F-1285] · confirmado.
+- Un pliego del BCRA para vender monedas deterioradas y metales (expediente "/18") incluye 1.726 piezas de $2 bimetálicas deterioradas [F-0942] · confirmado (año del pliego a confirmar).
+- 2022: la moneda sigue descripta en el texto de CIRMO 3-110 [F-0925] · confirmado.
 - No se encontró norma de retiro ni datos de fundición oficial (constancia).
 
 ## Rareza real y supervivencia
-- Sin datos de supervivencia por fecha. Fechas vistas en comercios y prensa: 2010, 2011, 2015 y 2016 (títulos de CGB, NumisCorner y ArgCollectibles, sin leer; prensa [F-1281, F-1282, F-1283]) · a confirmar. La existencia de 2012, 2013 y 2014 no se verificó.
+- Sin datos de supervivencia por fecha. Fechas con ficha de comercio leída: 2010 [F-1295, F-1300], 2011 [F-1296], 2015 [F-1297, F-1298] y 2016 [F-1299] (eje 12 h en todas); 2014 solo en un foro [F-1293] · a confirmar; 2012 y 2013 sin ejemplar visto. Todas se ofrecen a pocos euros (CGB, 1 a 6 €) [F-1296, F-1297, F-1298, F-1299, F-1300] · probable.
 
 ## Por año
 ### 2010
 - Año de conmemoración (Bicentenario de Mayo), no de puesta en circulación: la moneda salió el 12/12/2011 [F-1269, F-0965] · confirmado.
-- Primera serie de 100 millones según la prensa [F-1275, F-1276, F-1277] · probable.
+- Primera serie de 100 millones según la prensa [F-1275, F-1276, F-1277, F-1292] · probable.
+- El catálogo distingue dos variantes de 2010, "letras finas, ojos normales" y "letras gruesas, ojos saltones" (CJ 7.8.1 y 7.8.2) [F-1301] · pista (a confirmar).
 ### 2011–2012
 - Cuños previstos en el programa de 300 M [F-0965] · confirmado.
 - 2011: avisos con supuestos errores [F-1282, F-1283] · a confirmar.
+- 2012: ningún ejemplar visto; las dos menciones son el campo de leyenda de fichas de CGB fechadas 2015 [F-1297, F-1298] · a confirmar.
 ### 2013–2016
-- Sin dato oficial propio: contrato de 2013 sin desglose [F-1004], cospeles de 2013 y 2014 [F-1004, F-1029].
+- Sin dato oficial propio: contrato de 2013 sin desglose [F-1004], cospeles de 2013, 2014 y 2015 [F-1004, F-1029, F-1239].
+- 2014: fecha reportada en el foro de Numista en enero de 2015 [F-1293] · a confirmar.
+- 2015 y 2016: fichas de CGB con el diseño de Mayo [F-1297, F-1298, F-1299] · probable; en 2016 existe además otra $2, la del Bicentenario de la Independencia, que no es de esta serie [F-1299].
 - 2016: aviso con "error" de bajo relieve [F-1281] · a confirmar.
 
 ## Variantes y errores
@@ -117,30 +130,36 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Sol "con un error" (2011) | no se describe; aviso a $5.000.000 | F-1282 | a confirmar |
 | Bajo relieve (2016) | aviso a $140.000 | F-1281 | a confirmar |
 | "Sin sol" (2011) | título de un aviso de Mercado Libre, sin abrir | pendientes-chrome #345 | a confirmar |
+| Letras finas y ojos normales / letras gruesas y "ojos saltones" del sol (2010) | grosor de las letras y relieve de los ojos del rostro del sol | F-1301 (catálogo, CJ 7.8.1 y 7.8.2) | a confirmar (pista) |
 
-- No se encontraron variantes de cuño documentadas por la comunidad ni errores de núcleo vendidos (constancia: agentes de niveles 3 y 4).
+- No se encontraron variantes de cuño documentadas por la comunidad ni errores de núcleo vendidos (constancia: agentes de niveles 3 y 4 de la investigación y de la revisión).
+- Para reconocer errores propios de bimetálicas (perforación del núcleo descentrada, anillo con perforación incompleta en medialuna, núcleo descentrado, anillo sin núcleo, núcleo sin anillo, núcleo o anillo "capado") hay una tipología general de Ariel Dabbah, sin ejemplos de esta moneda [F-1294] · probable como guía.
 
 ## Falsificaciones conocidas
-- No se encontraron (constancia: agente de nivel 4, foros, prensa y Reddit).
+- No se encontraron (constancia: agentes de nivel 4 de la investigación y de la revisión: foros, prensa y Reddit).
 
 ## Personajes
 - Marta E. Azzaretti, Gerente de Planeamiento Estratégico de Tesoro del BCRA, y Benigno A. Velez, Gerente General: firmantes de la "A" 5258 según el Boletín Oficial [F-1268] · confirmado. Cecilia M. Scalise, Gerente Principal de Tesoro, según la lectura del PDF [F-1267] · a confirmar.
-- "Marcos Hayzus": fuente del dato del contrato finlandés en el blog que cita a Clarín; su cargo no consta [F-1274] · a confirmar.
+- "Marcos Hayzus": fuente del dato del contrato finlandés en el blog que cita a Clarín; su cargo no consta [F-1274] · a confirmar (la revisión no lo encontró en otra fuente).
+- René L. Gracia, Gerente Principal de Tesoro, y Julio C. Pando, Subgerente General de Medios de Pago: firmantes de la "A" 6524 (2018) [F-1285] · confirmado.
+- Florencia Donovan, periodista de La Nación, y Nicolás Bridger, economista citado en su nota de 2017 [F-1291] · probable.
 - No se encontraron declaraciones de la presidencia del BCRA ni de la Casa de Moneda sobre esta moneda (constancia: agente de nivel 2).
 
 ## Fabricación
 - Cospeles importados porque la Argentina no los fabricaba [F-1278, F-1274] · probable; acuñación en la Casa de Moneda S.E. [F-0965, F-1269] · confirmado.
-- Proveedor de 2011: The Mint of Finland (Suomen Rahapaja), ganadora frente a oferentes de México, Corea e Italia, por US$ 33 millones; 100 muestras en 30 días y luego entregas escalonadas [F-1274] · a confirmar (blog que cita a Clarín; las unidades de las tandas no cierran con 300 millones).
+- Proveedor de 2011: The Mint of Finland (Suomen Rahapaja), ganadora frente a oferentes de México, Corea e Italia, por US$ 33 millones; 100 muestras en 30 días y luego entregas escalonadas [F-1274] · a confirmar los detalles (blog que cita a Clarín; las unidades de las tandas no cierran con 300 millones). CoinsWeekly (16/07/2013) registra que la ceca finlandesa sufrió "significant non-recurring losses of the Argentina project" y reestructuraba su negocio de cospeles [F-1290] · confirmado el proyecto, sin denominación ni cantidad; con el blog, el proveedor finlandés queda probable.
 - 2014: 37 entregas de cospeles controladas por el BCRA (todas las denominaciones) [F-1029] · probable; el Tesoro recibió 122,9 M de monedas de la Casa de Moneda en 2014 y 305,6 M en 2013 (todas) [F-1029, F-1004] · confirmado; 477,3 M en 2012 [F-1030] · confirmado.
 
 ## La voz de la época (prensa, debates, testimonios)
 - La Gaceta (08/12/2011): "La moneda de $2 circulará junto a los gastados billetes" [F-1276] · probable.
 - Diario de Cuyo (2010): el BCRA negaba que la nueva moneda respondiera a la inflación [F-1278] · probable.
-- La Nación (12/12/2011): la primera serie equivalía a casi una cuarta parte de los billetes de $2 en circulación [F-1277] · probable.
-- Constancia: sin apodos, quejas ni confusiones con el peso documentadas en foros (agente de nivel 4); sin artículos de centros numismáticos ni de la prensa numismática en inglés (agente de nivel 2).
+- La Nación (12/12/2011): la primera serie equivalía a casi una cuarta parte de los billetes de $2 en circulación [F-1277] · probable. Diario de Cuyo (12/12/2011): "La primera serie de esta nueva moneda será de 100 millones de unidades" [F-1292] · probable.
+- La Nación (11/10/2017): el economista Nicolás Bridger juzgaba que el billete de $2 ya no tenía mucha utilidad [F-1291] · probable (paráfrasis).
+- Constancia: sin apodos, quejas ni confusiones con el peso documentadas en foros (agentes de nivel 4); sin artículos de centros numismáticos ni de la prensa numismática en inglés salvo la nota de CoinsWeekly sobre la ceca finlandesa (agentes de nivel 2); sin declaraciones de Mercedes Marcó del Pont ni de la Casa de Moneda.
 
 ## Vida posterior (existencias guardadas, ventas oficiales, tesoros, colecciones célebres)
 - 2017: el BCRA tenía stock de monedas de $2 para reemplazar todos los billetes [F-1272] · confirmado.
+- Pliego de venta de monedas deterioradas (expediente "/18"): 1.726 piezas de $2 bimetálicas [F-0942] · confirmado.
 - No se encontraron presentaciones oficiales (estuche, blíster o cartera) de la bimetálica de circulación (constancia: agente de nivel 3; el estuche de 2011 es de la cuproníquel del 75° aniversario [F-0965]).
 
 ## Historias y curiosidades
@@ -149,34 +168,42 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Las mismas aleaciones del peso, con los colores cambiados de lugar [F-1267, F-1227] · confirmado.
 
 ## Observaciones de mercado
-- No se encontraron precios realizados en subastas ni censos de NGC o PCGS (constancia: agente de nivel 3).
+- No se encontraron precios realizados firmes en subastas ni censos de NGC o PCGS (constancia: agentes de nivel 3).
+- CGB, e-auctions: una 2011 MS cerró en 1 € el 20/05/2024 (estimación 4 €, un postor) [F-1296] y una 2015 SPL en 1 € el 16/12/2024 [F-1297], sin constancia expresa de venta · a confirmar; 2010, 2015 y 2016 MS a 4–6 € [F-1298, F-1299, F-1300]. NumisCorner: una 2010 EF a 5 €, agotada [F-1295] · probable como precio de lista.
 - Avisos (precios pedidos, no ventas): $140.000 por una 2016 con bajo relieve (2023) [F-1281]; $5.000.000 por una 2011 con "error" en el sol (2023) [F-1282] · probable como avisos, sin valor como prueba.
 
 ## Graduación: puntos de desgaste y problemas típicos
-- No se encontraron fuentes (constancia: agente de nivel 4). Nota: el "poco relieve" de los avisos de 2011 puede ser desgaste [F-1283] · a confirmar.
+- No se encontraron fuentes (constancia: agentes de nivel 4 de la investigación y de la revisión). Nota: el "poco relieve" de los avisos de 2011 puede ser desgaste [F-1283] · a confirmar.
 
 ## Discrepancias
 - Firmantes de la "A" 5258: Azzaretti y Velez en el Boletín Oficial [F-1268]; Scalise y Vélez en la lectura del PDF [F-1267]. Puede ser un error del lector o dos firmas distintas.
 - Diámetro: 24,50 mm en la norma y la ficha [F-1267, F-1268, F-1269]; 25,5 mm en un blog [F-1280].
 - Existencia de la fecha 2016: una sola nota sobre un aviso [F-1281]; 2011, dos notas sobre avisos [F-1282, F-1283]; ninguna verificación de comercio leída.
 - Cospeles de 2013: "900.000" en el Informe 2013 [F-1004], cifra muy chica frente a las otras compras (300 y 400 millones) [F-0965, F-1029].
-- Fin del billete de $2: "desde mayo" según el BCRA [F-1272]; algunos títulos de prensa dan el 01/05/2018 y otros una aceptación bancaria hasta el 31/05 (sin leer); el plazo de depósito bancario fue el 29/06/2018 [F-1271].
+- Fin del billete de $2: canje "hasta el 30 de abril" en el anuncio de 2017 [F-1272] y "hasta el próximo 27 de abril" en marzo de 2018 [F-1286]; no son contradicciones del todo, sino una fecha corrida y luego una prórroga al 31/05/2018 [F-1287]; los plazos bancarios también se prorrogaron (29/06 [F-1271] y 31/08/2018 [F-1285]).
+- Cospeles de $2 de 400 M: el Informe 2014 [F-1029] y el Informe 2015 [F-1239] registran cada uno una adjudicación de 400 millones; no se sabe si son dos compras o la misma.
+- Tirada de catálogo de 2010: 50 M [F-1301, F-1300] o 100 M [F-1295] (solo pistas).
+- Peso: 7,20 g en la norma y en casi todas las fichas; 7,25 g en una ficha de CGB [F-1296].
+- Fichas de CGB de 2015 con "2012" en el campo de leyenda [F-1297, F-1298]: error de carga o algo que ver en la foto.
 
 ## Pistas para la próxima sesión
-- Tiradas por fecha: Informes al Congreso 2012 (fecha del contrato de 300 M), 2013 (si el stock de $2 aparece en otro cuadro), 2015 y 2016 releídos para el $2; Memorias del BCRA 2011–2014; Casa de Moneda S.E.
-- Proveedor de los cospeles: nota de Numismático Digital ("La Suomen Rahapaja … surtirá a Argentina de cospeles…", https://www.numismaticodigital.com/noticia/1271/…), iProfesional "El Banco Central abrió la licitación para acuñar monedas de 2 pesos" (https://www.iprofesional.com/actualidad/109867-…), Clarín original (2011), memorias de Mint of Finland 2010–2012 (https://www.rahapaja.fi/en/corporate-responsibility-2/previous-annual-and-csr-reports/), CoinsWeekly "Challenging year for Mint of Finland" (https://coinsweekly.com/?p=54784). Proveedor de los 400 M de 2014.
-- Normas: Resolución de Directorio 117/10 (fecha); comunicaciones "A" 5084 y "A" 6524 y "B" 10773 del BCRA (aparecieron en búsquedas, sin leer); norma del retiro del billete de $2; noticia del BCRA "Quedan dos meses para canjear los billetes de 2 pesos"; fila de la $2 en la "A" 7572.
-- Ficha "moneda-2-2" del BCRA (https://www.bcra.gob.ar/moneda-2-2/): saber qué moneda es.
-- Prensa: Página/12 10/08/2011 (estado de la emisión), La Nación "Las nuevas monedas de 2 pesos circularán desde el lunes" (nid1430974), La Nación retiro del billete (nid2071106, nid2077653), La Nueva 2011 y 2018, Diario de Cuyo 2011 y 2018, El Esquiú 31/08/2010, Fortuna 21/09/2012 (quizás la de Malvinas).
-- Mercado: CGB "2 Pesos soleil frappe médaille 2011" (fwo_300200 y fwo_844054), NumisCorner 2010 y 2011, ArgCollectibles 2015 y 2016, Numismática Rosario 2016 (CJ 7.12), Terra 12/01/2025, TodoJujuy, iProfesional 410319, El Cronista "se pagan $88.000"; censo y guía de NGC (pendientes-chrome #162, #243, #343); uCoin (#342).
-- Comunidad: blog de Ariel Dabbah sobre errores de bimetálicas (bimetalicas.wordpress.com, 02/06/2020), Centro Numismático de Tucumán (#344), aviso "sin sol" (#345), Taringa (#346), videos de YouTube; foros para variantes de cuño, falsas y desgaste.
-- Estudio heráldico del escudo en la moneda de 2 pesos (heraldicaargentina.blogspot.com, 10/2022): ver qué moneda trata.
+(Actualizadas en la revisión del 2026-12-27; resueltas: ficha "moneda-2-2" = esta moneda; "A" 5084 y "B" 10773 no la tratan; "A" 6524 = prórroga de depósito; "A" 7572 la sigue listando; heraldicaargentina.blogspot.com trata la $2 de la Independencia; CoinsWeekly leído; Informe 2015 leído en el tramo de monedas.)
+- Tiradas por fecha: Memorias del BCRA 2011–2015 y estados contables por denominación; resto del Informe 2015 (caracteres 100.000–300.000 y 400.000–634.693); Informe 2017 (stock de monedas de $2); series del BCRA de monedas en circulación por denominación (para cotejar los 567 M de La Nación); Casa de Moneda S.E. (memorias).
+- Cospeles: si las compras de 400 M de 2014 y 2015 son una o dos (pliego, Boletín Oficial, adjudicaciones del BCRA, cuya tabla "hasta el 31/08/2019" solo se leyó en su primera mitad); avisos del Boletín Oficial 2125535 (27/10/2014), 2130525 (02/12/2014) y 2131398 (11/12/2014), sin leer (2131228 y 2125545 no son de cospeles); cifra real de los "900.000" de 2013.
+- Proveedor finlandés: la nota original de Clarín (2011), Numismático Digital (noticia 1271) e iProfesional (109867) no aparecieron en búsquedas; informes anuales de Mint of Finland 2010–2013 no aparecieron (en inglés ni en finés); "Marcos Hayzus" sin rastro; CoinsWeekly ?p=52877 sin leer.
+- Firmantes de la "A" 5258: releer el PDF (apareció en búsquedas de la revisión, no se abrió por cupo).
+- Fechas: CGB fwo_300200, fwo_1016611 (2011), fwo_902191 y fwo_902197 (2016), fotos de las fichas de 2015 que dicen "2012"; coinscatalog.net (2013, 2014), coinvarieties.com (2014, pista), MA-Shops, eBay #348; Numista: fuente de sus tiradas y de las variantes CJ 7.8.1 / 7.8.2.
+- Prensa: Diario de Cuyo "llegan las monedas de 2" (931796), La Gaceta 468563 (07/12/2011), Página/12 10/08/2011, El Esquiú 31/08/2010, La Nueva 2011, La Nación nid1430974 y nid2077653, Contexto Tucumán (monedas de $2 "valen más desarmadas"), Misiones Online 30/10/2017, Diario Uno 05/07/2018.
+- Comunidad: bimetalicas.wordpress.com (categoría Argentina, etiqueta "estriado discontinuo"), PDF de Dabbah (#347), foro de Numista topic40193, Centro Numismático de Tucumán (#344), aviso "sin sol" (#345), Taringa (#346), YouTube; desgaste y falsas siguen sin fuente.
+- Censo y guía de NGC (pendientes-chrome #162, #243, #343); uCoin (#342).
 
 ## Supuestos
-- Los "900.000 cospeles" de 2013 serían una errata por 900 millones o por otra cifra mayor. Se apoya en que las demás compras de cospeles de $2 son de cientos de millones (300 M en 2011, 400 M en 2014) [F-0965, F-1029] y en el contrato de 800 M de monedas de 2013 [F-1004]. Hace falta otra fuente (pliego, Boletín Oficial o memoria). · supuesto
+- Los "900.000 cospeles" de 2013 serían una errata por 900 millones o por otra cifra mayor. Se apoya en que las demás compras de cospeles de $2 son de cientos de millones (300 M en 2011, 400 M en 2014 y 400 M en 2015) [F-0965, F-1029, F-1239] y en el contrato de 800 M de monedas de 2013 [F-1004]. Hace falta otra fuente (pliego, Boletín Oficial o memoria). · supuesto
 - La demora entre la aprobación de 2010 y la salida de diciembre de 2011 se explicaría por la compra de los cospeles en el exterior: trámite iniciado en 2010, licitación con ofertas hasta enero de 2011 y adjudicación en 2011 [F-0964, F-1273, F-0965], más los plazos de diseño que preveía la prensa [F-1278]. Ninguna fuente lo dice expresamente; la prensa preveía agosto de 2011 [F-1273, F-1274]. · supuesto
 - Las fechas 2010 a 2012 se habrían acuñado con los 300 M de cospeles comprados en 2011 (finlandeses, si el blog tiene razón), y las fechas posteriores con las compras de 2013 y 2014. Se apoya en la coincidencia de la cifra de 300 M con el programa de cuños 2010–2012 [F-0965, F-1030] y en las compras posteriores [F-1004, F-1029]. · supuesto
-- Entre mayo y diciembre de 2018 la bimetálica habría sido la única pieza de $2 de curso legal en uso. Se apoya en la pérdida de validez del billete desde mayo de 2018 [F-1272] y en la emisión de la $2 de acero en diciembre [F-0939]; las conmemorativas de $2 (Malvinas, Bicentenario de la Independencia) también eran de curso legal, así que la afirmación vale para la circulación corriente. · supuesto
+- Entre junio y diciembre de 2018 la bimetálica habría sido la única pieza de $2 de curso legal en uso. Se apoya en el último plazo de canje del billete para el público, el 31/05/2018 [F-1287] y en la emisión de la $2 de acero en diciembre [F-0939]; las conmemorativas de $2 (Malvinas, Bicentenario de la Independencia) también eran de curso legal, así que la afirmación vale para la circulación corriente. · supuesto
+- Las tiradas que dan los catálogos se podrían leer contra las compras de cospeles: 2010 y 2011 suman 294 M, cerca de los 300 M de cospeles de 2011 y del programa de cuños 2010–2012; los 399 M de 2016 rondan los 400 M de cospeles adjudicados en 2015; los 45 M de 2014 y los 74,8 M de 2015 saldrían de la compra de 2013 o de la de 2014. Se apoya en las cifras de catálogo [F-1301] y en las compras oficiales [F-0965, F-1004, F-1029, F-1239]. Las cifras de catálogo no tienen origen declarado; hace falta una fuente oficial por fecha. · supuesto
+- La falta de fecha 2012 en los comercios y en el catálogo, pese a estar en el programa, podría indicar que los cuños de 2012 no se usaron o que esas monedas salieron con fecha 2011. Se apoya en el programa [F-0965], en que no se vio ningún ejemplar de 2012 [F-1301] y en la tirada de catálogo de 2011, mucho mayor que la de 2010. Hace falta la tirada oficial por fecha o un ejemplar de 2012. · supuesto
 
 ---
 

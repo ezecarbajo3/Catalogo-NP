@@ -9910,6 +9910,7 @@ Formato de cada entrada:
 - Usada en: serie 29
 - Revisión 2026-12-26 (serie 32, revisión; sesión principal desde un resultado de su propia búsqueda, caracteres 0–100.000, por resumen): fila del $0,50 de la sección 1: Cu/Al 92/8, dorada, 5,80 g, 25,20 mm, canto estriado, anverso con la Casa de Tucumán; sin retiro ni fecha de cese para el $0,50 (suprime del texto los billetes de $1, $2 y $5, ya desmonetizados por comunicaciones anteriores, según la nota del auditor de la serie 29); en la sección 7, las conmemorativas de $0,50 de 1997–2000 con características "similares" a la ordinaria. Usada también en serie 32.
 - Revisión 2026-12-26 (serie 33, investigación 1; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, primeros 100.000 de 125.569 caracteres, por resumen): tabla 1.3.1, p. 15: $1 bimetálica (anillo Cu 75/Ni 25 plateado, núcleo Cu 92/Al 6/Ni 2 dorado, 6,35 g, 23,00 mm, liso) y $1 de acero electrodepositado con cobre, rojiza, 4,30 g, 20,00 mm, liso; p. 16: el $1 que reproduce la primera moneda histórica ("EN UNION Y LIBERTAD-1813") y el $1 del jacarandá. Conmemorativas de $1: UNICEF 13.5.97 (1.000.000), voto femenino 20.10.97 (1.000.000), Mercosur 24.7.98 (496.715), Borges plata proof 24.8.99 (5.000), Urquiza 7.12.01 (5.000 en estuches numerados y el resto sueltas), Borges 20.° aniversario plata proof 27.10.06 (2.000), Bicentenario 04.6.10 (300 millones en cinco versiones); núcleo de 17 mm en las bimetálicas conmemorativas. Sin retiro del $1 en lo leído. Usada en: serie 33.
+- Revisión 2026-12-27 (serie 34, revisión; agente de nivel 1, caracteres 0–100.000, por resumen): la "A" 7572 (05/08/2022, vigencia 06/08/2022) actualiza las Secciones 1 y 7 de CIRMO 3-110; incluye la moneda de $2 cuyo anverso "presenta… la identidad visual del Bicentenario Argentino" (anillo y núcleo de distintas aleaciones, 24,50 mm, 7,20 g); quita del punto 1.2 los billetes de $1, $2 y $5 porque "han cesado en su circulación legal y han sido desmonetizados". Usada también en: serie 34.
 
 ### F-0926
 - Título: Índice de comunicaciones del BCRA hasta 12/2007 (indhasta1207.pdf)
@@ -10095,6 +10096,7 @@ Formato de cada entrada:
 - Revisión 2026-12-26 (serie 32, investigación 2; sesión principal, por resumen, y agente de la ronda 2): pliego de licitación pública del BCRA (Gerencia de Contrataciones) para "vender cospeles, monedas en circulación y desmonetizadas, y otros metales"; "EXPEDIENTE N° /18" (año 2018; número, lugar y fecha en blanco). "$0,50 ( 'deterioradas' ) Cantidad total: 835.550", "835.550 piezas en 9 tambores Metal: Cu/Al – 92/8"; falsas: "$0,50 ( 'Pesos' ) Cantidad: 1.993.712 en 20 tambores" (metales varios); $1 falsas 196.715 en 2 tambores; $5 falsas 1.048; A0,50 sin curso legal 259.416 piezas Cu/Al 92/8; para el renglón con deformación de piezas, la deformación o destrucción se hace in situ ante autoridades del BCRA (art. 6). Discrepancias internas: el subdetalle del $0,25 suma 4.242.395 frente a 2.442.395; $1 deterioradas 689.496 / 698.496 (Anexo I). Usada también en serie 32.
 - Verificación 2026-12-26 (serie 32, investigación 2; auditor, por resumen): confirma 835.550 $0,50 deterioradas en 9 tambores y 1.993.712 falsas en 20; las falsas en pesos son solo de $0,50, $1 (196.715) y $5 (1.048); las de australes, A0,25: 682, A0,50: 226, A1: 62, A2: 56 y A5: 169.
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, por resumen): modelo sin completar ("EXPEDIENTE N° /18", sin número de licitación, fechas ni firmantes); falsas: "$ 1 ("Pesos") Cantidad: 196.715 en 2 tambores", metales varios; deterioradas o deformadas: 689.496 piezas de $1 bimetálicas (anillo 75/25, núcleo 92/6/2) en 7 tambores, que el Anexo I da como 698.496. Usada en: serie 33.
+- Revisión 2026-12-27 (serie 34, revisión; agentes de niveles 1 y 2, por resumen): incluye 1.726 piezas de $2 "deterioradas", bimetálicas, anillo Cu/Al/Ni 92/6/2 y núcleo Cu/Ni 75/25; expediente "/18". Usada también en: serie 34.
 
 ### F-0943
 - Título: BCRA, Informe al Congreso de la Nación, año 2006 (inf2006.pdf)
@@ -11309,6 +11311,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-26 (serie 33, investigación 2; agente de nivel 1 y sesión principal, caracteres 300.000–400.000 de 634.693, transcripción del lector)
 - Cita clave: p. 72, VI.3.2: "Se adjudicó la compra de 125 millones de cospeles para la acuñación de monedas de $1"; p. 72, VI.2: "al 31 de diciembre de 2015 había en circulación 8.049,6 millones de unidades"; el $1 es el 18,2 % de las unidades y el 44,3 % del valor; p. 73, VI.3.5: "las cinco monedas de la serie conmemorativa de circulación de $1 alusiva al Bicentenario"; p. 74, VI.4.4: el Tesoro recibió 81,2 millones de monedas "provenientes de la Casa de Moneda de Argentina" y pagó 124,3 millones; el uso de monedas "ha mermado notoriamente" (p. 72). Existencias: 5,9 millones de monedas (Cuadro VI.3). Verificado en la web por el auditor (cifras; página sin comprobar).
 - Usada en: serie 33
+- Revisión 2026-12-27 (serie 34, revisión; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, caracteres 300.000–400.000, por resumen): p. 72, VI.3.2: se adjudicó la compra de "400 millones de cospeles para la acuñación de monedas de $2 bimetálicas", sin proveedor ni contrato; p. 72, VI.2: por valor, el $1 (44,3 %) y la "$2 bimetálica (25,8%)" son las mayores participaciones, sobre $3.306,1 millones en monedas (Cuadro VI.3); el uso de monedas cayó desde 2012 con la SUBE. Sin cantidades de $2 por año. Usada también en: serie 34.
 
 ### F-1240
 - Título: Sénat (Francia), Rapport général n.º 77 (1995-1996), annexe 44 "Monnaies et médailles" (proyecto de ley de finanzas para 1996)
@@ -11610,6 +11613,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 34, investigación 1; sesión principal desde un resultado de su propia búsqueda, por resumen)
 - Cita clave: Conmemorativa del Bicentenario de la Revolución de Mayo; emitida el 12/12/11; año de conmemoración 2010; anillo Cu 92/Al 6/Ni 2 dorado, núcleo Cu 75/Ni 25 plateado; 7,20 g; 24,50 mm (núcleo 17 mm); 2,2 mm; canto estriado y liso alternados; calidad circulación; ceca: Sociedad del Estado Casa de Moneda. La identidad visual del Bicentenario es la "creada por la Presidencia de la Nación"; "las emisiones posteriores" mostrarán el año de acuñación. No nombra diseñadores ni da cantidades.
 - Usada en: serie 34
+- Revisión 2026-12-27 (serie 34, revisión; agente de la ronda 2, copia guardada del 14/12/2026, por resumen): la ficha https://www.bcra.gob.ar/moneda-2-2/ describe la misma moneda (emitida el 12/12/2011, año 2010 en el reverso y las posteriores con su año de acuñación, mismas aleaciones y medidas, Casa de Moneda); no cita comunicaciones.
 
 ### F-1270
 - Título: Comunicación "A" 6380, 30/11/2017 (A6380.pdf)
@@ -11759,4 +11763,174 @@ Formato de cada entrada:
 - Nivel: 2
 - Consultada: 2026-12-27 (serie 34, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: Según un video viral, los reducidores pagaban $12 por el anillo dorado, con 92 % de cobre: "Vale más por el metal que por lo que vale la moneda".
+- Usada en: serie 34
+
+### F-1285
+- Título: BCRA, Comunicación "A" 6524 (14/06/2018), Circular CIRMO 3-88: "Prórroga otorgada a los Bancos para depositar los billetes de $ 2"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A6524.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, revisión; sesión principal desde un resultado de su propia búsqueda y agente de la ronda 2, por resumen)
+- Cita clave: Extiende hasta el 31/08/2018 el plazo para que las entidades financieras depositen en el BCRA los billetes de $2 canjeados al público hasta el 31/05/2018, que conservan hasta esa fecha la condición de curso legal cuando los depositan las entidades. Firman René L. Gracia (Gerente Principal de Tesoro) y Julio C. Pando (Subgerente General de Medios de Pago). No menciona monedas ni la "A" 6480.
+- Usada en: serie 34
+
+### F-1286
+- Título: BCRA, noticia "Quedan dos meses para canjear los billetes de 2 pesos" (02/03/2018)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/noticias/quedan-dos-meses-para-canjear-los-billetes-de-2-pesos/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 2, por resumen)
+- Cita clave: Canje y depósito bancario "hasta el próximo 27 de abril"; "A partir de mayo, perderán validez en forma definitiva." No menciona una aceptación hasta el 31/05.
+- Usada en: serie 34
+
+### F-1287
+- Título: BCRA, noticia "Until May 31 you can exchange the 2 peso bills" (14/05/2018; versión en inglés del sitio)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/en/news/ars2-banknotes-can-be-exchanged-until-may-31/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, revisión; sesión principal desde un resultado de su propia búsqueda, por resumen)
+- Cita clave: Los billetes de $2 se pueden canjear "until Thursday, May 31", por monedas u otros billetes. No da número de comunicación.
+- Usada en: serie 34
+
+### F-1288
+- Título: BCRA, Comunicación "A" 5084 (04/06/2010), Circular CIRMO 3-34
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5084.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
+- Cita clave: Emisión de las monedas de $1 del Bicentenario; el anexo menciona otra moneda de $2, la del 75° aniversario del BCRA (Cu 75/Ni 25, 30 mm, 10,4 g, canto liso). No trata de la bimetálica.
+- Usada en: serie 34
+
+### F-1289
+- Título: BCRA, Comunicación "B" 10773 (01/04/2014)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/B10773.pdf (también https://www.argentina.gob.ar/normativa/nacional/norma-229148/texto)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
+- Cita clave: Trata de la moneda conmemorativa de $2 del 30° aniversario de Malvinas (bimetálica, 24,50 mm, 7,20 g, año 2012, emitida el 20/09/2012 por la "A" 5353) y de su venta en estuche. No menciona la bimetálica del Bicentenario.
+- Usada en: serie 34
+
+### F-1290
+- Título: "Challenging year for Mint of Finland" (16/07/2013)
+- Autor / institución: CoinsWeekly (sin firma)
+- URL: https://coinsweekly.com/?p=54784
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 2, por resumen)
+- Cita clave: La ceca finlandesa registró "significant non-recurring losses of the Argentina project", que afectaron su resultado; reestructuraba su negocio de moneda circulante y de cospeles. No dice qué denominación ni cuántas piezas.
+- Usada en: serie 34
+
+### F-1291
+- Título: "Adiós al billete de 2 pesos: el Banco Central rescatará los ejemplares en circulación" (11/10/2017, actualizada 08/01/2024)
+- Autor / institución: Florencia Donovan, La Nación
+- URL: https://www.lanacion.com.ar/economia/adios-al-billete-de-2-pesos-el-banco-central-rescatara-los-ejemplares-en-circulacion-nid2071106/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 2, por resumen)
+- Cita clave: Con datos del BCRA, a fines de septiembre de 2017 había 567 millones de monedas de $2 y 415,1 millones de billetes de $2 en circulación; plazo previsto de seis meses para el canje; la moneda circula desde 2011 y seguirá; se planeaba una nueva serie de $2, $5 y $10. El economista Nicolás Bridger: el billete "no tiene mucha utilidad hoy por hoy" (paráfrasis del lector).
+- Usada en: serie 34
+
+### F-1292
+- Título: "Arranque de las nuevas monedas" (12/12/2011)
+- Autor / institución: Diario de Cuyo (redacción)
+- URL: https://www.diariodecuyo.com.ar/noticias/arranque-de-las-nuevas-monedas-879079.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 2, por resumen)
+- Cita clave: "La primera serie de esta nueva moneda será de 100 millones de unidades"; circula desde el 12/12/2011 junto al billete de $2.
+- Usada en: serie 34
+
+### F-1293
+- Título: Foro de Numista, hilo "Argentina 2 pesos 2014" (09–23/01/2015)
+- Autor / institución: usuarios carlonjorge y PhilipBe
+- URL: https://en.numista.com/forum/topic36091.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 4, por resumen)
+- Cita clave: Un coleccionista tiene una $2 fechada 2014 que el catálogo no listaba; otro usuario responde sobre la misma fecha. "I have a coin from Argentina, 2 pesos, from 2014".
+- Usada en: serie 34
+
+### F-1294
+- Título: "Errores propios de las monedas bimetálicas, por Ariel Dabbah" (02/06/2020; texto de IFINRA, al parecer de 2018)
+- Autor / institución: Ariel Dabbah, publicado por Matías Blasco en bimetalicas.wordpress.com
+- URL: https://bimetalicas.wordpress.com/2020/06/02/errores-propios-de-las-monedas-bimetalicas-por-ariel-dabbah/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 4, por resumen)
+- Cita clave: Tipología general de errores de bimetálicas: perforación del núcleo descentrada, perforación incompleta del anillo (medialuna), inserción descentrada del núcleo, acuñación sin núcleo, núcleo acuñado sin anillo, núcleo o anillo "capado". No trae ejemplos de la $2.
+- Usada en: serie 34
+
+### F-1295
+- Título: NumisCorner, "Coin Argentina 2 Pesos 2010 Buenos Aires EF(40-45) Bi-Metallic KM:165"
+- Autor / institución: NumisCorner (comercio)
+- URL: https://www.numiscorner.com/products/672862-coin-argentina-2-pesos-2010-buenos-aires-ef-40-45-bi-metallic-km-165
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 3, por resumen)
+- Cita clave: Ejemplar 2010 en EF; precio de lista 5 €, marcado como vendido o agotado; declara una tirada de 100.000.000 sin fuente.
+- Usada en: serie 34
+
+### F-1296
+- Título: CGB, "2 Pesos soleil frappe médaille 2011" MS (e-auction, cierre 20/05/2024)
+- Autor / institución: CGB Numismatique Paris
+- URL: https://www.cgbfr.com/argentina-2-pesos-soleil-frappe-medaille-2011-ms,fwo_844054,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 3, por resumen)
+- Cita clave: Fecha 2011, bimetálica, "7.25 g, 24.50 mm", "Orientation dies 12 h"; cierre en 1 € (estimación 4 €, puja máxima 3 €, un postor), sin constancia expresa de venta.
+- Usada en: serie 34
+
+### F-1297
+- Título: CGB, "argentine 2 pesos 2015" SPL (e-auction 609-586421, cierre 16/12/2024)
+- Autor / institución: CGB Numismatique Paris
+- URL: https://www.cgbfr.com/argentine-2-pesos-2015-spl,fwo_902174,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 3, por resumen)
+- Cita clave: Fecha 2015; sol en corona; "Die axis: 12 h"; cierre en 1 € (estimación 4 €, un postor), sin constancia de venta. El campo de leyenda del reverso dice "2012", sin explicación.
+- Usada en: serie 34
+
+### F-1298
+- Título: CGB, "ARGENTINA 2 Pesos 2015 MS"
+- Autor / institución: CGB Numismatique Paris
+- URL: https://www.cgbfr.com/argentina-2-pesos-2015-ms,fwo_902160,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
+- Cita clave: Fecha 2015; 7,20 g; 24,50 mm; eje 12 h; sol en corona; precio pedido 4 €, sin venta. El campo de leyenda del reverso también dice "2012".
+- Usada en: serie 34
+
+### F-1299
+- Título: CGB, "ARGENTINA 2 Pesos 2016" MS
+- Autor / institución: CGB Numismatique Paris
+- URL: https://cgbfr.com/argentina-2-pesos-2016-ms,fwo_902180,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
+- Cita clave: Fecha 2016 con el diseño de Mayo (sol en corona; anillo con "REPUBLICA ARGENTINA" y "EN [LA] UNION Y LIBERTAD", según la transcripción de CGB); 7,20 g; 24,50 mm; eje 12 h; precio pedido 4 €, sin venta. CGB lista aparte la $2 de la Independencia.
+- Usada en: serie 34
+
+### F-1300
+- Título: CGB, "ARGENTINA 2 Pesos soleil frappe médaille 2010 Buenos Aires" MS (e-auction, cierre 18/11/2024)
+- Autor / institución: CGB Numismatique Paris
+- URL: https://cgbfr.com/argentina-2-pesos-soleil-frappe-medaille-2010-buenos-aires-ms,fwo_939944,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
+- Cita clave: Fecha 2010; 7,20 g; 24,50 mm; eje 12 h; sin precio realizado atribuible; da una tirada de 50.000.000 (dato de catálogo).
+- Usada en: serie 34
+
+### F-1301
+- Título: Numista, ficha "2 Pesos (May Revolution) - Argentina" (KM 165)
+- Autor / institución: Numista (catálogo colaborativo; solo pista)
+- URL: https://en.numista.com/catalogue/pieces27528.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 3, por resumen; solo pista, nunca fuente de tiradas)
+- Cita clave: Tiradas sin origen declarado: 2010, 50.000.000; 2011, 244.000.000; 2014, 45.000.000; 2015, 74.845.100; 2016, 399.000.000; no lista 2012 ni 2013. Equivalencias CJ 7.8.1, 7.8.2 (2010), 7.9, 7.11, 7.12 (2015) y 7.13 (2016); variantes de 2010 "Narrow letters; normal eyes" y "Bolded letters; bulging eyes"; eje "Medal alignment".
 - Usada en: serie 34
