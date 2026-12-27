@@ -11301,12 +11301,12 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-26 (serie 33, investigación 2; agente de nivel 1 y sesión principal, caracteres 300.000–400.000 de 634.693, transcripción del lector)
-- Cita clave: p. 72, VI.3.2: "Se adjudicó la compra de 125 millones de cospeles para la acuñación de monedas de $1"; p. 72, VI.2: "al 31 de diciembre de 2015 había en circulación 8.049,6 millones de unidades"; el $1 es el 18,2 % de las unidades y el 44,3 % del valor; p. 73, VI.3.5: "las cinco monedas de la serie conmemorativa de circulación de $1 alusiva al Bicentenario"; p. 74, VI.4.4: el Tesoro recibió 81,2 millones de monedas "provenientes de la Casa de Moneda de Argentina" y pagó 124,3 millones. Existencias: 5,9 millones de monedas (Cuadro VI.3).
+- Cita clave: p. 72, VI.3.2: "Se adjudicó la compra de 125 millones de cospeles para la acuñación de monedas de $1"; p. 72, VI.2: "al 31 de diciembre de 2015 había en circulación 8.049,6 millones de unidades"; el $1 es el 18,2 % de las unidades y el 44,3 % del valor; p. 73, VI.3.5: "las cinco monedas de la serie conmemorativa de circulación de $1 alusiva al Bicentenario"; p. 74, VI.4.4: el Tesoro recibió 81,2 millones de monedas "provenientes de la Casa de Moneda de Argentina" y pagó 124,3 millones; el uso de monedas "ha mermado notoriamente" (p. 72). Existencias: 5,9 millones de monedas (Cuadro VI.3). Verificado en la web por el auditor (cifras; página sin comprobar).
 - Usada en: serie 33
 
 ### F-1240
 - Título: Sénat (Francia), Rapport général n.º 77 (1995-1996), annexe 44 "Monnaies et médailles" (proyecto de ley de finanzas para 1996)
-- Autor / institución: Alain Richard, relator especial de la comisión de finanzas del Senado francés; informe general de Alain Lambert; depositado el 25/11/1995
+- Autor / institución: Alain Richard, relator especial de la comisión de finanzas del Senado francés; informe general de Alain Lambert; depositado el 21/11/1995 (la lectura de la sesión principal dio 25/11; el auditor vio 21/11 en la página del informe general y en el PDF del anexo)
 - URL: https://www.senat.fr/rap/l95-077-3-44/l95-077-3-44_mono.html
 - Archivo (Internet Archive): a buscar
 - Nivel: 1 (documento parlamentario sobre la Monnaie de Paris)
@@ -11341,7 +11341,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-26 (serie 33, investigación 2; agente de nivel 2 y sesión principal, transcripción del lector)
-- Cita clave: según el BCRA, "fabricar una moneda de un peso tiene un costo aproximado de $ 0,35"; "hay en circulación 813 millones de monedas de un peso"; monedas emitidas (todos los valores): 462 millones en 2007, 523 en 2008 y 825 en 2009. No dice dónde se acuñaban.
+- Cita clave: según el BCRA, "fabricar una moneda de un peso tiene un costo aproximado de $ 0,35"; "hay en circulación 813 millones de monedas de un peso"; monedas emitidas (todos los valores): 462 millones en 2007, 523 en 2008 y 825 en 2009. El costo varía mes a mes según la cotización internacional de los metales. No dice dónde se acuñaban.
 - Usada en: serie 33
 
 ### F-1244
