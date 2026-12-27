@@ -5,16 +5,16 @@ sistema: "peso"
 anios: "1994–2016"
 denominaciones: [1 peso]
 metal: "Bimetálica: núcleo dorado de cobre-aluminio-níquel 92/6/2 y anillo plateado de cuproníquel 75/25; 6,35 g; 23 mm, según el BCRA"
-km: [KM 112.1, 112.2 y 112.3 según catálogos (pista)]
+km: [KM 112.1, 112.2 y 112.3 según catálogos (pista); el PROVINGIAS es KM 112.3 para Foronum y 112.1 para un blog]
 estado: en investigación
-sesiones: [i1 2026-12-26]
+sesiones: [i1 2026-12-26, i2 2026-12-26]
 ultima_actualizacion: "2026-12-26"
 ---
 
 # 1 peso bimetálico (1994–2016)
 
 ## Resumen
-La moneda de 1 peso de dos metales, con núcleo dorado y anillo plateado, salió a la calle el 1 de septiembre de 1994, en plena convertibilidad, y reproduce en sus dos caras la primera moneda patria de 1813: el escudo con "EN UNION Y LIBERTAD" de un lado y el sol de 32 rayos con "PROVINCIAS DEL RIO DE LA PLATA" del otro. Su primera producción se encargó afuera (Corea, Francia e Inglaterra, según un boletín numismático), y de la partida inglesa de 1995 salió un error muy difundido del peso moderno, la leyenda "PROVINGIAS". Hubo una segunda etapa de acuñación entre 2006 y 2016, con cecas de México, Italia y la Argentina. No hay tiradas oficiales por año: las cifras por año solo están, por ahora, en catálogos. La línea "Árboles" la reemplazó desde fines de 2017 con un peso de acero, pero el bimetálico sigue en el texto ordenado del BCRA, sin norma de retiro conocida.
+La moneda de 1 peso de dos metales, con núcleo dorado y anillo plateado, salió a la calle el 1 de septiembre de 1994, en plena convertibilidad, y reproduce en sus dos caras la primera moneda patria de 1813: el escudo con "EN UNION Y LIBERTAD" de un lado y el sol de 32 rayos con "PROVINCIAS DEL RIO DE LA PLATA" del otro. Su primera producción se encargó afuera (Corea, Francia e Inglaterra, según un boletín numismático), y de la partida inglesa de 1995 salió un error muy difundido del peso moderno, la leyenda "PROVINGIAS". Hubo una segunda etapa de acuñación entre 2006 y 2016, con cecas de México, Italia y la Argentina. No hay tiradas oficiales por año: las cifras por año solo están en catálogos, salvo la última, de 2016, que coincide con los 125 millones de cospeles de $1 que el BCRA compró en 2015 y con el último contrato con la Casa de Moneda. La línea "Árboles" la reemplazó desde fines de 2017 con un peso de acero, pero el bimetálico sigue en el texto ordenado del BCRA, sin norma de retiro conocida.
 
 ---
 
@@ -34,13 +34,17 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Retiro: no se encontró comunicación de retiro ni desmonetización de la moneda; la "A" 7572 no trae cese (en los primeros 100.000 de 125.569 caracteres) [F-0925] · confirmado (constancia). La página de vigencia la sigue listando [F-0907] · confirmado.
 - Lo que sí se retiró fue el **billete** de $1: "A partir del 1.9.95 se retiraron de la circulación los billetes de $ 1", y desde el 01/04/1996 su canje quedó solo en el BCRA [F-0787] · confirmado (por resumen del agente).
 - Resolución 142/2008 del Ministerio de Economía y Producción (13/03/2008, BO 19/03/2008, n.º 31.369, p. 8): el plan 2008 de Casa de Moneda S.E. prevé "la acuñación de SEISCIENTOS CINCUENTA MILLONES (650.000.000) unidades" de monedas, sin desglose por valor (el Anexo II no se publicó) [F-0941] · confirmado (sin cifra para el $1).
-- Reemplazo: la Comunicación "A" 6400 (22/12/2017) emitió el $1 del jacarandá y el $5 del arrayán de la familia "Árboles de la República Argentina" [F-0956] · confirmado (ver serie 35).
+- Reemplazo: la Comunicación "A" 6400 (22/12/2017) emitió el $1 del jacarandá y el $5 del arrayán de la familia "Árboles de la República Argentina" [F-0956] · confirmado (ver serie 35). El Informe al Congreso 2017 lo registra: en 2017 "se pusieron en circulación las nuevas monedas de $1 y $5" [F-1254] · confirmado (por resumen).
+- La Nación (01/03/2018), sobre el cambio: "todas las circulantes van a convivir y ninguna saldrá de circulación" [F-1242] · probable (prensa, coincide con la "A" 7572).
 
 ## Contexto histórico y económico
 - La moneda nació en la convertibilidad, con 1 peso = 10.000 australes desde 1992 [F-0843]; a un año de la moneda, el BCRA retiró el billete de $1 (1/9/1995) [F-0787] · confirmado. Supuesto: la moneda vino a reemplazar al billete de $1; se apoya en la secuencia de fechas (moneda el 1/9/1994, retiro del billete el 1/9/1995) [F-0919, F-0787].
 - Informe al Congreso 2007: al 31/12/2007 la circulación de monedas sumaba $1.091,7 millones; las piezas crecieron un 11,1 % (465,3 millones de unidades) hasta unos 4.664,2 millones; se recibieron del proveedor 422 millones de monedas y hubo 36 entregas de cospeles bajo control de calidad (pp. 60–61), sin desglose del $1 [F-0944] · confirmado (agente de la ronda 2, por resumen; sin dato propio del $1).
 - Informe al Congreso 2008: el BCRA abasteció a los bancos con 429 millones de monedas y controló 69 entregas de cospeles (p. 58), sin dato del $1 en el tramo leído [F-0945] · confirmado (para lo leído). Escasez de monedas de 2007–2008: ver `temas/escasez-de-monedas-2007-2008.md`.
 - El Cronista, 08/11/2012 (Julián Guarino): según el BCRA, en doce meses se sumaron 43 millones de monedas de $1, que eran el 16 % de las monedas en circulación; el BCRA atribuía la falta de monedas al atesoramiento por el uso de la tarjeta SUBE y no comentó la fundición; un analista pronosticó que "las próximas monedas serán las de 1 y 2 pesos" en fundirse [F-0911] · probable (prensa; la fundición del $1 es un pronóstico, no un hecho). El "seis veces el valor nominal" del título se refiere al 1 centavo [F-0911].
+- La Nación, 25/04/2010 (Florencia Donovan): según el BCRA, fabricar una moneda de $1 costaba unos $0,35 y había 813 millones de monedas de $1 en circulación; las monedas emitidas, de todos los valores, fueron 462 millones en 2007, 523 en 2008 y 825 en 2009 [F-1243] · probable (prensa con datos atribuidos al BCRA; los 813 M incluirían las conmemorativas de $1 de circulación).
+- Informe al Congreso 2015: al 31/12/2015 circulaban 8.049,6 millones de monedas, y la de $1 era el 18,2 % de las unidades y el 44,3 % del valor [F-1239] · confirmado (transcripción del lector). Por cálculo, unas 1.465 millones de piezas de $1, sin separar bimetálicas comunes, conmemorativas de circulación y otras · cálculo. El informe nota que el uso de monedas "ha mermado notoriamente" [F-1239].
+- La Capital (22/05/2023): avisos de "compro monedas por kilo" de $1 y $2 por su cobre [F-1247] · probable (prensa; la nota invierte los colores del núcleo y el anillo, no se usa para la composición).
 - Infobae, 17/05/2020: la nota sobre el costo del $1 trata la moneda nueva de acero, no la bimetálica; según el lector, las de $1 y $2 con cobre y níquel se reemplazaron por su costo, y había 1.874,1 millones de monedas de $1 en circulación, sin separar bimetálicas y de acero [F-0977] · probable (por resumen).
 - El Cronista, 23/09/2021: cita al BCRA con unos 1.963,9 millones de monedas de $1 en circulación (sin separar tipos) [F-1230] · a confirmar (cifra atribuida, sin la estadística leída).
 
@@ -64,13 +68,13 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Espesor | 2,2 mm | F-1227, F-0914 | confirmado |
 | Canto | liso (BCRA); estriado (boletín de la ANUMLP) | F-0925, F-0489, F-0787 / F-0922 | confirmado liso por las normas; ver Discrepancias |
 | Eje | no se encontró en fuentes; Numista da alineación medalla para todo el tipo [F-1228]; Foronum, medalla para 1994–1995 y moneda para 1996 [F-1229] | F-1228, F-1229 (pista) | a confirmar |
-| Ceca | 1994–1996: Corea, Francia e Inglaterra; 2006–2016: México, Italia y Argentina | F-0922 | probable |
+| Ceca | 1994–1996: Corea, Francia e Inglaterra; 2006–2016: México, Italia y Argentina | F-0922; Francia con pedido argentino en 1995 [F-1240]; Corea con "pesos for Argentina" [F-1241] | probable |
 | Grabador | no se encontró | — | — |
 
 - La ficha del BCRA la presenta, junto con la de $2, como una de las dos únicas monedas de la línea hechas con dos metales [F-1227] · confirmado.
 
 ## Acuñación y tiradas
-No hay tiradas oficiales por año. Las cifras por ceca de 1994–1996 vienen de un boletín numismático y las cifras por año, solo de catálogos.
+No hay tiradas oficiales por año. Las cifras por ceca de 1994–1996 vienen de un boletín numismático y las cifras por año, solo de catálogos; la única con respaldo indirecto es la de 2016 (125 M), por la compra de cospeles de 2015 [F-1239] y el último contrato [F-1242].
 
 Boletín "Correo de las Diagonales", Ed. Especial n.º 1 (ANUMLP, 2020), pp. 7–9 según el lector [F-0922] · cecas: probable; cantidades: a confirmar (una sola publicación sin fuente propia, que para tiradas es pista porque puede compartir origen con los catálogos; dos lecturas por resumen; cifras "aproximadas" y sin desglose por año):
 
@@ -82,9 +86,10 @@ Boletín "Correo de las Diagonales", Ed. Especial n.º 1 (ANUMLP, 2020), pp. 7�
 | 2006, 2007, 2008, 2009, 2010 y 2016 | México, Italia y Argentina | sin cantidades (pp. 27–28) |
 
 - Total 1994–1996 por cálculo sobre el boletín: 444.000.000 · cálculo.
-- El boletín menciona además una fecha 1997 "de circulación" por la Casa de Moneda con las mismas especificaciones (p. 13), que el lector no pudo atribuir a una pieza [F-0922] · a confirmar (podría ser la conmemorativa de UNICEF o del voto femenino; ver Supuestos).
+- El boletín menciona además una fecha 1997 "de circulación" por la Casa de Moneda con las mismas especificaciones (p. 13), que el lector no pudo atribuir a una pieza [F-0922] · a confirmar (podría ser la conmemorativa de UNICEF o del voto femenino; ver Supuestos). La relectura del texto entero la confirma en la p. 13, con canto estriado, listada aparte de 1998 (Mercosur) y 2001 (Urquiza), sin decidir si es conmemorativa [F-0922] · a confirmar.
+- El boletín cita en su bibliografía a Janson (2019), Arriete (1997), "La Línea Peso - Bajo la lupa" del BCRA e InfoLEG [F-0922]: sus cantidades por ceca pueden depender del catálogo, lo que explica que coincidan.
 
-Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
+Tabla por año (cifras de catálogo, solo pista, salvo 2016, que tiene respaldo indirecto):
 
 | Año | Tirada | Fuente | Confianza | Nota |
 |---|---|---|---|---|
@@ -98,18 +103,23 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 | 2009 | — | — | — | catálogo: 51.000.000 (Buenos Aires) y 141.000.000 "D" (Ciudad de México) [F-1228, F-1229] |
 | 2010 | — | — | — | catálogo: 162.000.000 "E" (Roma) [F-1228, F-1229] |
 | 2011–2015 | no figura en catálogos | — | — | el censo NGC muestra una pieza "2013" (ver Mercado); el boletín da para 2013 solo la conmemorativa "1813-2013" [F-0922] |
-| 2016 | — | — | — | catálogo: 125.000.000 [F-1228] |
+| 2016 | 125.000.000 | F-1239, F-1242 (catálogo F-1228) | probable | compra de 125 M de cospeles de $1 en 2015 [F-1239] y último contrato de 125 M [F-1242]; que toda la partida lleve fecha 2016 es supuesto |
 
 - Coincidencias entre boletín y catálogo: la suma de las cifras "A" de 1994–1996 del catálogo (75 + 185 + 30 = 290 M) es la cifra de Corea del boletín, y los 90 M "C" de 1995 son la cifra de Francia · cálculo. Las inglesas no cuadran: 64 M en el boletín, 70 M (14 + 56) en el catálogo (ver Discrepancias).
-- Informe al Congreso 2012: en 2012 se adjudicó la compra de 800 millones de cospeles para $0,25, $0,5 y $1, sin reparto por valor [F-1030] · confirmado (ver serie 32). Informe al Congreso 2013: contrato del 28/08/2013 entre la Casa de Moneda y el BCRA para 800 millones de monedas de $0,25, $0,50, $1 y $2, sin desglose [F-1004] · confirmado (ver serie 31). Supuesto: parte de esos cospeles o de ese contrato terminaría en los $1 de 2016; se apoya solo en que es la única compra con $1 conocida antes de esa fecha.
+- Informe al Congreso 2012: en 2012 se adjudicó la compra de 800 millones de cospeles para $0,25, $0,5 y $1, sin reparto por valor [F-1030] · confirmado (ver serie 32). Informe al Congreso 2013: contrato del 28/08/2013 entre la Casa de Moneda y el BCRA para 800 millones de monedas de $0,25, $0,50, $1 y $2, sin desglose [F-1004] · confirmado (ver serie 31). Supuesto anterior (los $1 de 2016 saldrían de esa compra o de ese contrato) reemplazado: ver la compra de 2015.
+- Informe al Congreso 2015, p. 72, VI.3.2: "Se adjudicó la compra de 125 millones de cospeles para la acuñación de monedas de $1" [F-1239] · confirmado (transcripción del lector). En 2015 el Tesoro recibió 81,2 millones de monedas, todas de la Casa de Moneda argentina, sin desglose [F-1239] · confirmado.
+- La Nación (2018): el último contrato BCRA–Casa de Moneda del $1 bimetálico fue por 125 millones de unidades [F-1242] · probable. Coincide con la cifra de catálogo para 2016 (125 M) [F-1228] · cálculo de coincidencia.
 - Casa de Moneda de Chile, Memoria 2013: en los primeros 100.000 de 205.693 caracteres, la Argentina figura solo por 100 millones de billetes de $2 (p. 31), nada del $1 [F-1235] · confirmado (constancia para lo leído).
-- Royal Mint, 2017: MercoPress (08/08/2017) informa que la Royal Mint proveería a la Argentina 150 millones de cospeles de 1 peso, porque "there are no manufacturers of blanks in the country" [F-1234] · probable. Supuesto: serían para el $1 nuevo de acero (jacarandá), no para el bimetálico; se apoya en la fecha (el jacarandá se emitió en diciembre de 2017 [F-0956]) y en que no hay bimetálicos fechados 2017 en ninguna fuente leída.
+- Royal Mint, 2017: MercoPress (08/08/2017) informa que la Royal Mint proveería a la Argentina 150 millones de cospeles de 1 peso, porque "there are no manufacturers of blanks in the country" [F-1234] · probable. El Cronista (04/08/2017, David Cayón) da el contrato en £1,3 millones (unos US$1,7 millones), con acuñación en la Casa de Moneda, y 200 millones de cospeles de $5 para CECO (España) [F-1253] · probable. Supuesto: serían para el $1 nuevo (jacarandá), no para el bimetálico; se apoya en la fecha (el jacarandá se emitió en diciembre de 2017 [F-0956]), en que La Nación da 150 millones de unidades previstas para el jacarandá [F-1242] y en que no hay bimetálicos fechados 2017 en ninguna fuente leída.
 - Presentaciones: no se encontraron sets ni carteras oficiales del tipo común (constancia: agente de mercado). La prensa de 2021 registra un blíster comercial de 10 piezas PROVINGIAS ofrecido por US$50 [F-1237] · probable (oferta privada, no presentación oficial).
 
 ## Circulación, retiro, desmonetización y fundiciones
 - En circulación desde el 1/9/1994 [F-0919, F-0907, F-1227] · confirmado. El billete de $1 se retiró desde el 1/9/1995 [F-0787] · confirmado.
 - 2012: 43 millones de $1 sumados en doce meses, el 16 % de las monedas circulantes; temor de fundición de $1 y $2 como pronóstico de un analista [F-0911] · probable.
 - Pliego del BCRA para vender material (modelo sin completar, "EXPEDIENTE N° /18", probablemente de 2018): incluye 689.496 piezas de $1 bimetálicas deterioradas o deformadas en 7 tambores (el Anexo I dice 698.496) y "$ 1 (Pesos)" falsas, 196.715 piezas en 2 tambores, de metales varios [F-0942] · confirmado que figuran en el pliego (agente, por resumen); el año y la diferencia interna, a confirmar.
+- 2010: 813 millones de monedas de $1 en circulación según el BCRA (abril) [F-1243] · probable. 2015: el $1 es el 18,2 % de 8.049,6 millones de monedas [F-1239] · confirmado (≈1.465 M por cálculo).
+- Informe al Congreso 2017: se destrabó la venta de más de 3.300 tambores de cospeles defectuosos, sin denominación [F-1254] · confirmado (el dato; si incluye material de $1, a confirmar). Supuesto: sería la venta del pliego de 2018 [F-0942], que sí incluye bimetálicas de $1; se apoya solo en la cercanía de fechas y en que ambos hablan de tambores.
+- Fundición privada: en 2023 se compraban monedas de $1 y $2 por kilo por su cobre [F-1247] · probable.
 - Sin norma de retiro ni de desmonetización (constancia) [F-0925, F-0907].
 
 ## Rareza real y supervivencia
@@ -123,13 +133,14 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 - Año de tres cecas según catálogos: Corea ("A"), Royal Mint ("B") y una tercera ("C", 90 M, con escudo más chico) [F-1228]; el boletín da 90 M a Francia entre las cecas de 1994–1996 [F-0922] · a confirmar (que "C" sea Francia es un cálculo de coincidencia).
 - Tres tipos de 1995 "con distintas tipografías y tamaño del escudo" según el catálogo [F-1228]; fecha chica y fecha grande según un usuario del foro de Numista [F-1231] · a confirmar.
 - Error PROVINGIAS en la partida inglesa (ver Variantes).
+- Francia: el Senado francés registra un pedido argentino a la Monnaie de Paris que se completaba a fines de 1995 [F-1240] · confirmado (el pedido); su contenido, a confirmar. Refuerza el supuesto de que la "C" es francesa. Un comercio francés ofrece un 1 peso 1995 "Pessac" en "frappe médaille" (título visto en resultados, no leído) · pista.
 - Ensayo en oro de la South African Mint fechado "UN PESO 1995" en el museo del BCRA (ver Variantes) [F-0231].
 ### 1996
 - Solo Corea según catálogos, 30 M [F-1228, F-1229] · a confirmar. Un catálogo da alineación moneda para 1996 frente a medalla para 1994–1995 [F-1229] · a confirmar (posible variante o error del catálogo).
 ### 2006–2010
 - Segunda etapa de acuñación con cecas de México, Italia y Argentina [F-0922] · probable; reparto por año según Foronum: 2006–2008 y 2009 en Buenos Aires, 2009 "D" en Ciudad de México, 2010 "E" en Roma [F-1229] · a confirmar (pista). Coincide con la escasez de monedas de 2007–2008 (ver tema).
 ### 2016
-- Última fecha del tipo común en las fuentes leídas, 125 M según el catálogo [F-1228] · a confirmar; el censo NGC registra 25 piezas de 2016 [F-0179] · probable.
+- Última fecha del tipo común en las fuentes leídas, 125 M según el catálogo [F-1228]; respaldo indirecto: compra de 125 M de cospeles de $1 adjudicada en 2015 [F-1239] · confirmado, y último contrato BCRA–Casa de Moneda de 125 M de unidades [F-1242] · probable. Tirada de 2016: 125 M · probable. El censo NGC registra 25 piezas de 2016 [F-0179] · probable.
 
 ## Variantes y errores
 | Variante | Cómo se identifica | Documentada por | Estado |
@@ -141,14 +152,19 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 | Tipografía y sol "raros" (1995) | pieza de peso y diámetro correctos, letras distintas | foro de Numista, sin conclusión [F-1231] | a revisar |
 | "Huevo frito" (2010 "E") | comentario de un usuario sobre un error de esa fecha, sin descripción | catálogo (comentario) [F-1228] | a confirmar |
 | Ensayo bimetálico 1994 (Krupp-VDM) | "pattern specimen", núcleo de bronce de aluminio y anillo de cuproníquel; Heritage lo atribuye a Krupp-VDM y cita CJ-118 | Heritage, subasta 65170, lote 99005, 29/10/2023, PCGS SP67 [F-1232] | probable (venta); ceca a confirmar |
-| Ensayo bimetálico 1994 (México) | "specimen pattern"; Heritage cita "Mexico City mint, CJ-113.1" | Heritage, subasta 232401, lote 61218, PCGS SP65, USD 63, 04/01/2024 [F-1233] | probable (venta); ceca a confirmar |
+| Ensayo bimetálico 1994 (México) | "specimen pattern"; Heritage cita "Mexico City mint, CJ-113.1" | Heritage, subasta 232401, lote 61218, PCGS SP65, USD 63, 04/01/2024 [F-1233]; subasta 65170, lote 99006, PCGS SP66, USD 55, 29/10/2023 [F-1248]; subasta 232340, lote 61176, PCGS SP65, 05/10/2023 [F-1249] | probable (ventas); ceca a confirmar |
+| Ensayo 1994 (Alemania, Krupp) | prueba de producción, núcleo Cu-Al, anillo Cu-Ni, diseños de 1813; oferta alemana no elegida | Numisquare (catálogo) [F-1250] | a confirmar (pista) |
+| Ensayos 1994 de Francia y Sudáfrica | títulos de fichas en Numista ("Pattern - France", "Pattern - South Africa") y Numisquare ("pattern France 1994") | sin leer [F-1250] | pista |
 | Ensayos 1994 en censo | "1994 Janson 113.1 Essay", 7 piezas MS | NGC [F-0179] | probable |
 | Ensayo en oro 1995 (South African Mint) | proof, 12 g, 23 mm, anverso con armas y 1813, reverso "UN PESO 1995"; obsequio de la ceca sudafricana al museo | inventario del Museo Janson del BCRA [F-0231] | confirmada (pieza de museo) |
 
+- Museo Janson: ensayo de bronce "UN PESO / PRUEBA" sin fecha ni ceca (entrada 9) y ensayo bimetálico de 1 peso 1996 UNICEF de la Casa de Moneda (entradas 57–60; serie 38) [F-0231] · a confirmar que el primero tenga relación con esta serie.
+- Buscado sin éxito (investigación 2): errores con precio realizado en subastas argentinas e internacionales, PROVINGIAS graduada con precio, población PCGS, escudo chico/grande, fecha chica/grande, sobrerrelieve, "huevo frito" y 1996 con eje girado en foros (constancia: agentes de niveles 3 y 4).
 - Buscado sin éxito: núcleo descentrado, núcleo faltante o suelto, anillo sin núcleo, núcleo y anillo invertidos, doble acuñación, mulas, letras gruesas y finas, otros cantos (constancia: agentes de niveles 3 y 4).
 
 ## Falsificaciones conocidas
 - El BCRA juntó 196.715 monedas falsas de $1 para vender como material (pliego modelo, probablemente de 2018) [F-0942] · confirmado (que figuran en el pliego).
+- La Nación (18/11/2001): crecía la falsificación de monedas, sobre todo de 50 centavos y, "en menor medida, de un peso"; al menos 7 de cada 1.000 monedas circulantes serían falsas, sin desglose [F-1244] · probable (la presencia de falsas de $1 en 2001); la proporción, a confirmar.
 - Una carta de lector en Diario de Cuyo (24/08/2018) dice que "las monedas de un peso falsas" eran las que más circulaban y que las recibía de vuelto [F-1238] · a confirmar (testimonio).
 - En el foro de Numista (2020), un usuario que dice vivir en la Argentina afirma tener muchas de 1 peso de los noventa que cree falsas; otro lo pone en duda: "It is inconceivable that anyone would bother to fake such a low value coin" [F-1231] · a confirmar.
 - No se encontraron criterios de reconocimiento (imán, color, peso, canto, núcleo) ni operativos ni cantidades secuestradas (constancia: agentes de niveles 2 y 4 y ronda 2). La nota de Página/12 del 04/05/2005 "Un cuarto de papel pintado" trata de dólares falsos, no de monedas (descartada).
@@ -164,7 +180,11 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 - Desde 1994, según el BCRA, las monedas proof numismáticas se encargaron a cecas del Reino Unido, España, Francia y México [F-0600] · confirmado (no se refiere al tipo común).
 - 2006–2016: México, Italia y Argentina [F-0922] · probable.
 - Un usuario del foro de Numista da Reino Unido, Francia y Corea del Sur para 1994–1996, sin documento [F-1231] · a confirmar.
-- Ensayos de proveedores: Krupp-VDM (Alemania) y la ceca de México según Heritage [F-1232, F-1233] · a confirmar; South African Mint, ensayo en oro de 1995 [F-0231] · confirmado (pieza).
+- Ensayos de proveedores: Krupp-VDM (Alemania) y la ceca de México según Heritage [F-1232, F-1233, F-1248, F-1249] · a confirmar; South African Mint, ensayo en oro de 1995 [F-0231] · confirmado (pieza). Numisquare describe un ensayo alemán de Krupp (Essen) de 1994 como prueba de una oferta que no fue elegida [F-1250] · a confirmar (catálogo, pista).
+- Francia: un informe del Senado francés del 25/11/1995 sobre la Monnaie de Paris dice que a fin de 1995 se completaría el saldo de los pedidos de la Argentina (y de Madagascar) [F-1240] · confirmado que hubo un pedido argentino en curso en 1995; que fueran monedas de $1, a confirmar (el informe no da valor ni cantidad).
+- Corea: KOMSCO fabricó "centavos and pesos for Argentina", según la VOA (2012), sin fechas [F-1241] · probable.
+- Cospeles y costos: durante la bimetálica, el BCRA compraba el cospel virgen, liso y en el exterior, y lo entregaba a la Casa de Moneda; según la Casa de Moneda, el cospel solo habría costado un peso, más $0,14 de acuñación e IVA [F-1242] · probable (prensa, 2018). En abril de 2010 el BCRA estimaba el costo total en unos $0,35 [F-1243] · probable.
+- Último contrato: "el último contrato que suscribieron el Banco Central y la Casa de Moneda fue por 125 millones de unidades de un peso" [F-1242] · probable (sin fecha). En 2015 el BCRA adjudicó la compra de 125 millones de cospeles para monedas de $1 [F-1239] · confirmado.
 
 ## La voz de la época (prensa, debates, testimonios)
 - No se encontró prensa de septiembre de 1994 sobre el lanzamiento (constancia: agentes de nivel 2 y de la ronda 2).
@@ -176,48 +196,56 @@ Tabla por año (cifras de catálogo, solo pista; ninguna con fuente oficial):
 - Museo del BCRA: ensayo en oro de la South African Mint de 1995 [F-0231] · confirmado.
 
 ## Historias y curiosidades
-- El error PROVINGIAS: según El Cronista, se notó después de recibido el cargamento inglés de 1995, la casa de moneda de Inglaterra admitió el error y el gobierno igual puso las piezas en circulación por urgencia [F-1230] · probable. Según Varone, lo detectó un coleccionista al empezar la distribución y el caso llegó al BCRA, que reclamó a la ceca [F-1236] · a confirmar (fuente única, sin nombre ni fecha).
+- El error PROVINGIAS: según El Cronista, se notó después de recibido el cargamento inglés de 1995, la casa de moneda de Inglaterra admitió el error y el gobierno igual puso las piezas en circulación por urgencia [F-1230] · probable. Según Varone, lo detectó un coleccionista al empezar la distribución y el caso llegó al BCRA, que reclamó a la ceca [F-1236] · a confirmar (fuente única, sin nombre ni fecha). Perfil (08/10/2021), con Masalles: la ceca reconoció el error con las piezas ya hechas y la cantidad obligó a ponerlas en circulación ese mismo año [F-1251] · a confirmar. Un blog afirma, en cambio, que la distribución se frenó y el remanente con error salió recién en 2011 por la escasez [F-1245] · a confirmar (nivel 4, sin fuente; ver Discrepancias).
 - La moneda que celebra la primera moneda patria nombra al ensayador de Potosí con una letra: la J de José Antonio de la Sierra [F-1227] · confirmado.
 
 ## Observaciones de mercado
 - Heritage, subasta 232401, lote 61218: ensayo bimetálico de 1994, PCGS SP65, vendido en USD 63 el 04/01/2024 [F-1233] · probable.
 - Heritage, subasta 65170, lote 99005, 29/10/2023: ensayo bimetálico de 1994, PCGS SP67 (precio con sesión iniciada) [F-1232] · probable.
+- Heritage, subasta 65170, lote 99006, 29/10/2023: ensayo "Mexico City", PCGS SP66, USD 55 [F-1248] · probable.
+- Heritage, subasta 232340, lote 61176, 05/10/2023: ensayo "Mexico City", PCGS SP65 (precio con sesión iniciada) [F-1249] · probable.
+- Un blog dice que las circuladas tienen poco interés y que limpiarlas altera el brillo y se nota [F-1245] · a confirmar.
 - Censo NGC (copia sin fecha): 1994 ensayo 7 piezas; 1995A, 1995B "Provincias", 1995B "Provingias" y 1995C, 1 cada una; 2010, 1; 2013, 1; 2016, 25 [F-0179] · probable (por resumen).
 - PROVINGIAS, 2021: precios pedidos (ver La voz de la época) [F-1237] · probable.
 
 ## Graduación: puntos de desgaste y problemas típicos
-- No se encontraron fuentes sobre desgaste o problemas típicos (constancia: agente de nivel 4).
+- No se encontraron fuentes sobre desgaste o problemas típicos (constancia: agentes de nivel 4 de las investigaciones 1 y 2). Único dato: según un blog, la limpieza altera el brillo y se detecta [F-1245] · a confirmar.
 
 ## Discrepancias
 - **Canto:** liso según el BCRA (t-cirmo3, "A" 7572, v-cirmo3) [F-0489, F-0925, F-0787] y un catálogo [F-1228]; estriado según el boletín de la ANUMLP [F-0922].
 - **Partida inglesa:** 64 M según el boletín [F-0922]; 70 M (14 M correctas + 56 M con error) según el catálogo [F-1228] y Diario Panorama, que dice que el 80 % de 70 M tiene el error [F-1236]; La Voz de San Justo y El Cronista presentan 56 M como la partida inglesa entera [F-1237, F-1230]; La Voz agrega "al menos 10 millones más de otros años" con error, según Masalles [F-1237] (sin respaldo).
 - **2008:** 68,9 M [F-1228] u 89,6 M [F-1229] (catálogos).
+- **PROVINGIAS, salida a la calle:** en 1995, el mismo año, según Perfil con Masalles [F-1251] y, implícitamente, El Cronista [F-1230]; freno de la distribución y remanente puesto en circulación en 2011, según un blog [F-1245]. Ninguna fuente de época.
+- **Letras de ceca D y E (catálogos y blogs, solo pista):** D México y E Roma según Foronum [F-1229]; D Italia y E México según un blog [F-1245].
+- **Canto (relectura):** el boletín da canto estriado para 1994–1996, 1997 y 2006–2016 y liso para el Bicentenario y el "1813-2013" [F-0922], frente al canto liso de todas las normas del BCRA [F-0489, F-0925, F-0787].
 - **Caras:** el BCRA presenta el anverso de 1994 como réplica del *reverso* de la moneda de 1813 y el reverso como réplica de su *anverso* [F-1227]; el boletín llama a esas caras escudo de la Asamblea del Año XIII y Sol Incaico y discrepa de la descripción del BCRA [F-0922] (según el lector; el alcance exacto de la discrepancia, a releer).
 - **Pliego:** 689.496 en el cuerpo y 698.496 en el Anexo I [F-0942].
 - **Ensayos de 1994:** Krupp-VDM / CJ-118 frente a México / CJ-113.1 en dos lotes de Heritage [F-1232, F-1233]; pueden ser ensayos distintos.
 
 ## Pistas para la próxima sesión
-- Comunicación "A" 2239 (a2239.pdf): leer la fila completa del $1 (espesor, canto, diseño); no apareció en ninguna búsqueda de esta sesión (ver `pendientes-chrome.md` #280).
-- Boletín de la ANUMLP [F-0922] desde el carácter 100.000: cecas por año de 2006–2016 si las hay, la fecha 1997 de la p. 13 y la conmemorativa "1813-2013" (154 M, a releer); cotejar el canto estriado.
-- Informes al Congreso 2006, 2009–2011 y 2014–2016 (el de 2016 no está registrado) buscando el $1, las cecas de México (2009) e Italia (2010) y la compra de 2016; inf2008 antes del carácter 260.000.
-- Memorias de la Casa de Moneda de Chile 2014 y 2016 (m2014.pdf, m2016.pdf en transparencia.casamoneda.cl, aparecieron en búsquedas) y el resto de la de 2013.
-- Documentos de KOMSCO (Corea), Monnaie de Paris (Pessac), Royal Mint (1995), Casa de Moneda de México (2009) e Istituto Poligrafico e Zecca dello Stato (Roma, 2010) sobre el peso argentino.
-- MercoPress y El Cronista sobre los 150 M de cospeles de la Royal Mint (2017): confirmar a qué $1 iban; Central Banking (mismo tema).
-- Prensa de septiembre de 1994 (Clarín, La Nación) sobre el lanzamiento; prensa de falsas de $1 (2000–2015).
-- Lotes Heritage 65170-99006 (SP66) y 232340-61176 (SP65); numisquare (ensayos de Sudáfrica, Alemania, Francia); Colnect "Prove Trimetalic"; Foronum n-1566 (ficha del PROVINGIAS); Last Dodo por ceca; coinvarieties.com "Argentina 1994 peso".
-- Notas de Diario Uno, Crónica (01/07/2025), Diario de Cuyo (22 y 23/09/2021) y TodoJujuy sobre el PROVINGIAS; La Capital (metal) y Misiones Online (01/03/2018, reemplazo).
-- Inventario del Museo Janson [F-0231] desde el carácter 100.000: otros ensayos del $1.
-- Desgaste: buscar descripciones de qué se gasta primero en la bimetálica (sol, leyendas del anillo, separación del núcleo).
+- **Informe al Congreso 2016** (inf2016.pdf; no apareció en cinco búsquedas; `pendientes-chrome.md` #338): acuñación de los $1 de 2016 y destino de los 125 M de cospeles de 2015. Leer también inf2015 desde el carácter 400.000, inf2017 desde el 100.000 (nota 4.21.8 de gastos de emisión), inf2006 entre los caracteres 100.000 y 249.000, inf2013 fuera del tramo 200.000–300.000 e inf2010 desde el 400.000.
+- BCRA, Gerencia de Contrataciones, LP 048/2015 (https://www.bcra.gob.ar/archivos/Pdfs/Institucional/LP048_2015.pdf, apareció en una búsqueda): posible licitación de los cospeles de $1 de 2015 y su adjudicatario. Estados contables 2016 (e2016estadoscontables.pdf).
+- Comunicación "A" 2239 (#280): sigue sin aparecer.
+- Royal Mint Annual Reports 1994-95 y 1995-96 (#319); actas del Senado francés del 27/11/1995 (s19951127_3155_3241.pdf, apareció en búsqueda); KOMSCO; Monnaie de Paris (rapport annuel 1995).
+- Prensa británica de 1995 sobre el PROVINGIAS: dos búsquedas en inglés sin resultado; probar hemerotecas (The Independent, Western Mail).
+- Infobae y El Día (24/09/2021) sobre el PROVINGIAS (aparecieron en búsquedas, sin abrir); Crónica (01/07/2025) y Misiones Online (#337); boletín UNAN n.º 14 (unannumismatica.org, 2016).
+- Museo Janson [F-0231] desde el carácter 200.000: otros ensayos del $1.
+- Fichas de ensayos: Numista 318701 (Francia) y 388801 (Sudáfrica), Numisquare "pattern France 1994", Colnect "Prove Trimetalic"; CGB "frappe médaille 1995" Corea (fwo_149357) y Pessac (fwo_670170): posible variante de eje.
+- Lotes de Spink que aparecieron buscando sets (338000037, 338000095, 341000431, 366000026, 21136000503, 320001188) y el set de Numista id=708.
+- Desgaste: sigue sin fuente; probar guías de conservación de bimetálicas en general (euro, 2 pesos) y videos de YouTube.
+- Falsas: La Nación 29/04/2001 ("Falsificar monedas es negocio", trata del 50 c) y prensa 2002–2018 de falsas de $1.
 
 ## Supuestos
 - La moneda de $1 vino a reemplazar al billete de $1. Se apoya en la secuencia: moneda en circulación el 1/9/1994 [F-0919] y billete retirado desde el 1/9/1995 [F-0787]. Falta una norma o declaración que lo diga.
-- La tercera ceca de 1995 ("C" de los catálogos) sería la francesa. Se apoya en que el catálogo da 90 M a la "C" [F-1228] y el boletín 90 M a Francia [F-0922]. Falta un documento de la ceca o del BCRA.
+- La tercera ceca de 1995 ("C" de los catálogos) sería la francesa. Se apoya en que el catálogo da 90 M a la "C" [F-1228] y el boletín 90 M a Francia [F-0922], y ahora también en el pedido argentino a la Monnaie de Paris que se completaba a fines de 1995 [F-1240]. Falta un documento que diga qué valor y cuántas piezas eran.
 - La fecha 1997 "de circulación" del boletín podría ser una de las conmemorativas de $1 de ese año (UNICEF, 13/05/1997, o voto femenino, 20/10/1997, un millón cada una [F-0925]). Se apoya en que ningún catálogo da piezas comunes de 1997.
-- Los cospeles comprados en 2012 o el contrato de 2013 [F-1030, F-1004] alimentarían los $1 de 2016. Se apoya solo en que son las únicas compras con $1 conocidas antes de 2016.
+- Los 125 M de cospeles de $1 comprados en 2015 [F-1239] serían los del último contrato de 125 M [F-1242] y se acuñaron con fecha 2016 (125 M según el catálogo [F-1228]). Se apoya en la coincidencia de las tres cifras y en que 2016 es la última fecha del tipo. Falta el Informe al Congreso 2016. (Reemplaza el supuesto anterior sobre los cospeles de 2012 y el contrato de 2013 [F-1030, F-1004].)
+- Los ensayos de 1994 de distintas cecas (Alemania, México, Sudáfrica, Francia) serían muestras de oferentes en la contratación de 1994. Se apoya en que Numisquare describe el alemán como oferta no elegida [F-1250] y en la variedad de cecas de los ensayos [F-1232, F-1233, F-1248, F-0231]. Falta un documento de la licitación.
 - Los 150 M de cospeles de la Royal Mint (2017) [F-1234] serían para el $1 de acero, no para el bimetálico. Se apoya en la fecha y en la emisión del jacarandá en diciembre de 2017 [F-0956].
 
 ## Conmemorativas de $1 de circulación (pista para las series 38–42; no son de esta serie)
 - Según la "A" 7572 [F-0925] · confirmado (por resumen): UNICEF (13/05/1997, 1.000.000); voto femenino, Ley 13.010 (20/10/1997, 1.000.000); Mercosur (24/07/1998, 496.715); Urquiza (07/12/2001, 5.000 en estuches numerados y el resto sueltas); Bicentenario de la Revolución de Mayo (04/06/2010, 300 millones en cinco versiones, más 15.000 en estuche). Medidas: 6,35 g, 23 mm, núcleo de 17 mm.
+- Bicentenario 2010: anuncio del 03/06/2010, 300 millones a distribuir en 2010, primera partida de 60 millones (12 de cada diseño) [F-1252] · probable; canto liso en la versión circulante según el boletín [F-0922]. Informe 2015: las cinco monedas de $1 del Bicentenario [F-1239].
 - Según el boletín [F-0922] · a confirmar: Urquiza 1.000.000; Primera Moneda Patria "1813-2013", emitida el 23/07/2013, unos 154.000.000.
 
 ---
