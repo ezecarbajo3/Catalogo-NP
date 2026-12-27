@@ -11442,6 +11442,7 @@ Formato de cada entrada:
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-26 (serie 33, investigación 2; agente de la ronda 2, por resumen)
 - Cita clave (paráfrasis): la Royal Mint, adjudicataria de 150 millones de cospeles para $1 (contrato de £1,3 millones, unos US$1,7 millones), con acuñación en la Casa de Moneda (Retiro); CECO (España), 200 millones de cospeles para $5. No describe el diseño.
+- Nota (serie 33, revisión, 2026-12-27): la misma nota aparece también en https://www.cronista.com/negocios/gran-bretana-vendera-a-la-argentina-materiales-para-acunar-150-millones-de-monedas-de-1 ; según el resumen de otro lector, esta licitación la hizo la Casa de Moneda, mientras que las anteriores las hacía el BCRA, y explica que "no hay fabricantes de cospeles en el país".
 - Usada en: serie 33
 
 ### F-1254
@@ -11452,4 +11453,124 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-26 (serie 33, investigación 2; agente de la ronda 2, caracteres 0–100.000 de 220.361, por resumen)
 - Cita clave: cap. 4, p. 25: en 2017 "se pusieron en circulación las nuevas monedas de $1 y $5" (nota 49: Com. "A" 6400 y nota de prensa del 22/12/2017); cap. 6, p. 31: se destrabó la venta de "más de 3.300 tambores de cospeles defectuosos" (sin denominación); gastos de emisión de 3.205.778 miles de pesos en 2016 y 2.233.992 miles en 2017 (todos los valores).
+- Usada en: serie 33
+
+### F-1255
+- Título: Sénat, Rapport général sur le projet de loi de finances pour 1997, Tome III, Annexe n° 42 "Monnaies et médailles" (n° 86, 1996-1997; anexo al acta del 21/11/1996)
+- Autor / institución: Sénat (Francia); rapporteur spécial Alain Richard (rapporteur général Alain Lambert)
+- URL: https://www.senat.fr/rap/l96-086-3-42/l96-086-3-421.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 2 y sesión principal, por resumen del lector)
+- Cita clave: p. 16, clientes de exportación de la Monnaie de Paris: "En Amérique : Uruguay, Equateur, Argentine et Mexique."; p. 17: "l'Argentine reste un client potentiel important pour les monnaies trimétalliques". No da valor, año ni cantidad de piezas para la Argentina.
+- Usada en: serie 33
+
+### F-1256
+- Título: Sénat, Rapport général sur le projet de loi de finances pour 1995, Annexe "Monnaies et médailles" (i1994_1995_0079_03_42)
+- Autor / institución: Sénat (Francia)
+- URL: https://conferenceconsensuslogement.senat.fr/rap/1994-1995/i1994_1995_0079_03_42.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 33, revisión; agente de la ronda 2, por resumen del lector)
+- Cita clave (constancia): el lector no encontró "Argentine" ni "peso"; la tabla de exportaciones de la p. 17 es un escaneo ilegible, sin desglose por país. P. 23: central de autoproducción de energía en Pessac. Negativo de lectura automática, no prueba de ausencia (ver `pendientes-chrome.md`).
+- Usada en: serie 33
+
+### F-1257
+- Título: BCRA, Informe al Congreso de la Nación 2016 (inf2016.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2016.pdf (encontrado desde https://www.bcra.gob.ar/en/publicaciones/annual-report-to-congress-2016/)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 1 y sesión principal, texto completo de unas 30 páginas, por resumen)
+- Cita clave (constancia): no aparecen "moneda de $1", "cospeles", "acuñación" ni "Casa de Moneda"; "monedas" solo en menciones genéricas (p. 27, disponibilidades de billetes y monedas en el BCRA; p. 30, glosario).
+- Usada en: serie 33
+
+### F-1258
+- Título: BCRA, Estados contables al 31 de diciembre de 2016 (e2016estadosContables.PDF)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/e2016estadosContables.PDF
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 1, por resumen; unidad de los importes no leída, probablemente miles de pesos)
+- Cita clave: nota 4.8, p. 27, "Existencia de papel y cospeles para emisión monetaria": 2.896.346 (2016) y 1.816.161 (2015); nota 4.9.1.1, p. 29: "Monedas 3.532.817 3.306.111" (circulación en valor, todas las denominaciones); nota 4.23.8, gastos de emisión 2016 (2015): acuñación e impresión 1.904.849 (1.058.810), total 3.205.778 (1.981.949), sin separar monedas y billetes.
+- Usada en: serie 33
+
+### F-1259
+- Título: Boletín Oficial, sección tercera, aviso del BCRA: postergación de la Licitación Pública N° 48/2015 (Expte. 100.025/15), 17/05/2016
+- Autor / institución: Banco Central de la República Argentina / Boletín Oficial
+- URL: https://www.boletinoficial.gob.ar/detalleAviso/tercera/2176759/20160517
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 1, por resumen)
+- Cita clave (descarte): el objeto de la LP 48/2015 es "UN SISTEMA DE GESTIÓN ECONÓMICO FINANCIERO", no la compra de cospeles.
+- Usada en: serie 33
+
+### F-1260
+- Título: "ARGENTINE 1 Peso emblème / soleil frappe médaille 1995 Pessac" (ficha fwo_670170)
+- Autor / institución: CGB Numismatique (París)
+- URL: https://www.cgb.fr/argentine-1-peso-embleme-soleil-frappe-medaille-1995-pessac-spl,fwo_670170,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado; sus datos de ceca y tirada son de catálogo, solo pista)
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 3, por resumen)
+- Cita clave: "Les lettres “C” situées sur les points de l’avers à 3h et à 9h indiquent que l’atelier de frappe est celui de Pessac"; "Axe des coins : 12 h."; "Quantité frappée : 90000000"; SPL, precio 7 €, cierre 03/05/2021 (3 participantes; la página no dice "vendido").
+- Usada en: serie 33
+
+### F-1261
+- Título: "argentine 1 peso embleme soleil frappe medaille 1995 coree du sud" (ficha fwo_149357)
+- Autor / institución: CGB Numismatique (París)
+- URL: https://www.cgbfr.com/argentine-1-peso-embleme-soleil-frappe-medaille-1995-coree-du-sud-spl,fwo_149357,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (mercado; ceca y tirada de catálogo, solo pista)
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 3, por resumen)
+- Cita clave: 1995, ceca Corea del Sur, eje medalla (del título), tirada declarada 185.000.000, SPL, 2,90 €, no disponible.
+- Usada en: serie 33
+
+### F-1262
+- Título: Foro de Numista, "which is 1 Peso KM# 112?" (topic20751), 11/07/2013
+- Autor / institución: usuarios bbybugs y ZacUK, foro de Numista
+- URL: https://pl.numista.com/forum/topic20751.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 4, por resumen)
+- Cita clave: la 1995 "C" se distingue por "smaller arms" (escudo más chico); según el resumen, las letras de ceca van en los dos puntos de la leyenda circular y la forma del 5 distingue A (cola en punta), B (tope algo curvo) y C (tope plano) (paráfrasis del lector). Números KM solo como referencia.
+- Usada en: serie 33
+
+### F-1263
+- Título: "Sigue la novela de las monedas de un peso: una de las más raras está en Río Negro" (24/09/2021)
+- Autor / institución: Redacción, diario Río Negro
+- URL: https://www.rionegro.com.ar/la-moneda-de-un-peso-aun-mas-rara-esta-en-rio-negro-no-solo-dice-provingias-1972654/?amp=1
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 4, por resumen)
+- Cita clave: las PROVINGIAS "fueron acuñadas en el año 1995 en Inglaterra"; casi 250 personas de Neuquén y Río Negro intentaron venderlas; un vendedor de San Antonio Oeste ofrecía en $17.000 una a la que además "le falta un ojo en el diseño del sol".
+- Usada en: serie 33
+
+### F-1264
+- Título: "Provingias: la alegría de la mendocina que tiene una moneda de 1 peso con el insólito error" (23/09/2021, actualizada 19/02/2023)
+- Autor / institución: El Sol (Mendoza)
+- URL: https://www.elsol.com.ar/de-revista/provingias-la-alegria-de-la-mendocina-que-tiene-una-moneda-de-1-peso-con-el-insolito-error/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa; cita a La Nación, no es independiente)
+- Consultada: 2026-12-27 (serie 33, revisión; agente de nivel 4, por resumen)
+- Cita clave: se encargaron 70 millones de piezas, 56 millones con el error y 14 millones corregidas; las piezas "contenían una 'G' por una 'C' en la palabra provincias".
+- Usada en: serie 33
+
+### F-1265
+- Título: "Obviously not a spelling bee winner" (columna Collectors' Clearinghouse), 08/01/2016
+- Autor / institución: Coin World (sin firma en la copia leída)
+- URL: https://www.coinworld.com/news/world-coins/obviously-not-a-spelling-bee-winner-collectors-clearinghouse-column.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa numismática)
+- Consultada: 2026-12-27 (serie 33, revisión; sesión principal, por resumen)
+- Cita clave: el 1 peso argentino de 1995 tiene un error de ortografía en la palabra "provincias": "PROVINGIAS instead of PROVINCIAS". No da ceca, cantidad ni valor.
+- Usada en: serie 33
+
+### F-1266
+- Título: BCRA, Memoria Anual 2016 (Memoria_BCRA_2016.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Memoria_BCRA_2016.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-27 (serie 33, revisión; agente de la ronda 2, por resumen; no se verificó que el lector procesara el PDF entero)
+- Cita clave (constancia): el lector no encontró "monedas", "cospeles", "acuñación" ni "Casa de Moneda".
 - Usada en: serie 33
