@@ -5306,6 +5306,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 31, investigación 1; agente de nivel 1, primeros 100.000 de 248.699 caracteres, por resumen): "0,25 | Cu/Al 92/8 | Dorada | 5,40 | 24,20 | Estriado"; segunda fila Cu/Ni 75/25 plateada 6,10 g (tabla desalineada); "el Cabildo de Buenos Aires para $ 0,25"; hoja de la "A" 8132 (vigencia 14/11/2024), texto con última "A" 8530; sin otra aleación del 25 c ni columna de espesor en lo leído. Usada en: serie 31.
 - Revisión 2026-12-25 (serie 32, investigación 1; lectura de la sesión principal, primeros 100.000 caracteres): "0,50 Cu/Al 92/8 Dorada 5,80 25,20 Estriado"; "la Casa de Tucumán para $ 0,50"; hoja "Versión: 2a. COMUNICACIÓN “A” 8132 Vigencia: 14/11/2024 Página 20"; sin columna de espesor. Usada en: serie 32.
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, primeros 100.000 de 248.699 caracteres, por resumen): versión de la "A" 8530 al 23/12/2026; hoja 2a. de la "A" 8132 (vigencia 14/11/2024): $1 bimetálica, anillo Cu/Ni 75/25 plateado, núcleo Cu/Al/Ni 92/6/2 dorado, 6,35 g, 23 mm, canto liso; "La pieza de $ 1 reproduce la primera moneda histórica". Sin segunda aleación bimetálica ni retiro en lo leído. Usada en: serie 33.
+- Revisión 2026-12-28 (serie 35, investigación 2; abierto por la sesión principal desde su propia búsqueda, caracteres 0–100.000, copia guardada del 28/12/2026, por resumen): portada "Texto ordenado al 23/12/26", versión 18a, "A" 8530; tabla 1.3.1 (p. 20, versión 2a, "A" 8132, vigencia 14/11/2024): $1 "Acero electrodepositado con cobre" rojiza 4,30 g 20,00 mm liso; $2 "Acero electrodepositado con aleación dorada" dorado 5,00 g 21,50 mm liso; $5 "Acero electrodepositado con níquel" plateado 7,30 g 23,00 mm liso; $10 "Alpaca homogénea con níquel" amarillo claro 9,00 g 24,50 mm estriado; menciona el "nuevo cono monetario Árboles de la República Argentina"; sección 1.2.13 "Nuevo billete de $ 10" (Belgrano, emisión 4.4.16); no menciona billete de $5. Usada también en serie 35.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -10062,6 +10063,7 @@ Formato de cada entrada:
 - Revisión 2026-12-27 (serie 34, investigación 1): citada solo como la emisión de la moneda de $2 de acero de la familia "Árboles" (18/12/2018), sucesora de la bimetálica; no releída.
 - Usada en: serie 29, serie 30, serie 34
 - Revisión 2026-12-27 (serie 35, investigación 1; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, por resumen, no literal): $2 palo borracho, "acero electrodepositado con aleación dorada" (otra lectura: "color oro"), dorado, 5,0 g, 21,5 mm, canto liso, circular, tronco "en forma de botellón"; $10 caldén, "alpaca homogénea con níquel" (redacción a verificar), amarillo claro, 9,0 g, 24,5 mm, canto estriado, circular; reverso con la síntesis de la flor (en el $10 también hojas), lema y 2018; no cita resoluciones de Directorio ni fecha de puesta en circulación; tabla 1.3.1 con dos filas de $1 y dos de $2 (bimetálica y Árboles). Usada también en serie 35.
+- Nota 2026-12-28 (serie 35, investigación 2; agente de la ronda 2, tabla extraída del PDF, por resumen): $2 "Acero electrodepositado con aleación dorada", dorado, 5,0 g, 21,5 mm, liso (no aparece "latón"); $10 "Alpaca homogénea con níquel", "Amarillo claro", 9,0 g, 24,5 mm, estriado.
 
 ### F-0940
 - Título: BCRA, Comunicación "A" 5722, 02/03/2015 (vigencia 03/03/2015), billete nuevo
@@ -10100,6 +10102,7 @@ Formato de cada entrada:
 - Verificación 2026-12-26 (serie 32, investigación 2; auditor, por resumen): confirma 835.550 $0,50 deterioradas en 9 tambores y 1.993.712 falsas en 20; las falsas en pesos son solo de $0,50, $1 (196.715) y $5 (1.048); las de australes, A0,25: 682, A0,50: 226, A1: 62, A2: 56 y A5: 169.
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, por resumen): modelo sin completar ("EXPEDIENTE N° /18", sin número de licitación, fechas ni firmantes); falsas: "$ 1 ("Pesos") Cantidad: 196.715 en 2 tambores", metales varios; deterioradas o deformadas: 689.496 piezas de $1 bimetálicas (anillo 75/25, núcleo 92/6/2) en 7 tambores, que el Anexo I da como 698.496. Usada en: serie 33.
 - Revisión 2026-12-27 (serie 34, revisión; agentes de niveles 1 y 2, por resumen): incluye 1.726 piezas de $2 "deterioradas", bimetálicas, anillo Cu/Al/Ni 92/6/2 y núcleo Cu/Ni 75/25; expediente "/18". Usada también en: serie 34.
+- Nota 2026-12-28 (serie 35, investigación 2; agentes de nivel 1 y 2, por resumen): pliego de venta de cospeles, monedas en circulación y desmonetizadas y otros metales ("Venta de cospeles, monedas en circulación y desmonetizadas, y otros metales."), expediente "/18"; sin datos de la familia Árboles (constancia).
 
 ### F-0943
 - Título: BCRA, Informe al Congreso de la Nación, año 2006 (inf2006.pdf)
@@ -10456,6 +10459,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
 - Cita clave: 9.663 millones de monedas en circulación, "encabezadas por las de 10 centavos, que representan el 28% del total"; hacía más de un año que la Casa de Moneda no emitía fracciones de peso (paráfrasis); no dice que el 10 c se funda ni cuánto vale su metal.
 - Usada en: serie 30
+- Nota 2026-12-28 (serie 35, investigación 2; agente de nivel 2, por resumen): 379 millones de monedas de $5 en circulación (+52 % en 2021) y 147 millones de $10 (+75 %); costo de acuñación: $1 = $3, $2 = $4, $5 ≈ $5, $10 = $15; dólar mayorista ≈ $100; Nicolás Gadano: "nadie las quiere, pero son necesarias"; Augusto Ardiles, sobre las de $10: "todavía no les sirven a los chatarreros" (citas según el resumen; cargos no leídos). Usada también en serie 35.
 
 ### F-0976
 - Título: Notas virales sobre "monedas de 10 centavos" que se pagarían $150.000–200.000: La Gaceta (28/01/2026) y TodoJujuy (n261063)
@@ -11984,6 +11988,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 35, investigación 1; sesión principal, caracteres 0–100.000, y agentes de nivel 1 y de la ronda 2, caracteres 0–250.000 de 233.041, por resumen)
 - Cita clave: sección 4, pp. 31–32: "Se introdujeron los billetes de $50 (Cóndor Andino) y $100 (Taruca)"; "Complementariamente, en 2018 fueron emitidas las monedas de $2 (Palo Borracho) y de $10 (Caldén)", del "nuevo cono monetario, cuya temática es 'Árboles de la República Argentina'", según las "Resoluciones de Directorio Nros. 451 y 514/16"; nota 52: Comunicación "A" 6520. Estados contables: monedas en circulación 4.320.527 (2018) y 3.763.851 (2017) (nota 4.8.1.1, p. 67); gastos "Billetes y Monedas" 2.858.130 y 2.047.344 (nota 4.22.8, p. 78); existencia de papel y cospeles 4.030.940 y 2.750.828 (nota 4.7.1, p. 65); cuentas de orden, papel y cospeles para acuñar 36.877 y 309.990 (nota 5, p. 80); donación de Héctor Carlos Janson (2.800 piezas, 1813–2016). Sin cantidades por denominación.
 - Usada en: serie 35
+- Nota 2026-12-28 (serie 35, investigación 2; agente de la ronda 2, por resumen): la mención de las monedas de $2 y $10 está en la sección 4, p. ~32; nota 4.7.1 (p. 66) "Existencia de papel y cospeles para emisión monetaria 4.030.940 2.750.828"; nota 4.8.1.1 (pp. 67–68) "Monedas 4.320.527 3.763.851"; nota 5 (pp. 79–80) "cospeles para acuñar moneda por $ 36.877"; el tramo 200.000–final (233.041) son anexos contables, pp. 82–108, sin monedas (constancia).
 
 ### F-1306
 - Título: BCRA, Informe al Congreso de la Nación 2019 (inf2019.pdf)
@@ -11994,6 +11999,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de nivel 1, caracteres 0–100.000 y 150.000–250.000 de 340.618, por resumen)
 - Cita clave: §7.1.2: el BCRA encarga a la S.E. Casa de Moneda la producción según la demanda estimada; control de calidad de cospeles comprados por la Casa según contratos por "monedas terminadas"; control de monedas de la Ceca Nacional y muestras de cospeles para homologación y licitaciones; cuadro 7.1: monedas en circulación $5.356,4 millones (+24,0 %) y 8.994,9 millones de unidades (+318,4 millones); pagos a bancos "304,2 millones unidades"; traslados a agencias regionales 14,2 millones de monedas ($65,1 millones). Sin desglose por denominación.
 - Usada en: serie 35
+- Nota 2026-12-28 (serie 35, investigación 2; sesión principal, caracteres 100.000–200.000, copia guardada, por resumen): sección 7, pp. 66–71, sin desglose por denominación; cuadro 7.4 de existencias: "Unidades 470,6" y "Pesos 1.901,1" (extracción confusa); 122.094 monedas conmemorativas en cajas, equivalentes a $485.097,19; controles de calidad de cospeles sin cantidades; se estudió el Bicentenario de Belgrano para 2020.
 
 ### F-1307
 - Título: Comunicación "A" 6742 (Circular CIRMO 3-95), 26/07/2019, "Canje de billetes $ 5"
@@ -12024,6 +12030,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: "Hasta el 29 de febrero, se podrá usar para cualquier transacción"; canje o acreditación en bancos hasta el 31/03/2020; quedaban 459,6 millones de billetes; más de 50 millones retirados desde el 01/08/2019.
 - Usada en: serie 35
+- Nota 2026-12-28 (serie 35, investigación 2; agente de la ronda 2): otra URL de la misma noticia (24/01/2020): https://www.bcra.gob.ar/noticias/se-extiende-el-plazo-de-circulacion-de-los-billetes-de-5-pesos-2/ ; "Hasta el 29 de febrero, se podrá usar para cualquier transacción…"; "Hasta el 31 de marzo, los bancos deberán canjear…"; no menciona depósito en el BCRA ni desmonetización.
 
 ### F-1310
 - Título: "El BCRA pone en circulación las nuevas monedas de $ 1 y $ 5" (22/12/2017)
@@ -12243,4 +12250,214 @@ Formato de cada entrada:
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-27 (serie 35, investigación 1; visto en resultados de búsqueda, no leído)
 - Cita clave: solo título y fecha.
+- Usada en: serie 35
+
+### F-1332
+- Título: Boletín Oficial, primera sección, aviso 227543 (06/04/2020): BCRA, Comunicación "A" 6948 (28/03/2020)
+- Autor / institución: Banco Central de la República Argentina / Boletín Oficial
+- URL: https://www.boletinoficial.gob.ar/detalleAviso/primera/227543/20200406
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 35, investigación 2; abierto por la sesión principal y por un agente de la ronda 2, por resumen)
+- Cita clave: punto 6.1: las entidades "deberán recibir hasta el 29.05.2020 los ejemplares presentados por el público" (billetes de $5) y depositarlos como deteriorados en el BCRA hasta el 31/08/2020; 6.2: curso legal reconocido hasta el 31/08/2020 para los que depositen las entidades; "Prorrogar los plazos establecidos por Comunicación “A” 6877"; firman Oscar C. Marchelletta (Gerente Principal de Exterior y Cambios a/c) y Julio C. Pando; publicación BO n.º 16433/20.
+- Usada en: serie 35
+
+### F-1333
+- Título: BCRA, "Se extiende el plazo para canjear los billetes de $5" (30/03/2020)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/noticias/se-extiende-el-plazo-para-canjear-los-billetes-de-5/ (versión en inglés: https://www.bcra.gob.ar/en/news/extension-of-the-term-for-exchanging-5-banknotes/)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 1, por resumen; página modificada el 19/11/2025)
+- Cita clave: el BCRA "resolvió extender hasta el 29 de mayo de 2020" el canje o acreditación de los billetes de $5; depósito de los bancos en el BCRA hasta el 31/08/2020; norma "A" 6948.
+- Usada en: serie 35
+
+### F-1334
+- Título: BCRA, "Moneda de $1 | 2017" (ficha)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/moneda-de-1-2017/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 1, por resumen)
+- Cita clave: emisión 22/12/17; "Acero electrodepositado con cobre"; canto liso; 4,30 g; 20 mm; espesor 1,70 mm; ceca "Sociedad de Estado Casa de Moneda"; reverso con la flor a la derecha, "2017", "EN UNIÓN Y LIBERTAD" y "1 PESO" ubicado sobre la zona del Noroeste, donde la especie tiene mayor densidad. No da color, diseñador ni comunicación.
+- Usada en: serie 35
+
+### F-1335
+- Título: BCRA, "Moneda de $5" (ficha, /moneda-de-5-2/)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/moneda-de-5-2/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: ceca "Sociedad de Estado Casa de Moneda"; emisión 22/12/2017; acero electrodepositado con níquel; canto liso; 7,30 g; 23 mm; espesor 2,2 mm; la ubicación de "5 PESOS" representa la zona de mayor densidad de la especie, la Patagonia; reverso con la flor a la derecha, "EN UNIÓN Y LIBERTAD" arriba y 2017 abajo. No da color.
+- Usada en: serie 35
+
+### F-1336
+- Título: Boletín Oficial, tercera sección, aviso 2246629 (17/07/2019): BCRA, licitación pública 43/2019
+- Autor / institución: Banco Central de la República Argentina / Boletín Oficial
+- URL: https://www.boletinoficial.gob.ar/detalleAviso/tercera/2246629/20190717
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 1, por resumen)
+- Cita clave: "Provisión de 20.000 monedas de plata calidad proof." (expediente 614/12/19; apertura 15/08/2019). No trata cospeles ni monedas de circulación.
+- Usada en: serie 35
+
+### F-1337
+- Título: Econoblog, nota sobre las monedas de $2 y $10 (20/12/2018)
+- Autor / institución: Jorge Coyle, econoblog
+- URL: https://www.econoblog.com.ar/?p=73884
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa / blog económico)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 2, por resumen; actualizada el 21/10/2026)
+- Cita clave: $2: acero electrodepositado con latón, 21,5 mm, 5 g, canto liso; $10: alpaca homogénea, 24,5 mm, 9 g, canto estriado; presentadas junto con el billete de $100. (El resumen dice que llama "flor nacional" al jacarandá: no se usa.)
+- Usada en: serie 35
+
+### F-1338
+- Título: The Royal Mint Limited, Annual Report 2017-18 (versión digital)
+- Autor / institución: The Royal Mint
+- URL: https://production.royalmint.com/globalassets/the-royal-mint/pdf/annual-reports/the-royal-mint_limited-annual-report-2017-18_digital-version.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (informe de la ceca proveedora)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 2, caracteres 0–100.000 de 208.336, por resumen)
+- Cita clave: "Overseas deliveries of coins and blanks amounted to 2.2 billion pieces in 31 countries"; en el tramo leído no aparece la Argentina (constancia).
+- Usada en: serie 35
+
+### F-1339
+- Título: "Monedas cero: ya no se acuñan más unidades por la inflación" (11/09/2022)
+- Autor / institución: Mariano Jaimovich, iProfesional
+- URL: https://www.iprofesional.com/finanzas/369218-monedas-cero-ya-no-se-acunan-mas-unidades-por-la-inflacion
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa, con datos del BCRA)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: "se ha frenado por completo la fabricación de las monedas de pesos"; "ni siquiera se están emitiendo las 'nuevas' de $5 y $10"; ubica el freno "al menos desde marzo pasado" (2022).
+- Usada en: serie 35
+
+### F-1340
+- Título: El Reverso. Otra cara de la numismática, n.º 56 (febrero de 2019)
+- Autor / institución: Centro Filatélico y Numismático de San Francisco (Córdoba); editor responsable Luciano Pezzano; sección sin firma
+- URL: https://www.monedasuruguay.com/bib/rev/rev056.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (boletín de una entidad numismática)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: la serie "es criticada por la mala calidad de los cospeles" (según el resumen), el relieve débil y el poco parecido de árboles y flores; el $10 habría caído mejor; poca circulación y desconocimiento del público; $2 y $10 "llevan la fecha 2018" ("A" 6614); da 2,5 mm de espesor para el $10.
+- Usada en: serie 35
+
+### F-1341
+- Título: Numista, ficha 131213, "5 Pesos (Arrayán)" (solo pista)
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/catalogue/pieces131213.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: tirada 2017: 200.000.000, sin fuente citada; años 2017 y 2020; KM# 187, CJ# 8.21; nota que cita a Janson (2020): núcleos "chico, intermedio y grande" (CJ 8.21.1–3).
+- Usada en: serie 35
+
+### F-1342
+- Título: Foronum, n-16351, "10 pesos (Caldén) Argentina" (solo pista)
+- Autor / institución: Foronum Team (revisor Emilio José Luque Tapia; actualizada 23/01/2022)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-16351-10-pesos-calden
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: 2018: 50.000.000; 2019: 100.000.000; 2020 sin dato; ceca Buenos Aires; sin fuente externa ni variantes.
+- Usada en: serie 35
+
+### F-1343
+- Título: "Coleccionistas de fallas: pagan hasta $800.000 por la moneda de $5 con un pequeño error" (25/07/2023)
+- Autor / institución: Redacción Aire Digital (Aire de Santa Fe)
+- URL: https://www.airedesantafe.com.ar/economia/coleccionistas-fallas-pagan-800000-la-moneda-5-un-pequeno-error-n489897/amp
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa; nota viral)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: la "S" de PESOS "se ve claramente distinta" (según el resumen); ofertas de hasta $800.000, sin venta concreta ni documentador.
+- Usada en: serie 35
+
+### F-1344
+- Título: CGB, "Argentina 10 Pesos (Prosopis caldenia) 2018 Buenos Aires MS", fwo_916075
+- Autor / institución: CGB Numismatique Paris
+- URL: https://www.cgbfr.com/argentina-10-pesos-prosopis-caldenia-2018-buenos-aires-ms,fwo_916075,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 3, por resumen)
+- Cita clave: MS; 9,00 € (precio de tienda); 9 g; eje 6 h; KM 189.
+- Usada en: serie 35
+
+### F-1345
+- Título: CGB, "Argentina 10 Pesos (Prosopis caldenia) 2018 Buenos Aires MS", fwo_916053 (e-auction, ref. 597-562996)
+- Autor / institución: CGB Numismatique Paris
+- URL: https://cgbfr.com/argentina-10-pesos-prosopis-caldenia-2018-buenos-aires-ms,fwo_916053,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (subasta)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 3, copia guardada, por resumen)
+- Cita clave: MS; cierre 23/09/2024 17:49; "current price 2 €", dos postores, estimación 9 €; 9 g; 24,50 mm; eje 6 h. No dice "vendido".
+- Usada en: serie 35
+
+### F-1346
+- Título: CGB, "Argentina Lot 3 monnaies 1, 2 et 5 Pesos 2017-2018 Buenos Aires MS", fwo_921121 (e-auction 668, lote 699847)
+- Autor / institución: CGB Numismatique Paris
+- URL: https://www.cgbfr.com/argentina-lot-3-monnaies-1-2-et-5-pesos-2017-2018-buenos-aires-ms,fwo_921121,a.html (lotes iguales vistos por título: fwo_921007, 921014, 921022, 921035, 921045, 921056)
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (subasta)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 3, por resumen)
+- Cita clave: MS; €3 (estimación €9, puja máxima €4, tres postores); cierre 02/02/2026; $1 4,3 g / 20 mm, $2 5 g / 21,5 mm, $5 7,3 g / 23 mm; eje 6 h; canto liso; no indica la fecha de cada moneda.
+- Usada en: serie 35
+
+### F-1347
+- Título: "La moneda argentina con un defecto que para los coleccionistas vale US$10.000" (12/12/2023)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/la-moneda-argentina-con-un-defecto-que-para-los-coleccionistas-vale-us-10000
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa; nota viral)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 3, por resumen)
+- Cita clave: trata el 20 centavos de 1949 (falta la E de ARGENTINA); no es de la familia Árboles (constancia).
+- Usada en: serie 35
+
+### F-1348
+- Título: "Cuál es la moneda de 2 pesos por la que pagan hasta 100 mil pesos" (26/07/2024)
+- Autor / institución: iProfesional
+- URL: https://www.iprofesional.com/actualidad/410319-cual-es-moneda-2-pesos-pagan-hasta-100-mil-pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa; nota viral)
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 3, por resumen)
+- Cita clave: "comenzaron a circular el 12 de diciembre de 2011": trata el $2 bimetálico (serie 34), no el palo borracho (constancia).
+- Usada en: serie 35
+
+### F-1349
+- Título: "El Central pone en circulación las nuevas monedas de 1 y 5 pesos" (22/12/2017) (solo título)
+- Autor / institución: Diario de Cuyo
+- URL: https://www.diariodecuyo.com.ar/noticias/el-central-pone-en-circulacion-las-nuevas-monedas-de-1-y-5-pesos-412070.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-28 (serie 35, investigación 2; visto en resultados de búsqueda de un agente de la ronda 2, no leído)
+- Cita clave: solo título y fecha.
+- Usada en: serie 35
+
+### F-1350
+- Título: "Comenzaron a circular las monedas de 5 pesos" (13/08/2018, fecha según la URL) (solo título)
+- Autor / institución: Diario de Cuyo
+- URL: https://www.diariodecuyo.com.ar/economia/Comenzaron-a-circular-las-monedas-de-5-pesos-20180813-0027.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-28 (serie 35, investigación 2; visto en resultados de búsqueda de un agente de la ronda 2, no leído)
+- Cita clave: solo título y fecha.
+- Usada en: serie 35
+
+### F-1351
+- Título: BCRA, Informe al Congreso de la Nación 2020 (inf2020.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/pdfs/Publicacionesestadisticas/inf2020.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 35, investigación 2; agentes de nivel 1 (caracteres 0–100.000 y 200.000–300.000) y de la ronda 2 (100.000–200.000), por resumen; 412.511 caracteres)
+- Cita clave: cuadro 7.1: monedas en circulación al 31/12/2020, 9.388,6 millones de unidades (+4,4 %); "monedas por el equivalente a $6.939,7 millones"; cuadro 7.4: existencias 366,3 millones de unidades, $1.475,5 millones; controles de calidad de cospeles y de monedas de la Casa de Moneda, sin cantidades; sin desglose por denominación ni mención de la familia.
+- Usada en: serie 35
+
+### F-1352
+- Título: Boletín Oficial, primera sección, aviso 176593 (22/12/2017): BCRA, Comunicación "A" 6380
+- Autor / institución: Banco Central de la República Argentina / Boletín Oficial
+- URL: https://www.boletinoficial.gob.ar/pdf/aviso/primera/176593/20171222
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 35, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: es la "A" 6380 del 30/11/2017 (billete de $1000, hornero), no la "A" 6400 (constancia).
 - Usada en: serie 35
