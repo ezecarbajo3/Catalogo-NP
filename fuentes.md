@@ -12449,7 +12449,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-28 (serie 35, investigación 2; visto en resultados de búsqueda de un agente de la ronda 2, no leído)
 - Cita clave: solo título y fecha.
 - Usada en: serie 35
-- Revisión 2026-12-28 (serie 35, revisión): leída por un agente de nivel 2 (por resumen): el BCRA puso en circulación la moneda de $5, que antes se había entregado a bancos y empresas; el $1 habría salido "unos meses antes" y el $2 y el $10 llegarían antes de fin de año; sin cantidades ni fecha de llegada a San Juan.
+- Revisión 2026-12-28 (serie 35, revisión): leída por un agente de nivel 2 (por resumen): el BCRA "puso en circulación la moneda de cinco pesos" y espera que "los bancos como las empresas que las recibieron comiencen a distribuirlas" (texto verificado por el auditor); el $1 habría salido "unos meses antes" y el $2 y el $10 llegarían antes de fin de año; sin cantidades ni fecha de llegada a San Juan.
 
 ### F-1351
 - Título: BCRA, Informe al Congreso de la Nación 2020 (inf2020.pdf)
