@@ -416,6 +416,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-04
 - Cita clave: donación por escritura del 30/05/2017 de más de 2.800 piezas; el museo pasó a llamarse "Héctor Carlos Janson"; Janson murió el 29/09/2019 en Santa Fe; vivía en Wheelwright; "Fue la mejor decisión que tomé en mi vida".
 - Usada en: serie 01
+- Nota 2026-12-27 (serie 35, investigación 1; sin nueva lectura, señalada por el auditor): fecha de la donación que registra el Informe al Congreso 2018 [F-1305]. Usada también en serie 35.
 
 ### F-0033
 - Título: Permanent exhibition / Exposición permanente — Museo Histórico y Numismático del BCRA
@@ -12031,7 +12032,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de nivel 2, por resumen)
-- Cita clave: comunicado del BCRA; distribución progresiva a los bancos desde la semana siguiente; "coexistirán con las de 1 peso y los billetes de 5 pesos actualmente en circulación"; "celebrar el valor de los recursos naturales de la Argentina"; $2 y $10 para 2018.
+- Cita clave: comunicado del BCRA; distribución progresiva a los bancos desde la semana siguiente; "coexistirán con las de 1 peso y los billetes de 5 pesos actualmente en circulación"; "celebrar el valor de los recursos naturales de la Argentina"; $2 y $10 para 2018; las monedas se justifican para los valores bajos porque duran más que los billetes; la familia acompaña a la de animales de los billetes (según el lector).
 - Usada en: serie 35
 
 ### F-1311
@@ -12041,7 +12042,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de nivel 2, por resumen)
-- Cita clave: $1 acero electrodepositado con cobre, rojiza, 20 mm, 4,3 g, 1,7 mm; $5 acero electrodepositado con níquel, plateada, 23 mm, 7,3 g, 2,2 mm; nombra a Sturzenegger como presidente del BCRA; Buenos Aires tenía más de 11.000 jacarandás según el censo de 2010.
+- Cita clave: $1 acero electrodepositado con cobre, rojiza, 20 mm, 4,3 g, 1,7 mm; $5 acero electrodepositado con níquel, plateada, 23 mm, 7,3 g, 2,2 mm; nombra a Sturzenegger como presidente del BCRA; Buenos Aires tenía más de 11.000 jacarandás según el censo de 2010; según el lector, reproduce el comunicado del BCRA (celebrar los recursos naturales y generar conciencia ambiental, en paralelo con los animales de los billetes; las monedas duran más que los billetes; distribución progresiva y convivencia con la $1 anterior y el billete de $5).
 - Usada en: serie 35
 
 ### F-1312
@@ -12051,7 +12052,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa numismática)
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de nivel 2, por resumen)
-- Cita clave (paráfrasis): anverso con el árbol estilizado, su nombre y "República Argentina"; reverso con la flor, 2017, "En unión y libertad" y el valor; canto liso; jacarandá del Noroeste, arrayán de la Patagonia. Según la extracción, el BCRA habría distribuido a empresas 150.000 monedas de $1 y 100.000 de $2 (dato incoherente, a confirmar).
+- Cita clave (paráfrasis): anverso con el árbol estilizado, su nombre y "República Argentina"; reverso con la flor, 2017, "En unión y libertad" y el valor; canto liso; jacarandá del Noroeste, arrayán de la Patagonia; reproduce el objetivo de celebrar los recursos naturales del país (según el lector). Según la extracción, el BCRA habría distribuido a empresas 150.000 monedas de $1 y 100.000 de $2 (dato incoherente, a confirmar).
 - Usada en: serie 35
 
 ### F-1313
@@ -12081,7 +12082,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de nivel 2, por resumen)
-- Cita clave: kiosquera Elisa: "Para el comercio implica un problema porqué al no tener monedas..." (sic); taxista Sergio Garnero: caramelos de vuelto y ajuste de tarifas; billete aceptado hasta el 31/01/2020 y canje en bancos del 1 al 28/02/2020; unos 50 millones retirados.
+- Cita clave: kiosquera Elisa: "Para el comercio implica un problema porqué al no tener monedas..." (sic); una encargada de supermercado pedía monedas para que funcionara el redondeo; taxista Sergio Garnero: caramelos de vuelto y ajuste de tarifas; billete aceptado hasta el 31/01/2020 y canje en bancos del 1 al 28/02/2020; unos 50 millones retirados.
 - Usada en: serie 35
 
 ### F-1316
