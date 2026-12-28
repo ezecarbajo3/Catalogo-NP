@@ -10459,7 +10459,8 @@ Formato de cada entrada:
 - Consultada: 2026-12-24 (serie 30, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
 - Cita clave: 9.663 millones de monedas en circulación, "encabezadas por las de 10 centavos, que representan el 28% del total"; hacía más de un año que la Casa de Moneda no emitía fracciones de peso (paráfrasis); no dice que el 10 c se funda ni cuánto vale su metal.
 - Usada en: serie 30
-- Nota 2026-12-28 (serie 35, investigación 2; agente de nivel 2, por resumen): 379 millones de monedas de $5 en circulación (+52 % en 2021) y 147 millones de $10 (+75 %); costo de acuñación: $1 = $3, $2 = $4, $5 ≈ $5, $10 = $15; dólar mayorista ≈ $100; Nicolás Gadano: "nadie las quiere, pero son necesarias"; Augusto Ardiles, sobre las de $10: "todavía no les sirven a los chatarreros" (citas según el resumen; cargos no leídos). Usada también en serie 35.
+- Nota 2026-12-28 (serie 35, investigación 2; agente de nivel 2, por resumen): 379 millones de monedas de $5 en circulación (+52 % en 2021) y 147 millones de $10 (+75 %); costo de acuñación: $1 = $3, $2 = $4, $5 ≈ $5, $10 = $15; dólar mayorista ≈ $100; Nicolás Gadano: "nadie las quiere, pero son necesarias"; Augusto Ardiles, sobre las de $10: "todavía no les sirven a los chatarreros" (citas según el resumen). Usada también en serie 35.
+- Nota del auditor 2026-12-28 (serie 35, investigación 2; verificada en la web, por resumen): Gadano, "ex gerente general del Banco Central (2018-2019)"; Ardiles, "ex director de la Casa de la Moneda (feb. 2019 a mayo 2020)"; las de $10, de alpaca, se podrían fundir y revender, pero aún no es negocio porque el metal no supera el valor nominal (paráfrasis).
 
 ### F-0976
 - Título: Notas virales sobre "monedas de 10 centavos" que se pagarían $150.000–200.000: La Gaceta (28/01/2026) y TodoJujuy (n261063)
