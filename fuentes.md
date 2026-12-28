@@ -11971,7 +11971,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: emisión 18/12/2018; "acero electrodepositado con latón"; 21,5 mm; 5,0 g; espesor 2,1 mm; canto liso; ceca S.E. Casa de Moneda. No nombra autor.
-- Usada en: serie 35
+- Usada en: serie 35, serie 36
 
 ### F-1304
 - Título: "Moneda de $10 | 2018" (ficha)
@@ -11981,7 +11981,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de la ronda 2, por resumen; la URL apareció también en la búsqueda de chequeo de la sesión principal)
 - Cita clave: emisión 18/12/2018; "alpaca homogénea"; 24,5 mm; 9,0 g; espesor 2,6 mm; canto estriado; ceca S.E. Casa de Moneda; "EN UNIÓN Y LIBERTAD", 2018, "CALDÉN" en el arco inferior. No nombra autor.
-- Usada en: serie 35
+- Usada en: serie 35, serie 36
 
 ### F-1305
 - Título: BCRA, Informe al Congreso de la Nación 2018 (inf2018.pdf)
@@ -12484,7 +12484,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-28 (serie 35, revisión; abierta por la sesión principal y por un agente de la ronda 2, por resumen)
 - Cita clave: desde agosto de 2019 el BCRA puso en circulación más de 87 millones de monedas de $5 y a la fecha había 138,3 millones en circulación; el billete se usa hasta el 29/02/2020 y se canjea o acredita hasta el 31/03/2020; "A" 6742 (26/07/2019) y "A" 6877 (24/01/2020, extiende un mes el calendario); el billete se reemplaza en forma definitiva por la moneda de $5 (paráfrasis del lector).
-- Usada en: serie 35
+- Usada en: serie 35, serie 36
 
 
 ### F-1354
@@ -12727,6 +12727,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-28 (serie 36, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: Conserva "la fabricación de dinero circulante y especies valoradas que le requiera" el Estado y la asistencia en el atesoramiento, destrucción y disposición final; "DOS (2) establecimientos industriales con grandes costos operativos"; rescisión parcial de contratos de billetes por el BCRA en octubre de 2024. Firman Milei, Francos y Caputo.
 - Usada en: serie 36
+- Nota del auditor (serie 36, 2026-12-28; copia de AFIP https://biblioteca.afip.gob.ar/dcp/DEC_C_000442_2025_06_30, por resumen): el nuevo artículo 1 tiene también un inciso c), toda clase de impresos para entidades públicas o privadas y estados extranjeros; el b) dice "disposición final de residuos de dinero circulante"; rescisión notificada el 25/10/2024. La cifra de "más del 90 % de los ingresos" no la encontró (a confirmar).
 
 
 ### F-1376
@@ -12749,6 +12750,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-28 (serie 36, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
 - Cita clave: 9.738,6 millones de monedas por $8.982 millones: "La cifra permanece intacta desde abril de 2022"; Casa de Moneda "hace meses que dejó de producirlas"; subasta de unos 1.500 tambores de unas 100.000 monedas por el Banco Ciudad el 21/11/2024; lote de 1.000.000 de monedas de $2, base $43.900.000; deben ser deformadas.
 - Usada en: serie 36
+- Nota del auditor (serie 36, 2026-12-28, verificada en la web por resumen): coinciden "intacta desde abril de 2022", 1.500 tambores (una lectura dice "algo menos de"), 21/11, $43.900.000 y "hace meses"; otros medios dan base $4.390.000 [F-1388–F-1390].
 
 
 ### F-1378
@@ -12858,4 +12860,37 @@ Formato de cada entrada:
 - Nivel: 4
 - Consultada: 2026-12-28 (serie 36, investigación 1; agentes de nivel 3 y 4; solo títulos)
 - Cita clave: $1 y $5 2017–2020, $10 2018–2020, $2 solo 2018 (títulos de catálogo, pista); sets "2017-2020" sin fecha por pieza.
+- Usada en: serie 36
+
+
+### F-1388
+- Título: "El BCRA vende 1500 tambores repletos de unidades que solo valen por el precio del metal" (30/10/2024)
+- Autor / institución: El Heraldo
+- URL: https://www.elheraldo.com.ar/noticias/interes-general/el-bcra-vende-1500-tambores-repletos-de-unidades-que-solo-valen-por-el-precio-del-metal
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 1; auditor, por resumen)
+- Cita clave: Subasta del 21/11/2024: 163 lotes; tambores con monedas de distintos valores y cospeles; base de $4.390.000 por lote; 7.200 kg por lote de un millón de monedas (según el auditor, por resumen; mismo texto que Análisis Digital).
+- Usada en: serie 36
+
+
+### F-1389
+- Título: "El BCRA remata 1.500 tambores de monedas que solo valen por el precio del metal" (30/10/2024)
+- Autor / institución: Análisis Digital
+- URL: https://www.analisisdigital.com.ar/economia/2024/10/30/el-bcra-remata-1500-tambores-de-monedas-que-solo-valen-por-el-precio-del-metal
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 1; auditor, por resumen)
+- Cita clave: Mismo texto que El Heraldo: 163 lotes, monedas de distintos valores y cospeles, base $4.390.000 (según el auditor, por resumen).
+- Usada en: serie 36
+
+
+### F-1390
+- Título: "El BCRA subasta 1.500 tambores repletos de valiosas monedas antiguas: cuándo será y cómo participar" (30/10/2024)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/el-bcra-subasta-1500-tambores-repletos-de-valiosas-monedas-antiguas-cuando-sera-y-como-participar
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 1; auditor, por resumen)
+- Cita clave: Base de $4.390.000 por lote (según el auditor, por resumen).
 - Usada en: serie 36

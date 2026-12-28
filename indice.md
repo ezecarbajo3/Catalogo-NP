@@ -75,7 +75,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 | 33 | 1 peso bimetálico | 1994–2016 | 6.1–6.24 | 2i+1r | 2i+1r | completa | monedas/5-peso/33-1-peso-bimetalico-1994-2016.md |
 | 34 | 2 pesos bimetálico | 2010–2016 | 7.8–7.13 | 1i+1r | 1i+1r | completa | monedas/5-peso/34-2-pesos-bimetalico-2010-2016.md |
 | 35 | Línea "Árboles de la República Argentina": 1 peso jacarandá, 2 pesos palo borracho, 5 pesos arrayán, 10 pesos caldén | 2017–2019 | 6.31–6.32, 7.18, 8.21, 9.4 | 2i+1r | 2i+1r | completa | monedas/5-peso/35-arboles-2017-2019.md |
-| 36 | Emisiones de circulación 2020 en adelante (relevar todas) | 2020–hoy | — (no figura) | 2i+1r | — | pendiente | monedas/5-peso/36-circulacion-2020-en-adelante.md |
+| 36 | Emisiones de circulación 2020 en adelante (relevar todas) | 2020–hoy | — (no figura) | 2i+1r | 1i | en investigación | monedas/5-peso/36-circulacion-2020-en-adelante.md |
 
 ### Conmemorativas y de colección (agrupadas por período; dentro de cada archivo, una sección por ocasión)
 
