@@ -12861,6 +12861,7 @@ Formato de cada entrada:
 - Nivel: 4
 - Consultada: 2026-12-28 (serie 36, investigación 1; agentes de nivel 3 y 4; solo títulos)
 - Cita clave: $1 y $5 2017–2020, $10 2018–2020, $2 solo 2018 (títulos de catálogo, pista); sets "2017-2020" sin fecha por pieza.
+- Nota (2026-12-29, serie 36, revisión): otro set por rango, eBay.com 145439466583 ($10 "2018 - 2020", piezas al azar, US$10,95, 10 vendidos), tampoco sirve para fechar.
 - Usada en: serie 36
 
 
@@ -12934,6 +12935,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, caracteres 0–100.000, por resumen)
 - Cita clave: Nota 4.8.1.1, p. 29: monedas en circulación 8.982.864 (2024) y 19.561.351 (2023, reexpresado), saldo "en poder del público y de las instituciones financieras"; Nota 4.7.1: "existencias de cospeles para acuñar, monedas, papel para imprimir y billetes" 43.229.608; Nota 5: viejas líneas a destruir 93.564.003. No se vio mención de venta de monedas ni de la Casa de Moneda en lo leído.
+- Nota (2026-12-29, serie 36, revisión; agente de la ronda 2, por resumen): desde el carácter 100.000 no aparecen subasta, tambores, cospeles, Casa de Moneda ni venta de monedas, tampoco en hechos posteriores (Nota 8, pp. 60–61). La frase "ya no tienen ni poder cancelatorio en el caso de las monedas" (p. 45) se refiere a valores depositados en custodia no monetarios (monedas sin curso y títulos sin valor). En la Nota 4.7.1 (Otros activos) figuran "Oro amonedado" 24.553.256 y "Piezas Numismáticas - Museo" 5.819.068 (miles; según la lectura, la donación Janson de unas 2.800 piezas).
 - Usada en: serie 36
 
 ### F-1395
@@ -12944,6 +12946,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, caracteres 0–100.000, por resumen)
 - Cita clave: Nota 4.8.1.1, p. 30: monedas en circulación 8.982.903; Nota 5, p. 43: "papel y billetes y monedas de viejas líneas a destruir" 9.200.002 y "existencias de papel para imprimir billetes y cospeles para acuñar moneda". No se vio mención de venta de monedas en lo leído (notas 6 a 8 y anexos sin leer).
+- Nota (2026-12-29, serie 36, revisión; agente de la ronda 2, por resumen): desde el carácter 100.000, sin menciones a subasta, venta de monedas, tambores, cospeles ni acuñación; la Nota 8 de hechos posteriores (pp. 60–61) no trata monedas; p. 45, valores en custodia que "ya no tienen ni poder cancelatorio".
 - Usada en: serie 36
 
 ### F-1396
@@ -13105,3 +13108,203 @@ Formato de cada entrada:
 - Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 3, por resumen)
 - Cita clave: lista para 2020 el $1 KM 186 (2017–2020), el $5 KM 187 (2017–2020), el $10 KM 189 (2018–2020) y el $1 de plata Belgrano (KM 191); no lista el $2 ni enlaza 2021 o 2022.
 - Usada en: serie 36 (pista)
+
+### F-1412
+- Título: "Por la suba récord del precio de los metales y la inflación, el Banco Central dispuso discontinuar la acuñación de monedas" (09/03/2022)
+- Autor / institución: Infobae (Pablo Wende)
+- URL: https://www.infobae.com/economia/2022/03/09/por-la-suba-record-del-precio-de-los-metales-y-la-inflacion-el-banco-central-dispuso-discontinuar-la-acunacion-de-monedas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agente de la ronda 2 y releída por la sesión principal, por resumen)
+- Cita clave: el BCRA suspendió la fabricación de monedas por la suba de los metales y la inflación (sin resolución ni fecha); según estadísticas del BCRA, la de $10 era la única cuya circulación venía aumentando y ahora también se discontinúa; la de $5 no aumenta desde noviembre de 2021 y la de $2 prácticamente no cambió desde mayo de 2021; pie de foto: el BCRA dejó de entregar a los bancos $1, $2 y $5 en 2021. Da el $10 de alpaca (65 % Cu, 10 % Ni, 25 % Zn) con 4,75 g y el $5 con 7,30 g. Níquel con subas de hasta 250 % y cotización suspendida en Londres.
+- Usada en: serie 36
+
+### F-1413
+- Título: "¿Fin de las monedas? Las causas del freno en su fabricación en Argentina" (11/03/2022)
+- Autor / institución: Bloomberg Línea (Belén Escobar)
+- URL: https://www.bloomberglinea.com/2022/03/11/fin-de-las-monedas-las-causas-del-freno-en-su-fabricacion-en-argentina/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agentes de nivel 2 y de la ronda 2, por resumen)
+- Cita clave: el BCRA dijo contar con disponibilidad de monedas y que no estaban en proceso de fabricación; "Si la economía necesita monedas, se analizará" (BCRA, vocero sin nombre); "por tiempo indefinido" es del redactor. Caída de la demanda (supermercados y peajes, pandemia, QR, TelePase) y suba de los metales por la guerra en Ucrania. No da desde cuándo.
+- Usada en: serie 36
+
+### F-1414
+- Título: "Argentina, sin moneda ni monedas" (12/09/2022)
+- Autor / institución: Cadena 3 (Federico Albarenque; columna "El dato confiable")
+- URL: https://www.cadena3.com/noticia/el-dato-confiable/argentina-sin-moneda-ni-monedas_336030
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (columna de opinión)
+- Consultada: 2026-12-29 (serie 36, revisión; agentes de nivel 2 y de la ronda 2, por resumen)
+- Cita clave: según datos oficiales, la fabricación se frenó por completo "desde marzo pasado"; 9.738,6 millones de monedas en nueve denominaciones ($5: 401 millones; $10: 199,8 millones), sin cambios en seis meses; Sebastián Menescaldi (Eco Go, vía iProfesional): "no tiene sentido producir más monedas"; Claudio Caprarulo (Analytica): reemplazo por QR y débito.
+- Usada en: serie 36
+
+### F-1415
+- Título: "Al final, la moneda tenía peso" (31/10/2024)
+- Autor / institución: Cadena 3 (Federico Albarenque; opinión)
+- URL: https://www.cadena3.com/noticia/el-dato-confiable/al-final-la-moneda-tenia-peso_399901
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (opinión)
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 2, por resumen)
+- Cita clave: subasta de 1.500 tambores de unas 100.000 monedas, en lotes de 10 tambores, base $43.900.000 por lote; un millón de monedas pesa unas 7,2 t; el remate es "por su peso como metal". Nombra solo la denominación de $2 y le da 92 % Cu, 2 % Ni y 6 % Al (sin norma).
+- Usada en: serie 36
+
+### F-1416
+- Título: "Rematan tambores repletos de monedas" (03/11/2024)
+- Autor / institución: El Día (La Plata), Economía dominical
+- URL: https://www.eldia.com/nota/2024-11-3-7-37-35-rematan-tambores-repletos-de-monedas-economia-dominical
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 2, por resumen)
+- Cita clave: "1.500 tambores repletos de monedas antiguas y desgastadas", remate del 21/11 por el Banco Ciudad; compradores previstos, recicladores y comerciantes de metales. Sin base ni denominaciones; no informa resultado.
+- Usada en: serie 36
+
+### F-1417
+- Título: "Las monedas nacionales quedaron solo a modo decorativo y valen más por su peso" (14/01/2024)
+- Autor / institución: El Día (La Plata), Economía dominical
+- URL: https://www.eldia.com/nota/2024-1-14-2-44-58-las-monedas-nacionales-quedaron-solo-a-modo-decorativo-y-valen-mas-por-su-peso-economia-dominical
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 4, por resumen)
+- Cita clave: avisos de $400 a $2.800 por kilo; fundidores a $4.500–5.500 por kilo de cobre; las monedas de acero "no son tentadoras para los reducidores"; video viral de quien desarma el $2 bimetálico para vender el aro.
+- Usada en: serie 36
+
+### F-1418
+- Título: "Javier Milei prorrogó la intervención de la Casa de Moneda por 120 días" (28/08/2025)
+- Autor / institución: El Ancasti (sin firma)
+- URL: https://www.elancasti.com.ar/politica-y-economia/javier-milei-prorrogo-la-intervencion-la-casa-moneda-120-dias-n592383
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 2, por resumen)
+- Cita clave: es el Decreto 615/2025; el interventor halló "exceso de maquinaria importada que no había sido instalada" y una estructura sobredimensionada. No menciona monedas ni cospeles.
+- Usada en: serie 36
+
+### F-1419
+- Título: "Efectivo en Argentina cae a la mitad mientras Milei busca privatizar la fábrica que lo multiplicó" (08/05/2026)
+- Autor / institución: Bloomberg Línea (Tomás Carrió)
+- URL: https://www.bloomberglinea.com/latinoamerica/argentina/efectivo-en-argentina-cae-a-la-mitad-mientras-milei-busca-privatizar-la-fabrica-que-lo-multiplico/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 2, por resumen)
+- Cita clave: la Casa de Moneda figuraba en un listado de sociedades a privatizar en 2026; 714 empleados a fines de marzo de 2026 frente a 1.411 en octubre de 2023 (INDEC). Trata de billetes; no dice si fabrica monedas.
+- Usada en: serie 36
+
+### F-1420
+- Título: "Monedas que nadie quiere: hay 4.700 millones y su valor en metal es hasta 11 veces más alto que su poder de compra" (28/10/2021)
+- Autor / institución: Infobae (sin firma visible)
+- URL: https://www.infobae.com/economia/2021/10/28/monedas-que-nadie-quiere-hay-4700-millones-y-su-valor-en-metal-es-hasta-11-veces-mas-alto-que-su-poder-de-compra/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agente de la ronda 2, por resumen)
+- Cita clave: circulación con datos del BCRA: 1 c, 406 millones; 5 c, 1.272; 10 c, 2.713; 25 c, 1.008; 50 c, 747; $1, casi 1.964 (a septiembre de 2021); $2, unos 1.025; $5 y $10 juntas, 515 millones. Un funcionario del BCRA sin nombre: las monedas están en un cajón, en la calle o la basura, o fueron fundidas; "los bancos no las guardan". La nota dice que no es delito la destrucción o fundición de la moneda (atribución a confirmar).
+- Usada en: serie 36
+
+### F-1421
+- Título: "El Central vende millones de monedas como metal" (30/10/2024)
+- Autor / institución: Diario Norte (Resistencia; sin firma)
+- URL: https://www.diarionorte.com/281272-el-central-vende-millones-de-monedas-como-metal
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 36, revisión; agente de la ronda 2, por resumen)
+- Cita clave: "fuentes del BCRA": 1.500 tambores de unas 100.000 monedas, 163 lotes de monedas y cospeles, base $4.390.000, lote de 10 tambores con un millón de monedas y 7.200 kg; "unas 10.000 millones de monedas" por unos $9.000 millones. No informa resultado.
+- Usada en: serie 36
+
+### F-1422
+- Título: "Ni para el vuelto: la monedas valen más para fundirlas o hacer artesanías" (26/12/2021)
+- Autor / institución: Diario El Libertador (Corrientes)
+- URL: https://www.diarioellibertador.com.ar/ni-para-el-vuelto-la-monedas-valen-mas-para-fundirlas-o-hacer-artesanias/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa que recoge avisos de redes)
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 4, por resumen)
+- Cita clave: pedidos en grupos de Facebook de monedas para artesanías (pulseras, dijes, cinturones, botas gauchescas): "compro monedas para artesanías"; en Mercado Libre, de $700 a $2.000 por kilo según composición y año.
+- Usada en: serie 36
+
+### F-1423
+- Título: BCRA, "Informe Anual al Congreso 2021" (página de la publicación)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/publicaciones/informe-anual-al-congreso-2021/ (también https://www.bcra.gob.ar/publicaciones/informe-anual-al-congreso-ano-2021/ y https://www.bcra.gob.ar/en/publicaciones/annual-report-to-congress-2021/)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 36, revisión; agentes de nivel 1 y de la ronda 2, por resumen)
+- Cita clave: publicado el 15/12/2022 (según la lectura); enlaza Inf2021.pdf; el resumen de la página no menciona monedas. El PDF sigue sin aparecer en resultados de búsqueda (`pendientes-chrome.md` #358).
+- Usada en: serie 36 (constancia)
+
+### F-1424
+- Título: BCRA, Boletín Estadístico, septiembre de 2026 (boldat202609.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/BoletinEstadistico/boldat202609.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 1, por resumen)
+- Cita clave: sección XXIII, p. 24, "Información sobre billetes y monedas en circulación por denominación", que remite a la planilla bymser.xls; el boletín no trae las cifras.
+- Usada en: serie 36 (constancia)
+
+### F-1425
+- Título: todocoleccion, lote 439223687, "ARGENTINA (1992-) - 1 PESO 2020 - JACARANDA - B - 4,30 GR. ACERO COBREADO - DIAMETRO 20 mm"
+- Autor / institución: todocoleccion.net (vendedor particular)
+- URL: https://www.todocoleccion.net/monedas-antiguas-america/argentina-1992-1-peso-2020-jacaranda-b-4-30-gr-acero-cobreado-diametro-20-mm-uc1~x439223687
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 3, por resumen; fotos no inspeccionadas)
+- Cita clave: $1 jacarandá 2020, 4,30 g, acero cobreado, 20 mm, estado "Bueno"; 1,00 € en venta fija con ofertas, disponible (no es venta realizada).
+- Usada en: serie 36
+
+### F-1426
+- Título: todocoleccion, lote 521363687, "ARGENTINA 5 Pesos 2020 Arrayán KM#187"
+- Autor / institución: todocoleccion.net (vendedor particular)
+- URL: https://en.todocoleccion.net/old-coins-america/argentina-5-pesos-2020-arrayan-km187~x521363687
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 3, por resumen; fotos no inspeccionadas)
+- Cita clave: "Moneda de 5 Pesos 2020, Arrayán, KM#187"; 1,32 € en venta fija, disponible.
+- Usada en: serie 36
+
+### F-1427
+- Título: Central Numismática, "Argentina 10 Pesos 2020 - Caldén"
+- Autor / institución: Central Numismática (comercio, Brasil)
+- URL: https://centralnumismatica.com.br/argentina-10-pesos-2020-calden-1712959280.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 3, por resumen; foto no inspeccionada)
+- Cita clave: ficha con año 2020, 9 g, 24,5 mm; R$ 5,00, "Fora de estoque" (no prueba venta); sin estado.
+- Usada en: serie 36
+
+### F-1428
+- Título: Colección Zeus (brithers.com), "10 Pesos · 2020 · Argentina", pieza 464
+- Autor / institución: brithers.com, colección privada en línea
+- URL: https://www.brithers.com/monedas/coleccion-zeus/piezas/464-10-pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (colección privada; no es venta)
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 3, por resumen; fotos de anverso y reverso no inspeccionadas)
+- Cita clave: ejemplar del $10 con fecha 2020 en la colección, con fotos de ambas caras.
+- Usada en: serie 36
+
+### F-1429
+- Título: avisos con fecha 2020 vistos solo por su título: Numismática Rosario, "Lote x 5 monedas Argentina 10 pesos año 2020 Caldén" (MLAU451289643) y "Argentina 1 peso año 2020 CJ ND Jacarandá" (MLAU308963525); Filnumandina, "Argentina 10 pesos año 2020 Caldén"; bidcoins.in, "Argentina 10 Pesos 2020 - Flora coin theme Calden" (29765893)
+- Autor / institución: comercios en línea (Numismática Rosario, Filnumandina, bidcoins.in)
+- URL: https://www.numismaticarosario.com.ar/lote-x-5-monedas--argentina--10-pesos--ano-2020--calden/up/MLAU451289643 ; https://www.numismaticarosario.com.ar/argentina--1-peso--ano-2020--cj--nd--jacaranda/up/MLAU308963525 ; https://filnumandina.com/producto/argentina-10-pesos-ano-2020-calden/ ; https://www.bidcoins.in/product/29765893/Argentina-10-Pesos-2020---Flora-coin-theme-Calden
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (solo títulos de resultados de búsqueda)
+- Consultada: 2026-12-29 (serie 36, revisión; agentes de nivel 3 y 4)
+- Cita clave: "ARGENTINA 10 PESOS AÑO 2020 CALDEN" y "1 peso año 2020 … jacarandá" en los títulos.
+- Usada en: serie 36
+
+### F-1430
+- Título: Numista, ficha "10 Pesos - Argentina" (caldén), pieces155297
+- Autor / institución: Numista (catálogo colaborativo; solo pista)
+- URL: https://en.numista.com/catalogue/pieces155297.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo, solo pista)
+- Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 4, por resumen)
+- Cita clave: frecuencia entre los usuarios del $10 2020, 29 %, frente a 59 % (2018) y 50 % (2019); tirada 2020 no informada; sin errores ni comentarios.
+- Usada en: serie 36 (pista)
+
+### F-1431
+- Título: "Condiciones Subasta 2848" (copia subida a Scribd por un tercero)
+- Autor / institución: Scribd (carga de un particular; documento atribuible al BCRA y al Banco Ciudad)
+- URL: https://www.scribd.com/document/601546547/Condiciones-Subasta-2848
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 por su origen, pero copia no oficial y vista truncada
+- Consultada: 2026-12-29 (serie 36, revisión; agente de la ronda 2, por resumen)
+- Cita clave: subasta electrónica el 02/11/2022, inspección del 25 al 27/10; objeto, tambores metálicos con monedas y cospeles; garantía de $20 millones; seña del 20 %. La vista no muestra cantidad de tambores, peso, denominaciones ni base.
+- Usada en: serie 36
