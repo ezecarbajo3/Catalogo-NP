@@ -12115,7 +12115,7 @@ Formato de cada entrada:
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-27 (serie 35, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: vueltos en caramelos, sobres de té, colorante y aspirinas; escasez también de $1 y $2 porque la gente las guardaba; Luis Agulles (Cámara de Comercio de Caucete): "acá no hay monedas"; José Velardita (Nápoli): "es un problema constante"; Miguel Canto (Banco Nación): monedas "suficientes"; Mario Olguín (Banco San Juan): demanda "intensa".
-- Usada en: serie 35
+- Usada en: serie 35, serie 36
 
 ### F-1318
 - Título: CGB Numismatique, "ARGENTINA 10 Pesos Prosopis caldenia 2018 Buenos Aires MS" (fwo_916047), E-auction 576
@@ -12167,6 +12167,7 @@ Formato de cada entrada:
 - Cita clave: fechas $1 2017 y 2020; rango genérico del $5; un $1 2018 ofrecido como "Extreme Die Wear State".
 - Usada en: serie 35, serie 36
 - Nota (serie 36, investigación 1, 2026-12-28): el aviso 334564432572 se abrió: "ARGENTINA 1 PESO 2020 UNC", año 2020, "Copper Plated Steel", KM 186, US$2,80 en venta fija, más de 10 disponibles, actualizado el 12/11/2026 (vendedor GusWorldCoinsAndNotes).
+- Nota (serie 36, investigación 2, 2026-12-28): un agente de mercado releyó el aviso 334564432572 (2020 en título y ficha, "Uncirculated", US$2,80 más US$5,25 de envío, precio pedido, sin ventas visibles); el 335375247977 aparece titulado "1 PESO 2017".
 
 ### F-1323
 - Título: NGC, World Coin Census, Argentina, peso (sc-23)
@@ -12894,3 +12895,213 @@ Formato de cada entrada:
 - Consultada: 2026-12-28 (serie 36, investigación 1; auditor, por resumen)
 - Cita clave: Base de $4.390.000 por lote (según el auditor, por resumen).
 - Usada en: serie 36
+
+### F-1391
+- Título: BCRA, Financial Statements 2021 (estados contables al 31/12/2021, versión en inglés)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/i2021FinancialStatements.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 1 y sesión principal, caracteres 0–100.000, por resumen)
+- Cita clave: Nota 4.9.1.1, p. 34, en miles de pesos en moneda constante de diciembre de 2021: "Coins 8,689,327 10,474,857" (31/12/2021 y 31/12/2020 reexpresado; coeficiente 1,50941634, nota 3.3). Nota 4.8.1: "Stock of banknote paper and coins for monetary issue 5,351,910 7,359,226". Nota 5: papel y cospeles en cuentas de orden 23.758 (2020: 35.860); papel, billetes y monedas de viejas líneas a destruir 9.933.223.
+- Usada en: serie 36
+
+### F-1392
+- Título: Decreto 615/2025, Casa de Moneda S.A.U., prórroga de la intervención (BO 28/08/2025)
+- Autor / institución: Poder Ejecutivo Nacional, Boletín Oficial (aviso de primera sección 330458)
+- URL: https://www.boletinoficial.gob.ar/detalleAviso/primera/330458/20250828
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 1, por resumen)
+- Cita clave: prorroga la intervención por 120 días corridos; en los considerandos, el BCRA notificó el 25/10/2024 la "rescisión de los contratos de producción de dinero circulante"; antecedentes: Decreto 964/24 (180 días desde el 01/11/2024) y 295/25 (120 días). No menciona cospeles ni acuñación de monedas.
+- Usada en: serie 36
+
+### F-1393
+- Título: Decreto 964/2024, intervención de Casa de Moneda S.E. (firmado 30/10/2024, BO 31/10/2024, n.º 35537)
+- Autor / institución: Poder Ejecutivo Nacional (texto en argentina.gob.ar / InfoLEG, norma 405845)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-405845/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, por resumen; en la investigación 1 la misma URL dio SERVER_ERROR, `pendientes-chrome.md` #366)
+- Cita clave: interviene la sociedad por 180 días corridos desde el 01/11/2024 y designa interventor a Pedro Daniel Cavagnaro, con facultades para renegociar o rescindir contratos y preparar la transferencia de servicios, bienes y marcas; los considerandos citan el objeto de la Ley 21.622 ("el dinero circulante, especies valoradas"). No menciona acuñación ni cospeles.
+- Usada en: serie 36
+
+### F-1394
+- Título: BCRA, Estados contables al 31/12/2024
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/e2024estadosContables.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, caracteres 0–100.000, por resumen)
+- Cita clave: Nota 4.8.1.1, p. 29: monedas en circulación 8.982.864 (2024) y 19.561.351 (2023, reexpresado), saldo "en poder del público y de las instituciones financieras"; Nota 4.7.1: "existencias de cospeles para acuñar, monedas, papel para imprimir y billetes" 43.229.608; Nota 5: viejas líneas a destruir 93.564.003. No se vio mención de venta de monedas ni de la Casa de Moneda en lo leído.
+- Usada en: serie 36
+
+### F-1395
+- Título: BCRA, Estados contables al 31/12/2025
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/informes/estados-contables-2025.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, caracteres 0–100.000, por resumen)
+- Cita clave: Nota 4.8.1.1, p. 30: monedas en circulación 8.982.903; Nota 5, p. 43: "papel y billetes y monedas de viejas líneas a destruir" 9.200.002 y "existencias de papel para imprimir billetes y cospeles para acuñar moneda". No se vio mención de venta de monedas en lo leído (notas 6 a 8 y anexos sin leer).
+- Usada en: serie 36
+
+### F-1396
+- Título: Proyecto de ley 3264-D-2022, "Actualización obligatoria, periódica y desmonetización de billetes y monedas"
+- Autor / institución: Cámara de Diputados de la Nación (primer firmante Federico Frigerio; firmas del 28/06/2022)
+- URL: https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2022/PDF2022/TP2022/3264-D-2022.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2 y sesión principal, por resumen)
+- Cita clave: art. 3: el BCRA y la Casa de Moneda "dispondrán las medidas necesarias para desmonetizar los billetes de $100 (pesos cien) y denominaciones menores" "y las monedas de $5 (pesos cinco) y denominaciones menores a ésta"; art. 6: costo máximo de acuñación "equivalente al 10% (diez por ciento) de su valor cara". Cofirmantes: M. E. Vidal, S. El Sukaria, G. R. Hein, G. F. Milman, A. C. Romero, A. O. Schiavoni, C. R. Zapata, F. Angelini, J. C. Núñez, H. A. Stefani, A. O. Finocchiaro, R. Frigerio y A. A. Tortoriello.
+- Usada en: serie 36
+
+### F-1397
+- Título: Proyecto de resolución 1765-D-2023 (billetes de $5.000 y $10.000, monedas de $25 y $50, retiro de billetes y monedas chicas)
+- Autor / institución: Cámara de Diputados de la Nación (autor Pedro Jorge Galimberti; cofirman Carbajal, Quetglas, Juan Martín y Vara)
+- URL: https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2023/PDF2023/TP2023/1765-D-2023.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: pide al Poder Ejecutivo gestionar billetes de $5.000 y $10.000 y monedas de $25 y $50 y retirar los billetes de $10, $20 y $50 y las monedas de 1 a 50 centavos; los fundamentos dan 6.151 millones de monedas de centavos en circulación por $965 millones (sin fecha de corte en lo extraído). Fecha posterior al 25/04/2023 (por las fuentes que cita).
+- Usada en: serie 36
+
+### F-1398
+- Título: "Casa de Moneda no acuña monedas, pero licitó la compra de 1.700 camisetas de la Selección Argentina" (14/09/2022)
+- Autor / institución: Bloomberg Línea (Tomás Carrió)
+- URL: https://www.bloomberglinea.com/2022/09/14/no-acuna-monedas-pero-se-prepara-para-qatar-casa-de-moneda-comprara-1700-camisetas-de-la-seleccion-argentina/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 2, por resumen)
+- Cita clave: la Casa de Moneda no acuña "una sola moneda desde marzo pasado, por la elevada inflación"; circulaban 9.738,6 millones de monedas por más de $7.177 millones, cifra sin cambios desde abril; pedido de precios por 1.700 camisetas "símil Adidas" con su logo para el aniversario del 29/09 (después aclaró que no autorizaría la compra); presidía la sociedad Rodolfo Gabrielli; el proyecto de Pablo Blanco "no fue siquiera tratado".
+- Usada en: serie 36
+
+### F-1399
+- Título: "Marcha atrás: el BCRA da de baja la subasta por las 962 toneladas de monedas" (19/10/2022)
+- Autor / institución: Bloomberg Línea (Tomás Carrió)
+- URL: https://www.bloomberglinea.com/2022/10/19/marcha-atras-el-bcra-da-de-baja-la-subasta-por-las-962-toneladas-de-monedas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 2, por resumen)
+- Cita clave: la baja fue el mismo día en que se conoció la subasta, confirmada por fuentes del BCRA y del Banco Ciudad; subasta n.º 2848, prevista para el 02/11, base $522 millones; Augusto Ardiles objetó que se vendieran monedas de curso legal sin desmonetizarlas; presidía el BCRA Miguel Pesce.
+- Usada en: serie 36
+
+### F-1400
+- Título: "Argentina suspends minting of coins" (14/03/2022)
+- Autor / institución: Central Banking (Newsdesk)
+- URL: https://www.centralbanking.com/central-banks/currency/coins/7938831/argentina-suspends-minting-of-coins
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 2, solo el comienzo por muro de pago; `pendientes-chrome.md` #367)
+- Cita clave: según informes de prensa, el BCRA dejó de acuñar monedas nuevas por el costo de los metales; sin declaración oficial (paráfrasis).
+- Usada en: serie 36
+
+### F-1401
+- Título: "Argentina Stops Minting of Coins" (sin fecha visible; repite a Central Banking)
+- Autor / institución: CoinsWeekly
+- URL: https://coinsweekly.com/?p=164273
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 2, por resumen)
+- Cita clave: "For the moment no official statement is available."; inflación de más del 50 % y precio de los metales.
+- Usada en: serie 36
+
+### F-1402
+- Título: "El Banco Central remata monedas por kilo: serán 1.500 tambores que valen más por peso que por valor nominal" (30/10/2024)
+- Autor / institución: Canal 26
+- URL: https://www.canal26.com/economia/2024/10/30/el-banco-central-remata-monedas-por-kilo-seran-1500-tambores-que-valen-mas-por-peso-que-por-valor-nominal/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 2, por resumen)
+- Cita clave: "1.500 tambores repletos de monedas antiguas y desgastadas"; subasta el 21/11 por el Banco Ciudad, valor dado por el metal (cobre y níquel); sin base ni denominaciones.
+- Usada en: serie 36
+
+### F-1403
+- Título: "El BCRA rescindió un contrato con la Casa de Moneda y acelera su vaciamiento" (29/10/2024)
+- Autor / institución: Tiempo Argentino (Miguel Carrasco)
+- URL: https://www.tiempoar.com.ar/ta_article/el-bcra-rescindio-un-contrato-con-la-casa-de-moneda-y-acelera-su-vaciamiento/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 2, por resumen)
+- Cita clave: se rescindió el último contrato vigente (billetes de $1.000 y $2.000) y las máquinas pararon a las 22 h de un lunes; plantas de Don Torcuato y Retiro, unas 1.500 personas; Matías Velázquez (Federación Gráfica Bonaerense): "la quieren vaciar para privatizar".
+- Usada en: serie 36
+
+### F-1404
+- Título: "Furor por la venta de monedas por peso: cuánto paga este negocio" (26/07/2023)
+- Autor / institución: iProfesional
+- URL: https://www.iprofesional.com/finanzas/385832-furor-por-la-venta-de-monedas-por-peso-cuanto-paga-este-negocio
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: la compra por kilo para fundir apunta a las monedas viejas (1, 25 y 50 centavos y bimetálicas de $1 y $2), que rinden "entre dos y diez veces más" que su valor; no menciona las Árboles.
+- Usada en: serie 36
+
+### F-1405
+- Título: "La inflación arrasa con el efectivo: el BCRA vende monedas en desuso por su valor metálico" (30/10/2024)
+- Autor / institución: Economis (redacción)
+- URL: https://economis.com.ar/la-inflacion-arrasa-con-el-efectivo-el-bcra-vende-monedas-en-desuso-por-su-valor-metalico/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: base $4.390.000 por lote; 163 lotes de 10 tambores cerrados (unos 7.200 kg) de unas 100.000 monedas cada uno; remate el 21/11 a las 9 por el Banco Ciudad; exhibición los días 7 y 13/11 en el BCRA con inscripción previa; nombra solo monedas de $2, de cobre y níquel. Habla a la vez de 1.500 tambores.
+- Usada en: serie 36
+
+### F-1406
+- Título: "El Banco Central rematará 1.500 tambores repletos de monedas" (31/10/2024)
+- Autor / institución: Primera Edición (Posadas)
+- URL: https://www.primeraedicion.com.ar/nota/100937112/el-banco-central-rematara-1-500-tambores-repletos-de-monedas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: 1.500 tambores el 21/11 por el Banco Ciudad; dice que cada tambor se remata por separado; sin base ni denominaciones.
+- Usada en: serie 36
+
+### F-1407
+- Título: "El Banco Central quiso subastar monedas pero dio marcha atrás: una polémica razón" (19/10/2022)
+- Autor / institución: A24 (sin firma)
+- URL: https://www.a24.com/economia/el-banco-central-quiso-subastar-monedas-pero-dio-marcha-atras-una-polemica-razon-n1052449
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: publicada en el Boletín Oficial el 17/10/2022, remate previsto el 02/11/2022, 962.294,59 kg de monedas y cospeles en 339 tambores, base de $522.000; objeciones: se venderían monedas de curso legal "sin haberlas desmonetizado" y el art. 283 del Código Penal; el Banco Ciudad borró la publicación. La bajada habla de "casi una tonelada".
+- Usada en: serie 36
+
+### F-1408
+- Título: "Proponen sacar de circulación las monedas menores a $5" (02/06/2022)
+- Autor / institución: Diario de Cuyo (redacción, con fuente Ámbito)
+- URL: https://www.diariodecuyo.com.ar/noticias/proponen-sacar-de-circulacion-las-monedas-menores-a-5-110275.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: el proyecto de Pablo Blanco pide que el BCRA retire las monedas de 25 y 50 centavos, $1 y $2 "hasta tanto la inflación sea inferior al 10%"; redondeo hacia abajo ($683 → $680); las monedas se venden informalmente hasta a tres veces su valor; el BCRA había dejado de acuñar y de reponer las devueltas.
+- Usada en: serie 36
+
+### F-1409
+- Título: "Chau monedas: una por una, cuáles y cuándo quieren sacarlas de circulación" (31/05/2022)
+- Autor / institución: El Cronista (Mariano Gorodisch)
+- URL: https://www.cronista.com/finanzas-mercados/chau-monedas-una-por-una-cuales-y-cuando-quieren-sacarlas-de-circulacion/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: proyecto del senador Pablo Blanco (Juntos por el Cambio) para retirar "la totalidad de las monedas de curso legal" de 25 y 50 centavos, $1 y $2 hasta que la inflación baje del 10 %; girado a las comisiones de Presupuesto y Hacienda y de Economía Nacional e Inversión del Senado; venta informal hasta al triple del valor facial, con la suba de los metales tras la invasión rusa a Ucrania.
+- Usada en: serie 36
+
+### F-1410
+- Título: BCRA, Boletín Estadístico, diciembre de 2021 (Bol1221.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/Bol1221.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 1, por resumen)
+- Cita clave: no trae billetes ni monedas por denominación; solo el circulante en poder del público (diciembre de 2021: $2.232.474 millones, p. 12).
+- Usada en: serie 36 (constancia)
+
+### F-1411
+- Título: coinscatalog.net, "Argentina coins 2020"
+- Autor / institución: coinscatalog.net (catálogo en línea; solo pista)
+- URL: https://coinscatalog.net/argentina/coins-2020
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo, solo pista)
+- Consultada: 2026-12-28 (serie 36, investigación 2; agente de nivel 3, por resumen)
+- Cita clave: lista para 2020 el $1 KM 186 (2017–2020), el $5 KM 187 (2017–2020), el $10 KM 189 (2018–2020) y el $1 de plata Belgrano (KM 191); no lista el $2 ni enlaza 2021 o 2022.
+- Usada en: serie 36 (pista)
