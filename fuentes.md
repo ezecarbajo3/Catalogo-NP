@@ -12953,7 +12953,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-28 (serie 36, investigación 2; agente de la ronda 2 y sesión principal, por resumen)
-- Cita clave: art. 3: el BCRA y la Casa de Moneda "dispondrán las medidas necesarias para desmonetizar los billetes de $100 (pesos cien) y denominaciones menores" "y las monedas de $5 (pesos cinco) y denominaciones menores a ésta"; art. 6: costo máximo de acuñación "equivalente al 10% (diez por ciento) de su valor cara". Cofirmantes: M. E. Vidal, S. El Sukaria, G. R. Hein, G. F. Milman, A. C. Romero, A. O. Schiavoni, C. R. Zapata, F. Angelini, J. C. Núñez, H. A. Stefani, A. O. Finocchiaro, R. Frigerio y A. A. Tortoriello.
+- Cita clave: art. 3: el BCRA y la Casa de Moneda "dispondrán las medidas necesarias para desmonetizar los billetes de $100 (pesos cien) y denominaciones menores" "y las monedas de $5 (pesos cinco) y denominaciones menores a ésta"; art. 3 bis (desmonetización automática): "Desde la entrada en circulación de los nuevos billetes y monedas de mayor denominación" se desmonetizan las menores vigentes; art. 5 (redondeo): "diferencias menores a la moneda de menor denominación vigente y fuera imposible la devolución del vuelto"; art. 6: "la moneda de mayor denominación a ser acuñada" con "un costo total máximo de acuñamiento equivalente al 10% (diez por ciento) de su valor cara" (releído por la sesión principal). Cofirmantes: M. E. Vidal, S. El Sukaria, G. R. Hein, G. F. Milman, A. C. Romero, A. O. Schiavoni, C. R. Zapata, F. Angelini, J. C. Núñez, H. A. Stefani, A. O. Finocchiaro, R. Frigerio y A. A. Tortoriello.
 - Usada en: serie 36
 
 ### F-1397
