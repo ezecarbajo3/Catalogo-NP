@@ -5,8 +5,8 @@ sistema: "peso"
 anios: "1994–1996 (fechas 1994 y 1995)"
 denominaciones: ["2 pesos", "5 pesos", "25 pesos", "50 pesos", "1 peso"]
 metal: "níquel puro; plata 900; oro 900"
-km: [KM 114 y 115 (níquel, según el número de las de plata), 114a y 115a (plata), 116 (25 pesos), 117 (50 pesos), 126 (1 peso ONU), 136 (5 pesos ONU), según catálogos (pista)]
-estado: en investigación
+km: [KM 114 y 115 (níquel, inferido de 114a/115a: supuesto), 114a y 115a (plata), 116 (25 pesos), 117 (50 pesos), 126 (1 peso ONU), 136 (5 pesos ONU), según catálogos (pista)]
+estado: a revisar
 sesiones: [i1 2026-12-29]
 ultima_actualizacion: "2026-12-29"
 ---
@@ -14,7 +14,7 @@ ultima_actualizacion: "2026-12-29"
 # Convención Nacional Constituyente (1994) y 50° aniversario de la ONU (1995)
 
 ## Resumen
-Dos emisiones conmemorativas de la convertibilidad, las dos encargadas por el Banco Central a la Royal Mint británica. La de la Convención Nacional Constituyente, que reformó la Constitución en Santa Fe y Paraná entre mayo y agosto de 1994, salió el 21 de noviembre de 1994 con seis piezas: $2 y $5 de níquel puro con curso legal (un millón de cada una, más 1.500 proof), $2 y $5 de plata 900 (5.000 más 1.500 proof) y $25 y $50 de oro 900 (5.000 más 1.000 proof) [F-1433, F-0787]. La del 50° aniversario de la ONU, fechada 1995 según los catálogos, se emitió recién el 3 de junio de 1996: un peso de plata (500 piezas) y cinco pesos de oro (250), proof, diseñadas por Carlos Pedro Rodríguez Dufour [F-1434, F-1435, F-0787]. Esas cifras oficiales contradicen la idea, que circula en el ambiente, de una ONU "limitada" de unas 100.000 piezas: ninguna fuente la respalda. Las de níquel aparecieron en el vuelto durante la crisis de 2002 [F-1436 · probable].
+Dos emisiones conmemorativas de la convertibilidad, las dos encargadas por el Banco Central a la Royal Mint británica. La de la Convención Nacional Constituyente, que reformó la Constitución en Santa Fe y Paraná entre mayo y agosto de 1994, salió el 21 de noviembre de 1994 con seis piezas: $2 y $5 de níquel puro con curso legal (un millón de cada una, más 1.500 proof), $2 y $5 de plata 900 (5.000 más 1.500 proof) y $25 y $50 de oro 900 (5.000 más 1.000 proof) [F-1433, F-0787]. La del 50° aniversario de la ONU, fechada 1995 según los catálogos, se emitió recién el 3 de junio de 1996: un peso de plata (500 piezas) y cinco pesos de oro (250), proof, diseñadas por Carlos Pedro Rodríguez Dufour [F-1434, F-1435, F-0787]. Esas cifras oficiales no respaldan las "unas 100.000" piezas que el documento de contexto del proyecto daba como ejemplo a verificar. Las de níquel empezaron a verse en la calle durante la crisis de 2002 [F-1436 · probable].
 
 ---
 
@@ -24,6 +24,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 
 ## Normativa
 - **Convención:** Comunicación "A" 2267 del BCRA, 17/11/1994, con hoja anexa "A" 2131 – CIRMO – 2, p. 3 bis, para el texto ordenado de la Circular CIRMO-2; firman José M. Avilés (Subgerente de Emisión) y Roberto C. Riccardi (Gerente del Tesoro) [F-1433] · confirmado (leída por dos agentes, por resumen). Qué es exactamente la "A" 2131 no quedó aclarado (ver Pistas).
+- La "A" 2267 trae además una nota sobre la moneda de plata de 1991 del V Centenario (plata 925, 40 mm, 2,07 mm, desde el 26/12/1991) [F-1433] · confirmado (ver serie 43).
 - Emisión "a partir del 21" de noviembre de 1994 [F-1433, F-0787, F-1432, F-0922] · confirmado.
 - "Solo las monedas de níquel tendrán valor cancelatorio corriente": las de plata y oro quedan para coleccionistas [F-1433] · confirmado (la segunda parte es paráfrasis del lector).
 - **ONU:** Comunicación "A" 2445 del BCRA, 04/06/1996, firmada por Avilés y Riccardi; emisión a partir del 3/6/96 [F-1434, F-0787, F-1435] · confirmado. Según la lectura, la comunicación no dice nada del curso legal [F-1434] (ver Pistas).
@@ -35,14 +36,15 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - La emisión respondió a un pedido de los gobernadores de Entre Ríos y Santa Fe, las dos provincias sede [F-1432, F-0922] · confirmado (El Cronista lo repite [F-1437]).
 - El BCRA estaba presidido por Roque B. Fernández (05/02/1991–04/08/1996), con Pedro Pou como vicepresidente; Pou lo sucedió el 05/08/1996 [F-0453] · confirmado. Las dos emisiones caen bajo la presidencia de Fernández.
 - Las piezas de la ONU formaron parte de un programa internacional por el 50° aniversario, con una colección de oro de siete países (la Argentina entre ellos) y otra de plata de 36 países; en la Argentina solo se vendieron las piezas nacionales [F-1435, F-0922] · confirmado.
-- Contexto de la línea: el mismo año salió el peso bimetálico de circulación (01/09/1994) [F-0907] · confirmado (ver serie 33).
+- Contexto de la línea: el mismo año salió el peso bimetálico de circulación (01/09/1994) [F-0907] · confirmado (ver serie 33); el boletín de la ANUMLP atribuye a Inglaterra parte de ese bimetálico de 1994–1996 [F-0922] (serie 33).
+- En 2002 había otra moneda de $2 de circulación: la de Borges (Cu 75 / Ni 25, 10,4 g, 30 mm), 1.000.000 de piezas emitidas el 24/08/1999 [F-1444] · confirmado (serie 39).
 
 ## Diseño y grabadores
 - **Convención, anverso:** el Escudo Nacional arriba, flanqueado por los nombres y los escudos de Paraná y Santa Fe; leyendas "REPUBLICA ARGENTINA" y "CONSTITUCION NACIONAL" [F-1432, F-1433] · confirmado.
 - **Convención, reverso:** la Constitución como libro abierto con el comienzo del Preámbulo y un señalador celeste y blanco; el valor; "–25.V.1994–" (fecha de apertura de la Convención) y "CONVENCION NACIONAL CONSTITUYENTE" [F-1432, F-1433] · confirmado. El diseño es el mismo en las seis piezas (no se registran diferencias por metal) [F-1432] · probable.
 - **Convención, autor:** ninguna fuente oficial leída lo nombra [F-1432, F-1433 · constancia]. Un catálogo atribuye a Carlos Rodríguez Dufour la pieza de la "Constitución 1994" [F-0134 · pista].
 - **ONU, anverso:** el Escudo Nacional con una paloma en vuelo sobre él, símbolo de la paz; **reverso:** el emblema del 50° aniversario de la ONU y la leyenda "ARGENTINA POR LA PAZ EN EL MUNDO"; igual en las dos piezas [F-1435, F-1434] · confirmado.
-- **ONU, autor:** Carlos Pedro Rodríguez Dufour, "artista plástico del Banco" [F-1434, F-1435, F-0922] · confirmado. Numista lo da como grabador de las dos caras [F-1439 · pista].
+- **ONU, autor:** Carlos Pedro Rodríguez Dufour, "artista plástico del Banco" [F-1434, F-1435, F-0922] · confirmado. Numista también lo da como grabador [F-1439 · pista].
 
 ## Ficha técnica
 
@@ -50,7 +52,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Atributo | $2 níquel | $5 níquel | $2 plata | $5 plata | $25 oro | $50 oro | Fuente | Confianza |
 |---|---|---|---|---|---|---|---|---|
 | Composición | níquel puro | níquel puro | Ag 900 / Cu 100 | Ag 900 / Cu 100 | Au 900 / Cu 100 | Au 900 / Cu 100 | F-1433, F-0787 | confirmado |
-| Peso (g) | 10,5 | 21,5 | 12,5 | 25 o 25,5 (ver Discrepancias) | 4,032 | 8,064 | F-1433, F-0787, F-1432 | confirmado (salvo el $5 plata) |
+| Peso (g) | 10,5 | 21,5 | 12,5 | 25 (la "A" 2267: 25,5) | 4,032 | 8,064 | F-1433, F-0787, F-0899, F-1432 | confirmado; el $5 plata, probable, con discrepancia |
 | Diámetro (mm) | 30 | 35 | 30 | 35 | 19 | 22 | F-1433, F-0787 | confirmado |
 | Espesor | — | — | 1,928 mm | 2,845 mm | — | — | F-1439 | pista |
 | Canto | estriado ("ranurado") | ídem | ídem; Numista: proof de canto liso con leyenda | ídem; Numista: proof de canto liso con leyenda | estriado | estriado | F-0787, F-0899; F-1439 | confirmado (estriado); variante a confirmar |
@@ -133,7 +135,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 ## La voz de la época (prensa, debates, testimonios)
 - No apareció prensa de 1994 ni de 1996 sobre el lanzamiento [constancia: La Nación, Clarín, Página/12, El Litoral, El Diario de Paraná, Ámbito].
 - La Nación, 10/06/2002: "Por la crisis, circulan monedas atípicas" [F-1436] · probable.
-- El Cronista, 2023: la $2 de 1994 "que los coleccionistas venden a $20.000" [F-1437] · probable (prensa moderna).
+- El Cronista, 2023: la $2 de plata de 1994 "que los coleccionistas venden a $20.000" [F-1437] · a confirmar (prensa moderna).
 
 ## Vida posterior
 - Agotadas en el BCRA hacia 2001, salvo, quizá, las de oro de 1994 [F-0787] · confirmado como dato del texto ordenado.
@@ -146,17 +148,17 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Una "ONU limitada de unas 100.000 piezas", mencionada como ejemplo en el contexto del proyecto, no tiene respaldo: las normas dan 500 y 250 [F-0787, F-1435] (ver Discrepancias).
 
 ## Observaciones de mercado
-- Río de la Plata, Online Auction 27 (22/09/2026): set de seis proof de 1994, USD 1.500; set de cuatro (2 y 5 pesos), USD 360; $2 1994 UNC, USD 45; $5 1994 UNC, USD 60; $1 ONU proof, USD 120 [F-1441] · probable (sin aclarar metal de los sueltos ni comisión).
+- Río de la Plata, Online Auction 27 (22/09/2026): set de seis proof de 1994, USD 1.500; set de cuatro proof (2 y 5 pesos), USD 360; $2 1994 UNC, USD 45; $5 1994 UNC, USD 60; $1 ONU proof, USD 120 [F-1441] · probable (sin aclarar metal de los sueltos ni comisión).
 - Según Numista: $25 oro sin circular, Río de la Plata, junio de 2022, USD 200 más comisión; $1 ONU sin circular, USD 68,38 y 110 (2020) y 300 (2021) más comisión [F-1439 · pista].
-- El Cronista (2023): $2 de 1994 entre $4.000 y $20.000 según estado, tomado de Foronum [F-1437] · a confirmar.
+- El Cronista (2023): $2 de plata de 1994 entre $4.000 y $20.000 según estado, tomado de Foronum [F-1437] · a confirmar.
 
 ## Graduación: puntos de desgaste y problemas típicos
 - Ninguna fuente leída describe desgaste ni problemas típicos de estas piezas [constancia].
 
 ## Discrepancias
-- **Peso del $5 de plata:** 25,5 g en la lectura de la "A" 2267 [F-1433] (con advertencia de tabla desordenada) frente a 25 g en el texto ordenado (pesos "de 4,032 a 25 g") [F-0787], la página del BCRA [F-1432], el lote de Río de la Plata [F-1442] y Numista [F-1439 · pista].
+- **Peso del $5 de plata:** 25,5 g en la "A" 2267 (confirmado por el auditor) [F-1433] frente a 25,0 g en la fila del $5 plata de la "A" 3208 [F-0899] y 25 g en el texto ordenado de 2022 (pesos "de 4,032 a 25 g") [F-0787], la página del BCRA [F-1432], el lote de Río de la Plata [F-1442] y Numista [F-1439 · pista].
 - **Cantidades de las de plata:** 5.000 + 1.500 en las normas [F-1433, F-0787, F-0899] frente a 1.000.000 de "circulación" en la tabla de la página actual del BCRA [F-1432], que parece copiar la fila del níquel.
-- **Cantidades del níquel:** 1.000.000 + 1.500 [F-1433, F-0787] frente a 1.001.000 con 1.000 proof (ANUMLP) [F-0922] y frente a "unos 2 millones" de $2 y "1 millón" de $5 en circulación (La Nación 2002, paráfrasis) [F-1436].
+- **Cantidades del níquel:** 1.000.000 + 1.500 [F-1433, F-0787] frente a 1.001.000 con 1.000 proof (ANUMLP) [F-0922] y frente a "unos 2 millones" de $2 y "1 millón" de $5 en circulación (La Nación 2002, paráfrasis) [F-1436]; los 2 millones de $2 podrían no ser discrepancia si suman la $2 de Borges de 1999 [F-1444] (ver Supuestos).
 - **Proof del $25 oro:** 1.000 [F-1433, F-0787] frente a ninguna en la página actual [F-1432].
 - **Fecha de emisión de la ONU:** 03/06/1996 [F-1434, F-1435, F-0787] frente a 30/06/1996 (ANUMLP, según la lectura) [F-0922].
 - **Ceca del $5 ONU:** Royal Mint (Inglaterra) [F-0787] frente a Birmingham (Foronum) [F-1440 · pista].
@@ -181,7 +183,8 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 ## Supuestos
 - La tabla de la página actual del BCRA que da 1.000.000 a las de plata sería un error de copia de la fila del níquel. Se apoya en: las dos normas dan 5.000 + 1.500 [F-1433, F-0787] y la misma tabla tiene otros dos errores visibles [F-1432]. · supuesto
 - El estuche de $225 contendría las dos piezas de oro en calidad proof, más caras que las comunes sueltas. Se apoya en: el precio del estuche supera la suma de las sueltas ($180) y las proof se vendían en estuche [F-0787, F-1432]. · supuesto
-- Las "2 millones" de $2 que La Nación atribuye al BCRA en 2002 serían un error del lector o de la nota, o sumarían otras monedas de $2. Se apoya en: la norma da 1.000.000 + 1.500 [F-1433] y en 2002 no existía otra moneda de $2 (la bimetálica es de 2010, serie 34). · supuesto
+- Los "unos dos millones" de $2 que La Nación atribuye al BCRA en 2002 podrían sumar el millón de la Convención y el millón de la $2 de Borges de 1999. Se apoya en: las dos tiradas suman unos 2.000.000 y el millón de $5 coincide con la única $5 de níquel, la de la Convención [F-1433, F-1444]. Hay que leer la nota en literal. · supuesto
+- Los KM 114 y 115 de las de níquel se infieren de los 114a y 115a que Numista da a las de plata [F-1439]. · supuesto
 - La cifra de "unas 100.000" piezas de la ONU podría venir de otra emisión o de un error de memoria. Se apoya solo en: ninguna fuente leída la menciona y las normas dan 500 y 250 [F-0787, F-1435]. · supuesto
 - Las de níquel habrían circulado poco antes de 2002. Se apoya en: La Nación las presenta como novedad en la calle "en las últimas semanas" de 2002 [F-1436 · probable]. · supuesto
 
@@ -195,11 +198,11 @@ A mediados de 1994 la Argentina llevaba tres años de convertibilidad. El peso h
 
 En ese mismo año el país reformó su Constitución. La Ley 24.309 declaró la necesidad de la reforma, y la Convención Nacional Constituyente abrió sus sesiones el 25 de mayo de 1994 [F-1443, F-1433]. Trabajó en dos ciudades, Santa Fe y Paraná, una frente a la otra a ambos lados del río Paraná, hasta el 24 de agosto [F-1433]; la aprobación definitiva del texto fue el 22 de agosto de 1994 [F-1443]. Las fuentes leídas no confirman todavía la fecha de la jura.
 
-Hasta entonces la línea peso no tenía conmemorativas propias. El único antecedente cercano que el Banco Central vinculó a esta emisión fue la moneda de plata de 1991 del V Centenario, de la Serie Iberoamericana, que la misma comunicación de 1994 menciona en una nota [F-1433]; esa pieza se cuenta en la serie 43.
+La comunicación de 1994 que creó estas monedas trae además una nota sobre la moneda de plata de 1991 del V Centenario, de plata 925 y 40 milímetros, en circulación desde el 26 de diciembre de 1991 [F-1433]; esa pieza se cuenta en la serie 43.
 
 ## 2. El nacimiento
 
-La idea no salió del Banco Central sino de las provincias: fueron los gobernadores de Entre Ríos y Santa Fe, las dos sedes de la Convención, quienes pidieron monedas conmemorativas de curso legal [F-1432, F-0922]. Las fuentes leídas no dan sus nombres ni la fecha del pedido. El Cronista repitió el dato casi treinta años después [F-1437].
+La idea no salió del Banco Central sino de las provincias: fueron los gobernadores de Entre Ríos y Santa Fe, las dos sedes de la Convención, quienes pidieron las monedas conmemorativas [F-1432, F-0922]. Las fuentes leídas no dan sus nombres ni la fecha del pedido. El Cronista repitió el dato casi treinta años después [F-1437].
 
 El Banco Central respondió con la Comunicación "A" 2267, del 17 de noviembre de 1994, firmada por José M. Avilés, subgerente de Emisión, y Roberto C. Riccardi, gerente del Tesoro [F-1433]. La comunicación anunciaba seis monedas que se emitirían a partir del 21 de noviembre y traía una hoja para incorporar al texto ordenado de la Circular CIRMO-2, identificada como "A" 2131 – CIRMO – 2, página 3 bis [F-1433]. Qué es exactamente esa "A" 2131 no quedó aclarado en esta sesión.
 
@@ -207,19 +210,21 @@ La norma separó las piezas en dos mundos. "Solo las monedas de níquel tendrán
 
 ## 3. El diseño
 
-Las seis piezas comparten el diseño [F-1432 · probable]. En el anverso, el Escudo Nacional ocupa la parte superior, entre los nombres y los escudos de Paraná y Santa Fe, con las leyendas "REPUBLICA ARGENTINA" y "CONSTITUCION NACIONAL" [F-1432, F-1433]. El reverso muestra la Constitución como un libro abierto en el comienzo del Preámbulo, con un señalador celeste y blanco que cuelga entre las páginas; alrededor van el valor y la leyenda "CONVENCION NACIONAL CONSTITUYENTE", y debajo la fecha "25.V.1994", la de la apertura de la Convención [F-1432, F-1433]. La moneda conmemora así el día en que empezó la reforma, no el de la jura.
+Las seis piezas comparten el diseño [F-1432 · probable]. En el anverso, el Escudo Nacional ocupa la parte superior, entre los nombres y los escudos de Paraná y Santa Fe, con las leyendas "REPUBLICA ARGENTINA" y "CONSTITUCION NACIONAL" [F-1432, F-1433]. El reverso muestra la Constitución como un libro abierto en el comienzo del Preámbulo, con un señalador celeste y blanco; lleva además el valor, la leyenda "CONVENCION NACIONAL CONSTITUYENTE" y la fecha "25.V.1994", la de la apertura de la Convención [F-1432, F-1433].
+
+> **Supuesto.** Al grabar el 25 de mayo, la moneda recordaría el día en que empezó la reforma y no el de su sanción. Se apoya solo en la fecha elegida [F-1432, F-1433]; ninguna fuente leída explica la elección.
 
 Ninguna fuente oficial leída nombra al autor del diseño [F-1432, F-1433]. Un catálogo atribuye la pieza de 1994 a Carlos Rodríguez Dufour [F-0134 · pista], el artista plástico del Banco que, como se verá, sí firmó las monedas de la ONU.
 
 ## 4. La fabricación y la acuñación
 
-**La Royal Mint.** Las seis piezas no se hicieron en la Casa de Moneda argentina sino en la Royal Mint de Inglaterra [F-0787, F-1432, F-0922]. Un catálogo ubica la acuñación en la planta de Llantrisant, en Gales [F-1439 · pista]. No era la única moneda argentina que se acuñaba en el Reino Unido por esos años: los catálogos atribuyen a Inglaterra parte del peso bimetálico de 1994–1996 (serie 33). No apareció ninguna fuente británica que hable de estas piezas.
+**La Royal Mint.** Las seis piezas no se hicieron en la Casa de Moneda argentina sino en la Royal Mint de Inglaterra [F-0787, F-1432, F-0922]. Un catálogo ubica la acuñación en la planta de Llantrisant [F-1439 · pista]. No era la única moneda argentina que se hacía en Inglaterra por esos años: el boletín de la ANUMLP le atribuye parte del peso bimetálico de 1994–1996 [F-0922] (serie 33). No apareció ninguna fuente británica que hable de estas piezas.
 
 **Seis monedas, tres metales.** Las de níquel puro eran de $2, de 10,5 gramos y 30 milímetros, y de $5, de 21,5 gramos y 35 milímetros. Las de plata 900 (nueve partes de plata y una de cobre) repetían los diámetros: $2 de 12,5 gramos y 30 milímetros, $5 de 35 milímetros. Las de oro 900 eran mucho más chicas: $25 de 4,032 gramos y 19 milímetros, y $50 de 8,064 gramos y 22 milímetros [F-1433, F-0787]. Todas tienen canto estriado, que el texto ordenado describe también como "ranurado" [F-0787, F-0899].
 
-El peso del $5 de plata es el único dato técnico en disputa. La lectura de la "A" 2267 dio 25,5 gramos, aunque el lector advirtió que la tabla del PDF sale desordenada [F-1433 · a confirmar]; el texto ordenado da 25 gramos como el peso mayor de la serie, y lo mismo dicen la página del Banco Central, un lote de Río de la Plata y Numista [F-0787, F-1432, F-1442, F-1439 · pista]. Sobre el espesor y el eje solo hay datos de catálogo: 1,928 milímetros para la $2 de plata, 2,845 para la $5, y eje medalla, es decir, el reverso derecho cuando se gira la moneda de arriba abajo [F-1439 · pista].
+El peso del $5 de plata es el único dato técnico en disputa. La "A" 2267 de 1994 dice 25,5 gramos [F-1433]; el texto ordenado de 2001 dice 25,0 en la misma fila [F-0899], el de 2022 da 25 gramos como el peso mayor de la serie [F-0787], y lo mismo dicen la página del Banco Central, un lote de Río de la Plata y Numista [F-1432, F-1442, F-1439 · pista]. Se toma 25 gramos como probable, con la discrepancia abierta. Sobre el espesor y el eje solo hay datos de catálogo: 1,928 milímetros para la $2 de plata, 2,845 para la $5, y eje medalla, es decir, el reverso queda derecho cuando se gira la moneda sobre su eje vertical, de izquierda a derecha [F-1439 · pista]. Los catálogos las numeran KM 114a y 115a (plata), 116 y 117 (oro), con Friedberg 18 y 17 para las de oro [F-1439 · pista].
 
-**Las cantidades.** Cada valor se hizo en dos calidades: la común, que las normas llaman "circulación", y la proof, de fondo espejado y relieve mate, pensada para coleccionistas. Las cifras de la "A" 2267 y del texto ordenado coinciden [F-1433, F-0787, F-0899]:
+**Las cantidades.** Cada valor se hizo en dos calidades: la común, que las normas llaman "circulación", y la proof, la calidad de colección de mayor terminación. Las cifras de la "A" 2267 y del texto ordenado coinciden [F-1433, F-0787, F-0899]:
 
 | Pieza | Común | Proof |
 |---|---|---|
@@ -236,7 +241,7 @@ Hay otras cifras dando vueltas. El boletín de la Asociación Numismática y Med
 
 > **Supuesto.** El millón de piezas de plata de la página del Banco Central sería un error de copia de la fila del níquel. Se apoya en que las dos normas dan 5.000 más 1.500 [F-1433, F-0787] y en que la misma tabla tiene otros dos errores visibles [F-1432]. Una ficha antigua del Banco, que no se pudo abrir, podría confirmarlo.
 
-**Precios y estuches.** La "A" 2267 no da precios [F-1433]. El texto ordenado sí los da para el oro: $60 la de $25, $120 la de $50 y $225 el estuche con las dos en cápsulas de acrílico [F-0787, F-0899]. Para las de plata y níquel no apareció precio. Las proof se vendieron en estuches de "vélvetex", una tela que imita el terciopelo, en juegos de seis, cuatro o dos piezas, y algunas de calidad común se ofrecieron en estuche o sueltas [F-1432 · probable]. En el mercado aparece el juego de seis proof en estuche rígido con certificado [F-1442 · probable].
+**Precios y estuches.** La "A" 2267 no da precios [F-1433]. El texto ordenado sí los da para el oro: $60 la de $25, $120 la de $50 y $225 el estuche con las dos en cápsulas de acrílico [F-0787, F-0899]. Para las de plata y níquel no apareció precio. Las proof se vendieron en estuches de "vélvetex" en juegos de seis, cuatro o dos piezas, y algunas de calidad común se ofrecieron en estuche o sueltas [F-1432 · probable]; los catálogos registran juegos de dos piezas de plata, de cuatro y de seis [F-1439 · pista]. En el mercado aparece el juego de seis proof en estuche rígido con certificado [F-1442 · probable].
 
 > **Supuesto.** El estuche de $225 costaba más que las dos piezas de oro sueltas ($180) porque traería las proof. Se apoya en esa diferencia de precio y en que las proof se vendían en estuche [F-0787, F-1432]. El texto ordenado no lo aclara.
 
@@ -244,9 +249,9 @@ Hay otras cifras dando vueltas. El boletín de la Asociación Numismática y Med
 
 En 1995 las Naciones Unidas cumplieron cincuenta años, y varios países acuñaron monedas para un programa común: una colección de oro de siete países, con la Argentina entre ellos, y otra de plata de treinta y seis [F-1435, F-0922]. En la Argentina, aclara el Banco Central, solo se vendieron las piezas nacionales [F-1435].
 
-La emisión argentina llegó tarde. Las monedas llevan, según los catálogos y el boletín de La Plata, la fecha 1995 [F-0922, F-1439 · probable], pero el Banco las emitió recién el 3 de junio de 1996, por la Comunicación "A" 2445 del día siguiente, firmada otra vez por Avilés y Riccardi [F-1434, F-1435, F-0787]. El boletín de La Plata da el 30 de junio [F-0922]; no se sabe si es un error de la lectura o del boletín.
+La emisión es de 1996. Las monedas llevan, según los catálogos y el boletín de La Plata, la fecha 1995 [F-0922, F-1439 · probable], pero el Banco las emitió recién el 3 de junio de 1996, por la Comunicación "A" 2445 del día siguiente, firmada otra vez por Avilés y Riccardi [F-1434, F-1435, F-0787]. El boletín de La Plata da el 30 de junio [F-0922]; no se sabe si es un error de la lectura o del boletín.
 
-El diseño es de Carlos Pedro Rodríguez Dufour, a quien la comunicación presenta como "artista plástico del Banco" [F-1434, F-1435, F-0922]. En el anverso, una paloma en vuelo, símbolo de la paz, cruza sobre el Escudo Nacional; en el reverso está el emblema del cincuentenario de la ONU con la leyenda "ARGENTINA POR LA PAZ EN EL MUNDO" [F-1435, F-1434]. Las dos piezas comparten el dibujo: un peso de plata 900, de 25 gramos y 37 milímetros, y cinco pesos de oro 900, de 8,064 gramos y 22 milímetros, los dos proof y de canto estriado [F-1435, F-0787]. Como las de 1994, salieron de la Royal Mint de Inglaterra [F-0787]; un catálogo ubica el oro en Birmingham, sin fuente [F-1440 · pista].
+El diseño es de Carlos Pedro Rodríguez Dufour, a quien la comunicación presenta como "artista plástico del Banco" [F-1434, F-1435, F-0922]. En el anverso, una paloma en vuelo, símbolo de la paz, cruza sobre el Escudo Nacional; en el reverso está el emblema del cincuentenario de la ONU con la leyenda "ARGENTINA POR LA PAZ EN EL MUNDO" [F-1435, F-1434]. Las dos piezas comparten el dibujo: un peso de plata 900, de 25 gramos y 37 milímetros, y cinco pesos de oro 900, de 8,064 gramos y 22 milímetros, los dos proof y de canto estriado [F-1435, F-0787]; los catálogos las numeran KM 126 y 136, y Numista también da a Rodríguez Dufour como grabador [F-1439, F-1440 · pista]. Como las de 1994, salieron de la Royal Mint de Inglaterra [F-0787]; un catálogo ubica el oro en Birmingham, sin fuente [F-1440 · pista].
 
 Las cantidades fueron mínimas: 500 de plata y 250 de oro [F-1435, F-0787, F-0899]. Se vendían en estuche con cápsula de acrílico [F-1435], a $40 la de plata, $175 la de oro y $210 el par, con descuentos "importantes" para quien comprara al menos 25 de oro o 50 de plata [F-1434]. La misma comunicación presentó la moneda de plata del Tatú Guazú, emitida en febrero de 1996, que pertenece a la serie 38 [F-1434]. Según la lectura, la "A" 2445 no dice si las piezas de la ONU tenían curso legal [F-1434].
 
@@ -254,9 +259,9 @@ Las cantidades fueron mínimas: 500 de plata y 250 de oro [F-1435, F-0787, F-089
 
 De la recepción en 1994 y 1996 no quedó nada en las fuentes leídas: no apareció ninguna nota de La Nación, Clarín, Página/12, El Litoral, El Diario de Paraná ni Ámbito sobre el lanzamiento o la venta. Sí hay un testimonio posterior. El 10 de junio de 2002, en plena salida de la convertibilidad, Hugo Alconada Mon contó en La Nación que las $2 y $5 de 1994 habían empezado a aparecer en la calle "en las últimas semanas", con la recesión y la devaluación [F-1436 · probable]. Alberto Derman, de la casa numismática Cooke & Cía., recordó en esa nota que eran "de curso forzoso" y que comercios y bancos tenían que aceptarlas [F-1436 · probable]. La nota, según la lectura, atribuía al Banco Central unos dos millones de piezas de $2 y un millón de $5 en circulación, cifra que no cuadra con el millón por valor de las normas [F-1436 · a confirmar].
 
-> **Supuesto.** Si las de níquel aparecían como novedad en 2002, antes habrían circulado poco: la mayoría habría quedado en manos de coleccionistas o guardada. Se apoya solo en cómo las presenta La Nación [F-1436 · probable]. Para confirmarlo harían falta testimonios de 1994–2001.
+> **Supuesto.** Si las de níquel aparecían como novedad en 2002, antes habrían circulado poco. Se apoya solo en cómo las presenta La Nación [F-1436 · probable]. Para confirmarlo harían falta testimonios de 1994–2001.
 
-> **Supuesto.** Los "dos millones" de $2 de la nota de 2002 serían un error de la nota o de su lectura. Se apoya en que la norma da 1.000.000 más 1.500 [F-1433] y en que en 2002 no había otra moneda de dos pesos (la bimetálica es de 2010, serie 34). Hay que leer la nota en literal.
+> **Supuesto.** Los "dos millones" de $2 de la nota de 2002 podrían sumar el millón de la Convención y el millón de la $2 de Borges, de cuproníquel, emitida en agosto de 1999 [F-1444], que se cuenta en la serie 39. Se apoya en que las dos tiradas suman unos dos millones y en que el millón de $5 coincide con la única $5 de níquel, la de la Convención [F-1433]. Hay que leer la nota en literal.
 
 No apareció cómo las llamaba la gente.
 
@@ -266,9 +271,9 @@ Cuando el Banco Central rehízo su texto ordenado, vigente desde el 2 de enero d
 
 ## 8. La moneda hoy
 
-Por tirada, las piezas difíciles son las de la ONU, sobre todo el oro de 250 ejemplares, y después las proof de oro de 1994, de mil cada una [F-0787]. No se encontraron censos de las graduadoras NGC o PCGS. Numista, como pista, muestra que entre quienes registran la $2 de plata, el 89 % tiene la común y el 14 % la proof [F-1439 · pista].
+Por tirada, las piezas difíciles son las de la ONU, sobre todo el oro de 250 ejemplares, y después las proof de oro de 1994, de mil cada una [F-0787]. No se encontraron censos de las graduadoras NGC o PCGS. Numista, como pista, muestra que entre quienes registran la $2 de plata, el 89 % tiene la común y el 14 % la proof; en las de oro de $25 y $50, el 60 % y entre el 63 y el 69 % [F-1439 · pista].
 
-Los precios leídos son pocos. En la subasta en línea 27 de Río de la Plata, el 22 de septiembre de 2026, el juego de seis proof de 1994 se vendió a 1.500 dólares, el de cuatro (las de 2 y 5 pesos) a 360, una $2 sin circular a 45, una $5 sin circular a 60 y un peso de la ONU proof a 120 [F-1441 · probable]; el resumen no dice de qué metal eran las sueltas ni si el precio incluye comisión. Numista registra un $25 de oro sin circular vendido en junio de 2022 en Río de la Plata a 200 dólares más comisión, y pesos de la ONU a 68,38 y 110 dólares en 2020 y a 300 en 2021 [F-1439 · pista]. El Cronista contó en 2023 que la $2 de 1994 se ofrecía entre $4.000 y $20.000 según el estado, con datos de Foronum [F-1437 · a confirmar].
+Los precios leídos son pocos. En la subasta en línea 27 de Río de la Plata, el 22 de septiembre de 2026, el juego de seis proof de 1994 se vendió a 1.500 dólares, el de cuatro proof (las de 2 y 5 pesos) a 360, una $2 sin circular a 45, una $5 sin circular a 60 y un peso de la ONU proof a 120 [F-1441 · probable]; el resumen no dice de qué metal eran las sueltas ni si el precio incluye comisión. Numista registra un $25 de oro sin circular vendido en junio de 2022 en Río de la Plata a 200 dólares más comisión, y pesos de la ONU a 68,38 y 110 dólares en 2020 y a 300 en 2021 [F-1439 · pista]. El Cronista contó en 2023 que la $2 de plata de 1994 se ofrecía entre $4.000 y $20.000 según el estado, con datos de Foronum [F-1437 · a confirmar].
 
 ## 9. Variantes, errores, pruebas y falsificaciones
 
@@ -288,7 +293,7 @@ La tabla de la página actual del Banco Central tiene tres errores, que la hacen
 
 ## 12. Lo que todavía no sabemos
 
-No se sabe quién diseñó las piezas de la Convención: la atribución a Rodríguez Dufour es de un catálogo. Falta cotejar en literal el peso del $5 de plata (25 o 25,5 gramos) y aclarar qué es la "A" 2131 de la hoja anexa. No se sabe si las piezas de la ONU tenían curso legal, ni si existió una comunicación de 1995 sobre ellas. Faltan la prensa de noviembre de 1994 y de junio de 1996, la fecha de la jura, el precio de las de plata y níquel de 1994 y las cifras exactas de la nota de La Nación de 2002. Siguen abiertas las discrepancias sobre las cantidades del níquel (1.000.000 + 1.500 de las normas, 1.001.000 de La Plata, dos millones de La Nación), la fecha de emisión de la ONU (3 o 30 de junio de 1996), la ceca del oro de la ONU (Royal Mint o Birmingham) y el canto de las proof de plata. Tampoco hay datos de censos, desgaste, errores ni falsificaciones.
+No se sabe quién diseñó las piezas de la Convención: la atribución a Rodríguez Dufour es de un catálogo. Falta cotejar en literal el peso del $5 de plata (25 o 25,5 gramos) y aclarar qué es la "A" 2131 de la hoja anexa. No se sabe si las piezas de la ONU tenían curso legal, ni si existió una comunicación de 1995 sobre ellas. Faltan la prensa de noviembre de 1994 y de junio de 1996, la fecha de la jura, el precio de las de plata y níquel de 1994 y las cifras exactas de la nota de La Nación de 2002. Siguen abiertas las discrepancias sobre las cantidades del níquel (1.000.000 + 1.500 de las normas, 1.001.000 de La Plata; los dos millones de La Nación quizá sumen la $2 de Borges), la fecha de emisión de la ONU (3 o 30 de junio de 1996), la ceca del oro de la ONU (Royal Mint o Birmingham) y el canto de las proof de plata. Tampoco hay datos de censos, desgaste, errores ni falsificaciones.
 
 ## 13. Cronología
 
@@ -303,7 +308,8 @@ No se sabe quién diseñó las piezas de la Convención: la atribución a Rodrí
 - 1996-06-03 · Emisión de las piezas del 50° aniversario de la ONU: 500 de plata y 250 de oro [F-1434, F-1435, F-0787].
 - 1996-06-04 · Comunicación "A" 2445, con precios y diseño de Rodríguez Dufour [F-1434].
 - 1996-08-04 · Termina la presidencia de Fernández en el Banco Central; Pou asume al día siguiente [F-0453].
+- 1999-08-24 · Emisión de la $2 de Borges, de circulación (serie 39) [F-1444].
 - 2001-01-02 · Entra en vigencia el texto ordenado de la "A" 3208, con las de níquel, plata y ONU agotadas [F-0787, F-0899].
 - 2002-06-10 · La Nación informa que las $2 y $5 de 1994 aparecen en la calle [F-1436 · probable].
-- 2023-11-29 · El Cronista publica los precios de la $2 de 1994 [F-1437 · a confirmar].
+- 2023-11-29 · El Cronista publica los precios de la $2 de plata de 1994 [F-1437 · a confirmar].
 - 2026-09-22 · Río de la Plata vende el juego de seis proof en 1.500 dólares [F-1441 · probable].

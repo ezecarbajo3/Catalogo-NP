@@ -9626,6 +9626,7 @@ Formato de cada entrada:
 - Revisión 2026-12-26 (serie 32, revisión; agente de la ronda 2): boldat199312, caracteres 0–100.000: Cuadro 1-2 con billetes y monedas en poder del público en total (8.387.568 miles de $, octubre de 1993, preliminar), sin desglose por valor. Usada también en serie 32 (constancia).
 
 - Nota 2026-12-29 (serie 37, investigación 1; agente de nivel 2, a3208.pdf, por resumen): la "A" 3208 (texto ordenado vigente desde el 02/01/2001) trae las mismas cifras de 7.2 y 7.4 que F-0787 (níquel 1.000.000 + 1.500, plata 5.000 + 1.500, oro 5.000 + 1.000; ONU 500 de plata y 250 de oro, proof), Royal Mint, canto "ranurado", níquel y plata agotadas; precios del oro $60, $120 y $225. Usada también en serie 37.
+- Verificación del auditor 2026-12-29 (serie 37, a3208.pdf, por resumen): fila del $5 de plata con 25,0 g; el par de oro de 1994 en estuche con cápsulas de acrílico a $225; tiradas y precios $60 y $120 coinciden.
 ### F-0900
 - Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
 - Autor / institución: Numista (catálogo colaborativo; solo pista)
@@ -13324,6 +13325,7 @@ Formato de cada entrada:
 - Cita clave: seis piezas acuñadas por la Royal Mint, emitidas el 21/11/1994; anverso con el Escudo Nacional entre los nombres y escudos de Paraná y Santa Fe; reverso con la Constitución como libro abierto, señalador celeste y blanco, "25.V.1994" y "CONVENCION NACIONAL CONSTITUYENTE"; emisión pedida por los gobernadores de Entre Ríos y Santa Fe; estuches de "vélvetex" para las proof (de 6, 4 o 2 piezas). La tabla de la página tiene errores: da 1.000.000 "circulación" a las de plata (5.000 en las normas), rotula "$ 2" el $5 de níquel y omite la proof del $25.
 - Usada en: serie 37
 
+- Verificación del auditor 2026-12-29 (copia del 13/12/2026, por resumen): pesos de la tabla: $2 níquel 10,5 g; $5 níquel 21,5 g; $2 plata 12,5 g; $5 plata 25 g; $25 oro 4,032 g; $50 oro 8,06 g. Confirma los tres errores de la tabla (plata con 1.000.000, "$ 2" en el $5 de níquel, proof del $25 omitida).
 ### F-1433
 - Título: Comunicación "A" 2267 (17/11/1994), con hoja anexa "A" 2131 – CIRMO – 2, p. 3 bis
 - Autor / institución: Banco Central de la República Argentina (firman José M. Avilés, Subgerente de Emisión, y Roberto C. Riccardi, Gerente del Tesoro)
@@ -13334,6 +13336,7 @@ Formato de cada entrada:
 - Cita clave: "Solo las monedas de níquel tendrán valor cancelatorio corriente"; emisión "a partir del 21" de noviembre de 1994; la Convención sesionó del 25 de mayo al 24 de agosto de 1994 en Santa Fe y Paraná. Tabla (diámetro mm / peso g / cantidad / proof): níquel puro $2 30 / 10,5 / 1.000.000 / 1.500; $5 35 / 21,5 / 1.000.000 / 1.500; Ag 900 $2 30 / 12,5 / 5.000 / 1.500; $5 35 / 25,5 / 5.000 / 1.500 (el lector advierte que la tabla sale desordenada); Au 900 $25 19 / 4,032 / 5.000 / 1.000; $50 22 / 8,064 / 5.000 / 1.000. Sin precios ni grabador. Trae además una nota sobre la moneda de plata de 1991 del V Centenario.
 - Usada en: serie 37
 
+- Verificación del auditor 2026-12-29 (por resumen): confirma $5 plata 25,5 g y el resto de la tabla. Nota del V Centenario: moneda de plata 925, 40 mm, 2,07 mm, en circulación desde el 26/12/1991.
 ### F-1434
 - Título: Comunicación "A" 2445 (04/06/1996): monedas del 50° aniversario de la ONU (y de plata "Tatú Guazú")
 - Autor / institución: Banco Central de la República Argentina (firman Avilés y Riccardi)
@@ -13433,3 +13436,13 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 37, investigación 1; agente de la ronda 2, por resumen; del dossier, solo los primeros 100.000 de 3.987.207 caracteres)
 - Cita clave: la Ley 24.309 declaró la necesidad de la reforma; la Convención abrió sus sesiones el 25/05/1994 en Santa Fe y Paraná; "hasta la aprobación definitiva el 22 de agosto de 1994" (muestra).
 - Usada en: serie 37
+
+### F-1444
+- Título: "100° Aniversario del Nacimiento de Jorge Luis Borges" (ficha de la moneda de $2 de 1999)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/100-aniversario-del-nacimiento-de-jorge-luis-borges/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 37, investigación 1; auditor, por resumen)
+- Cita clave: $2 de circulación, Cu 75 / Ni 25, 10,4 g, 30 mm; 1.000.000 de piezas (995.000 para canje y 5.000 en estuches); emitida el 24/08/1999.
+- Usada en: serie 37 (contexto de la nota de 2002); pista para la serie 39
