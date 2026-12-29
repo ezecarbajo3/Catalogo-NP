@@ -994,6 +994,7 @@ Formato de cada entrada:
 - Cita clave: totales de designación MS: 1881: 45; 1882: 16; 1882 "CUDINE": 2; 1883: 55; 1884: 15; 1885: 63; 1886: 50; 1887: 113; 1888: 133; 1889: 20; 1896: 56 (suma 568). Sin fecha de corte; el detalle por grado no se pudo alinear.
 - Usada en: serie 01
 
+- Revisión 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen, copia de fecha desconocida): fila "1995 United Nations Anniv.", 5 pesos oro: PF 1; PF Ultra Cameo 25 en total; desglose por grado no alineable. Usada también en serie 37.
 ### F-0089
 - Título: NGC Auction Central — "1888 ARGENTINA G5P MS Coin Auctions" y "1883 ARGENTINA G5P MS Coin Auctions"
 - Autor / institución: NGC (datos de Heritage, Stack's Bowers, Teletrade)
@@ -1958,6 +1959,7 @@ Formato de cada entrada:
 - Usada también en serie 24 (2026-12-20; agente de la ronda 1, nivel 3, por resumen): no lista 50 ni 100 pesos de 1978–1981 · constancia.
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 3, copia sin fecha, por resumen): "1994 Janson 113.1 Essay" 7 MS; 1995A 1; 1995B "Provincias" 1; 1995B "Provingias" 1; 1995C 1; 2010 1; 2013 1; 2016 25; conmemorativas de 2007 (petróleo) y 2010 (cinco paisajes). Usada en: serie 33.
 
+- Revisión 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen, copia de fecha desconocida): sin fila "1995 United Nations" para el $1 de plata (solo el ensayo 1994 y las 1995 de circulación). Constancia negativa para la serie 37.
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
 - Autor / institución: Heritage Auctions
@@ -3087,6 +3089,7 @@ Formato de cada entrada:
 - Cita clave: La moneda del BCRA de 2015 replica "la pieza de 50 centavos moneda nacional de plata conocida como 'Medio Patacón' de 1881".
 - Usada en: serie 04
 
+- Revisión 2026-12-29 (serie 37, revisión; agente de nivel 4, por resumen): Convención emitida "el 21 de noviembre de 1994"; plata y oro con los pesos y diámetros de las normas; ONU listada con año 1996, $1 plata 25 g, 37 mm, $5 oro 8,064 g, 22 mm, escudo con paloma; programa de la ONU con 7 países en oro y 36 en plata. Sin canto, variantes, tirada ni diseñador. Usada también en serie 37.
 ### F-0275
 - Título: CoinArchives — resultados de búsqueda "aires" (Río de la Plata OA 27, CNG 619, Stack's Bowers CCO)
 - Autor / institución: CoinArchives
@@ -5311,6 +5314,7 @@ Formato de cada entrada:
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, primeros 100.000 de 248.699 caracteres, por resumen): versión de la "A" 8530 al 23/12/2026; hoja 2a. de la "A" 8132 (vigencia 14/11/2024): $1 bimetálica, anillo Cu/Ni 75/25 plateado, núcleo Cu/Al/Ni 92/6/2 dorado, 6,35 g, 23 mm, canto liso; "La pieza de $ 1 reproduce la primera moneda histórica". Sin segunda aleación bimetálica ni retiro en lo leído. Usada en: serie 33.
 - Revisión 2026-12-28 (serie 35, investigación 2; abierto por la sesión principal desde su propia búsqueda, caracteres 0–100.000, copia guardada del 28/12/2026, por resumen): portada "Texto ordenado al 23/12/26", versión 18a, "A" 8530; tabla 1.3.1 (p. 20, versión 2a, "A" 8132, vigencia 14/11/2024): $1 "Acero electrodepositado con cobre" rojiza 4,30 g 20,00 mm liso; $2 "Acero electrodepositado con aleación dorada" dorado 5,00 g 21,50 mm liso; $5 "Acero electrodepositado con níquel" plateado 7,30 g 23,00 mm liso; $10 "Alpaca homogénea con níquel" amarillo claro 9,00 g 24,50 mm estriado; menciona el "nuevo cono monetario Árboles de la República Argentina"; sección 1.2.13 "Nuevo billete de $ 10" (Belgrano, emisión 4.4.16); no menciona billete de $5. Usada también en serie 35.
 
+- Revisión 2026-12-29 (serie 37, revisión; abierta por la sesión principal desde su propia búsqueda, tramos 0–248.703, por resumen): versión 18a, "A" 8530, vigencia 23/12/2026; las páginas de 7.2 y 7.4 son de la versión 2a, "A" 7572, vigencia 06/08/2022. 7.2: emisión 21.11.94; níquel 1.000.000 + 1.500 proof, plata 900 5.000 + 1.500, oro 900 5.000 + 1.000; canto ranurado; Royal Mint, Inglaterra. 7.4: emisión 3.6.96; oro $5 8,064 g, 22 mm, 250; plata $1 25 g, 37 mm, 500; proof, canto ranurado; diseño Carlos Pedro Rodríguez Dufour (BCRA); Royal Mint. Sin precios, existencias ni nota de curso legal en el resumen. Normas de origen: "7.2. A 2267 Según Com. A 7572"; "7.4. A 2445 Según Com. A 7572"; lista de comunicaciones: "A" 2267 "Emisión de monedas conmemorativas de la Convención Constituyente", "A" 2445 "Emisión de las Monedas Conmemorativas del 50° Aniversario…". Usada también en serie 37.
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
 - Autor / institución: Dilmarks (comercio), vía MA-Shops
@@ -9196,6 +9200,7 @@ Formato de cada entrada:
 - Usada en: serie 25; serie 26
 - Revisión 2026-12-26 (serie 32, revisión; sesión principal desde un resultado de su propia búsqueda, por resumen con citas): la "A" 2539 (13/05/1997, BO 27/05/1997, CIRMO 2-16) da para el $0,50 UNICEF Cu 92 - Al 8, 25,20 mm, 5,80 g, espesor 1,8 mm y canto ranurado; "En la moneda de $ 0,50 se encuentra el mismo anverso". Usada también en serie 32 (espesor).
 
+- Revisión 2026-12-29 (serie 37, revisión; agente de nivel 1): la norma 43497 de argentina.gob.ar es la "A" 2539 (13/05/1997, BO 28.655 del 27/05/1997, p. 26), CIRMO 2-16, monedas de UNICEF: no es de la ONU (pista de la serie 37 descartada).
 ### F-0859
 - Título: Comunicación "A" 557 (27/11/1984), CIRMO-1 (billete de $a 5.000 y hoja del texto ordenado)
 - Autor / institución: BCRA (firman Miguel C. Bruzón, Gerente del Tesoro, y Héctor J. Vilaseca, Subgerente General)
@@ -9697,6 +9702,7 @@ Formato de cada entrada:
 - Cita clave: "REF.: CIRCULAR CIRMO 2.-"; sanción 11/08/1993, BO 26/08/1993 (n.º 27.709, p. 30); sin texto dispositivo; la modifican o complementan las "A" 3208 (2001), 5153, 5811, 6001 y 6087 (billetes posteriores).
 - Usada en: serie 27 (constancia; contenido sin leer)
 
+- Revisión 2026-12-29 (serie 37, revisión; agente de nivel 1, por resumen): la ficha se volvió a leer; solo el asunto ("REF.: CIRCULAR CIRMO 2.-"), sin texto ni hoja anexa. Usada también en serie 37 (la "A" 2267 trae una hoja "A 2131 – CIRMO – 2").
 ### F-0907
 - Título: Billetes y monedas en vigencia
 - Autor / institución: Banco Central de la República Argentina
@@ -13446,3 +13452,93 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 37, investigación 1; auditor, por resumen)
 - Cita clave: $2 de circulación, Cu 75 / Ni 25, 10,4 g, 30 mm; 1.000.000 de piezas (995.000 para canje y 5.000 en estuches); emitida el 24/08/1999.
 - Usada en: serie 37 (contexto de la nota de 2002); pista para la serie 39
+
+### F-1445
+- Título: CCNB Newsletter No. 8 (enero de 1995), artículo del Deputy Master de la Royal Mint
+- Autor / institución: Coordinating Committee for Numismatics in Britain / Royal Mint
+- URL: https://warwick.ac.uk/fac/arts/classics/research/money-and-medals/newsletter/newsletter_8_january_1995.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 1, por resumen)
+- Cita clave: La Royal Mint anunció para el segundo semestre de 1995, por encargo de la ONU, "an unprecedented international programme to celebrate fifty years of the United Nations", con países emisores y venta en colecciones junto a la £2 británica. No nombra a la Argentina ni da cantidades de países.
+- Usada en: serie 37 (contexto del programa de la ONU)
+
+### F-1446
+- Título: "¿Y dónde están? Hoy circulan un millón de las monedas de 5 pesos" (4/9/2008)
+- Autor / institución: Télam, publicada en MinutoUno
+- URL: https://www.minutouno.com/sociedad/y-donde-estan-hoy-circulan-un-millon-las-monedas-5-pesos-n89403
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-29 (serie 37, revisión; agentes de nivel 2 y de la ronda 2, por resumen; parte de la nota tras muro de suscripción)
+- Cita clave: Titular textual. Según el BCRA, en septiembre de 2008 circulaban cerca de 1 millón de monedas de $5 y unos 7 millones de $2 (estas, de varias emisiones); el jefe de Prensa del BCRA, Fernando Meaño, dijo que son conmemorativas "lanzadas en base a un tema o aniversario" y difíciles de hallar en el uso diario; la última $5 emitida era la de 1994 (paráfrasis).
+- Usada en: serie 37
+
+### F-1447
+- Título: "Un millón de monedas para recordar a Urquiza" (17/11/2001)
+- Autor / institución: La Nación
+- URL: https://www.lanacion.com.ar/sociedad/un-millon-de-monedas-para-recordar-a-urquiza-nid352035/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 2, por resumen)
+- Cita clave: "El diseño fue realizado por Carlos Rodríguez Dufour, del BCRA." (moneda de Urquiza, 2001)
+- Usada en: serie 37 (biografía de Rodríguez Dufour); pista para la serie 40 o la que trate a Urquiza
+
+### F-1448
+- Título: "Dinero para coleccionistas" (15/9/2013)
+- Autor / institución: La Gaceta (Tucumán)
+- URL: https://www.lagaceta.com.ar/nota/560128/economia/dinero-para-coleccionistas.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 2, por resumen)
+- Cita clave: Rodríguez Dufour diseñó la medalla trimetálica del Bicentenario de la Primera Moneda Patria (2013): 400 ejemplares, 65 mm, algo más de 88 g; según Guillermo Beckmann (Centro Numismático de Tucumán), la acuñó la casa de Miguel Ángel Zamparella; el BCRA no participó.
+- Usada en: serie 37 (biografía de Rodríguez Dufour)
+
+### F-1449
+- Título: "Monedas especiales y caras: por qué valen hasta $50.000 y cuáles son los personajes de la historia argentina que mejor cotizan" (4/10/2021)
+- Autor / institución: Infobae
+- URL: https://www.infobae.com/economia/2021/10/04/monedas-especiales-y-caras-por-que-valen-hasta-50000-y-cuales-son-los-personajes-de-la-historia-argentina-que-mejor-cotizan/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 2, por resumen)
+- Cita clave: La serie de la Convención "comprende 6 monedas: Oro $25; Oro $50; Plata $2; Plata $5; Níquel $2 y Níquel $5", emitida el 21/11; precios de $200 a $25.000 sin separar por pieza.
+- Usada en: serie 37
+
+### F-1450
+- Título: "La moneda de $5, sin uso, que se puede vender por más de $50.000" (17/11/2023, modificada 13/9/2025)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/la-moneda-de-5-sin-uso-que-se-puede-vender-por-mas-de-50000/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 2, por resumen)
+- Cita clave: Trata la $5 de 1994 como de plata 900 con "25.V.1994" y cita una publicación de Mercado Libre a $62.483,47 (precio pedido); dice que "ya no se encuentra en circulación".
+- Usada en: serie 37 (prensa moderna, a confirmar)
+
+### F-1451
+- Título: CoinArchives, Río de la Plata, Online Auction 28 (14/12/2026), lotes 255, 256 y 257
+- Autor / institución: CoinArchives / Río de la Plata Numismática
+- URL: https://www.coinarchives.com/w/lotviewer.php?LotID=8996644&AucID=10779&Lot=255&Val=cf567533e6bbc9ca2f5808f1073f4c78 ; https://www.coinarchives.com/w/lotviewer.php?LotID=8996646&AucID=10779&Lot=257&Val=cb3580e4b10c6326099bd0bf7a9c0e89 ; https://www.coinarchives.com/w/results.php?search=argentina
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen)
+- Cita clave: Lote 255: $25 oro 1994 proof, 4,03 g, 19 mm, en cápsula sobre tarjeta gris con certificado oficial sin numerar, tirada declarada 5.000, USD 460 (est. 400–600). Lote 257: $5 oro ONU 1995, NGC PF63 Ultra Cameo, 8,065 g, 22 mm, USD 950 (est. 1.000–1.500); el lote da "KM152". Lote 256: $25 plata Iberoamericana 1994, USD 80 (no es de esta serie). Comisión no indicada.
+- Usada en: serie 37
+
+### F-1452
+- Título: Foronum, "5 pesos (Convención Nacional Constituyente) 1994" (ficha n-1505)
+- Autor / institución: Foronum (catálogo de comunidad)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1505-5-pesos-national-constituent-convention
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista)
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 4)
+- Cita clave: Tirada 1.000.000, ceca Llantrisant, 35 mm y 21,50 g; KM 115a mencionado; sin errores ni comentarios.
+- Usada en: serie 37 (pista)
+
+### F-1453
+- Título: "50th Anniversary of the UN" (moneda de Lm5 de plata, 1995)
+- Autor / institución: Central Bank of Malta
+- URL: https://www.centralbankmalta.org/1995-un
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 37, revisión; agente de nivel 1, por resumen)
+- Cita clave: Malta emitió en 1995 una Lm5 de plata por el 50° aniversario de la ONU, hecha con la Royal Mint (ejemplo de otro país del programa).
+- Usada en: serie 37 (contexto)

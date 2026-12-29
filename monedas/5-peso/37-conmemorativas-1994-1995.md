@@ -6,15 +6,15 @@ anios: "1994–1996 (fechas 1994 y 1995)"
 denominaciones: ["2 pesos", "5 pesos", "25 pesos", "50 pesos", "1 peso"]
 metal: "níquel puro; plata 900; oro 900"
 km: [KM 114 y 115 (níquel, inferido de 114a/115a: supuesto), 114a y 115a (plata), 116 (25 pesos), 117 (50 pesos), 126 (1 peso ONU), 136 (5 pesos ONU), según catálogos (pista)]
-estado: a revisar
-sesiones: [i1 2026-12-29]
+estado: completa
+sesiones: [i1 2026-12-29, r1 2026-12-29]
 ultima_actualizacion: "2026-12-29"
 ---
 
 # Convención Nacional Constituyente (1994) y 50° aniversario de la ONU (1995)
 
 ## Resumen
-Dos emisiones conmemorativas de la convertibilidad, las dos encargadas por el Banco Central a la Royal Mint británica. La de la Convención Nacional Constituyente, que reformó la Constitución en Santa Fe y Paraná entre mayo y agosto de 1994, salió el 21 de noviembre de 1994 con seis piezas: $2 y $5 de níquel puro con curso legal (un millón de cada una, más 1.500 proof), $2 y $5 de plata 900 (5.000 más 1.500 proof) y $25 y $50 de oro 900 (5.000 más 1.000 proof) [F-1433, F-0787]. La del 50° aniversario de la ONU, fechada 1995 según los catálogos, se emitió recién el 3 de junio de 1996: un peso de plata (500 piezas) y cinco pesos de oro (250), proof, diseñadas por Carlos Pedro Rodríguez Dufour [F-1434, F-1435, F-0787]. Esas cifras oficiales no respaldan las "unas 100.000" piezas que el documento de contexto del proyecto daba como ejemplo a verificar. Las de níquel empezaron a verse en la calle durante la crisis de 2002 [F-1436 · probable].
+Dos emisiones conmemorativas de la convertibilidad, las dos encargadas por el Banco Central a la Royal Mint británica. La de la Convención Nacional Constituyente, que reformó la Constitución en Santa Fe y Paraná entre mayo y agosto de 1994, salió el 21 de noviembre de 1994 con seis piezas: $2 y $5 de níquel puro con curso legal (un millón de cada una, más 1.500 proof), $2 y $5 de plata 900 (5.000 más 1.500 proof) y $25 y $50 de oro 900 (5.000 más 1.000 proof) [F-1433, F-0787]. La del 50° aniversario de la ONU, fechada 1995 según los catálogos, se emitió recién el 3 de junio de 1996: un peso de plata (500 piezas) y cinco pesos de oro (250), proof, diseñadas por Carlos Pedro Rodríguez Dufour [F-1434, F-1435, F-0787]. Esas cifras oficiales no respaldan las "unas 100.000" piezas que el documento de contexto del proyecto daba como ejemplo a verificar. Las de níquel empezaron a verse en la calle durante la crisis de 2002 [F-1436 · probable]. En 2008 el BCRA seguía contando un millón de monedas de $5 en circulación, aunque reconocía que casi no se veían [F-1446 · probable]. Ninguna norma conocida las retiró.
 
 ---
 
@@ -23,19 +23,21 @@ Dos emisiones conmemorativas de la convertibilidad, las dos encargadas por el Ba
 Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` · `a confirmar` · `supuesto` (explicando en qué se apoya). Ver `PROTOCOLO.md` §6.1.
 
 ## Normativa
-- **Convención:** Comunicación "A" 2267 del BCRA, 17/11/1994, con hoja anexa "A" 2131 – CIRMO – 2, p. 3 bis, para el texto ordenado de la Circular CIRMO-2; firman José M. Avilés (Subgerente de Emisión) y Roberto C. Riccardi (Gerente del Tesoro) [F-1433] · confirmado (leída por dos agentes, por resumen). Qué es exactamente la "A" 2131 no quedó aclarado (ver Pistas).
+- **Convención:** Comunicación "A" 2267 del BCRA, 17/11/1994, con hoja anexa "A" 2131 – CIRMO – 2, p. 3 bis, para el texto ordenado de la Circular CIRMO-2; firman José M. Avilés (Subgerente de Emisión) y Roberto C. Riccardi (Gerente del Tesoro) [F-1433] · confirmado (leída por dos agentes, por resumen).
+- La "A" 2131 del BCRA se sancionó el 11/08/1993 (Boletín Oficial n.º 27.709, 26/08/1993, p. 30) con la referencia "CIRCULAR CIRMO 2" [F-0906] · confirmado (solo el asunto; sin texto en línea). La hoja "A 2131 – CIRMO – 2, p. 3 bis" de la "A" 2267 sería una página agregada a esa circular de 1993 (ver Supuestos).
 - La "A" 2267 trae además una nota sobre la moneda de plata de 1991 del V Centenario (plata 925, 40 mm, 2,07 mm, desde el 26/12/1991) [F-1433] · confirmado (ver serie 43).
 - Emisión "a partir del 21" de noviembre de 1994 [F-1433, F-0787, F-1432, F-0922] · confirmado.
 - "Solo las monedas de níquel tendrán valor cancelatorio corriente": las de plata y oro quedan para coleccionistas [F-1433] · confirmado (la segunda parte es paráfrasis del lector).
-- **ONU:** Comunicación "A" 2445 del BCRA, 04/06/1996, firmada por Avilés y Riccardi; emisión a partir del 3/6/96 [F-1434, F-0787, F-1435] · confirmado. Según la lectura, la comunicación no dice nada del curso legal [F-1434] (ver Pistas).
-- Las dos emisiones figuran en la sección 7 "Emisiones conmemorativas" del texto ordenado "Circulación monetaria": 7.2 "Convención Constituyente de 1994, reformadora de la Constitución Nacional" y 7.4 "50° Aniversario de la Organización de las Naciones Unidas", en páginas de la versión 1a de la Comunicación "A" 3208 (vigencia 02/01/2001) [F-0787, F-0899] · confirmado.
+- **ONU:** Comunicación "A" 2445 del BCRA, 04/06/1996, firmada por Avilés y Riccardi; emisión a partir del 3/6/96 [F-1434, F-0787, F-1435] · confirmado. Según la lectura, la comunicación no dice nada del curso legal [F-1434]; en la revisión tampoco apareció otra norma, ni una comunicación de 1995 sobre la ONU (InfoLEG y BCRA) [constancia]. La norma 43497 de argentina.gob.ar, que había aparecido en una búsqueda sobre la ONU, es la "A" 2539 de 1997 de las monedas de UNICEF [F-0858] (serie 38).
+- Las dos emisiones figuran en la sección 7 "Emisiones conmemorativas" del texto ordenado "Circulación monetaria": 7.2 "Convención Constituyente de 1994, reformadora de la Constitución Nacional" y 7.4 "50° Aniversario de la Organización de las Naciones Unidas", en páginas de la versión 1a de la Comunicación "A" 3208 (vigencia 02/01/2001) [F-0787, F-0899] · confirmado. Siguen en el texto ordenado vigente (versión 18a, "A" 8530, vigencia 23/12/2026), en páginas de la versión 2a ("A" 7572, vigencia 06/08/2022), con las normas de origen "A" 2267 (7.2) y "A" 2445 (7.4) [F-0489] · confirmado.
 - No apareció decreto, ley ni resolución del Poder Ejecutivo que autorizara ninguna de las dos acuñaciones (búsquedas en InfoLEG y Boletín Oficial por el agente de nivel 1) [constancia].
+- No apareció norma de retiro ni de desmonetización de las de níquel en la revisión (BCRA, InfoLEG, prensa) [constancia]; la página "Billetes y monedas en vigencia" del BCRA no las lista, lo que no prueba que hayan perdido el curso legal [F-0907] · constancia.
 
 ## Contexto histórico y económico
 - La Ley 24.309 declaró la necesidad de la reforma constitucional; la Convención abrió sus sesiones el 25/05/1994 [F-1443, F-1433] · confirmado; sesionó en Santa Fe y Paraná hasta el 24/08/1994 [F-1433] · confirmado; la aprobación definitiva fue el 22/08/1994 [F-1443] · confirmado. La jura del 24/08/1994 no quedó confirmada en las fuentes leídas.
 - La emisión respondió a un pedido de los gobernadores de Entre Ríos y Santa Fe, las dos provincias sede [F-1432, F-0922] · confirmado (El Cronista lo repite [F-1437]).
 - El BCRA estaba presidido por Roque B. Fernández (05/02/1991–04/08/1996), con Pedro Pou como vicepresidente; Pou lo sucedió el 05/08/1996 [F-0453] · confirmado. Las dos emisiones caen bajo la presidencia de Fernández.
-- Las piezas de la ONU formaron parte de un programa internacional por el 50° aniversario, con una colección de oro de siete países (la Argentina entre ellos) y otra de plata de 36 países; en la Argentina solo se vendieron las piezas nacionales [F-1435, F-0922] · confirmado.
+- Las piezas de la ONU formaron parte de un programa internacional por el 50° aniversario, con una colección de oro de siete países (la Argentina entre ellos) y otra de plata de 36 países; en la Argentina solo se vendieron las piezas nacionales [F-1435, F-0922, F-0274] · confirmado. En enero de 1995 la Royal Mint anunció que lanzaría en el segundo semestre, por encargo de la ONU, un programa internacional de monedas por el aniversario, vendido en colecciones junto con la £2 británica [F-1445] · probable (boletín que recoge un texto del Deputy Master; no nombra a la Argentina). Malta, por ejemplo, hizo su Lm5 de plata de 1995 con la Royal Mint [F-1453] · confirmado.
 - Contexto de la línea: el mismo año salió el peso bimetálico de circulación (01/09/1994) [F-0907] · confirmado (ver serie 33); el boletín de la ANUMLP atribuye a Inglaterra parte de ese bimetálico de 1994–1996 [F-0922] (serie 33).
 - En 2002 había otra moneda de $2 de circulación: la de Borges (Cu 75 / Ni 25, 10,4 g, 30 mm), 1.000.000 de piezas emitidas el 24/08/1999 [F-1444] · confirmado (serie 39).
 
@@ -68,7 +70,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Composición | Ag 900 / Cu 100 | Au 900 / Cu 100 | F-1435, F-1434, F-0787 | confirmado |
 | Peso (g) | 25 | 8,064 | F-1435, F-0787 | confirmado |
 | Diámetro (mm) | 37 | 22 | F-1435, F-1434, F-0787 | confirmado |
-| Canto | estriado | estriado | F-0787 | confirmado (una fuente) |
+| Canto | estriado ("ranurado") | estriado | F-0787, F-0489 | confirmado (dos versiones del mismo texto ordenado) |
 | Calidad | proof | proof | F-1434, F-0787 | confirmado |
 | Ceca | Royal Mint (Inglaterra) | Royal Mint (Inglaterra); Foronum dice Birmingham | F-0787; F-1440 | confirmado; Birmingham, pista |
 | Presentación | estuche y cápsula de acrílico | ídem | F-1435 | confirmado |
@@ -82,12 +84,13 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | $5 níquel 1994 | 1.000.000 | 1.500 | F-1433, F-0787, F-0899 | confirmado | ídem; La Nación: "1 millón" [F-1436] |
 | $2 plata 1994 | 5.000 | 1.500 | F-1433, F-0787, F-0899 | confirmado | la página del BCRA da por error 1.000.000 [F-1432] |
 | $5 plata 1994 | 5.000 | 1.500 | F-1433, F-0787, F-0899 | confirmado | ídem |
-| $25 oro 1994 | 5.000 | 1.000 | F-1433, F-0787, F-0899 | confirmado | la página del BCRA omite la proof [F-1432]; un lote titulado "Solo 1000" [F-1442] |
+| $25 oro 1994 | 5.000 | 1.000 | F-1433, F-0787, F-0899, F-0489 | confirmado | la página del BCRA omite la proof [F-1432]; un lote titulado "Solo 1000" [F-1442]; un lote de 2026 de una proof declara "tirada 5.000" [F-1451] |
 | $50 oro 1994 | 5.000 | 1.000 | F-1433, F-0787, F-0899 | confirmado | |
-| $1 plata ONU | — | 500 | F-1435, F-0787, F-0899 | confirmado | |
-| $5 oro ONU | — | 250 | F-1435, F-0787, F-0899, F-1440 | confirmado | |
+| $1 plata ONU | — | 500 | F-1435, F-0787, F-0899, F-0489 | confirmado | |
+| $5 oro ONU | — | 250 | F-1435, F-0787, F-0899, F-0489, F-1440 | confirmado | |
 
 - La columna "circulación" de las normas es la calidad común (no proof), no prueba de que las piezas circularan [F-1433, F-0787] · confirmado como lectura de la tabla; en las de plata y oro, sin curso legal, nombra la calidad de colección no proof.
+- Las cifras de las seis piezas de 1994 son las mismas en el texto ordenado vigente [F-0489] · confirmado.
 - Total de la Convención, por cálculo sobre las normas: 2.003.000 de níquel, 13.000 de plata y 12.000 de oro; 2.028.000 piezas · cálculo.
 - Total de la ONU: 750 piezas · cálculo.
 - **Precios oficiales:** oro 1994, $60 la de $25 y $120 la de $50 sueltas, y $225 el estuche con las dos [F-0787, F-0899] · confirmado (la "A" 2267 no da precios [F-1433]); ONU, estuche con la de oro $175, con la de plata $40, con ambas $210, con descuentos "importantes" desde 25 piezas de oro o 50 de plata [F-1434] · confirmado. Sin precio leído para las de plata y níquel de 1994.
@@ -96,23 +99,24 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 ## Circulación, retiro, desmonetización y fundiciones
 - Para 2001 el texto ordenado daba como "Agotadas" las existencias de níquel y plata (de circulación y proof), sin esa nota para el oro [F-0787, F-0899] · confirmado; las de la ONU, agotadas [F-0787] · confirmado.
 - En 2002, con la recesión y la devaluación, las $2 y $5 de 1994 empezaron a verse en la calle; un numismático citado por La Nación recordó que eran "de curso forzoso" y que comercios y bancos debían aceptarlas [F-1436] · probable (prensa, por resumen).
-- No apareció norma de desmonetización ni de retiro de las de níquel [constancia; búsquedas de los agentes de nivel 1]. Ver Pistas.
+- En septiembre de 2008, según el BCRA citado por Télam, circulaban cerca de un millón de monedas de $5 (la de 1994 era la última $5 emitida) y unos siete millones de $2 de varias emisiones; el jefe de Prensa del BCRA, Fernando Meaño, dijo que eran difíciles de hallar en el uso diario [F-1446] · probable (prensa, por resumen; cifras parafraseadas).
+- No apareció norma de desmonetización ni de retiro de las de níquel [constancia; búsquedas de los agentes de nivel 1 en la investigación y en la revisión]. El Cronista (2023) dice que la $5 "ya no se encuentra en circulación", pero la trata como de plata [F-1450] · a confirmar.
 
 ## Rareza real y supervivencia
 - Por tirada, las piezas más escasas son el $5 oro ONU (250) y el $1 plata ONU (500), seguidas de las proof de oro de 1994 (1.000) [F-0787] · confirmado como tirada.
 - Entre quienes registran la $2 de plata en Numista, el 89 % tiene la de calidad común y el 14 % la proof [F-1439 · pista]; para el $25 y el $50 de oro, 60 % y 63–69 % [F-1439 · pista].
-- No hay censos NGC o PCGS leídos [constancia].
+- Censo NGC (copia sin fecha): $5 oro ONU, 1 en PF y 25 en PF Ultra Cameo [F-0088] · probable (desglose por grado no alineable); el $1 de plata ONU no figura en la página del peso [F-0179] · constancia. PCGS y los censos de las piezas de 1994 no se pudieron leer [constancia; #381].
 
 ## Por año
 ### 1994
 - Convención: seis piezas emitidas el 21/11/1994 [F-1433, F-0787] · confirmado.
 ### 1995–1996
-- ONU: la fecha de la pieza sería 1995 [F-0922, F-1439 · probable]; la emisión, el 03/06/1996 [F-1434, F-1435, F-0787] · confirmado. ANUMLP da el 30/06/1996 [F-0922] (ver Discrepancias).
+- ONU: la fecha de la pieza sería 1995 [F-0922, F-1439 · probable; el lote de 2026 la titula "1995" F-1451]; la emisión, el 03/06/1996 [F-1434, F-1435, F-0787, F-0489] · confirmado. ANUMLP da el 30/06/1996 [F-0922] (ver Discrepancias).
 
 ## Variantes y errores
 | Variante | Cómo se identifica | Documentada por | Estado |
 |---|---|---|---|
-| $2 y $5 plata proof de canto liso con leyenda "IGUALDAD * ANTE * LA ** LEY ****" | canto liso con inscripción, frente al estriado de la calidad común | Numista [F-1439] | a confirmar (las normas dan canto estriado para todas [F-0787]) |
+| $2 y $5 plata proof de canto liso con leyenda "IGUALDAD * ANTE * LA ** LEY ****" | canto liso con inscripción, frente al estriado de la calidad común | Numista [F-1439]; Colnect tiene un filtro de canto "con letras, liso" en la serie (no leído, #379) | a confirmar (las normas dan canto estriado para todas [F-0787, F-0489]) |
 | $5 plata común "ND" frente a proof fechada 1994 | según Numista, la común sin fecha y la proof con fecha | Numista [F-1439] | a confirmar (las fuentes oficiales describen "25.V.1994" en el reverso de todas [F-1432]) |
 - Ningún error ni ensayo documentado en las fuentes leídas [constancia].
 
@@ -123,19 +127,23 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Roque B. Fernández**, presidente del BCRA del 05/02/1991 al 04/08/1996 [F-0453] · confirmado.
 - **Pedro Pou**, vicepresidente del BCRA en 1994–1996; presidente desde el 05/08/1996 [F-0453] · confirmado.
 - **José M. Avilés** (Subgerente de Emisión) y **Roberto C. Riccardi** (Gerente del Tesoro), firmantes de las "A" 2267 y 2445 [F-1433, F-1434] · confirmado.
-- **Carlos Pedro Rodríguez Dufour**, artista plástico del Banco Central, diseñador de las piezas de la ONU [F-1434, F-1435] · confirmado; atribuido también a la de 1994 por un catálogo [F-0134 · pista].
+- **Carlos Pedro Rodríguez Dufour**, artista plástico del Banco Central, diseñador de las piezas de la ONU [F-1434, F-1435, F-0489] · confirmado; atribuido también a la de 1994 por un catálogo [F-0134 · pista]. Diseñó también las monedas de Urquiza de 2001 [F-1447] · confirmado (prensa) y la medalla trimetálica del Bicentenario de la Primera Moneda Patria (2013; 400 piezas, 65 mm, unos 88 g, acuñada por la casa de Miguel Ángel Zamparella según Guillermo Beckmann, del Centro Numismático de Tucumán) [F-1448] · probable.
+- **Fernando Meaño**, jefe de Prensa del BCRA en 2008, que habló de las $5 conmemorativas [F-1446] · probable.
 - **Gobernadores de Entre Ríos y Santa Fe** (sin nombre en las fuentes), que pidieron la emisión [F-1432] · confirmado.
 - **Alberto Derman** (Cooke & Cía.), numismático citado por La Nación en 2002 [F-1436] · probable.
 - **Hugo Alconada Mon**, periodista de La Nación, autor de la nota de 2002 [F-1436].
 
 ## Fabricación
-- Las dos emisiones se acuñaron en la Royal Mint de Inglaterra, no en la Casa de Moneda argentina [F-0787, F-0899, F-1432, F-0922] · confirmado. Numista ubica la ceca en Llantrisant [F-1439 · pista]; Foronum, en Birmingham para el $5 ONU [F-1440 · pista].
-- No apareció ninguna fuente británica (informes anuales de la Royal Mint de 1994–1996) [constancia; una búsqueda].
+- Las dos emisiones se acuñaron en la Royal Mint de Inglaterra, no en la Casa de Moneda argentina [F-0787, F-0899, F-1432, F-0922] · confirmado. Numista y Foronum ubican la ceca en Llantrisant [F-1439, F-1452 · pista]; Foronum, en Birmingham para el $5 ONU [F-1440 · pista].
+- No apareció ninguna fuente británica sobre las piezas argentinas (informes anuales de la Royal Mint de 1994–1996) [constancia; tres búsquedas en dos sesiones]; solo el anuncio general del programa de la ONU [F-1445].
 
 ## La voz de la época (prensa, debates, testimonios)
-- No apareció prensa de 1994 ni de 1996 sobre el lanzamiento [constancia: La Nación, Clarín, Página/12, El Litoral, El Diario de Paraná, Ámbito].
+- No apareció prensa de 1994 ni de 1996 sobre el lanzamiento [constancia: La Nación, Clarín, Página/12, El Litoral, El Diario de Paraná, Ámbito; en la revisión, cuatro búsquedas más con Royal Mint, Santa Fe y Paraná, los gobernadores y Roque Fernández].
 - La Nación, 10/06/2002: "Por la crisis, circulan monedas atípicas" [F-1436] · probable.
 - El Cronista, 2023: la $2 de plata de 1994 "que los coleccionistas venden a $20.000" [F-1437] · a confirmar (prensa moderna).
+- Télam, 4/9/2008: "Hoy circulan un millón de las monedas de 5 pesos" [F-1446] · probable.
+- Infobae, 4/10/2021: la serie "comprende 6 monedas", con precios de $200 a $25.000 sin separar por pieza [F-1449] · probable (prensa).
+- El Cronista, 17/11/2023: "La moneda de $5, sin uso, que se puede vender por más de $50.000", con una publicación de Mercado Libre a $62.483,47 [F-1450] · a confirmar (precio pedido; mezcla níquel y plata).
 
 ## Vida posterior
 - Agotadas en el BCRA hacia 2001, salvo, quizá, las de oro de 1994 [F-0787] · confirmado como dato del texto ordenado.
@@ -151,6 +159,8 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Río de la Plata, Online Auction 27 (22/09/2026): set de seis proof de 1994, USD 1.500; set de cuatro proof (2 y 5 pesos), USD 360; $2 1994 UNC, USD 45; $5 1994 UNC, USD 60; $1 ONU proof, USD 120 [F-1441] · probable (sin aclarar metal de los sueltos ni comisión).
 - Según Numista: $25 oro sin circular, Río de la Plata, junio de 2022, USD 200 más comisión; $1 ONU sin circular, USD 68,38 y 110 (2020) y 300 (2021) más comisión [F-1439 · pista].
 - El Cronista (2023): $2 de plata de 1994 entre $4.000 y $20.000 según estado, tomado de Foronum [F-1437] · a confirmar.
+- Río de la Plata, Online Auction 28 (14/12/2026): $25 oro 1994 proof en cápsula con certificado oficial sin numerar, USD 460 (est. 400–600); $5 oro ONU NGC PF63 Ultra Cameo, USD 950 (est. 1.000–1.500) [F-1451] · probable (sin aclarar comisión). En la misma subasta, el lote 256 es el $25 de plata Iberoamericano de 1994, que no es de esta serie [F-1451].
+- No apareció ningún lote que ofrezca las de oro como bullion; su oro fino, por cálculo, es de unos 3,63 g ($25) y 7,26 g ($50 y $5 ONU), no 1/8 ni 1/4 de onza exactos · cálculo.
 
 ## Graduación: puntos de desgaste y problemas típicos
 - Ninguna fuente leída describe desgaste ni problemas típicos de estas piezas [constancia].
@@ -160,25 +170,27 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Cantidades de las de plata:** 5.000 + 1.500 en las normas [F-1433, F-0787, F-0899] frente a 1.000.000 de "circulación" en la tabla de la página actual del BCRA [F-1432], que parece copiar la fila del níquel.
 - **Cantidades del níquel:** 1.000.000 + 1.500 [F-1433, F-0787] frente a 1.001.000 con 1.000 proof (ANUMLP) [F-0922] y frente a "unos 2 millones" de $2 y "1 millón" de $5 en circulación (La Nación 2002, paráfrasis) [F-1436]; los 2 millones de $2 podrían no ser discrepancia si suman la $2 de Borges de 1999 [F-1444] (ver Supuestos).
 - **Proof del $25 oro:** 1.000 [F-1433, F-0787] frente a ninguna en la página actual [F-1432].
-- **Fecha de emisión de la ONU:** 03/06/1996 [F-1434, F-1435, F-0787] frente a 30/06/1996 (ANUMLP, según la lectura) [F-0922].
+- **Fecha de emisión de la ONU:** 03/06/1996 [F-1434, F-1435, F-0787, F-0489] frente a 30/06/1996 (ANUMLP: "fue emitida el 30/06/1996", releído en la revisión) [F-0922] (ver Supuestos).
+- **Tirada declarada de la proof del $25 oro:** 1.000 en las normas [F-1433, F-0489] frente a "tirada 5.000" en un lote de 2026 [F-1451], que parece dar la cifra de la calidad común.
+- **Número KM del $5 oro ONU:** 136 según catálogos [F-1439 · pista] frente a "KM152" en un lote de 2026 [F-1451] (solo referencia cruzada).
 - **Ceca del $5 ONU:** Royal Mint (Inglaterra) [F-0787] frente a Birmingham (Foronum) [F-1440 · pista].
 - **Tirada de la ONU:** 500 y 250 [F-0787, F-1435] frente a "unas 100.000" piezas mencionadas en `CONTEXTO.md` como ejemplo a verificar, sin fuente localizada.
 - **Canto de las proof de plata:** estriado para todas (texto ordenado) [F-0787] frente a liso con leyenda (Numista) [F-1439 · pista].
 
 ## Pistas para la próxima sesión
-- Cotejar en literal la tabla de la "A" 2267 (peso del $5 plata) y averiguar qué es la "A" 2131 (¿la comunicación del texto ordenado CIRMO-2?). Las "A" 2267 y 2445 no aparecieron en las búsquedas de la sesión principal: buscar con otras palabras.
-- Leer el resto del texto ordenado de 2022 (F-0787, caracteres 200.000–242.876) y la tabla de normas de origen de 7.2 y 7.4; el t-cirmo3 vigente (PROVENANCE, #105).
-- Comunicación del BCRA de 1995 sobre la ONU, si existió (solo apareció la de 1996).
-- Curso legal de las piezas de la ONU.
-- Fichas antiguas del BCRA (MediosPago) (#373); norma 43497 de argentina.gob.ar que apareció en una búsqueda sobre la ONU (no abierta).
-- Prensa de época (noviembre de 1994 y junio de 1996): La Nación, Clarín, El Litoral; diarios de Santa Fe y Paraná.
-- Nota de La Nación de 2002 en literal (cifras del BCRA en circulación).
-- Fichas de las $2 y $5 de níquel en uCoin (tid=10104, 10117) y Foronum (n-1504, n-8252, n-8253), y coinscatalog del $25 "1/8 Oz Gold" y del $5 ONU (KM 136) (pistas).
-- Lotes: Río de la Plata OA 2, OA 4, OA 8, OA 19, OA 20 y OA 24 en NumisBids; Katz lote 886441 ($25 de 1994); "25 Pesos 1994 Oro Solo 1000" (#374); El Tasador (#375).
-- Royal Mint, informes anuales 1994–95 y 1995–96.
-- Notas de El Cronista sobre una "$5 sin uso", A24 y Primera Edición ("hasta 1.200 dólares por una moneda de $5"): verificar si tratan la de 1994.
-- Blogs historiaymonedas.blogspot.com (2010–2011) y billetesargentinos (oro_plata.htm, en_oro_plata.htm) (pistas).
-- Origen de la cifra "100.000" de la ONU.
+Estado tras la revisión (2026-12-29). Resueltas: qué es la "A" 2131 (circular CIRMO 2 de 1993 [F-0906]); la norma 43497 (es la "A" 2539 de UNICEF [F-0858]); el resto del texto ordenado (leído entero en su versión vigente [F-0489]); la fecha de la ONU (3/6/1996, también en el texto ordenado vigente).
+- Texto literal de la "A" 2131 (hoja 3 bis) y del resto de la circular CIRMO 2: no está en línea; solo el resumen de InfoLEG [F-0906].
+- Curso legal de las piezas de la ONU y situación actual de las $2 y $5 de níquel: ninguna norma encontrada en dos sesiones (BCRA, InfoLEG, prensa). Probar las preguntas frecuentes del BCRA y la nota de Ámbito "cuáles son los billetes y monedas fuera de circulación" (https://www.ambito.com/finanzas/banco-central/cuales-son-los-billetes-y-monedas-fuera-circulacion-argentina-n5191209, no leída por cupo).
+- Fichas antiguas del BCRA (MediosPago, SistemasFinancierosYdePagos) (#373) y ficha del Museo de Diputados (#376): posible autor del diseño de 1994.
+- Prensa de época (noviembre de 1994 y junio de 1996): sin resultados en dos sesiones; haría falta una hemeroteca (La Nación, Clarín y El Litoral en papel o microfilm).
+- Nota de La Nación de 2002 [F-1436] y de Télam de 2008 [F-1446] en literal.
+- Royal Mint: informes anuales 1994–95 y 1995–96 (no en línea); boletines posteriores del CCNB (n.º 9 y siguientes) sobre el programa de la ONU.
+- Lotes: bidinside "Solo 1000" de $25 oro y $5 níquel (#374, #377); NumisBids Río de la Plata 20, 21 y 24 (#382); CoinArchives con otras palabras ("nacional", "conv"); Katz 886441.
+- Variantes de canto: uCoin y Colnect (#378, #379); fichas Foronum n-1504, n-8252 y n-8253; coinscatalog del $25 y del $5 plata (pistas).
+- Blogs historiaymonedas y miguel-numismaticaymas (#380).
+- Origen de la cifra "100.000" de la ONU: sin rastro en dos sesiones.
+- Ficha de artista de Rodríguez Dufour en Numista (pista) y libro de FENyMA (http://www.fenyma.org.ar/Libro/Ver/25, no leído).
+- Nota de Primera Edición ("hasta 1.200 dólares por una moneda de $5"): verificar si trata la de 1994.
 
 ## Supuestos
 - La tabla de la página actual del BCRA que da 1.000.000 a las de plata sería un error de copia de la fila del níquel. Se apoya en: las dos normas dan 5.000 + 1.500 [F-1433, F-0787] y la misma tabla tiene otros dos errores visibles [F-1432]. · supuesto
@@ -186,6 +198,9 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Los "unos dos millones" de $2 que La Nación atribuye al BCRA en 2002 podrían sumar el millón de la Convención y el millón de la $2 de Borges de 1999. Se apoya en: las dos tiradas suman unos 2.000.000 y el millón de $5 coincide con la única $5 de níquel, la de la Convención [F-1433, F-1444]. Hay que leer la nota en literal. · supuesto
 - Los KM 114 y 115 de las de níquel se infieren de los 114a y 115a que Numista da a las de plata [F-1439]. · supuesto
 - La cifra de "unas 100.000" piezas de la ONU podría venir de otra emisión o de un error de memoria. Se apoya solo en: ninguna fuente leída la menciona y las normas dan 500 y 250 [F-0787, F-1435]. · supuesto
+- La hoja "A 2131 – CIRMO – 2, p. 3 bis" de la "A" 2267 sería una página nueva intercalada en la circular CIRMO 2 que fijó la "A" 2131 en 1993. Se apoya en: la "A" 2131 tiene por referencia la "CIRCULAR CIRMO 2" [F-0906] y el "bis" indica una hoja agregada [F-1433]. · supuesto
+- El "30/06/1996" del boletín de la ANUMLP sería una errata por 3/6/1996. Se apoya en: la "A" 2445, la página del BCRA y dos versiones del texto ordenado dan el 3 de junio [F-1434, F-1435, F-0787, F-0489]. · supuesto
+- El "millón" de monedas de $5 que el BCRA daba en circulación en 2008 sería, en la práctica, la tirada entera de la $5 de níquel de 1994 contada como emitida, no un recuento de piezas en la calle. Se apoya en: era la única $5 de níquel emitida hasta entonces y su tirada fue de 1.000.000 [F-1433, F-1446], y el propio BCRA dijo que eran difíciles de ver en el uso diario [F-1446]. · supuesto
 - Las de níquel habrían circulado poco antes de 2002. Se apoya en: La Nación las presenta como novedad en la calle "en las últimas semanas" de 2002 [F-1436 · probable]. · supuesto
 
 ---
