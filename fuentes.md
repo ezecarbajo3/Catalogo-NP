@@ -992,7 +992,7 @@ Formato de cada entrada:
 - Nivel: 3
 - Consultada: 2026-11-06 (releída por la sesión principal)
 - Cita clave: totales de designación MS: 1881: 45; 1882: 16; 1882 "CUDINE": 2; 1883: 55; 1884: 15; 1885: 63; 1886: 50; 1887: 113; 1888: 133; 1889: 20; 1896: 56 (suma 568). Sin fecha de corte; el detalle por grado no se pudo alinear.
-- Usada en: serie 01
+- Usada en: serie 01; serie 37
 
 - Revisión 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen, copia de fecha desconocida): fila "1995 United Nations Anniv.", 5 pesos oro: PF 1; PF Ultra Cameo 25 en total; desglose por grado no alineable. Usada también en serie 37.
 ### F-0089
@@ -5315,6 +5315,7 @@ Formato de cada entrada:
 - Revisión 2026-12-28 (serie 35, investigación 2; abierto por la sesión principal desde su propia búsqueda, caracteres 0–100.000, copia guardada del 28/12/2026, por resumen): portada "Texto ordenado al 23/12/26", versión 18a, "A" 8530; tabla 1.3.1 (p. 20, versión 2a, "A" 8132, vigencia 14/11/2024): $1 "Acero electrodepositado con cobre" rojiza 4,30 g 20,00 mm liso; $2 "Acero electrodepositado con aleación dorada" dorado 5,00 g 21,50 mm liso; $5 "Acero electrodepositado con níquel" plateado 7,30 g 23,00 mm liso; $10 "Alpaca homogénea con níquel" amarillo claro 9,00 g 24,50 mm estriado; menciona el "nuevo cono monetario Árboles de la República Argentina"; sección 1.2.13 "Nuevo billete de $ 10" (Belgrano, emisión 4.4.16); no menciona billete de $5. Usada también en serie 35.
 
 - Revisión 2026-12-29 (serie 37, revisión; abierta por la sesión principal desde su propia búsqueda, tramos 0–248.703, por resumen): versión 18a, "A" 8530, vigencia 23/12/2026; las páginas de 7.2 y 7.4 son de la versión 2a, "A" 7572, vigencia 06/08/2022. 7.2: emisión 21.11.94; níquel 1.000.000 + 1.500 proof, plata 900 5.000 + 1.500, oro 900 5.000 + 1.000; canto ranurado; Royal Mint, Inglaterra. 7.4: emisión 3.6.96; oro $5 8,064 g, 22 mm, 250; plata $1 25 g, 37 mm, 500; proof, canto ranurado; diseño Carlos Pedro Rodríguez Dufour (BCRA); Royal Mint. Sin precios, existencias ni nota de curso legal en el resumen. Normas de origen: "7.2. A 2267 Según Com. A 7572"; "7.4. A 2445 Según Com. A 7572"; lista de comunicaciones: "A" 2267 "Emisión de monedas conmemorativas de la Convención Constituyente", "A" 2445 "Emisión de las Monedas Conmemorativas del 50° Aniversario…". Usada también en serie 37.
+- Verificación 2026-12-29 (serie 37, revisión; auditor, tramos 100.000–248.703, por resumen): el $5 de plata de 7.2 figura con 25,0 g; coinciden fechas, tiradas, diámetros, Royal Mint, diseñador de la ONU, pie "2a / A 7572 / 06/08/2022" y normas de origen.
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
 - Autor / institución: Dilmarks (comercio), vía MA-Shops
@@ -13373,6 +13374,7 @@ Formato de cada entrada:
 - Cita clave: las de $2 y $5 de 1994 empezaron a verse en la calle "en las últimas semanas", con la recesión y la devaluación; Alberto Derman (Cooke & Cía.): "Son de curso forzoso, los comercios y los bancos las tienen que aceptar" (según el resumen); el BCRA contabilizaba unos 2 millones de piezas de $2 y 1 millón de $5 en circulación (paráfrasis, a cotejar).
 - Usada en: serie 37
 
+- Revisión 2026-12-29 (serie 37, revisión; auditor, por resumen): "2 millones de monedas de $ 2 en circulación" y cerca de un millón de $5, según un informe del BCRA del 29/05/2002; coinciden Derman y el autor.
 ### F-1437
 - Título: "La moneda argentina de $ 2 que los coleccionistas venden a $ 20.000 y puede aumentar su valor" (El Cronista, 29/11/2023, actualizada en 2025)
 - Autor / institución: Equipo Audiencias, El Cronista
@@ -13473,6 +13475,7 @@ Formato de cada entrada:
 - Cita clave: Titular textual. Según el BCRA, en septiembre de 2008 circulaban cerca de 1 millón de monedas de $5 y unos 7 millones de $2 (estas, de varias emisiones); el jefe de Prensa del BCRA, Fernando Meaño, dijo que son conmemorativas "lanzadas en base a un tema o aniversario" y difíciles de hallar en el uso diario; la última $5 emitida era la de 1994 (paráfrasis).
 - Usada en: serie 37
 
+- Verificación 2026-12-29 (serie 37, revisión; auditor, por resumen): coinciden el millón de $5, los 7 millones de $2, Meaño y la última $5 de 1994; la nota dice de la moneda de $2 que tiene "curso legal igual que el resto, con plena validez y circulación"; habla de "emisiones especiales en conmemoración".
 ### F-1447
 - Título: "Un millón de monedas para recordar a Urquiza" (17/11/2001)
 - Autor / institución: La Nación

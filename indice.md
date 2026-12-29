@@ -81,7 +81,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 
 | # | Serie | Años | Ref. orden (CJ) | Plan | Hechas | Estado | Archivo |
 |---|---|---|---|---|---|---|---|
-| 37 | Convención Nacional Constituyente (2, 5, 25 y 50 pesos) y 50° aniversario de la ONU (1 peso plata, 5 pesos oro) | 1994–1995 | 7.1, 8.1, 10.1.2–10.1.3, 11.1, 6.2.5, 8.2 | 1i+1r | 1i | a revisar | monedas/5-peso/37-conmemorativas-1994-1995.md |
+| 37 | Convención Nacional Constituyente (2, 5, 25 y 50 pesos) y 50° aniversario de la ONU (1 peso plata, 5 pesos oro) | 1994–1995 | 7.1, 8.1, 10.1.2–10.1.3, 11.1, 6.2.5, 8.2 | 1i+1r | 1i+1r | completa | monedas/5-peso/37-conmemorativas-1994-1995.md |
 | 38 | UNICEF, Voto Femenino, 50 c 1998, Mercosur | 1996–1998 | 5.4–5.6, 6.3.2, 6.4, 6.5 | 1i+1r | — | pendiente | monedas/5-peso/38-conmemorativas-1996-1998.md |
 | 39 | Borges (1999), Güemes y San Martín (2000), Urquiza y Comodoro Rivadavia (2001), Evita (2002) | 1999–2002 | 5.7–5.8, 6.6–6.8, 7.2–7.3, 8.3–8.8 | 2i+1r | — | pendiente | monedas/5-peso/39-conmemorativas-1999-2002.md |
 | 40 | Mundial 2006, 70° BCRA, Borges 20°, Derechos Humanos, Malvinas 25°, Petróleo, Año Polar | 2003–2008 | 6.9–6.14, 7.4–7.6, 8.9–8.15, 9.1–9.2 | 2i+1r | — | pendiente | monedas/5-peso/40-conmemorativas-2003-2008.md |
