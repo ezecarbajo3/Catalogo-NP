@@ -1482,6 +1482,7 @@ Formato de cada entrada:
 - Revisión 2026-12-23 (serie 28, revisión; agente de la ronda 1, nivel 2, por resumen; OCR desordenado, sin citas literales): p. 138, "Pedidos 1992" y "Pedidos 1993" del 1 centavo: Armat (Chile) 30 M, Casa de Moneda de México 20 M, Royal Canadian Mint 30 M, Casa da Moeda do Brasil 48 M (Cu 97, Sn 0,5, Zn 2,5), South African Mint 59 M (no se distingue qué cifra va bajo cada año); p. 139, variantes 1 C 992a (Chile, "Diseño octogonal"), 992c (Canadá, "Diseño redondo"), 993a (México, "números finos"), 993b (Sudáfrica), 993c (Brasil), 997 a 000 (C.M.S.E.) y una pieza chilena con reverso medalla; p. 175, estuche de 1995 con los seis valores de circulación; p. 191, 1 centavo fechado 2001 encargado a la C.M.S.E., circulado en 2002. Las especificaciones de p. 138 salieron mezcladas y no se usan. Usada también en serie 28 (pista).
 - Usada también en serie 32 (2026-12-26, revisión; solo pista: Armat entre los proveedores del centavo de 1992–1993, según la lectura de la serie 28).
 
+- Nota 2026-12-29 (serie 37, investigación 1): la atribución a Carlos Rodríguez Dufour de la pieza "Constitución 1994" y de la "ONU 1995" (revisión del 2026-12-21) se usa como pista; para la ONU la confirman las fuentes oficiales F-1434 y F-1435. Usada también en serie 37 (pista).
 ### F-0135
 - Título: Eliasberg Prices Stun Numismatic World (22/04/2005)
 - Autor / institución: NGC (comunicado "courtesy of American Numismatic Rarities")
@@ -4919,6 +4920,7 @@ Formato de cada entrada:
 - Usada también en serie 24 (2026-12-20): misma tabla, fecha del 100 pesos bien impresa (sobre lecturas anteriores).
 - Nota 2026-12-22 (serie 26, investigación 2; abierta por la sesión principal, caracteres 280.000–380.000, por resumen): tabla de la línea Austral, "Decreto 1.096 (14/06/85)", vigencia 15/06/85, 1 A = 1000 $a; ½, 1 y 5 centavos: emisión 23/09/85, cese 31/12/91, desmonetización 01/03/92; 10 y 50 centavos: emisión 14/10/85, mismo cese y desmonetización; A 1, 5 y 10 (27/03, 22/05 y 26/06/89): cese 31/12/91 y desmonetización 01/03/92; A 100, 500 y 1.000: cese 31/10/93 y desmonetización 31/12/93. Nota (**): todas las monedas y billetes de la línea están desmonetizados y ya no pueden canjearse. Sin metales ni normas de cese. Usada también en serie 26.
 
+- Revisión 2026-12-29 (serie 37, investigación 1; agente de la ronda 2, tramos 0–100.000 y 200.000–380.000, por resumen): nota 73, p. 126, Roque B. Fernández "05/02/91 - 04/08/96: Presidió el Banco Central"; p. 146, Directorio al 31 de mayo de 1994: presidente Roque B. Fernández, Pedro Pou vicepresidente 2.° en ejercicio de la vicepresidencia; p. 148, al 31 de mayo de 1996: Fernández presidente, Pou vicepresidente, Pablo E. Guidotti vicepresidente 2.°; Pou preside desde el 05/08/96 (nota 85, p. 149). Usada también en serie 37.
 ### F-0454
 - Título: Registro 9-1310, moneda de 20 centavos 1942 (Museo Nacional Benjamín Vicuña Mackenna, Chile), SURDOC
 - Autor / institución: Servicio Nacional del Patrimonio Cultural (Chile), SURDOC
@@ -8456,6 +8458,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 32, investigación 1; agente de nivel 1, por resumen): mismos valores del $0,50 (Cu/Al 92/8, dorada, 5,80 g, 25,20 mm, estriado, Casa de Tucumán), sin espesor. Usada en: serie 32.
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 1, primeros 100.000 de 242.876 caracteres, por resumen): "A" 7498, ordenado al 29/04/2022; fila "Anillo: Cu/Ni 75/25 Núcleo: Cu/Al/Ni 92/6/2 … 6,35 23,00 Liso"; "A partir del 1.9.95 se retiraron de la circulación los billetes de $ 1", canje solo en el BCRA desde el 01/04/1996. Sin retiro de la moneda ni menciones de falsas. Usada en: serie 33.
 
+- Revisión 2026-12-29 (serie 37, investigación 1; abierta por la sesión principal desde su propia búsqueda, caracteres 0–200.000 de 242.876, por resumen): el índice de la sección 7 trae "7.2. Convención Constituyente de 1994, reformadora de la Constitución Nacional" y "7.4. 50° Aniversario de la Organización de las Naciones Unidas"; páginas de esos apartados con pie "Versión 1a, Comunicación 'A' 3208, vigencia 02/01/2001". 7.2: emisión del 21/11/1994, Royal Mint (Inglaterra), canto estriado; $2 y $5 níquel puro 1.000.000 de circulación y 1.500 proof cada una; $2 y $5 plata Ag 900/Cu 100, 5.000 y 1.500; las de níquel y plata "Agotadas"; $25 y $50 oro Au 900/Cu 100, 5.000 y 1.000, sin la nota de agotadas; precios al público $60 y $120 por las de oro sueltas y $225 por el estuche con las dos; pesos de 4,032 a 25 g. 7.4: emisión del 3/6/1996, Royal Mint, calidad proof, canto estriado; $5 oro 8,064 g, 22 mm, 250 piezas; $1 plata 25 g, 37 mm, 500 piezas; existencias agotadas; sin precios. Sin curso legal ni tabla de normas de origen en el tramo leído. Usada también en serie 37.
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
 - Autor / institución: FENyMA; copia en la biblioteca de monedasuruguay.com
@@ -9622,6 +9625,7 @@ Formato de cada entrada:
 - Revisión 2026-12-24 (serie 30, revisión; auditor, a3208.pdf, dos lecturas por resumen): fila del $0,10 "Cu:92 Al:8 | Dorada | 2,25 | 18,20 | 1,4"; 5 y 10 c "de forma circular con canto acanalado"; "el Escudo Nacional para $0,10"; sin fila de acero; encabezado "Versión 1a. … Vigencia 02/01/01"; firman Ismael A. Salvatore (Gerente del Tesoro) y Héctor O. Biondo (Subgerente General del Área de Operaciones); tabla de origen del 1.3.1: "A" 2062, 2131, 2219 y 2239 (el 1.3 cita la "C" 16869). La sesión principal no logró que la URL apareciera en dos búsquedas. Usada en serie 30.
 - Revisión 2026-12-26 (serie 32, revisión; agente de la ronda 2): boldat199312, caracteres 0–100.000: Cuadro 1-2 con billetes y monedas en poder del público en total (8.387.568 miles de $, octubre de 1993, preliminar), sin desglose por valor. Usada también en serie 32 (constancia).
 
+- Nota 2026-12-29 (serie 37, investigación 1; agente de nivel 2, a3208.pdf, por resumen): la "A" 3208 (texto ordenado vigente desde el 02/01/2001) trae las mismas cifras de 7.2 y 7.4 que F-0787 (níquel 1.000.000 + 1.500, plata 5.000 + 1.500, oro 5.000 + 1.000; ONU 500 de plata y 250 de oro, proof), Royal Mint, canto "ranurado", níquel y plata agotadas; precios del oro $60, $120 y $225. Usada también en serie 37.
 ### F-0900
 - Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
 - Autor / institución: Numista (catálogo colaborativo; solo pista)
@@ -9883,6 +9887,7 @@ Formato de cada entrada:
 - Revisión 2026-12-26 (serie 32, investigación 2; sesión principal, dos lecturas por resumen, 0–100.000 y 100.000–138.736): la fila común 1992–1994 está en la p. 7 y la de 2009–2010 en la p. 26 ("Chile, Eslovaquia y Argentina", sin cantidades, estriado, Cu 92 Al 8); las filas de 50 c de "Casa de Moneda" de 1997, 1998 y 2000 están junto a las descripciones de UNICEF (1.000.000: 995.000 para canje y 5.000 en estuches), Eva Perón (2.000.000: 1.995.000 y 5.000), Mercosur (1.000.000: 996.500 y 3.500), Güemes (1.700.000: 1.695.000 y 5.000; canto estriado y liso) y San Martín (1.000.000: 995.000 y 5.000; estriado y liso), con "Ver descripción abajo" para el anverso (el lector deduce que son las conmemorativas); sin 50 c de 2011 ni 2013; el tramo 100.000–138.736 (pp. 45–61) no trae ningún 50 c de la línea.
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 2 y agente de la ronda 2, dos lecturas por resumen; el lector no transcribió): $1 convertible emitido el 1/9/1994, núcleo Cu92/Al6/Ni2, anillo Cu75/Ni25, 6,35 g, 23 mm, canto estriado (p. 7); 1994–1996: Corea unas 290.000.000, Francia 90.000.000, Inglaterra 64.000.000, sin desglose por año (pp. 7–9); error "PROVINGIAS" en parte de las piezas inglesas; caras como escudo de la Asamblea del Año XIII y Sol Incaico, en discrepancia con el BCRA; 1997 "de circulación", Casa de Moneda (p. 13, pieza no aclarada); 2006, 2007, 2008, 2009, 2010 y 2016 con cecas México, Italia y Argentina, sin cantidades (pp. 27–28); conmemorativas: voto femenino 1.000.000 (p. 14), Mercosur 496.715 (pp. 15–16), Urquiza 1.000.000 (p. 22), Bicentenario canto liso (p. 39), "1813-2013" emitida el 23/07/2013, unos 154.000.000 (p. 43, texto cortado). Usada en: serie 33.
 
+- Revisión 2026-12-29 (serie 37, investigación 1; agente de nivel 2, por resumen, primeros 100.000 caracteres): Convención 1994: seis piezas de la Royal Mint, circulan desde el 21/11/1994, emisión pedida por los gobernadores de Entre Ríos y Santa Fe; níquel 1.001.000 por valor (con 1.000 proof), plata 6.500 y oro 6.000 por valor; ONU: emitida el 30/06/1996 según la lectura, fecha grabada 1995, diseño de Carlos P. Rodríguez Dufour (Escudo con paloma); colección de la ONU con 7 países en oro y 36 en plata. Usada también en serie 37.
 ### F-0923
 - Título: avisos y fichas de mercado del 1 centavo 1992–1993 (solo pista o precios pedidos): Todocoleccion "moneda 1 centavo 1992 octogonal" (x404056984, leída) y "[#741151] moneda, argentina, centavo, 1992, bc+" (x221316496, título); Mercado Shops Coleccionables Tucumán "Argentina Moneda 1 Centavo 1992 Octogonal Sin Circular - $ 1.539,11" (título); eBay.com 266728474940 "Argentina 1993 Bronze 1 Centavo. Rio de Janeiro Mint" (título); Greysheet gsid 236123 "1993 Argentina CJ# 1.2.1 round top of "9" Mexico City Mint" (título)
 - Autor / institución: vendedor "ruedapiedra" (Todocoleccion); vendedores sin identificar; CDN Greysheet
@@ -13308,3 +13313,123 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 36, revisión; agente de la ronda 2, por resumen)
 - Cita clave: subasta electrónica el 02/11/2022, inspección del 25 al 27/10; objeto, tambores metálicos con monedas y cospeles; garantía de $20 millones; seña del 20 %. La vista no muestra cantidad de tambores, peso, denominaciones ni base.
 - Usada en: serie 36
+
+### F-1432
+- Título: "Convención Nacional Constituyente" (ficha de las monedas conmemorativas de 1994); versión en inglés "National Constituent Convention"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/convencion-nacional-constituyente/ ; https://www.bcra.gob.ar/en/national-constituent-convention-currency/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 37, investigación 1; agentes de nivel 1, 2 y 3, por resumen, sobre una copia del 13/12/2026)
+- Cita clave: seis piezas acuñadas por la Royal Mint, emitidas el 21/11/1994; anverso con el Escudo Nacional entre los nombres y escudos de Paraná y Santa Fe; reverso con la Constitución como libro abierto, señalador celeste y blanco, "25.V.1994" y "CONVENCION NACIONAL CONSTITUYENTE"; emisión pedida por los gobernadores de Entre Ríos y Santa Fe; estuches de "vélvetex" para las proof (de 6, 4 o 2 piezas). La tabla de la página tiene errores: da 1.000.000 "circulación" a las de plata (5.000 en las normas), rotula "$ 2" el $5 de níquel y omite la proof del $25.
+- Usada en: serie 37
+
+### F-1433
+- Título: Comunicación "A" 2267 (17/11/1994), con hoja anexa "A" 2131 – CIRMO – 2, p. 3 bis
+- Autor / institución: Banco Central de la República Argentina (firman José M. Avilés, Subgerente de Emisión, y Roberto C. Riccardi, Gerente del Tesoro)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a2267.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de nivel 1 y agente de la ronda 2, dos lecturas por resumen; la sesión principal no logró que apareciera en sus propias búsquedas)
+- Cita clave: "Solo las monedas de níquel tendrán valor cancelatorio corriente"; emisión "a partir del 21" de noviembre de 1994; la Convención sesionó del 25 de mayo al 24 de agosto de 1994 en Santa Fe y Paraná. Tabla (diámetro mm / peso g / cantidad / proof): níquel puro $2 30 / 10,5 / 1.000.000 / 1.500; $5 35 / 21,5 / 1.000.000 / 1.500; Ag 900 $2 30 / 12,5 / 5.000 / 1.500; $5 35 / 25,5 / 5.000 / 1.500 (el lector advierte que la tabla sale desordenada); Au 900 $25 19 / 4,032 / 5.000 / 1.000; $50 22 / 8,064 / 5.000 / 1.000. Sin precios ni grabador. Trae además una nota sobre la moneda de plata de 1991 del V Centenario.
+- Usada en: serie 37
+
+### F-1434
+- Título: Comunicación "A" 2445 (04/06/1996): monedas del 50° aniversario de la ONU (y de plata "Tatú Guazú")
+- Autor / institución: Banco Central de la República Argentina (firman Avilés y Riccardi)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A2445.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de nivel 1 y agente de la ronda 2, por resumen)
+- Cita clave: emisión a partir del 3/6/96; $5 oro Au 900/Cu 100, 22 mm, proof; $1 plata 900/Cu 100, 37 mm, proof; precios: estuche con la de oro $175, con la de plata $40, con ambas $210; descuentos "importantes" desde 25 piezas de oro o 50 de plata; diseño de "Carlos Pedro Rodríguez Dufour", artista plástico del Banco. No menciona curso legal ni ceca. Incluye la moneda de plata Tatú Guazú ($25, emitida el 12/2/96, 40 mm, 27 g, $35).
+- Usada en: serie 37 (Tatú Guazú, pista para la serie 38)
+
+### F-1435
+- Título: "50° Aniversario de la ONU" (ficha de las monedas); versión en inglés "50th Anniversary of the UN"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/50-aniversario-de-la-onu/ ; https://www.bcra.gob.ar/en/un-50th-anniversary-coin/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 37, investigación 1; versión en español abierta por la sesión principal, en inglés por el agente de nivel 1, ambas por resumen)
+- Cita clave: programa del 50° aniversario con una colección de oro (siete países, la Argentina entre ellos) y otra de plata (36 países); en la Argentina solo se vendieron las piezas nacionales; diseño de Carlos P. Rodríguez Dufour, artista plástico; emisión 03/06/1996; anverso, Escudo Nacional con una paloma en vuelo; reverso, emblema del 50° aniversario y "ARGENTINA POR LA PAZ EN EL MUNDO"; $1 plata Ag 900/Cu 100, 25 g, 37 mm, 500 unidades; $5 oro Au 900/Cu 100, 8,064 g, 22 mm, 250 unidades; estuche y cápsula de acrílico. Sin canto, ceca ni precio.
+- Usada en: serie 37
+
+### F-1436
+- Título: "Por la crisis, circulan monedas atípicas" (La Nación, 10/06/2002)
+- Autor / institución: Hugo Alconada Mon, La Nación
+- URL: https://www.lanacion.com.ar/economia/por-la-crisis-circulan-monedas-atipicas-nid404035/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: las de $2 y $5 de 1994 empezaron a verse en la calle "en las últimas semanas", con la recesión y la devaluación; Alberto Derman (Cooke & Cía.): "Son de curso forzoso, los comercios y los bancos las tienen que aceptar" (según el resumen); el BCRA contabilizaba unos 2 millones de piezas de $2 y 1 millón de $5 en circulación (paráfrasis, a cotejar).
+- Usada en: serie 37
+
+### F-1437
+- Título: "La moneda argentina de $ 2 que los coleccionistas venden a $ 20.000 y puede aumentar su valor" (El Cronista, 29/11/2023, actualizada en 2025)
+- Autor / institución: Equipo Audiencias, El Cronista
+- URL: https://www.cronista.com/informacion-gral/la-moneda-argentina-de-2-que-los-coleccionistas-venden-a-20000-y-puede-aumentar-su-valor
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa moderna; precios tomados de Foronum)
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: trata la $2 de 1994 de la Convención, como de plata y 12,50 g, parte de una serie de seis pedida por los gobernadores de Entre Ríos y Santa Fe; valores de $4.000 a $20.000 según estado.
+- Usada en: serie 37
+
+### F-1438
+- Título: "Moneda Peso Convertible Conmemorativas" (peso_convertible2.htm)
+- Autor / institución: billetesargentinos.com.ar (sitio de coleccionista)
+- URL: https://www.billetesargentinos.com.ar/monedas/peso_convertible2.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: $2 níquel 10,5 g, 30 mm; $5 níquel 21,5 g, 35 mm; 100 % níquel; canto estriado. Sin tiradas, circulación ni apodos.
+- Usada en: serie 37
+
+### F-1439
+- Título: Numista, fichas N# 34283 (2 pesos 1994 plata), 43257 (5 pesos 1994 plata), 82765 (25 pesos 1994 oro), 92045 (50 pesos 1994 oro) y 49025 (1 peso 1995 ONU plata)
+- Autor / institución: Numista (catálogo colaborativo)
+- URL: https://en.numista.com/34283 ; https://en.numista.com/43257 ; https://en.numista.com/82765 ; https://en.numista.com/92045 ; https://en.numista.com/49025
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 — catálogo, SOLO PISTA (tiradas atribuidas a Janson, 3.ª ed., 2020)
+- Consultada: 2026-12-29 (serie 37, investigación 1; agentes de nivel 4 y de la ronda 2, por resumen)
+- Cita clave: todas de Royal Mint, Llantrisant, eje medalla; $2 plata 12,48 g, 30 mm, 1,928 mm, KM 114a: CJ 7.1.3 canto estriado 5.000 y CJ 7.1.4 proof de canto liso con "IGUALDAD * ANTE * LA ** LEY ****" 1.500 (89 % y 14 % de quienes la registran); $5 plata 25 g, 35 mm, 2,845 mm, KM 115a, CJ 8.1.3 estriado "ND" 5.000 y CJ 8.1.4 canto liso con leyenda, fechado 1994, 1.500; $25 oro 4,032 g, 19 mm, estriado, KM 116, Fr 18, CJ 10.1.2 5.000 y 10.1.3 proof 1.000, venta sin circular en Río de la Plata (junio de 2022) USD 200 más comisión; $50 oro 8,064 g, 22 mm, KM 117, Fr 17, CJ 11.1.1 5.000 y 11.1.2 proof 1.000; $1 ONU plata 25 g, 37 mm, estriado, KM 126, CJ 6.2.5, grabador Carlos Pedro Rodríguez Dufour, ventas sin circular de USD 68,38 y 110 (2020) y 300 (2021) más comisión.
+- Usada en: serie 37 (pista)
+
+### F-1440
+- Título: Foronum, catálogo, "5 pesos (50 Aniversario de la ONU)" (n-1797)
+- Autor / institución: Foronum (catálogo colaborativo)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1797-5-pesos-50-aniversario-de-la-onu
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 — catálogo, SOLO PISTA
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: oro 900, 8,06 g, 22 mm, KM 136, "250 units, minted at Birmingham" (sin fuente declarada).
+- Usada en: serie 37 (pista)
+
+### F-1441
+- Título: CoinArchives, resultados de búsqueda "argentin peso" (Río de la Plata, Online Auction 27, 22/09/2026, lotes 2287–2292)
+- Autor / institución: CoinArchives (agregador de resultados de subastas)
+- URL: https://www.coinarchives.com/w/results.php?search=argentin+peso
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de nivel 3, por resumen, copia del 21/10/2026)
+- Cita clave: lote 2287, set de seis (50, 25, 5 y 2 pesos 1994), proof, USD 1.500; lote 2288, set de cuatro (5 y 2 pesos 1994), proof, USD 360; lote 2289, 2 pesos 1994 UNC, USD 45; lote 2290, 5 pesos 1994 UNC, USD 60; lote 2292, 1 peso 1995 ONU proof, USD 120. Sin metal de los lotes 2289–2290 ni aclaración sobre comisión.
+- Usada en: serie 37
+
+### F-1442
+- Título: Río de la Plata Compañía Numismática: lote "Argentina. Set x6 50, 25, 5 y 2 pesos 1994 Constituyente oro, plata y níquel proof"; títulos de los lotes "50 pesos 1994 Convención Constituyente CJ 11.1.1" y "25 Pesos 1994. Oro. Solo 1000 ..."
+- Autor / institución: Río de la Plata Compañía Numismática (auction.rpnumis.com; rp.bidinside.com)
+- URL: https://auction.rpnumis.com/lots/view/4-DOU81J/argentina-set-x6-50-25-5-y-2-pesos-1994-constituyente-oro-plata-y-niquel-proof ; https://auction.rpnumis.com/lots/view/4-F8D753/argentina-50-pesos-1994-convencion-constituyente-cj-1111 ; https://rp.bidinside.com/es/lot/2000/argentina-25-pesos-1994-oro-solo-1000-/
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-29 (serie 37, investigación 1; agentes de nivel 3 y de la ronda 2; solo el primero leído, por resumen; los otros dos, solo el título del resultado de búsqueda)
+- Cita clave: set de seis proof de la Royal Mint, estuche rígido y certificado; oro 900 de 8,064 y 4,032 g, plata 900 de 25 y 12,5 g, níquel puro de 21,5 y 10,5 g; sin precio (figura "Out of Stock"), sin tirada ni número de certificado.
+- Usada en: serie 37
+
+### F-1443
+- Título: Biblioteca del Congreso de la Nación: Dossier n.º 291 "Reforma constitucional de 1994. Convención Constituyente" y muestra "A 30 años de la reforma constitucional"
+- Autor / institución: Biblioteca del Congreso de la Nación (BCN)
+- URL: https://bcn.gob.ar/uploads/adjuntos/Dossier-291-Reforma-Constitucional-de-1994-Convencion-Constituyente.pdf ; https://bcn.gob.ar/muestras/a-30-anos-de-la-reforma-constitucional
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-29 (serie 37, investigación 1; agente de la ronda 2, por resumen; del dossier, solo los primeros 100.000 de 3.987.207 caracteres)
+- Cita clave: la Ley 24.309 declaró la necesidad de la reforma; la Convención abrió sus sesiones el 25/05/1994 en Santa Fe y Paraná; "hasta la aprobación definitiva el 22 de agosto de 1994" (muestra).
+- Usada en: serie 37
