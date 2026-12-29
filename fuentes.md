@@ -13186,7 +13186,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
 - Consultada: 2026-12-29 (serie 36, revisión; agente de nivel 2, por resumen)
-- Cita clave: la Casa de Moneda figuraba en un listado de sociedades a privatizar en 2026; 714 empleados a fines de marzo de 2026 frente a 1.411 en octubre de 2023 (INDEC). Trata de billetes; no dice si fabrica monedas.
+- Cita clave: la Casa de Moneda figuraba en un listado de sociedades a privatizar en 2026, que mostró Luis Caputo; 714 empleados a fines de marzo de 2026 frente a 1.411 en octubre de 2023 (INDEC). Trata de billetes; no dice si fabrica monedas.
 - Usada en: serie 36
 
 ### F-1420
@@ -13196,7 +13196,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2
 - Consultada: 2026-12-29 (serie 36, revisión; agente de la ronda 2, por resumen)
-- Cita clave: circulación con datos del BCRA: 1 c, 406 millones; 5 c, 1.272; 10 c, 2.713; 25 c, 1.008; 50 c, 747; $1, casi 1.964 (a septiembre de 2021); $2, unos 1.025; $5 y $10 juntas, 515 millones. Un funcionario del BCRA sin nombre: las monedas están en un cajón, en la calle o la basura, o fueron fundidas; "los bancos no las guardan". La nota dice que no es delito la destrucción o fundición de la moneda (atribución a confirmar).
+- Cita clave: circulación con datos del BCRA: 1 c, 406 millones; 5 c, 1.272; 10 c, 2.713; 25 c, 1.008; 50 c, 747; $1, casi 1.964 (a septiembre de 2021); $2, unos 1.025; $5 y $10 juntas, 515 millones. Un funcionario del BCRA sin nombre: las monedas están en un cajón, en la calle o la basura, o fueron fundidas; "los bancos no las guardan". El título habla de "más de 4.700 millones de unidades de monedas de hasta 2 pesos" por $4.640 millones, pero los parciales de esas denominaciones suman 9.135 millones (cálculo del auditor). Atribuye a la interpretación del BCRA del artículo 283 (Ley 11.179, que pena a quien "cercenare o alterare moneda de curso legal") que "no es delito la destrucción o fundición de la moneda pública" (releída por la sesión principal, por resumen).
 - Usada en: serie 36
 
 ### F-1421
