@@ -210,4 +210,153 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 
 # Parte 2 · Historia completa
 
-(HISTORIA_PENDIENTE)
+## 1. Antes de la moneda
+
+A mediados de los años noventa el peso convertible ya tenía su familia de monedas completa, y el Banco Central había empezado a usarla para recordar fechas. Las primeras conmemorativas del sistema, las de la Convención Constituyente de 1994 y las del cincuentenario de la ONU, se habían encargado a la Royal Mint británica (serie 37). Los pesos bimetálicos corrientes, la moneda de dos metales con un anillo plateado y un centro dorado, también venían de afuera: los de 1994 a 1996 se acuñaron en Corea, Francia e Inglaterra, según el boletín de la Asociación Numismática y Medallística de La Plata [F-0922 · probable].
+
+Las tres emisiones de esta serie cambian esa costumbre. Entre 1997 y 1998 el Banco Central lanzó tres pares de monedas conmemorativas, cada uno con un peso bimetálico y un 50 centavos, y las tres salieron de la Sociedad del Estado Casa de Moneda de Buenos Aires [F-1454, F-1455, F-1456, F-1457, F-1458, F-1459]. A diferencia de las piezas de plata y oro de la serie anterior, no eran para coleccionistas: las normas las describen como de "calidad circulación", con las mismas medidas que las monedas comunes, y la mayor parte de cada tirada se destinó "para canje", es decir, a entregarse en los bancos como cualquier otra moneda [F-0858, F-1454, F-1455, F-1456]. Cada emisión tuvo además una pequeña tirada en estuche para guardar.
+
+Los motivos fueron tres aniversarios y un cargo diplomático: los cincuenta años de UNICEF, el Fondo de las Naciones Unidas para la Infancia, creado en 1946 [F-1454]; los cincuenta años de la Ley 13.010, que estableció el voto femenino obligatorio y se promulgó el 23 de septiembre de 1947 [F-1455]; y la presidencia pro tempore que la Argentina ejerció en el Mercosur en 1998 [F-1456, F-0787].
+
+> **Supuesto.** Las monedas de UNICEF estarían entre las primeras monedas bimetálicas acuñadas en el país. Se apoya en que los pesos bimetálicos de 1994–1996 se hicieron en el exterior [F-0922], en que el museo del Banco Central guarda un ensayo bimetálico de 1 peso 1996 de UNICEF hecho por la Casa de Moneda [F-0231] y en que la pieza de UNICEF, emitida en mayo de 1997, es de la Casa de Moneda [F-1454]. Para confirmarlo hace falta saber cuándo empezó la Casa a acuñar pesos bimetálicos corrientes.
+
+## 2. El nacimiento: tres comunicaciones y una ley
+
+**UNICEF.** La primera emisión llegó por una comunicación del Banco Central, la "A" 2539 del 13 de mayo de 1997, que forma parte de la circular CIRMO 2 (la serie de normas del Banco sobre circulación monetaria) y se publicó en el Boletín Oficial del 27 de mayo [F-0858]. Anunciaba un millón de monedas de cada denominación, $1 y $0,50, en calidad circulación, emitidas ese mismo 13 de mayo [F-0858, F-1454]. Según la lectura que se hizo de ella, la norma no dice nada del precio del estuche, no trae firmantes en la versión publicada en línea y no menciona el curso legal [F-0858 · probable].
+
+**El voto femenino.** La segunda emisión tiene un origen distinto: no la decidió el Banco, sino el Congreso. La Ley 24.872, sancionada el 20 de agosto de 1997 y publicada en el Boletín Oficial del 18 de septiembre, tiene apenas tres artículos [F-1460]. El primero encomienda al Banco Central y a la Casa de Moneda la "impresión" (así dice, con una palabra más propia de los billetes) de una moneda de curso legal con la imagen de María Eva Duarte de Perón, con la referencia de las fechas 23/9/47 y 23/9/97 [F-1460]. El segundo ordena al Poder Ejecutivo reglamentarla antes del 23 de septiembre de ese año, el día exacto del cincuentenario de la promulgación de la Ley 13.010 [F-1460, F-1455]. Firman la ley Alberto R. Pierri, Carlos F. Ruckauf, Esther H. Pereyra Arandía de Pérez Pardo y Edgardo Piuzzi; la página oficial no da sus cargos ni la fecha de promulgación [F-1460].
+
+> **Supuesto.** Pierri firmaría como presidente de la Cámara de Diputados y Ruckauf como presidente del Senado (cargo que le tocaba como vicepresidente de la Nación); Pereyra Arandía de Pérez Pardo y Piuzzi serían los secretarios parlamentarios de cada cámara. Se apoya en que las leyes las firman los presidentes y secretarios de las dos cámaras; la página de la ley no lo dice [F-1460].
+
+El plazo no se cumplió. El peso salió el 20 de octubre de 1997, por la Comunicación "A" 2608 de ese día, en la que el Banco dice que "emite en el día de la fecha" la moneda y que la cantidad acuñada "asciende a 1 millón" [F-1457]. El 50 centavos llegó más tarde todavía, el 30 de diciembre, por la Comunicación "A" 2644 del día anterior, con dos millones de piezas [F-1458]. La ley pedía una moneda; salieron dos valores con el mismo retrato [F-1460, F-1455]. El Banco publicó las dos comunicaciones en el Boletín Oficial el 30 de octubre de 1997 y el 26 de enero de 1998 [F-1457, F-1458]. Cuando años después rehízo su texto ordenado, el Banco agrupó los dos valores en un mismo apartado, el 7.6 "Cincuentenario de la Ley 13.010", y le dio como norma de origen la "A" 2608, "según" la "A" 2644 [F-0489, F-0787 · probable].
+
+No se encontró el proyecto de la Ley 24.872 ni su debate. Dos dictámenes de la Cámara de Diputados que aparecieron en la búsqueda resultaron ser de otras monedas: uno de 2002, por el cincuentenario de la muerte de Eva Perón (serie 39), y otro de 2011 [F-1469].
+
+**El Mercosur.** La tercera emisión volvió al circuito habitual: la Comunicación "A" 2739 del 24 de julio de 1998, publicada en el Boletín Oficial del 7 de agosto, anunció las monedas de $0,50 y $1 "alusivas al MERCOSUR", acuñadas por la Casa de Moneda y emitidas ese mismo día [F-1459]. Según el Banco, recuerdan la presidencia pro tempore argentina [F-1456]. La norma, como se verá, da las cantidades al revés que todas las fuentes posteriores.
+
+Ninguna de las tres comunicaciones dice de forma expresa, según las lecturas, que las monedas tengan curso legal [F-0858, F-1457, F-1459 · probable]; la ley de la de Eva Perón sí lo pide [F-1460]. Las tres emisiones quedaron en la sección 7, "Emisiones conmemorativas", del texto ordenado del Banco sobre circulación monetaria: 7.5 UNICEF, 7.6 la Ley 13.010 y 7.8 el Mercosur. Entre ellas, el 7.7 corresponde a la III Serie Iberoamericana de 1998, una moneda de plata de otra serie [F-0489, F-0787].
+
+## 3. El diseño
+
+Las tres emisiones siguen la misma idea: un anverso común a los dos valores, con el motivo conmemorativo, y reversos con el valor. Las dos piezas de UNICEF y los 50 centavos del voto femenino tienen, según el Banco, eje "reverso medalla": las dos caras quedan al derecho cuando se gira la moneda sobre su eje vertical [F-1454, F-1455, F-1458].
+
+> **Supuesto.** Los pesos del voto femenino y del Mercosur tendrían el mismo eje, porque son la misma moneda de la misma ceca [F-1454, F-1455, F-1458]; sus fuentes no lo dicen.
+
+**UNICEF.** El anverso muestra a una niña jugando con una muñeca de trapo, con "REPUBLICA ARGENTINA" arriba y "EN UNION Y LIBERTAD" abajo [F-1454]. La "A" 2539 aclara que el $0,50 lleva "el mismo anverso" que el peso [F-0858]. El reverso reúne el isotipo de UNICEF y cinco rostros de chicos de distintos pueblos, uno por cada lustro de actuación del organismo, con la leyenda "UNICEF CINCUENTA AÑOS CON LOS NIÑOS", las fechas 1946-1996 y el valor [F-1454]. Por eso las piezas llevan la fecha 1996, aunque se emitieron en 1997. El autor, según la norma, fue el "artista plástico Sr. Carlos Pedro Rodríguez Dufour", del Banco Central [F-0858]; la página actual del Banco no lo nombra [F-1454]. Rodríguez Dufour ya había diseñado las monedas de la ONU de 1995 [F-1434] y diseñaría las de Urquiza de 2001 [F-1447 · probable].
+
+**El voto femenino.** Las dos piezas llevan en el anverso el rostro de Eva Perón, con "REPUBLICA ARGENTINA" y "MARIA EVA DUARTE de PERON" [F-1455]. El retrato se basa en un grabado del maestro Mario Baiardi de 1952 [F-1455, F-1457, F-1458]. Baiardi, escultor y grabador italiano nacido en Valenza en 1909, había llegado a la Casa de Moneda en 1948, con el grupo de maestros europeos traídos para formar escuela, y trabajó en el país hasta 1953; murió en Italia en 1972 [F-0552]. La línea de tiempo de la Casa de Moneda ubica esa contratación en 1946 y le atribuye a Baiardi el diseño de la moneda conmemorativa de San Martín anciano de 1950 [F-0004 · probable]. Según el museo del Banco Central, tras la muerte de Eva Perón en 1952 la Casa preparó cuños con su rostro, obra de Baiardi, que "no llegaron a utilizarse" por el derrocamiento de 1955 [F-0552].
+
+> **Supuesto.** El grabado de 1952 que usaron las monedas de 1997 sería el mismo de aquellos cuños que no se usaron. Se apoya en que el Banco fecha el grabado en 1952 [F-1455] y en que el museo del Banco atribuye a Baiardi los cuños de Eva Perón preparados ese año [F-0552]. Ninguna fuente lo dice expresamente; para confirmarlo habría que encontrar las piezas o los dibujos de 1952.
+
+Las comunicaciones agregan que en el diseño intervino el grabador Jorge Nicastro y que el reverso es obra de Rodríguez Dufour [F-1457, F-1458]. Nicastro era hijo de Pietro Nicastro, otro de los maestros italianos, y llegó a gerente técnico de la Casa de Moneda [F-0552]. Las iniciales "J.N." de esta moneda son las suyas: según una publicación del museo del Banco, actualizó los cuños de Baiardi [F-0552 · probable]. La "A" 2644 escribe "Mano Baiardi" en el texto y "Mario Baiardi" en el anexo, una errata de la norma [F-1458].
+
+En el reverso del peso, el anillo lleva "CINCUENTENARIO LEY N° 13.010"; entre los dos metales corre "VOTO FEMENINO OBLIGATORIO", y el centro tiene el valor, una rama de laurel y los años 1947 y 1997. El 50 centavos repite las leyendas con el valor, las fechas y ramas de laurel [F-1455; la disposición exacta sale de un resumen y falta verificarla contra una imagen].
+
+**El Mercosur.** El anverso común lleva en relieve el isologotipo del Mercosur, con "REPUBLICA ARGENTINA" y el lema "DEMOCRACIA: PAZ : INTEGRACION" [F-1456]. Los reversos son sobrios: el "50" sobre "CENTAVOS" o el "1" con "PESO", "EN UNION Y LIBERTAD" (en el peso, sobre el anillo) y el año 1998 abajo [F-1456]. Ni la página del Banco ni la comunicación, según las lecturas, nombran al autor [F-1456, F-1459 · probable].
+
+## 4. La fabricación y la acuñación, emisión por emisión
+
+**Las medidas.** Todas las piezas copian la ficha técnica de las monedas corrientes. Los 50 centavos son de bronce de aluminio (Cu 92 / Al 8), de 5,80 gramos, 25,20 milímetros de diámetro y 1,8 de espesor, con canto ranurado, que en las normas del Banco quiere decir estriado [F-0858, F-1458, F-1459, F-1454]. Los pesos son bimetálicos, con anillo de cuproníquel (Cu 75 / Ni 25) y núcleo de Cu 92 / Al 6 / Ni 2; pesan 6,35 gramos y miden 23 milímetros, con un núcleo de 17, 2,2 de espesor y canto ranurado [F-1454, F-1455, F-1457, F-1459, F-0925]. Las comunicaciones del voto femenino traen dos erratas en las fórmulas, "A16" y "A18" por Al 6 y Al 8 [F-1457, F-1458]. La Comunicación "A" 7572 de 2022 resume que las conmemorativas de 50 centavos tienen características "similares" a la moneda ordinaria [F-0925].
+
+**La ceca.** Las seis piezas se acuñaron en la Casa de Moneda [F-1454, F-1455, F-1456, F-1457, F-1458, F-1459]. Su línea de tiempo registra que en 1994 compró dos acuñadoras Schuler MRH 150, de 750 monedas por minuto cada una [F-0004 · probable].
+
+> **Supuesto.** Estas monedas se habrían acuñado con las prensas Schuler compradas en 1994. Se apoya solo en la fecha de esa compra [F-0004]; ninguna fuente lo dice.
+
+Antes de la de UNICEF hubo pruebas: el inventario de ensayos del Museo Héctor C. Janson, del Banco Central, registra un ensayo bimetálico de 1 peso 1996 de UNICEF hecho por la Casa de Moneda [F-0231 · probable] y una "muestra" de 50 centavos de 1996 de la misma emisión, de 5,8 gramos y 25,2 milímetros, que la lectura del inventario describe como de cuproníquel [F-0231 · a confirmar: el metal no coincide con el de la norma y puede ser un error de lectura].
+
+**UNICEF (fecha 1996, emisión 13 de mayo de 1997).** Un millón de piezas de cada valor: 995.000 para canje y 5.000 en estuche [F-0858, F-1454, F-0922, F-0489, F-0925]. Los estuches eran de cartulina, numerados del 1 al 5000, y cada uno traía las dos monedas y una reseña [F-1454]. Según el texto ordenado del Banco de 2022, el estuche costaba $7 [F-0787 · probable].
+
+**Cincuentenario de la Ley 13.010 (1997).** Primero, el peso: un millón, emitido el 20 de octubre, con 995.000 para canje y 5.000 en estuche [F-1457, F-1455, F-0925, F-0489]. Después, el 50 centavos: dos millones, emitido el 30 de diciembre, con 1.995.000 para canje y 5.000 en estuche [F-1458, F-1455, F-0922, F-0489]. El estuche numerado, también de cartulina, juntaba las dos piezas con una breve reseña histórica [F-1455]. Es la única emisión de la serie en la que el 50 centavos tuvo más tirada que el peso.
+
+**Mercosur (24 de julio de 1998).** Según la página del Banco, el texto ordenado y la "A" 7572, se hicieron 496.715 pesos (493.215 sueltos y 3.500 en estuche) y un millón de 50 centavos (996.500 para canje y 3.500 en estuche) [F-1456, F-0489, F-0787, F-0925]; el boletín de la ANUMLP da también un millón para el 50 centavos [F-0922]. Los estuches, numerados del 1 al 3.500, traían las dos piezas y una reseña [F-1456]. La comunicación que lanzó la emisión dice exactamente lo contrario: "Las cantidades ascienden a 496.715 unidades de $ 0,50 y 1.000.000 de $ 1" [F-1459]. Cuando el Banco armó su texto ordenado, citó como origen del apartado la "A" 2739 "según" la Comunicación "C" 20087 [F-0787 · probable], que no se pudo encontrar.
+
+> **Supuesto.** La "C" 20087 sería la corrección de las cantidades de la "A" 2739. Se apoya en que el texto ordenado la cita junto a la "A" 2739 [F-0787] y en que todas las fuentes posteriores dan las cifras al revés que la comunicación original [F-1456, F-0489, F-0925]. Las comunicaciones "C" del Banco suelen ser aclaraciones o fe de erratas, pero no se comprobó para esta. Mientras no se lea, la tirada del peso del Mercosur se toma de la página del Banco y del texto ordenado, que coinciden.
+
+Ninguna fuente explica la cifra impar de 496.715, frente a los millones redondos del resto. Sumadas, las seis monedas dan 6.496.715 piezas (cálculo propio).
+
+| Emisión y valor | Emisión | Tirada | Para canje o sueltas | En estuche |
+|---|---|---|---|---|
+| UNICEF, 50 c (1996) | 13/05/1997 | 1.000.000 | 995.000 | 5.000 |
+| UNICEF, $1 (1996) | 13/05/1997 | 1.000.000 | 995.000 | 5.000 |
+| Ley 13.010, $1 (1997) | 20/10/1997 | 1.000.000 | 995.000 | 5.000 |
+| Ley 13.010, 50 c (1997) | 30/12/1997 | 2.000.000 | 1.995.000 | 5.000 |
+| Mercosur, $1 (1998) | 24/07/1998 | 496.715 | 493.215 | 3.500 |
+| Mercosur, 50 c (1998) | 24/07/1998 | 1.000.000 | 996.500 | 3.500 |
+
+(Fuentes en los párrafos anteriores; las cifras del Mercosur, con la discrepancia de la "A" 2739.)
+
+## 5. La moneda en la calle
+
+No se encontró ninguna nota de prensa de 1997 o 1998 sobre estas monedas: ni sobre el lanzamiento de la de UNICEF, ni sobre la de Eva Perón, ni sobre la del Mercosur. Una página de Página/12 del 25 de julio de 1998, dedicada a la cumbre del Mercosur en Ushuaia, habla de las negociaciones por una moneda única del bloque y no menciona las piezas conmemorativas [F-1470 · probable].
+
+> **Supuesto.** La emisión del Mercosur se habría hecho coincidir con la cumbre de Ushuaia. Se apoya en la fecha de emisión, el 24 de julio de 1998 [F-1459], y en que Página/12 cubría la cumbre al día siguiente [F-1470]. Ninguna fuente vincula las monedas con el encuentro.
+
+Lo que sí está claro es el destino previsto: de cada emisión, casi todo fue a los bancos para canje [F-1454, F-1455, F-1456]. Un cuarto de siglo después, Daniel Calivares contó a Diario Uno que algunas de esas tiradas se regalaron y otras llegaron al público, y que las conmemorativas de $1 se pueden seguir usando [F-1464 · a confirmar].
+
+## 6. El destino
+
+No se encontró ninguna norma que retirara o desmonetizara estas monedas. La Comunicación "A" 7572 de 2022 las sigue listando entre las conmemorativas, con sus fechas y cantidades [F-0925], y las tres emisiones siguen en la sección 7 del texto ordenado vigente a fines de 2026 [F-0489].
+
+> **Supuesto.** Siguen siendo de curso legal. Se apoya en que ninguna norma conocida las retiró, en que la "A" 7572 las lista con características similares a las ordinarias [F-0925] y en que la Ley 24.872 pidió una moneda de curso legal [F-1460]. Falta una afirmación expresa del Banco.
+
+## 7. La vida posterior
+
+Las monedas pasaron al terreno de las notas de divulgación sobre "monedas que valen más". El Cronista publicó en noviembre de 2023, y actualizó en 2025, que el 50 centavos de Evita se ofrecía en Mercado Libre entre $1.000 y $10.000 de entonces, según el estado, con una ficha técnica tomada de un catálogo comunitario [F-1465 · a confirmar: son precios pedidos, no ventas]. Diario Uno dijo que las conmemorativas de $1 se pagan muy por encima de su valor nominal, sin dar cifras [F-1464 · a confirmar]. El Sol, de Mendoza, nombró las de UNICEF y Mercosur como piezas de características similares a las circulantes [F-1468 · a confirmar].
+
+## 8. La moneda hoy
+
+**Rareza.** La pieza de menor tirada es el peso del Mercosur, con 496.715 según el Banco y el texto ordenado; la de mayor tirada, el 50 centavos del voto femenino, con dos millones [F-1456, F-1455, F-0489]. Las presentaciones en estuche son las verdaderamente escasas: 5.000 de UNICEF, 5.000 del voto femenino y 3.500 del Mercosur [F-1454, F-1455, F-1456]. No se encontraron estudios ni censos de supervivencia. La página del censo de NGC (una de las grandes empresas que certifican y gradúan monedas) del peso argentino, en una copia de fecha desconocida, no tiene filas de 1996, 1997 ni 1998 [F-0179 · a confirmar].
+
+**Mercado.** La presencia es modesta. La casa francesa CGB ofreció en su subasta electrónica 616 un peso de 1997 del voto femenino en estado sin circular ("MS"), con una puja de un euro y una estimación de cuatro, que cerraba el 3 de febrero de 2025; la copia leída es anterior al cierre y no muestra el precio final [F-1461 · probable]. La misma casa tiene otras fichas del mismo peso [F-1461]. En eBay de Alemania aparecen publicaciones del peso de Evita de 1997 y del peso del Mercosur de 1998 "UNC" [F-1462 · probable: solo presencia]. No se encontraron resultados de las grandes casas de subastas (Heritage, Stack's Bowers, Künker, Río de la Plata, Ferrari, Ramos, Cayón, Áureo & Calicó) ni ejemplares graduados por PCGS o NGC. Como referencia cruzada, los catálogos numeran KM 124 el 50 centavos del Mercosur y KM 125 el peso [F-1463 · pista]; los números de UNICEF y del voto femenino no se identificaron. Un catálogo comunitario da para el peso de UNICEF la ceca de Buenos Aires y un millón de piezas, igual que las normas [F-1466 · pista].
+
+## 9. Variantes, errores, pruebas y falsificaciones
+
+No hay variantes documentadas. Se buscaron núcleos desplazados o faltantes, rotaciones de cuño, cospeles equivocados, dobles acuñaciones, cantos lisos y diferencias de cuño en foros, prensa y subastas, sin resultado. El boletín de la ANUMLP registra piezas de 50 centavos de canto liso en sets entre las conmemorativas de 1997 a 2000, sin atribuirlas a una emisión concreta [F-0922 · a confirmar]. Para el peso bimetálico en general, iProfesional citó en 2022 a especialistas que dicen que las piezas descentradas o aplastadas son comunes, valen poco y aparecen en Mercado Libre con precios "inflados" [F-1467 · a confirmar: la nota no trata las conmemorativas].
+
+Las pruebas conocidas son las del museo del Banco Central: el ensayo bimetálico de 1 peso 1996 de UNICEF y la muestra de 50 centavos de la misma emisión [F-0231], ya contados en el apartado 4. No se encontró ninguna mención de falsificaciones, lo que no prueba que no existan.
+
+## 10. Cómo se gasta: guía de graduación
+
+Ninguna fuente describe el desgaste de estos tipos. Como son las mismas aleaciones y medidas de las monedas corrientes, las guías de las series 32 (50 centavos) y 33 (peso bimetálico) son la referencia por ahora.
+
+## 11. Curiosidades
+
+La Ley 24.872 manda "imprimir" una moneda, un verbo de billetes [F-1460]. La ley pidió una sola moneda antes del 23 de septiembre de 1997 y el Banco entregó dos valores, el último en el penúltimo día del año [F-1460, F-1457, F-1458]. El peso del voto femenino, que suele recordarse como "el de Evita", tiene el mismo retrato que el 50 centavos [F-1455]. La página del Banco Central de las monedas del Mercosur lleva por error en su título "40 años de Democracia" [F-1456], y dos lecturas de esa misma página describen sus estuches como "de cartulina" y "de cartón" [F-1456].
+
+Hay también dos piezas sueltas de otras series que se aclaran con esta. El boletín de la ANUMLP menciona un peso fechado 1997 de la Casa de Moneda "de circulación" que la serie 33 no había podido atribuir, y entradas de 50 centavos de 1997 y 1998 que la serie 32 dejó sin explicar [F-0922].
+
+> **Supuesto.** El peso de 1997 del boletín sería el del voto femenino: las piezas de UNICEF llevan la fecha 1996 [F-1454] y la del voto femenino es la única de $1 con 1997 [F-1455]. Del mismo modo, los 50 centavos de 1997 y 1998 serían el de Eva Perón y el del Mercosur [F-0922]. Se apoya en las fechas grabadas; el boletín no lo dice.
+
+## 12. Lo que todavía no sabemos
+
+La pregunta más importante es la de las tiradas del Mercosur: la comunicación original da 496.715 piezas de 50 centavos y un millón de pesos, al revés que la página del Banco, el texto ordenado, la "A" 7572 y el boletín de La Plata [F-1459, F-1456, F-0489, F-0925, F-0922]. La Comunicación "C" 20087 que cita el texto ordenado podría resolverlo, pero no se encontró. Tampoco se sabe quién diseñó las monedas del Mercosur, de dónde salen la imagen de la niña con la muñeca y los cinco rostros de UNICEF, ni quién propuso la Ley 24.872 en el Congreso.
+
+Quedan otras dudas menores: el metal de la muestra de 50 centavos de UNICEF del museo (cuproníquel según la lectura del inventario, bronce de aluminio según la norma) [F-0231, F-0858]; el año de llegada de Baiardi (1946 según la Casa de Moneda, 1948 según el museo del Banco) [F-0004, F-0552]; el precio de los estuches del voto femenino y del Mercosur; si las tres emisiones figuraron como "agotadas" en algún texto ordenado; y si las monedas se presentaron en algún acto, como la cumbre de Ushuaia. Faltan la prensa de época, los informes anuales del Banco de 1997 y 1998 y resultados de subastas con piezas graduadas o estuches. Los supuestos de este capítulo (las prensas Schuler, el grabado de 1952 como cuño de entonces, las primeras bimetálicas del país, el curso legal actual, los cargos de los firmantes de la ley y la coincidencia con la cumbre) esperan una fuente que los confirme o los descarte.
+
+## 13. Cronología
+- 1946 · Creación de UNICEF (fecha inicial de la leyenda 1946-1996) [F-1454]
+- 1946 o 1948 · Llegada de Mario Baiardi a la Casa de Moneda [F-0004, F-0552]
+- 1947-09-23 · Promulgación de la Ley 13.010 del voto femenino [F-1455]
+- 1952 · Grabado de Eva Perón de Mario Baiardi [F-1455]; cuños con su rostro que no llegaron a usarse [F-0552]
+- 1955 · El derrocamiento deja sin usar los cuños de Eva Perón [F-0552]
+- 1994 · La Casa de Moneda compra dos acuñadoras Schuler MRH 150 [F-0004]
+- 1996 · Ensayo bimetálico de 1 peso y muestra de 50 c de UNICEF de la Casa de Moneda [F-0231]
+- 1997-05-13 · Comunicación "A" 2539: emisión de $1 y $0,50 de UNICEF [F-0858, F-1454]
+- 1997-05-27 · Publicación de la "A" 2539 en el Boletín Oficial [F-0858]
+- 1997-08-20 · Sanción de la Ley 24.872 [F-1460]
+- 1997-09-18 · Publicación de la Ley 24.872 en el Boletín Oficial [F-1460]
+- 1997-09-23 · Vence el plazo de la ley para reglamentar la moneda [F-1460]
+- 1997-10-20 · Comunicación "A" 2608: emisión del $1 del voto femenino [F-1457, F-1455]
+- 1997-10-30 · Publicación de la "A" 2608 en el Boletín Oficial [F-1457]
+- 1997-12-29 · Comunicación "A" 2644 [F-1458]
+- 1997-12-30 · Emisión del 50 c del voto femenino [F-1458, F-1455]
+- 1998-01-26 · Publicación de la "A" 2644 en el Boletín Oficial [F-1458]
+- 1998-07-24 · Comunicación "A" 2739: emisión de $1 y $0,50 del Mercosur [F-1459, F-1456]
+- 1998-07-25 · Página/12 cubre la cumbre de Ushuaia sin mencionar las monedas [F-1470]
+- 1998-08-07 · Publicación de la "A" 2739 en el Boletín Oficial [F-1459]
+- 2021-10-05 · Nota de El Sol sobre monedas de $1 [F-1468]
+- 2022-08-05 · Comunicación "A" 7572: sigue listando las conmemorativas de $1 [F-0925]
+- 2023-11-28 · Nota de El Cronista sobre el 50 c de Evita [F-1465]
+- 2023-12-08 · Nota de Diario Uno sobre las monedas de $1 [F-1464]
+- 2025-02-03 · Cierre de la subasta electrónica 616 de CGB con un $1 de 1997 [F-1461]
+- 2026 · Las tres emisiones siguen en la sección 7 del texto ordenado vigente [F-0489]
