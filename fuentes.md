@@ -2583,6 +2583,7 @@ Formato de cada entrada:
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 3, primeros 100.000 caracteres, por resumen): ítem 1, ensayo proof en oro de la South African Mint, 12 g, 23 mm, anverso con armas y 1813, reverso "UN PESO 1995", "Obsequio" al museo, ensayo de la línea peso convertible; sin ensayos bimetálicos de $1 en ese tramo. Usada en: serie 33.
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (ensayo bimetálico de $1 1996 UNICEF, entradas 57–60; muestra de 50 c 1996 UNICEF, fichas 59–60, descrita como de cuproníquel).
 - Nota 2026-12-30 (serie 38, revisión; dos agentes, tramos 0–100.000, 100.000–200.000 y 170.000–500.000, por resumen): fichas 57 y 58 (58 duplicada): ensayo $1 UNICEF 1996, S.E. Casa de Moneda, "Bimetálica", 6,4 g, 23 mm, canto estriado recto; fichas 59 y 60: muestra de 50 c UNICEF 1996, "Cuproníquel", 5,8 g, 25,2 mm, canto estriado recto (una lectura describió la 59 como "moneda de 1 peso"); alta 01/01/1997; mencionan 5.000 estuches numerados; sin autor. Sin fichas del voto femenino ni del Mercosur en lo leído; la extracción se corta a los 500.000 caracteres.
+- Revisión 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, tramo 400.000–500.000, por resumen): sin Borges, Güemes, Comodoro, Urquiza, Eva Perón ni 'aluminio'; sin entradas de 2000–2002; varias entradas 'Argentina 01/01/1999 Otros' sin denominación ni metal visibles. Usada también en serie 39 (constancia).
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -5998,6 +5999,7 @@ Formato de cada entrada:
 - Revisión 2026-12-23 (serie 29, investigación 1; agente de nivel 2, por resumen): repite "En 1993, se cambió la coloración de las monedas de 1, 5 y 25 centavos"; no nombra diseñador ni grabador de la línea 1992.
 - Revisión 2026-12-25 (serie 32, investigación 1; sin nueva lectura): usada en la serie 32.
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (Baiardi, cuños de Eva Perón no usados, Jorge Nicastro e iniciales "J.N." de la moneda del voto femenino de 1997).
+- Revisión 2026-12-30 (serie 39, investigación 1; agente de nivel 2, copia LaEsculturaMonedasyBilletes.pdf, por resumen): Jorge Nicastro, grabador de la Casa de Moneda, hijo del maestro Pietro Nicastro, llegó a Gerente Técnico y en 2006 estaba recientemente jubilado; no trata las conmemorativas de 1999–2002. Usada también en serie 39.
 
 ### F-0553
 - Título: "Algunos testimonios numismáticos que nos dejaron la Revolución Libertadora y la Resistencia Peronista", *Revista Numismática HÉCATE* n.º 5, pp. 140–167 (aceptado el 7/12/2018)
@@ -6030,6 +6032,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agentes de la ronda 1, nivel 2, y de la ronda 2; por resumen)
 - Cita clave (paráfrasis): boceto de Renato Garrasi para una moneda de 5 pesos con Evita, encargado en 1952–1953, no acuñado por el golpe del 16/09/1955; hallado "per caso" en obras de refacción (según Mercedes Marcó del Pont, presidenta del BCRA); Garrasi trabajaba en la Casa de Moneda desde 1948 con otros italianos (según Juan Castillo, jefe de grabado), luego volvió a Italia y diseñó sellos y monedas de 10 y 30 liras; César Ceccoli presentó otros cuatro bocetos rechazados. Da una moneda de 2004 con diseño de Garrasi, 5.000 ejemplares, "por los 50 años" (dato dudoso).
 - Usada en: serie 15
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (Garrasi; la moneda de 2004 de 5.000 ejemplares coincide con la plata de Eva Perón [F-1486]).
 
 ### F-0556
 - Título: Ley 13.922 (presupuesto 1951–1952), texto
@@ -6131,6 +6134,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-29 (agente de la ronda 1, nivel 1; lectura directa)
 - Cita clave: 50 c de 2000, Cu 92 / Al 8, 5,80 g, 25,2 mm, 1.000.000 acuñadas, 17/08/2000; anverso San Martín de frente con "1850" y "2000". No menciona las monedas de 1950. (La página "Piezas destacadas: El Libertador" tampoco trae nada de 1950–1956.)
 - Usada en: serie 15
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada también en serie 39 (50 c San Martín 2000).
 
 ### F-0566
 - Título: IFINRA — "Monedas no emitidas" (2013)
@@ -8455,6 +8459,7 @@ Formato de cada entrada:
 - Cita clave: dirigida a las entidades financieras; se acuñaron en la Casa de Moneda de Chile piezas de plata calidad "Proof" y de circulación en metales comunes; un remanente quedó en el Banco, que lo clasificó: piezas en buen estado en estuches de cartulina y blísters, el resto sueltas, "con precios unitarios y en conjunto". Plata 900 / cobre 100: $1.000, 2.000 y 3.000 sueltas a $4,50, $5 y $6,50; estuche con las tres "cuño 77" $50, "cuño 78" $40. Cu 92 – Al 6 – Ni 2: $20, 50 y 100 en bolsita de nylon con una moneda de cada valor y cuño, $1; nota: "estos valores" cesaron su circulación el 2/1/1984. Sin cantidades. Firman Ismael A. Salvatore (Gerente de Tesoro) y Héctor O. Biondo (Gerente Principal de Tesoro).
 - Usada en: serie 23
 - Usada también en serie 24 (2026-12-20): oferta del remanente del Mundial en 2001 (contexto).
+- Revisión 2026-12-30 (serie 39, investigación 1; agente de nivel 1, por resumen): la misma 'A' 3383 crea el $1 bimetálico del bicentenario de Urquiza: aro Cu75/Ni25 plateado, núcleo Cu92/Al6/Ni2 dorado, 6,35 g, 23 mm, núcleo 17 mm; estuche numerado (1 a 5.000) a $6 y sueltas a $1 por canje; firman Salvatore y Héctor O. Biondo (Gerente Principal de Tesoro); no informa total, diseñador ni canto. Usada también en serie 39.
 
 ### F-0787
 - Título: Texto ordenado "Circulación monetaria" al 29/04/2022, última comunicación incorporada "A" 7498 (v-cirmo3_22-08-04.pdf; título corregido el 2026-12-24: antes decía "vigente al 07/05/2004", que es solo el pie de la página del apartado 7.16), apartado 7.16 "Monedas alusivas al Campeonato Mundial de Fútbol" (p. 17) y tabla de origen de las disposiciones
@@ -8477,6 +8482,7 @@ Formato de cada entrada:
 - Revisión 2026-12-29 (serie 37, investigación 1; abierta por la sesión principal desde su propia búsqueda, caracteres 0–200.000 de 242.876, por resumen): el índice de la sección 7 trae "7.2. Convención Constituyente de 1994, reformadora de la Constitución Nacional" y "7.4. 50° Aniversario de la Organización de las Naciones Unidas"; páginas de esos apartados con pie "Versión 1a, Comunicación 'A' 3208, vigencia 02/01/2001". 7.2: emisión del 21/11/1994, Royal Mint (Inglaterra), canto estriado; $2 y $5 níquel puro 1.000.000 de circulación y 1.500 proof cada una; $2 y $5 plata Ag 900/Cu 100, 5.000 y 1.500; las de níquel y plata "Agotadas"; $25 y $50 oro Au 900/Cu 100, 5.000 y 1.000, sin la nota de agotadas; precios al público $60 y $120 por las de oro sueltas y $225 por el estuche con las dos; pesos de 4,032 a 25 g. 7.4: emisión del 3/6/1996, Royal Mint, calidad proof, canto estriado; $5 oro 8,064 g, 22 mm, 250 piezas; $1 plata 25 g, 37 mm, 500 piezas; existencias agotadas; sin precios. Sin curso legal ni tabla de normas de origen en el tramo leído. Usada también en serie 37.
 - Revisión 2026-12-29 (serie 38, investigación 1; agente de la ronda 2, offsets 100.000 y 200.000, por resumen con citas breves): apartados 7.5 UNICEF (1.000.000 de cada valor; estuche $7), 7.6 Ley 13.010 ($1 1.000.000, $0,50 2.000.000), 7.7 III Serie Iberoamericana 1998 (plata proof $25, "Danzas y trajes típicos", 5.000 mercado local y 6.000 internacional; serie 43) y 7.8 Mercosur ($1 496.715, $0,50 1.000.000, Presidencia Pro Tempore argentina); normas de origen: 7.5 "A" 2539; 7.6 "A" 2608 "Según Com. 'A' 2644."; 7.7 "A" 2656; 7.8 "A" 2739 "Según Com. 'C' 20087." Usada también en serie 38.
 - Nota 2026-12-30 (serie 38, revisión; agente de la ronda 2, desde el carácter 200.000, por resumen): tabla de origen con columnas Sección, Punto, Párrafo, Com., Capítulo, Punto, Párrafo y Observaciones: "7.5. “A” 2539"; "7.6. “A” 2608 Según Com. “A” 2644."; "7.8. “A” 2739 Según Com. “C” 20087." (sin punto de la norma de origen visible); lista de comunicaciones: "“C” 20087: Emisión de monedas alusivas al MERCOSUR."; título de 7.6 "Ley N° 13.010 que instituyó el voto femenino obligatorio".
+- Revisión 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, tramos desde 0 y desde 200.000, por resumen): apartados 7.9 Borges ('A' 2974), 7.10 Güemes ('A' 3125), 7.11 San Martín ('A' 3151), 7.12 IV Serie Iberoamericana 'El hombre y su caballo' ('A' 3186, 29/11/2000, $25 plata, 5.000 para el país), 7.13 Comodoro Rivadavia ('A' 3248), 7.14 Urquiza oro ('A' 3346), 7.15 Urquiza $1 ('A' 3383), 7.16 Mundial ('A' 3383) y 7.17 Eva Perón ('A' 4137): emisión 07/05/04, invoca la Ley 25.657; oro $5 proof 700 en estuche con certificado; plata $1 proof 4.700 en bolsa de pana con certificado; 300 juegos de oro y plata; $2 1.995.000 sueltas de canto ranurado y 5.000 en estuches y blísteres de canto liso; oro y plata con canto ranurado; sin precios. Usada también en serie 39.
 
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
@@ -9915,6 +9921,7 @@ Formato de cada entrada:
 
 - Revisión 2026-12-29 (serie 37, investigación 1; agente de nivel 2, por resumen, primeros 100.000 caracteres): Convención 1994: seis piezas de la Royal Mint, circulan desde el 21/11/1994, emisión pedida por los gobernadores de Entre Ríos y Santa Fe; níquel 1.001.000 por valor (con 1.000 proof), plata 6.500 y oro 6.000 por valor; ONU: emitida el 30/06/1996 según la lectura, fecha grabada 1995, diseño de Carlos P. Rodríguez Dufour (Escudo con paloma); colección de la ONU con 7 países en oro y 36 en plata. Usada también en serie 37.
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (tiradas y reparto canje/estuche de los 50 c; bimetálicos de 1994–1996 acuñados en el exterior; fecha 1997 de Casa de Moneda).
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (Güemes y San Martín: 5.000 lisas en sets, en discrepancia con F-1479 y F-1480 para Güemes).
 
 ### F-0923
 - Título: avisos y fichas de mercado del 1 centavo 1992–1993 (solo pista o precios pedidos): Todocoleccion "moneda 1 centavo 1992 octogonal" (x404056984, leída) y "[#741151] moneda, argentina, centavo, 1992, bc+" (x221316496, título); Mercado Shops Coleccionables Tucumán "Argentina Moneda 1 Centavo 1992 Octogonal Sin Circular - $ 1.539,11" (título); eBay.com 266728474940 "Argentina 1993 Bronze 1 Centavo. Rio de Janeiro Mint" (título); Greysheet gsid 236123 "1993 Argentina CJ# 1.2.1 round top of "9" Mexico City Mint" (título)
@@ -9950,6 +9957,7 @@ Formato de cada entrada:
 - Revisión 2026-12-27 (serie 34, revisión; agente de nivel 1, caracteres 0–100.000, por resumen): la "A" 7572 (05/08/2022, vigencia 06/08/2022) actualiza las Secciones 1 y 7 de CIRMO 3-110; incluye la moneda de $2 cuyo anverso "presenta… la identidad visual del Bicentenario Argentino" (anillo y núcleo de distintas aleaciones, 24,50 mm, 7,20 g); quita del punto 1.2 los billetes de $1, $2 y $5 porque "han cesado en su circulación legal y han sido desmonetizados". Usada también en: serie 34.
 - Nota 2026-12-27 (serie 35, investigación 1; sin nueva lectura): usada también en serie 35.
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (lista de conmemorativas de $1 y características "similares" de las de $0,50).
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (Borges plata 5.000, Urquiza estuches numerados, Borges 2006).
 
 ### F-0926
 - Título: Índice de comunicaciones del BCRA hasta 12/2007 (indhasta1207.pdf)
@@ -10054,6 +10062,7 @@ Formato de cada entrada:
 - Nota (serie 30, investigación 2, 2026-12-24; agente de nivel 1, por resumen, primeros 100.000 de 156.297 caracteres): texto ordenado al 01/02/2008; "0,10 Cu:92 Al:8 Dorada 2,25 18,20 1,4"; 5 y 10 c "de forma circular con canto acanalado"; sin acero en la tabla; notas "(1) 1.9.94; (2) 17.6.94; (3) 1.9.94".
 - Usada en: serie 29, serie 30
 - Nota 2026-12-30 (serie 38, revisión; agente de nivel 1, caracteres 0–100.000 de 156.303, por resumen): 7.5, 7.6 y 7.8 con las mismas cifras ($1 Mercosur 496.715, 50 c 1.000.000); estuches de UNICEF y de la Ley 13.010: "Su precio de venta es de $ 7. Cantidad de estuches: 5.000."
+- Revisión 2026-12-30 (serie 39, investigación 1; agente de nivel 1, caracteres 0–100.000 de 156.303, por resumen): apartados 7.9, 7.10, 7.11, 7.13, 7.14 y 7.17 con las piezas de 1999–2004; 50 c de Güemes y San Martín Cu92/Al8, 25,20 mm, 5,80 g, 1,8 mm; oro 22 mm, 8,064 g, 1,5 mm; en el 7.17 el lector dio 'oro 700 y plata 300' con la tabla desordenada (explicado por F-0787 como desglose por presentación). Tabla de origen no leída. Usada también en serie 39.
 
 ### F-0936
 - Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_10-12-06 (última comunicación incorporada "A" 5130)
@@ -13477,6 +13486,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 37, investigación 1; auditor, por resumen)
 - Cita clave: $2 de circulación, Cu 75 / Ni 25, 10,4 g, 30 mm; 1.000.000 de piezas (995.000 para canje y 5.000 en estuches); emitida el 24/08/1999.
 - Usada en: serie 37 (contexto de la nota de 2002); pista para la serie 39
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39.
 
 ### F-1445
 - Título: CCNB Newsletter No. 8 (enero de 1995), artículo del Deputy Master de la Royal Mint
@@ -13509,6 +13519,7 @@ Formato de cada entrada:
 - Cita clave: "El diseño fue realizado por Carlos Rodríguez Dufour, del BCRA." (moneda de Urquiza, 2001)
 - Usada en: serie 37 (biografía de Rodríguez Dufour); pista para la serie 40 o la que trate a Urquiza
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (Rodríguez Dufour).
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (Urquiza, tirada y diseño).
 
 ### F-1448
 - Título: "Dinero para coleccionistas" (15/9/2013)
@@ -13647,6 +13658,7 @@ Formato de cada entrada:
 - Cita clave: sancionada el 20/08/1997; Boletín Oficial n.º 28.733 del 18/09/1997, p. 3; art. 1.º: el BCRA y la Casa de Moneda dispondrán la "impresión" de una moneda de curso legal con la imagen de María Eva Duarte de Perón (23/9/47 – 23/9/97); art. 2.º: reglamentación antes del 23 de septiembre; firman Alberto R. Pierri, Carlos F. Ruckauf, Esther H. Pereyra Arandía de Pérez Pardo y Edgardo Piuzzi. La página no da la fecha de promulgación.
 - Usada en: serie 38
 - Nota 2026-12-30 (serie 38, revisión; dos agentes, por resumen): sanción 20/08/1997, BO 28.733 del 18/09/1997, p. 3; art. 2, reglamentar antes del 23/09/1997; la página sigue sin fecha de promulgación. InfoLEG (servicios.infoleg.gob.ar/…/45815/norma.htm) apareció en una búsqueda de un agente pero no en las de la ronda 2.
+- Nota 2026-12-30 (serie 39, investigación 1; sesión principal, releída por resumen desde https://www.argentina.gob.ar/normativa/nacional/norma-45815/texto, que apareció al buscar la Ley 25.657): es la Ley 24.872; sin promulgación en la página. Usada en serie 39 (descarte: no es la ley de 2002).
 
 ### F-1461
 - Título: CGB Numismatique, fichas "Argentina 1 peso 50e anniversaire du droit de vote des femme 1997" (e-auction 616, fwo_902246; otras: 902200, 902262, 915577, 915581, 1003106)
@@ -13738,6 +13750,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: OD 907: Exp. 72-S.-2002, moneda por el 50.º aniversario del fallecimiento de Eva Perón, con el 4229-D.-02 (Mirabile y otros); OD 2904: Exp. 563-D.-2010 (dip. Silvia C. Majdalani), otra moneda conmemorativa. Ninguno menciona 1997 ni la Ley 24.872.
 - Usada en: serie 38 (descarte); útil para la serie 39 (Evita 2002)
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (antecedente de la moneda de Eva Perón de 2004).
 
 ### F-1470
 - Título: Página/12, 25/07/1998, p. 4 (cumbre del Mercosur en Ushuaia)
@@ -13810,3 +13823,193 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 38, revisión; agente de la ronda 2, por resumen, sin certeza de haber cubierto el PDF entero)
 - Cita clave: sin menciones de Rodríguez Dufour, Baiardi, Nicastro, UNICEF, voto femenino, Mercosur ni acuñación de bimetálicas.
 - Usada en: serie 38 (constancia)
+
+### F-1477
+- Título: Comunicación "A" 2974 (24/08/1999): monedas conmemorativas del centenario del nacimiento de Jorge Luis Borges
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/pdfs/comytexord/A2974.pdf ; otra copia vista en búsquedas: https://www.argentina.gob.ar/normativa/nacional/norma-59679/texto (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (resumen): $5 oro proof (Au 900) 2.000; $1 plata proof (Ag 900) 5.000; $2 cuproníquel 1.000.000; precios venta / mayorista: oro en estuche 150/120, plata en estuche 35/28, juego oro y plata 170/136, $2 en cartulina 7/5, $2 suelta 2; ceca Monnaie de Paris; sin diseñador ni grabadores; firman José M. Avilés (Subgerente de Emisión) e Ismael A. Salvatore (Gerente del Tesoro).
+- Usada en: serie 39
+
+### F-1478
+- Título: BCRA, "100th Anniversary of Jorge Luis Borges' Birth" (ficha en inglés de las monedas de 1999)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/en/100th-anniversary-coin-of-the-birth-of-jorge-luis-borges/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, por resumen, copia guardada del 26/11/2026)
+- Cita clave (resumen): mismo diseño en las tres; anverso con el perfil izquierdo de Borges, "REPUBLICA ARGENTINA" y "1899 JORGE LUIS BORGES 1999" entre perlas; reverso con un laberinto y un reloj de sol, valor arriba y "1999" en el exergo; $1 Ag 900 proof 25 g 37 mm, estuche velvetex, 5.000; $2 Cu75/Ni25 10,4 g 30 mm, 1.000.000 (995.000 canje + 5.000 en estuches de cartulina); $5 Au 900 proof 8,064 g 22 mm, 2.000; emisión 24/08/1999; acuñadas en la Monnaie de Paris; sin diseñador ni grabador.
+- Usada en: serie 39
+
+### F-1479
+- Título: Comunicación "A" 3125 (16/06/2000), Circular CIRMO 2-37: monedas alusivas al Gral. Martín Miguel de Güemes
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A3125.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, por resumen)
+- Cita clave (resumen de la sesión principal): $0,50 Cu-Al calidad circulación, 1.695.000 de canto liso y 5.000 de canto ranurado, total 1.700.000; $5 oro 900 "Brilliant Uncirculated", 1.000, canto ranurado; $0,50 sueltas canjeables por su valor facial o en estuche numerado a $5; oro a $150 en estuche con certificado; anverso perfil a la derecha, reverso con el valor, 2000, "17 de junio de 1821" y laurel, eje vertical; diseño Carlos Pedro Rodríguez Dufour (artista plástico del Banco), modelado Moriyasu Kohakura (escultor de la Casa de Moneda), ajustes, grabados y matricería Jorge Nicastro (maestro grabador); firman José M. Avilés e Ismael A. Salvatore; sin mención del curso legal. Solo la lectura del agente trae que es la primera acuñación en oro de la Casa de Moneda en 104 años.
+- Usada en: serie 39
+
+### F-1480
+- Título: BCRA, "Conmemorativa del Gral. Martín Miguel de Güemes" (ficha de las monedas de 2000)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/conmemorativa-del-gral-martin-miguel-de-guemes/ ; en inglés: https://www.bcra.gob.ar/en/commemorative-coin-of-general-martin-miguel-de-guemes/ (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; sesión principal desde un resultado de su propia búsqueda, por resumen)
+- Cita clave: "Parte de las piezas acuñadas en calidad circulación, 5.000, se presentan en estuches de cartulina"; las de estuche "poseen canto ranurado" y las sueltas "canto liso"; 1.695.000 para canje; Cu 92 / Al 8, 5,80 g, 25,2 mm; $5 Au 900 / Cu 100, 8,064 g, 22 mm, 1.000 en estuche de velvetex; emisión 16/06/2000; Sociedad del Estado Casa de Moneda; sin autores.
+- Usada en: serie 39
+
+### F-1481
+- Título: Comunicación "A" 3151 (17/08/2000), Circular CIRMO 2-38: monedas por el 150.º aniversario del fallecimiento del Gral. San Martín
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A3151.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 1, por resumen)
+- Cita clave (resumen): 50 c 995.000 sueltas + 5.000 en estuche a $5; $5 oro 1.000 a $150; anverso San Martín de frente, 1850–2000; reverso campanario del convento de San Carlos, "LA PATRIA AL LIBERTADOR" y monograma "VIVA LA PATRIA"; diseño Rodríguez Dufour; grabadores Jorge Nicastro, Juan Domingo Castillo y Patricia Galera (Casa de Moneda); firman Avilés y Salvatore; no indica el canto.
+- Usada en: serie 39
+
+### F-1482
+- Título: Comunicación "A" 3248 (03/04/2001): moneda de oro por el centenario de Comodoro Rivadavia (modifica el punto 7.13 de la CIRMO-3)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A3248.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 1, por resumen)
+- Cita clave (resumen): 750 piezas de oro, "Brilliant uncirculated", 22 mm, 8,064 g, a $150 en estuche con certificado; diseño de un equipo de Comodoro Rivadavia (dos licenciadas y cinco diseñadores visuales), tema "energía" (petróleo, viento, mar y tierra); grabadores Mónica P. Galera y Juan D. Castillo; firman Avilés y Salvatore.
+- Usada en: serie 39
+
+### F-1483
+- Título: BCRA, "Centenario de la Fundación de Comodoro Rivadavia" (ficha de la moneda de 2001)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/centenario-de-la-fundacion-de-comodoro-rivadavia/ ; en inglés: https://www.bcra.gob.ar/en/centennial-of-the-foundation-of-comodoro-rivadavia/ (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
+- Cita clave: equipo de diseño "Licenciadas Silvia Brun y Laura de la Torre; diseñadores visuales Verónica Godoy, Gerardo Hayes, Liliana Madueño, Verónica Quercia y Javier Rubina"; grabadores Mónica Patricia Galera y Juan Domingo Castillo; Au 900, 8,06 g, 22 mm, BU, 750, emisión 03/04/2001, Casa de Moneda; anverso escudo municipal, reverso pozo petrolero, "1901 * Centenario de Comodoro Rivadavia * 2001", "Movidos por el desafío"; el BCRA "adhiere a los festejos".
+- Usada en: serie 39
+
+### F-1484
+- Título: Comunicación "A" 3346 (18/10/2001): moneda de oro por el bicentenario del nacimiento del Gral. Justo José de Urquiza
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/a3346.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (resumen): 1.000 piezas, $150 en estuche de pana con certificado; anverso Urquiza de frente, 1801 y 2001, "Gral. JUSTO JOSE DE URQUIZA"; reverso sector de la finca San José, valor, "PESOS", 2001 y 1851, "SAN JOSE"; eje vertical; diseño Carlos Pedro Rodríguez Dufour (artista plástico del BCRA); grabadores Juan Domingo Castillo y Patricia Mónica Galera (Casa de Moneda); firman Ismael A. Salvatore y Héctor O. Biondo.
+- Usada en: serie 39
+
+### F-1485
+- Título: BCRA, "Bicentenario Nacimiento Gral. J. J. de Urquiza" (ficha de las monedas de 2001)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/bicentenario-nacimiento-gral-j-j-de-urquiza/ ; en inglés: https://www.bcra.gob.ar/en/bicentennial-coin-birth-general-j-j-de-urquiza/ (no leída)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (resumen): $1 1.000.000: 995.000 sueltas (canto ranurado) y 5.000 en estuches de cartulina numerados (canto liso); emisión 07/12/2001; anillo Cu75-Ni25, núcleo Cu92-Al6-Ni2, 6,35 g, 23 mm; $5 oro 1.000, 18/10/2001, Au 900/Cu 100, 8,064 g, 22 mm, BU, estuche de velvetex; Casa de Moneda; según el lector, "SAN JOSE" invertido y eje vertical (a verificar); sin diseñador ni grabadores.
+- Usada en: serie 39
+
+### F-1486
+- Título: BCRA, "50° Aniversario Fallecimiento Eva Duarte de Perón" (ficha en castellano) y "50th Anniversary of the Death of Eva Duarte de Perón" (ficha en inglés)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/50-aniversario-fallecimiento-eva-duarte-de-peron/ ; https://www.bcra.gob.ar/en/50th-anniversary-coin-of-the-death-of-eva-duarte-de-peron/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 2 (castellano) y agente de nivel 1 (inglés), por resumen)
+- Cita clave (resumen): $2 Cu-Ni 10,4 g, 30 mm, 2.000.000 (1.995.000 para canje y 5.000 en estuches de cartulina); $5 oro proof 8,064 g, 22 mm, 1.000; $1 plata 900 proof 25 g, 37 mm, 5.000; fecha de emisión 07/05/2004; anverso basado en un diseño del maestro italiano Renato Garrasi; reverso de Carlos Pedro Rodríguez Dufour, figuras con carteles ("Evita") y 1952–2002; Casa de Moneda; estuche de cartón con canto liso y sueltas estriadas; sin grabador.
+- Usada en: serie 39
+
+### F-1487
+- Título: "El presidente del Banco Central y su curioso peronismo" (21/07/2002)
+- Autor / institución: Página/12 (el lector atribuye la firma a Bonasso)
+- URL: https://www.pagina12.com.ar/diario/elpais/1-7935-2002-07-21.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 2, por resumen)
+- Cita clave (resumen): Aldo Pignanelli iba a llevar a su despacho un escritorio y un baúl usados por Eva Perón, guardados en el museo numismático, con un acto el 26/07/2002; memorando del 04/07/2002 de Jorge R. Villar, subdirector del museo: los muebles "fueron ingresados físicamente por las ventanas". No habla de monedas.
+- Usada en: serie 39
+
+### F-1488
+- Título: "Borges(manía), en el centenario de su nacimiento" (24/08/1999)
+- Autor / institución: Revista Mercado (sin firma)
+- URL: https://mercado.com.ar/economia-y-politica/borgesmania-en-el-centenario-de-su-nacimiento/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 2, por resumen)
+- Cita clave (resumen): el BCRA presentó el 23/08/1999 la moneda de $2; clases especiales en escuelas porteñas, lecturas en el Museo de Bellas Artes, teatro en el C. C. San Martín y conferencia en la Fundación Borges que presidía María Kodama; cita a La Nación, La Prensa y Ámbito.
+- Usada en: serie 39
+
+### F-1489
+- Título: "Sacarían de circulación las monedas de 50 centavos" (13/08/2000)
+- Autor / institución: La Nación (sin firma)
+- URL: https://www.lanacion.com.ar/sociedad/sacarian-de-circulacion-las-monedas-de-50-centavos-nid28638/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: José María Avilés, subgerente de Emisión: "Algunas empresas de transporte ya no aceptan en sus máquinas monedas de 50"; falsas detectadas en depósitos del BCRA: 6.522 (1998) y 119.991 al año siguiente; Avilés estima 5 por mil, los quiosqueros 5–10 %. No menciona Güemes ni San Martín.
+- Usada en: serie 39; pista para la serie 32 (falsificaciones del 50 c)
+
+### F-1490
+- Título: "50 Centavos de Argentina: Martín Miguel de Güemes en el Cambio de Milenio" (26/02/2026)
+- Autor / institución: Felipe Sayago Rovere, Relatos y Tesoros (blog)
+- URL: https://relatosytesoros.com/50-centavos-de-argentina-martin-miguel-de-guemes-en-el-cambio-de-milenio/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: "Era una pieza habitual en bolsillos, kioscos y colectivos" (según el lector). Sin canto, estuche, errores ni rareza.
+- Usada en: serie 39
+
+### F-1491
+- Título: "En 1999 tres monedas argentinas homenajearon a Jorge Luis Borges en su anverso"
+- Autor / institución: Billiken (divulgación)
+- URL: https://billiken.lat/interesante/en-1999-tres-monedas-argentinas-homenajearon-a-jorge-luis-borges-en-su-anverso/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (divulgación)
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (resumen): lanzadas el 24 de agosto; 5.000 ($1), 1.000.000 ($2) y 2.000 ($5); laberinto en alusión a sus cuentos; estuches con una breve biografía; sin diseñador.
+- Usada en: serie 39
+
+### F-1492
+- Título: Spink, subasta 341 "The Numismatic Collector's Series Sale", lote 432 (juego proof Borges 1999)
+- Autor / institución: Spink
+- URL: https://spink.com/lot/341000432
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 3, por resumen)
+- Cita clave (resumen): "Gold 5 Pesos and Silver 1 Peso... Supplied in its original case"; KM 134 (oro) y KM 127 (plata); "Choice Brilliant Proof"; tiradas 2.000 y 5.000 según la casa; precio "$300" (moneda no aclarada; fecha no visible).
+- Usada en: serie 39
+
+### F-1493
+- Título: CoinArchives, resultados "argentin peso": Río de la Plata Numismática, Online Auction 28 (14/12/2026), lotes 259, 261, 262, 291 y 2484
+- Autor / institución: CoinArchives / Río de la Plata Numismática
+- URL: https://www.coinarchives.com/w/results.php?search=argentin+peso
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 3, por resumen de la tabla, primeros 100 de 289 resultados)
+- Cita clave (resumen): 259, $5 2000 Güemes, Proof, est. 800–1.000, USD 850; 261, $5 2001 Centenario Comodoro Rivadavia, Proof, est. 800–1.200, USD 850; 262, $1 2002 Eva Perón, Proof, est. 60–90, USD 80; 2484, ídem, USD 50; 291, $5 2000 Güemes ensayo en aluminio, AU, est. 400–500, USD 1.400. Sin metal declarado en 259 y 261.
+- Usada en: serie 39
+
+### F-1494
+- Título: Pistas de catálogo y títulos de búsqueda de la serie 39 (no fuente): Numista 14515 ($2 Borges, variante "In Blister", canto estriado, rareza 10), 10146 (50 c Güemes canto liso, 1.695.000, rareza 11), 15957 (50 c San Martín estriado), 8573 y 365053 ($2 Eva Perón estriado y liso), 49032 ($5 Eva Perón); Foronum n-1603, n-17627 ($2 Eva Perón), n-17637 ($5 Eva Perón), n-17626 ($5 Urquiza); coinscatalog ($5 oro Eva Perón KM 142; $5 oro Comodoro Rivadavia KM 149 y "Pattern"; 50 c Güemes KM 129.2); título de la ficha antigua del BCRA de Güemes ("179° Aniversario Fallecimiento"); Notife, "A falta de billetes, circulan monedas de 2 pesos con el rostro de Evita"
+- Autor / institución: Numista, Foronum, coinscatalog.net (catálogos comunitarios y agregadores); BCRA (título); Notife (título)
+- URL: https://en.numista.com/catalogue/pieces14515.html ; https://en.numista.com/catalogue/pieces10146.html ; https://en.numista.com/catalogue/pieces15957.html ; https://en.numista.com/catalogue/pieces8573.html ; https://es.numista.com/365053 ; https://en.numista.com/catalogue/pieces49032.html ; https://en.foronum.com/coins-catalog/argentina/n-1603-2-pesos-50th-anniversary-of-the-death-of-eva-peron ; https://www.foronum.com/catalogo-de-monedas/argentina/n-17626-5-pesos-200-aniversario-del-nacimiento-del-general-justo-jose-urquiza ; https://coinscatalog.net/argentina/coin-gold-5-pesos-50-years-since-the-death-of-eva-peron-km-142-republic-reform-coinage-since-1992 ; https://coinscatalog.net/argentina/coin-gold-5-pesos-100th-anniversary-city-of-comodoro-rivadavia-km-149-republic-reform-coinage-since-1992 ; https://www.bcra.gob.ar/MediosPago/Monedas_Alusivas_al_Gral_Guemes.asp ; https://www.notife.com/a-falta-de-billetes-circulan-monedas-de-2-pesos-con-el-rostro-de-evita
+- Archivo (Internet Archive): no corresponde
+- Nivel: 4 (pista)
+- Consultada: 2026-12-30 (serie 39, investigación 1; agentes de niveles 3 y 4; 14515 y 10146 leídas por resumen, el resto solo títulos de resultados)
+- Cita clave: ver título.
+- Usada en: serie 39 (pistas)
+
+### F-1495
+- Título: eBay, publicaciones "ARGENTINA COMM. BIMETALLMÜNZE 1 Peso, KM 132,1 AU 2001 - J.J. Urquiza-" y "Evita Argentina $2 pesos conmemorative coin 2002 uncirculated Eva Duarte Peron"
+- Autor / institución: eBay (vendedores particulares)
+- URL: https://www.ebay.de/itm/267285468097 ; https://www.ebay.com/itm/285523142924
+- Archivo (Internet Archive): no corresponde
+- Nivel: 3
+- Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 3, solo títulos de resultados, sin abrir)
+- Cita clave: títulos citados; sin precio.
+- Usada en: serie 39 (presencia)
