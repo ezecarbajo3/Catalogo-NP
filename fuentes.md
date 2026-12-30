@@ -13573,7 +13573,7 @@ Formato de cada entrada:
 ### F-1454
 - Título: "50° Aniversario Creación UNICEF" (ficha de las monedas de $1 y $0,50 de 1996); versión en inglés "50th Anniversary of the Creation of UNICEF"
 - Autor / institución: Banco Central de la República Argentina
-- URL: https://www.bcra.gob.ar/50-aniversario-creacion-unicef/ ; https://www.bcra.gob.ar/en/50th-anniversary-coin-creation-unicef/ (inglés, no leída)
+- URL: https://www.bcra.gob.ar/50-aniversario-creacion-unicef/ ; https://www.bcra.gob.ar/en/50th-anniversary-coin-creation-unicef/ (inglés, leída 2026-12-30)
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-29 (serie 38, investigación 1; agentes de nivel 1, 2 y 3, por resumen)
@@ -13585,7 +13585,7 @@ Formato de cada entrada:
 ### F-1455
 - Título: "50° Aniversario Ley N° 13.010" (ficha de las monedas de $1 y $0,50 del voto femenino); versión en inglés "50th Anniversary of Law 13,010"
 - Autor / institución: Banco Central de la República Argentina
-- URL: https://www.bcra.gob.ar/50-aniversario-ley-n-13-010/ ; https://www.bcra.gob.ar/en/50th-anniversary-coin-law-no-13010/ (inglés, no leída)
+- URL: https://www.bcra.gob.ar/50-aniversario-ley-n-13-010/ ; https://www.bcra.gob.ar/en/50th-anniversary-coin-law-no-13010/ (inglés, leída 2026-12-30)
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-29 (serie 38, investigación 1; agentes de nivel 1, 2 y 3 y de la ronda 2, por resumen)
@@ -13597,7 +13597,7 @@ Formato de cada entrada:
 ### F-1456
 - Título: Ficha de las monedas del Mercosur de 1998 (el título de la página dice por error "Moneda Conmemorativa 40 años de Democracia")
 - Autor / institución: Banco Central de la República Argentina
-- URL: https://www.bcra.gob.ar/mercosur-2/ ; https://www.bcra.gob.ar/mercosur/ ; https://www.bcra.gob.ar/en/mercosur/ (inglés, no leída)
+- URL: https://www.bcra.gob.ar/mercosur-2/ ; https://www.bcra.gob.ar/mercosur/ ; https://www.bcra.gob.ar/en/mercosur/ (inglés, leída 2026-12-30)
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-29 (serie 38, investigación 1; agentes de nivel 1, 2 y 3, por resumen)
@@ -13758,6 +13758,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 38, revisión; sesión principal y agente de la ronda 2, tramo 100.000–200.000 de 672.321 caracteres, por resumen)
 - Cita clave: "en octubre y diciembre de 1997 entraron en circulación un millón de monedas de 1 peso y dos millones de monedas de 50 centavos" "en conmemoración del 50° Aniversario de la institución del voto femenino obligatorio". También: casi 30 millones de monedas entregadas a grandes usuarios entre septiembre de 1997 y marzo de 1998 por una transportadora, sin costo; canje en boleterías de subterráneos y trenes hasta el 08/10/1997 (1,4 millones de monedas); cuadro "Billetes y Monedas Incorporados": 964,2 millones de monedas por 425,7 millones de pesos en 1997. En el tramo leído no se menciona UNICEF.
 - Usada en: serie 38
+- Verificación del auditor 2026-12-30 (serie 38, revisión; misma copia guardada del 22/12/2026, por resumen): coincide; el canje en boleterías terminó el 08/10/1997 en 20 casillas y cambió unos 1,4 millones de monedas en los primeros 8 días de octubre; las casi 30 millones de monedas entregadas sumaban 5,65 millones de pesos.
 
 ### F-1472
 - Título: Banco Central de la República Argentina, Informe anual 1998 (inf1998.pdf), capítulo VI "Sistema de pagos", 3 "Circulación de billetes y monedas", pp. 104–105
@@ -13768,6 +13769,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 38, revisión; sesión principal y agente de la ronda 2, tramo 200.000–300.000 de 519.920 caracteres, por resumen; un agente de ronda 1 leyó 0–100.000 sin mención)
 - Cita clave: "durante el año 1998 entraron en circulación las monedas de 1 y 0,50 pesos alusivas a la Presidencia Pro Témpore Argentina", "cuyo lanzamiento se llevó a cabo el día 24.7.98 en Ushuaia durante la Reunión Cumbre del Mercado Común del Sur" (según el lector, con asistencia del presidente de la Nación: paráfrasis). III Serie Iberoamericana "Danzas y trajes típicos Iberoamericanos", lanzada el 21.1.98. "se entregaron 86,7 millones de monedas por un valor total de 56,9 millones de pesos", por tres transportadoras, sin cargo. Sin cantidades de las monedas del Mercosur.
 - Usada en: serie 38 (y dato para la serie 43)
+- Verificación del auditor 2026-12-30 (serie 38, revisión; offset 200.000, p. 105, por resumen): coincide; lanzamiento el 24/7/98 en Ushuaia con el presidente de la Nación (sin nombrarlo); III Serie Iberoamericana el 21/1/98; 86,7 millones de monedas por 56,9 millones de pesos; sin cantidades del Mercosur.
 
 ### F-1473
 - Título: Numista, fichas "1 Peso (Mercosur)" (N# 4520), "1 Peso (Unicef)" (N# 8597) y "50 Centavos (UNICEF)" (N# 11420)
