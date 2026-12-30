@@ -7,7 +7,7 @@ denominaciones: ["50 centavos", "1 peso (bimetálica)", "1 peso (plata)", "2 pes
 metal: "50 c: Cu 92 / Al 8; $1 bimetálica: anillo Cu 75 / Ni 25 y núcleo Cu 92 / Al 6 / Ni 2; $1 plata: Ag 900; $2: Cu 75 / Ni 25; $5: Au 900 / Cu 100"
 km: [pistas de catálogo, no fuente: Borges $1 plata KM 127 y $5 oro KM 134 (lote de Spink) [F-1492]; Güemes 50 c KM 129.2, Eva Perón $5 oro KM 142 y Comodoro Rivadavia $5 oro KM 149 (coinscatalog), Urquiza $1 KM 132.1 (aviso de eBay) [F-1494, F-1495]]
 estado: en investigación
-sesiones: [i1 2026-12-30]
+sesiones: [i1 2026-12-30, i2 2026-12-30]
 ultima_actualizacion: "2026-12-30"
 ---
 
@@ -24,6 +24,8 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 
 ## Normativa
 - **Borges:** Comunicación "A" 2974 del BCRA, 24/08/1999: emisión de un $5 de oro proof (2.000), un $1 de plata proof (5.000) y un $2 de cuproníquel (1.000.000); firman José M. Avilés (Subgerente de Emisión) e Ismael A. Salvatore (Gerente del Tesoro) [F-1477] · confirmado (lectura de un agente por resumen). El texto ordenado la da como origen del apartado 7.9 [F-0787] · confirmado (por resumen).
+- **Borges, aprobación previa:** el pedido de acuñación vino de la Academia Argentina de Letras, de la que Borges había sido miembro de número, y lo aprobó el Directorio del BCRA por Resolución N.º 92 del 25/02/1999 [F-1496] · confirmado (publicación del museo del BCRA, leída por la sesión principal, por resumen).
+- La "A" 2974 en el sistema de normativa de argentina.gob.ar (norma 59679) repite las cantidades del $2 (1.000.000: 995.000 sueltas y 5.000 en estuche de cartulina) [F-1477] · confirmado (releída en la investigación 2 por un agente, por resumen); esa lectura y la del PDF no traen canto, eje ni diseñador.
 - En las comunicaciones de 1999–2001 leídas no se invoca ninguna ley [F-1477, F-1479, F-1481, F-1482, F-1484, F-0786] · probable (lecturas por resumen).
 - **Güemes:** Comunicación "A" 3125, 16/06/2000, Circular CIRMO 2-37 (hoja de actualización "A 3125 - CIRMO - 2", versión 7.ª): 50 centavos de Cu-Al de calidad circulación (1.695.000 de canto liso y 5.000 de canto ranurado; total 1.700.000) y $5 de oro 900 "Brilliant Uncirculated" (1.000, canto ranurado); firman Avilés y Salvatore; no menciona el curso legal, solo que las de $0,50 se canjean por su valor facial [F-1479] · confirmado (abierta por la sesión principal, por resumen). Origen del apartado 7.10 [F-0787].
 - **San Martín:** Comunicación "A" 3151, 17/08/2000, CIRMO 2-38: 50 centavos (995.000 sueltas y 5.000 en estuche) y $5 de oro (1.000); firman Avilés y Salvatore [F-1481] · confirmado (por resumen). Origen del apartado 7.11 [F-0787].
@@ -31,8 +33,13 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Comodoro Rivadavia:** Comunicación "A" 3248, 03/04/2001, que modifica el punto 7.13 de la CIRMO-3: 750 piezas de oro, a $150 en estuche con certificado; firman Avilés y Salvatore [F-1482] · confirmado (por resumen).
 - **Urquiza, oro:** Comunicación "A" 3346, 18/10/2001: 1.000 piezas de $5 de oro, a $150 en estuche de pana con certificado; firman Ismael A. Salvatore y Héctor O. Biondo [F-1484] · confirmado (por resumen). Origen del apartado 7.14 [F-0787].
 - **Urquiza, $1:** Comunicación "A" 3383, 07/12/2001, Circular CIRMO 3-11: $1 bimetálico, estuche numerado a $6 y sueltas por canje a $1; la misma comunicación pone a la venta el remanente de las monedas del Mundial 1978 (serie 23); firman Salvatore y Biondo (Gerente Principal de Tesoro); según la lectura no da el total, el diseñador ni el canto [F-0786] · confirmado (por resumen). Origen de los apartados 7.15 y 7.16 [F-0787].
-- **Eva Perón:** el apartado 7.17 del texto ordenado da como fecha de emisión el 07/05/04 e invoca la Ley 25.657; la tabla de origen remite a la Comunicación "A" 4137 [F-0787] · probable (lectura de un agente por resumen; ni la ley ni la "A" 4137 aparecieron en las búsquedas). La ficha del BCRA da la misma fecha de emisión [F-1486] · confirmado.
-- En 2002 hubo en el Congreso un dictamen de la Comisión de Finanzas de Diputados (Orden del Día 907, 27/08/2002) sobre una moneda por el 50.º aniversario de la muerte de Eva Perón [F-1469] · confirmado (registrado en la serie 38). En las búsquedas aparecieron, solo como títulos, los expedientes 4229-D-02 y 0072-S-02 (sin leer; Pistas).
+- **Eva Perón:** el apartado 7.17 del texto ordenado da como fecha de emisión el 07/05/04 e invoca la Ley 25.657; la tabla de origen remite a la Comunicación "A" 4137 [F-0787] · confirmado (ahora con la ley y la comunicación leídas, abajo). La ficha del BCRA da la misma fecha de emisión [F-1486] · confirmado.
+- **Ley 25.657:** sancionada el 18/09/2002 y promulgada de hecho el 15/10/2002; encomienda al BCRA y a la Casa de Moneda que "dispongan lo necesario" para acuñar una moneda con la imagen de María Eva Duarte de Perón por el cincuentenario de su fallecimiento; dos artículos (el 2.º, de forma) [F-1497] · confirmado (InfoLEG, lectura de un agente por resumen). En lo leído no fija denominaciones, cantidades, metales, diseño ni plazo [F-1497] · probable (ausencia en un resumen). Número y fecha del Boletín Oficial: no aparecieron (Pistas). El título resumido habla de "impresión" y el artículo de "acuñar": falta el literal [F-1497] · a confirmar.
+- **Comunicación "A" 4137**, 07/05/2004, Circular CIRMO 3-17: emisión "a partir del día de la fecha" en virtud de la Ley 25.657; firman Julio C. Pando (Subgerente de Emisión) y Eduardo S. Alvarez (Gerente de Tesoro); exhibición en el Museo Numismático "José Evaristo Uriburu" (San Martín 216) y venta en el Stand Numismático (Reconquista 266), de 10 a 15 [F-1498] · confirmado (lectura de un agente por resumen). No explica la demora 2002 → 2004 [F-1498] · probable (ausencia).
+- **Trámite de la ley:** el proyecto del Senado (expediente 0072-S-02, 72-S.-2002) se sancionó allí y se comunicó a Diputados el 01/08/2002; dispone que el BCRA y la Casa de Moneda "imprimir[án] una moneda" con la imagen de "la señora María Eva Duarte de Perón"; dos artículos, sin denominaciones ni cantidades [F-1500, F-1469] · confirmado (por resumen). La Comisión de Finanzas de Diputados lo dictaminó el 27/08/2002 (Orden del Día 907, impresa el 05/09/2002), con un informe firmado por Rodolfo A. Frigeri que "cree innecesario abundar en más detalles"; tuvo a la vista el 4229-D-02 [F-1469] · confirmado (releída en la investigación 2 por un agente, por resumen).
+- **Expediente 4229-D-02 (Diputados, 2002):** proyecto con una sola firma, la de la diputada María Angélica Torrontegui; pide que el BCRA y la Casa de Moneda "impriman" una moneda de curso legal con la imagen de Eva Perón por el cincuentenario de su muerte (26/07/1952), que el Poder Ejecutivo la haga efectiva "antes del 26 de julio del corriente año" y que la impresión incluya el sistema braille; no trae fecha de presentación ni fundamentos en la página leída [F-1499] · confirmado (leído por la sesión principal y por un agente, por resumen). La OD 907 lo atribuye a "Mirabile y otros" (ver Discrepancias).
+- En 2002 hubo en el Congreso un dictamen de la Comisión de Finanzas de Diputados (Orden del Día 907, 27/08/2002) sobre una moneda por el 50.º aniversario de la muerte de Eva Perón [F-1469] · confirmado (registrado en la serie 38). Los expedientes 4229-D-02 y 0072-S-02 se leyeron en la investigación 2 (arriba).
+- El boletín de trámite de Diputados del 18/09/2002 (Setiembre18_02.pdf) es un listado de giros a comisión y no menciona la moneda [F-1500] · probable (constancia de un agente; la sesión en que se sancionó la ley no apareció).
 - La Ley 24.872 (1997) es la de la moneda del voto femenino (serie 38), no la de 2002 [F-1460] · confirmado (releída hoy desde un resultado de búsqueda).
 - Ninguna de las comunicaciones leídas menciona expresamente el curso legal [F-1479, F-1481] · probable (ausencia en lecturas por resumen).
 
@@ -42,18 +49,20 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Avilés, el funcionario citado, es el mismo que firma las comunicaciones de Borges, Güemes, San Martín y Comodoro [F-1477, F-1479, F-1481, F-1482] · confirmado.
 - El centenario de Borges se festejó con clases especiales en escuelas porteñas, lecturas en el Museo de Bellas Artes, teatro en el Centro Cultural San Martín y una conferencia en la Fundación Borges que presidía María Kodama [F-1488] · probable.
 - En julio de 2002, el presidente del BCRA, Aldo Pignanelli, quería llevar a su despacho un escritorio y un baúl usados por Eva Perón, guardados en el museo numismático, con un acto previsto para el 26/07/2002 ante periodistas e invitados; un memorando del 04/07/2002 de Jorge R. Villar, subdirector del museo, advertía que los muebles "fueron ingresados físicamente por las ventanas" y pedía firmar recibos [F-1487] · probable (la nota no habla de monedas; que el acto se haya hecho, a confirmar).
+- La moneda de Borges fue, según el museo del BCRA, la primera vez que se eligió a una personalidad de la cultura argentina como tema de una moneda [F-1496] · confirmado (fuente institucional, por resumen).
 - El BCRA dice que "adhiere a los festejos" del centenario de Comodoro Rivadavia; no consta quién pidió la moneda [F-1483] · confirmado (por resumen).
 
 ## Diseño y grabadores
-- **Borges (las tres piezas):** anverso con el perfil izquierdo de Borges, "REPUBLICA ARGENTINA" arriba y "1899 JORGE LUIS BORGES 1999" abajo, entre perlas; reverso con un laberinto y un reloj de sol en el centro, el valor arriba y "1999" en el exergo [F-1478] · confirmado (por resumen). Una nota de divulgación dice que el laberinto alude a sus cuentos y que los estuches traían una breve biografía [F-1491] · probable. Ni la comunicación ni las fichas leídas nombran diseñador ni grabador, ni dicen de qué imagen sale el retrato [F-1477, F-1478] · confirmado (ausencia).
+- **Borges (las tres piezas):** anverso con el perfil izquierdo de Borges, "REPUBLICA ARGENTINA" arriba y "1899 JORGE LUIS BORGES 1999" abajo, entre perlas; reverso con un laberinto y un reloj de sol en el centro, el valor arriba y "1999" en el exergo [F-1478] · confirmado (por resumen). Una nota de divulgación dice que el laberinto alude a sus cuentos y que los estuches traían una breve biografía [F-1491] · probable. Ni la comunicación ni las fichas leídas nombran diseñador ni grabador, ni dicen de qué imagen sale el retrato [F-1477, F-1478] · confirmado (ausencia). La publicación del museo del BCRA de 2006 sí lo dice: el diseño es de Carlos Pedro Rodríguez Dufour, "dibujante" de la Gerencia de Tesoro del BCRA; en el laberinto del reverso, además del reloj de sol, hay tres símbolos: la letra hebrea aleph, un 4 (los cuatro elementos) y un 8 horizontal (el infinito) [F-1496] · confirmado (por resumen). No nombra grabador ni el origen del retrato [F-1496].
 - **Güemes:** anverso con el perfil del prócer mirando a la derecha, "GRAL. MARTIN MIGUEL DE GÜEMES" abajo y "REPUBLICA ARGENTINA" arriba; reverso con el valor en campo mate ("símil incuso"), la palabra "CENTAVOS" o "PESOS", el año 2000, la fecha "17 de JUNIO de 1821" y una rama de laurel; eje vertical [F-1479, F-1480] · confirmado. Diseño de Carlos Pedro Rodríguez Dufour, artista plástico del Banco; modelado de Moriyasu Kohakura, escultor de la Casa de Moneda; ajustes, grabado y matricería de Jorge Nicastro, maestro grabador de la Casa de Moneda [F-1479] · confirmado. La ficha web no nombra autores [F-1480].
 - **San Martín:** anverso con San Martín de frente y "1850" – "2000"; reverso con el campanario del convento de San Carlos (San Lorenzo), "LA PATRIA AL LIBERTADOR" y el monograma "VIVA LA PATRIA"; diseño de Rodríguez Dufour; grabadores Jorge Nicastro, Juan Domingo Castillo y Patricia Galera (Casa de Moneda) [F-1481, F-0565] · confirmado (por resumen). El nombre "San Lorenzo" no está en la lectura: es aclaración propia (el convento de San Carlos está allí). · supuesto
 - **Comodoro Rivadavia:** anverso con el escudo de la Municipalidad, "2001" y "REPUBLICA ARGENTINA"; reverso con un motivo petrolero, "5 pesos", "1901 * Centenario de Comodoro Rivadavia * 2001" y el lema "Movidos por el desafío" [F-1483] · confirmado. El diseño lo hizo un equipo local que eligió la idea de "energía" (petróleo, viento, mar y tierra): las licenciadas Silvia Brun y Laura de la Torre y los diseñadores visuales Verónica Godoy, Gerardo Hayes, Liliana Madueño, Verónica Quercia y Javier Rubina; grabadores Mónica Patricia Galera y Juan Domingo Castillo [F-1482, F-1483] · confirmado (por resumen).
 - **Urquiza (las dos piezas):** anverso con el rostro de Urquiza de frente, "1801" y "2001", "Gral. JUSTO JOSE de URQUIZA" y "REPUBLICA ARGENTINA"; reverso con un sector de la estancia (palacio) San José, el valor, "2001" y "1851" (año del Pronunciamiento) y "SAN JOSE"; eje vertical [F-1484, F-1485] · confirmado (por resumen). Diseño de Rodríguez Dufour [F-1484] · confirmado, y [F-1447] para el $1 · probable; grabadores Juan Domingo Castillo y Patricia Mónica Galera [F-1484] · confirmado (para el oro; para el $1, supuesto de que es el mismo equipo porque el diseño es común).
 - En la ficha de la emisión de oro de San Martín no consta la calidad (proof o BU) en lo leído [F-1481, F-0565].
 - Una lectura de la ficha de Urquiza dice que "SAN JOSE" aparece invertido [F-1485] · a confirmar (hay que verlo en una imagen).
-- **Eva Perón:** anverso basado en un diseño del maestro italiano Renato Garrasi; reverso de Rodríguez Dufour, con hombres, mujeres y niños que llevan carteles (uno dice "Evita") y los años 1952–2002; ceca Casa de Moneda; la ficha no nombra grabador [F-1486] · confirmado (por resumen).
-- Rodríguez Dufour figura como artista plástico del BCRA en las comunicaciones de 2000–2001 [F-1479, F-1481, F-1484] · confirmado.
+- **Eva Perón:** anverso basado en un diseño del maestro italiano Renato Garrasi; reverso de Rodríguez Dufour, con hombres, mujeres y niños que llevan carteles (uno dice "Evita") y los años 1952–2002; ceca Casa de Moneda; la ficha no nombra grabador [F-1486] · confirmado (por resumen). La "A" 4137 dice lo mismo: anverso "basado en un diseño de Renato Garrasi", con "MARÍA EVA DUARTE DE PERÓN" y "REPUBLICA ARGENTINA", y reverso de Rodríguez Dufour [F-1498] · confirmado. Una nota de iProfesional (26/07/2024) atribuye el diseño del $2 a Rodríguez Dufour sin mencionar a Garrasi [F-1348] · a confirmar (nota de divulgación; no contradice el reparto anverso / reverso).
+- Rodríguez Dufour figura como "dibujante de la Gerencia de Tesoro" en la publicación de 2006 [F-1496] y como artista plástico del BCRA en las comunicaciones [F-1479].
+- Rodríguez Dufour figura como artista plástico del BCRA en las comunicaciones de 2000–2001 [F-1479, F-1481, F-1484] · confirmado. Con Borges, diseñó también la primera pieza de la serie [F-1496], así que lo es de cinco de las seis emisiones (todas salvo Comodoro Rivadavia).
 
 ## Ficha técnica
 | Atributo | Valor | Fuente | Confianza |
@@ -63,12 +72,15 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Canto del 50 c de San Martín | sueltas ranuradas, estuche liso | F-0565 (releída 2026-12-30), F-0922 | confirmado |
 | $1 bimetálica (Urquiza) | anillo Cu 75 / Ni 25 plateado, núcleo Cu 92 / Al 6 / Ni 2 dorado; 6,35 g; 23 mm; núcleo 17 mm | F-0786, F-1485, F-0925 | confirmado |
 | Canto del $1 de Urquiza | sueltas ranuradas, estuche liso | F-1485 | confirmado (por resumen) |
-| $1 plata proof (Borges, Eva Perón) | Ag 900, 25 g, 37 mm; Eva: canto ranurado | F-1477, F-1478, F-1486, F-0787 | confirmado |
+| $1 plata proof (Borges, Eva Perón) | Ag 900, 25 g, 37 mm; Eva: canto ranurado | F-1477, F-1478, F-1486, F-0787, F-1496, F-1498 | confirmado |
 | $2 cuproníquel (Borges, Eva Perón) | Cu 75 / Ni 25, 10,4 g, 30 mm | F-1444, F-1478, F-1486 | confirmado |
 | Canto del $2 de Eva Perón | sueltas ranuradas, estuche y blíster lisos | F-0787, F-1486 | confirmado (dos fuentes oficiales; releída por el auditor) |
-| Canto del $2 de Borges | no lo dicen las fuentes oficiales leídas; Numista: estriado | F-1494 | pista |
+| Canto de las piezas de Borges | estriado en todas, salvo "una pequeña cantidad" de cuproníquel de canto liso "para álbum" | F-1496 | confirmado (fuente institucional, por resumen; la "A" 2974 no lo dice en lo leído) |
+| Eje de las piezas de Borges | "reverso medalla" (eje medalla: anverso y reverso derechos al girar la moneda sobre el eje vertical) | F-1496 | confirmado (por resumen; la explicación del término es propia) |
+| Canto del $2 de Eva Perón según la "A" 4137 | la tabla da "canto liso" para el cuproníquel y ranurado para el oro y la plata | F-1498 | confirmado (por resumen; la tabla, desordenada, no aclara la presentación; compatible con estuche liso) |
 | $5 oro | Au 900 / Cu 100, 8,064 g, 22 mm; espesor 1,5 mm; canto ranurado en Güemes y Eva Perón, sin dato en el resto | F-1479, F-1480, F-1483, F-1485, F-1486; espesor F-0935; canto F-1479, F-0787 | confirmado; espesor probable |
 | Calidad del oro | proof (Borges, Eva Perón); "Brilliant Uncirculated" (Güemes, Comodoro, Urquiza); San Martín, sin dato en lo leído | F-1477, F-1486, F-1479, F-1482, F-1485 | confirmado |
+| Calidad del oro según NGC | NGC gradúa como proof (PF, "Cameo" y "Ultra Cameo") ejemplares de las seis emisiones de oro, también de las declaradas BU | F-0088 | probable (lectura del censo por resumen; ver Discrepancias) |
 | Eje | vertical (Güemes, Urquiza) | F-1479, F-1484 | confirmado |
 | Ceca | Borges: Monnaie de Paris; Güemes, Comodoro, Urquiza y Eva Perón: Sociedad del Estado Casa de Moneda; San Martín: Casa de Moneda | F-1477, F-1478; F-1480, F-1483, F-1485, F-1486; F-1481 | confirmado; San Martín probable (se deduce de que la grabaron grabadores de la Casa) |
 | Peso del oro de Comodoro | 8,06 g en la ficha, 8,064 g en la comunicación | F-1483, F-1482 | redondeo |
@@ -76,7 +88,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 ## Acuñación y tiradas
 | Emisión | Pieza | Tirada | Fecha de emisión | Fuente | Confianza | Nota |
 |---|---|---|---|---|---|---|
-| Borges | $2 Cu-Ni, circulación | 1.000.000 (995.000 para canje + 5.000 en estuche de cartulina) | 24/08/1999 | F-1444, F-1477, F-1478, F-0787 | confirmado | Monnaie de Paris |
+| Borges | $2 Cu-Ni, circulación | 1.000.000 (995.000 para canje + 5.000 en estuche de cartulina) | 24/08/1999 | F-1444, F-1477, F-1478, F-0787, F-1496 | confirmado | Monnaie de Paris |
 | Borges | $1 plata proof | 5.000 | 24/08/1999 | F-1477, F-1478, F-0925, F-0787 | confirmado | estuche de velvetex |
 | Borges | $5 oro proof | 2.000 | 24/08/1999 | F-1477, F-1478, F-0787 | confirmado | estuche de velvetex |
 | Güemes | 50 c | 1.700.000 (1.695.000 sueltas de canto liso + 5.000 en estuche numerado, canto ranurado) | 16/06/2000 | F-1479, F-1480, F-0787, F-0922 | confirmado | ANUMLP: 5.000 lisas en sets |
@@ -85,11 +97,13 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | San Martín | $5 oro | 1.000 | 17/08/2000 | F-1481, F-0787 | confirmado | |
 | Comodoro Rivadavia | $5 oro BU | 750 | 03/04/2001 | F-1482, F-1483, F-0787 | confirmado | |
 | Urquiza | $5 oro BU | 1.000 | 18/10/2001 | F-1484, F-1485, F-0787 | confirmado | estuche de pana / velvetex |
-| Urquiza | $1 bimetálica | 1.000.000 (995.000 sueltas + 5.000 en estuche de cartulina numerado 1–5.000) | 07/12/2001 | F-1485, F-1447, F-0786, F-0925 | confirmado | el total sale de la ficha y de La Nación; la "A" 3383 no lo da en lo leído |
-| Eva Perón | $2 Cu-Ni | 2.000.000 (1.995.000 sueltas + 5.000 en estuche y blíster) | 07/05/2004 | F-1486, F-0787 | confirmado | fechada 1952–2002 |
+| Urquiza | $1 bimetálica | 1.000.000 (995.000 sueltas + 5.000 en estuche de cartulina numerado 1–5.000) | 07/12/2001 | F-1485, F-1447, F-0786, F-0925 | confirmado | el total sale de la ficha (releída en la investigación 2: "995.000 sueltas y 5000 en estuches de cartulina numerados") y de La Nación; la "A" 3383 no lo da en lo leído y no volvió a aparecer en búsquedas |
+| Eva Perón | $2 Cu-Ni | 2.000.000 (1.995.000 sueltas + 5.000 en estuche de cartulina; el blíster sale del texto ordenado y de la "A" 4137) | 07/05/2004 | F-1486, F-0787, F-1498 | confirmado | fechada 1952–2002 |
 | Eva Perón | $1 plata proof | 5.000 (4.700 sueltas en bolsa de pana con certificado + 300 en juegos de dos monedas) | 07/05/2004 | F-1486; desglose F-0787 | total confirmado; desglose probable | |
 | Eva Perón | $5 oro proof | 1.000 (700 en estuche con certificado + 300 en juegos) | 07/05/2004 | F-1486; desglose F-0787 | total confirmado; desglose probable | |
 
+- Borges, ceca: la Monnaie de Paris acuñó las tres piezas tras ganar una licitación internacional [F-1496] · confirmado (por resumen).
+- Eva Perón, presentaciones y precios de la "A" 4137: $5 oro proof en estuche tipo pana con certificado, $385; $1 plata proof en bolsa de pana con certificado, $55; juego de oro y plata, $430; $2 "sueltas, para canje" [F-1498] · confirmado (por resumen). Un renglón de $7 con estuches de cartulina y blísteres correspondería al $2 [F-1498] · a confirmar (tabla desordenada en la lectura). La ficha web del BCRA da 1.995.000 para canje y 5.000 en estuche de cartulina, y no menciona blíster [F-1486] · confirmado (releída por un agente).
 - Precios de la "A" 2974 (venta / mayorista): oro en estuche $150 / $120; plata en estuche $35 / $28; juego de oro y plata $170 / $136; $2 en cartulina $7 / $5; $2 suelta $2 [F-1477] · confirmado (por resumen).
 - Según la ficha del BCRA, los estuches del 50 c de San Martín son de cartulina, numerados y con una breve biografía, y el del oro es de vélvetex [F-0565] · confirmado (releída por el auditor, por resumen).
 - Güemes y San Martín: 50 c en estuche numerado a $5; oro a $150 con estuche y certificado [F-1479, F-1481] · confirmado. Comodoro: $150 [F-1482]. Urquiza: oro $150, $1 en estuche numerado $6 [F-1484, F-0786] · confirmado. Eva Perón: el apartado 7.17 no trae precios [F-0787] · probable.
@@ -99,10 +113,11 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 ## Circulación, retiro, desmonetización y fundiciones
 - Las de 50 c, $1 y $2 de calidad circulación se entregaron por canje a valor facial; las de oro y plata, y los estuches, se vendieron [F-1477, F-1479, F-1481, F-0786] · confirmado.
 - Un artículo retrospectivo de un coleccionista dice que el 50 c de Güemes "era una pieza habitual en bolsillos, kioscos y colectivos" [F-1490] · a confirmar (una fuente comunitaria).
+- Según Notife (17/06/2004), por la escasez de billetes de $2 los bancos de Santa Fe pusieron en circulación las monedas de $2 de Eva Perón, que según el gerente local del Banco Nación se agotaron en pocos días; la nota recuerda que el BCRA vendía también las versiones de oro y plata [F-1501] · probable (una nota de prensa, por resumen, sin texto literal).
 - Sin datos de retiro, desmonetización ni fundición de estas piezas en lo leído (constancia: agentes de niveles 1 y 2).
 
 ## Rareza real y supervivencia
-- Sin censos de NGC o PCGS ni estudios de supervivencia en lo encontrado (constancia: agente de nivel 3).
+- Censo de NGC del $5 de oro (fecha de corte desconocida): Borges 1999, 3 piezas (PF Ultra Cameo); Güemes 2000, 1 (PF Cameo); San Martín 2000, 2 (Ultra Cameo); Comodoro Rivadavia 2001, 3 (2 Cameo y 1 Ultra Cameo); Urquiza 2001, 1 (Ultra Cameo); Eva Perón "2002", 3 (Ultra Cameo); el desglose por grado no se pudo leer [F-0088] · probable (tabla aplanada leída por resumen; la lectura de "PFCA" y "PFUC" como Cameo y Ultra Cameo es del agente). PCGS: sin dato (constancia). Sin estudios de supervivencia.
 - Numista da índices de rareza 10/100 para el $2 de Borges y 11/100 para el 50 c de Güemes de canto liso [F-1494] · pista.
 
 ## Por año (por emisión)
@@ -127,12 +142,16 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | $1 Urquiza, canto liso (estuche) / ranurado (suelta) | por el canto | F-1485 | confirmada (por resumen) |
 | $2 Eva Perón, canto liso (estuche y blíster) / ranurado (suelta) | por el canto | F-0787, F-1486 | probable |
 | $2 Borges "en blíster" | presentación | Numista [F-1494] | a confirmar (las fuentes oficiales hablan de estuche de cartulina) |
+| $2 Borges, canto estriado / canto liso "para álbum" | por el canto; el liso, "una pequeña cantidad" | F-1496 | confirmada (fuente institucional); cantidad sin dato |
+| $1 Urquiza en catálogos con fichas "plain edge" y "reeded edge" | por el canto | Numisquare (solo títulos) [F-1506] | pista (coincide con F-1485) |
 | $5 Güemes, ensayo en aluminio | metal | lote 291 de Río de la Plata [F-1493] | a confirmar |
-- No se encontraron errores de acuñación documentados (constancia: agentes de niveles 3 y 4).
+- No se encontraron errores de acuñación documentados (constancia: agentes de niveles 3 y 4, investigaciones 1 y 2; las notas sobre errores del $1 que aparecieron tratan del $1 común, no del de Urquiza).
+- Un sitio de coleccionista da canto estriado a los 50 c de Güemes y San Martín y a los $2 de Borges y Eva Perón, y liso al $1 de Urquiza, sin distinguir presentaciones, y da a los 50 c una aleación de 75 % de latón y 25 % de níquel, que contradice a las fuentes oficiales [F-1504] · a confirmar (fuente débil, con un error evidente).
+- La "SAN JOSE" invertida del $1 de Urquiza no apareció en ninguna fuente de comunidad (constancia, investigación 2).
 - El inventario de ensayos del Museo Janson, en el tramo 400.000–500.000, no tiene entradas de 2000–2002 [F-0231] · confirmado (constancia; el tramo 0–400.000 no se revisó para esta serie).
 
 ## Falsificaciones conocidas
-- No se encontraron falsificaciones documentadas de estas piezas (constancia). En 2000 el 50 c común era la moneda más falsificada [F-1489] · probable; nada indica que alcanzara a las de Güemes o San Martín.
+- No se encontraron falsificaciones documentadas de estas piezas (constancia; buscadas de nuevo en la investigación 2 para el $1 de Urquiza, el $2 de Eva Perón y los 50 c, sin resultado). En 2000 el 50 c común era la moneda más falsificada [F-1489] · probable; nada indica que alcanzara a las de Güemes o San Martín.
 
 ## Personajes
 - **Carlos Pedro Rodríguez Dufour**, artista plástico del BCRA: diseño de Güemes, San Martín, Urquiza y el reverso de Eva Perón [F-1479, F-1481, F-1484, F-1486, F-1447] · confirmado.
@@ -142,11 +161,15 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Renato Garrasi**, grabador italiano que trabajó en la Casa de Moneda desde 1948 y dibujó en 1952–1953 un boceto de 5 pesos con Evita, no acuñado [F-0555] · probable; la ficha de 2004 dice que el anverso se basa en un diseño suyo [F-1486] · confirmado.
 - **José M. Avilés** (Subgerente de Emisión) e **Ismael A. Salvatore** (Gerente del Tesoro): firman las comunicaciones de 1999–2001; **Héctor O. Biondo** (Gerente Principal de Tesoro) firma las de Urquiza [F-1477, F-1479, F-1481, F-1482, F-1484, F-0786] · confirmado.
 - **Equipo de Comodoro Rivadavia:** Silvia Brun, Laura de la Torre, Verónica Godoy, Gerardo Hayes, Liliana Madueño, Verónica Quercia y Javier Rubina [F-1483] · confirmado (por resumen).
+- **María Angélica Torrontegui**, diputada nacional, firma el proyecto 4229-D-02 (2002) [F-1499] · confirmado; **Mirabile**, a quien la OD 907 atribuye ese expediente "y otros" [F-1469] · confirmado (ver Discrepancias); **Rodolfo A. Frigeri**, firma el informe de la Comisión de Finanzas [F-1469] · confirmado.
+- **Julio C. Pando** (Subgerente de Emisión) y **Eduardo S. Alvarez** (Gerente de Tesoro): firman la "A" 4137 de Eva Perón [F-1498] · confirmado.
+- **M. Yasmín Fernández Allende** y **Daniel A. Rey**, investigación y redacción de la publicación del museo del BCRA sobre Borges (2006), con supervisión de Alicia B. Osorio [F-1496] · confirmado.
 - **Aldo Pignanelli**, presidente del BCRA en 2002, y **Jorge R. Villar**, subdirector del museo [F-1487] · probable.
 - **María Kodama**, presidenta de la Fundación Borges en 1999 [F-1488] · probable.
 
 ## Fabricación
 - Borges en la Monnaie de Paris; las demás en la Sociedad del Estado Casa de Moneda [F-1477, F-1478, F-1480, F-1485, F-1486] · confirmado.
+- Borges: la Monnaie de Paris fue elegida por licitación internacional [F-1496] · confirmado (por resumen).
 - Güemes: diseño en el BCRA, modelado (Kohakura) y grabado y matricería (Nicastro) en la Casa de Moneda [F-1479] · confirmado.
 
 ## La voz de la época (prensa, debates, testimonios)
@@ -154,8 +177,10 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - La Nación, 13/08/2000, sobre el 50 c falsificado (frase de Avilés) [F-1489] · probable.
 - La Nación, 17/11/2001, "Un millón de monedas para recordar a Urquiza" [F-1447] · probable.
 - Página/12, 21/07/2002, sobre Pignanelli y los muebles de Eva Perón [F-1487] · probable.
-- En las búsquedas apareció, solo como título, una nota de Notife: "A falta de billetes, circulan monedas de 2 pesos con el rostro de Evita" (sin fecha; sin leer) [F-1494 · pista].
-- Sin prensa de Salta, Entre Ríos ni Chubut ni actos de lanzamiento documentados (constancia).
+- Notife, 17/06/2004, "A falta de billetes, circulan monedas de 2 pesos con el rostro de Evita" (Santa Fe; leída en la investigación 2) [F-1501] · probable.
+- Frase que el museo del BCRA atribuye a Borges, dicha a un periodista en los años ochenta, durante la inflación alta: "La moneda argentina no se cotiza, pertenece a la literatura fantástica"; la publicación la vincula con el cuento "El Zahir" (1949), cuyo protagonista es una moneda de 20 centavos de 1929, y con el poema "A una moneda" (1964) [F-1496] · probable (la fuente no da el medio ni la fecha de la frase).
+- El Cronista, 15/12/2023: la plata de Borges "nunca estuvo en circulación" y los coleccionistas "la ven con muchísimo interés"; dice por error que en 1999 se emitió "una moneda de 1 peso" en oro, plata y cuproníquel [F-1502] · a confirmar (divulgación con un error evidente).
+- Sin prensa de Salta, Entre Ríos ni Chubut ni actos de lanzamiento documentados (constancia; buscada de nuevo en la investigación 2, también el acto de mayo de 2004, sin resultado).
 
 ## Vida posterior (existencias guardadas, ventas oficiales, tesoros, colecciones célebres)
 - Las piezas siguen en el texto ordenado "Circulación monetaria" de 2022, apartados 7.9 a 7.17 [F-0787] · confirmado (por resumen).
@@ -164,12 +189,17 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 ## Historias y curiosidades
 - Las fechas de emisión de Borges (24/08), Güemes (16/06, víspera del 17/06), San Martín (17/08) y Urquiza oro (18/10) parecen elegidas por los aniversarios (ver Supuestos).
 - Según un diario italiano de 2011, Garrasi trabajaba en la Casa de Moneda desde 1948 con otros italianos, volvió a Italia y diseñó sellos y liras; la nota menciona una moneda de 2004 con diseño suyo, de 5.000 ejemplares [F-0555] · probable; esa cifra coincide con la plata de Eva Perón [F-1486].
+- El proyecto de la diputada Torrontegui pedía que la moneda de Eva Perón incluyera el sistema braille y estuviera lista antes del 26/07/2002 [F-1499] · confirmado; la pieza de 2004 no lleva braille según las descripciones oficiales [F-1486, F-1498] · probable (ausencia).
+- Los proyectos de 2002 hablan de "imprimir" una moneda, el verbo de los billetes [F-1499, F-1500, F-1469], como la Ley 24.872 de 1997 ("impresión") [F-1460] · confirmado.
+- Un listado de una página personal ubica en 1999 el $5 de oro de San Martín [F-1505] · a confirmar (error frente a F-1481).
 - La "A" 3383 del $1 de Urquiza pone también a la venta el remanente de las monedas del Mundial 1978 [F-0786] · confirmado.
 
 ## Observaciones de mercado
 - Río de la Plata Numismática, Online Auction 28 (14/12/2026), según CoinArchives: lote 259, $5 2000 Güemes "Proof", USD 850 (est. 800–1.000); lote 261, $5 2001 Comodoro Rivadavia "Proof", USD 850 (est. 800–1.200); lote 262, $1 2002 Eva Perón proof, USD 80 (est. 60–90); lote 2484, ídem, USD 50; lote 291, $5 2000 Güemes "ensayo en aluminio", AU, USD 1.400 (est. 400–500) [F-1493] · probable (tabla leída por resumen; la casa llama proof a piezas que el BCRA declara BU).
 - Spink, subasta 341, lote 432: juego proof de Borges 1999 ($5 oro y $1 plata) en estuche original, "$300" (moneda no aclarada) [F-1492] · a confirmar.
 - Presencia en eBay: $1 Urquiza 2001 AU; $2 Eva Perón sin circular [F-1495] · probable (solo títulos).
+- Precios pedidos en Mercado Libre citados por la prensa: $2 de Eva Perón a ≈ $285.000 como "edición limitada" (Los Andes, 04/07/2023) [F-1503] y "desde $6.000" (iProfesional, 26/07/2024) [F-1348]; plata de Borges "por más de 100.000" pesos, cifra que El Cronista toma de un catálogo (15/12/2023) [F-1502] · probable como constancia de avisos y notas, no de ventas.
+- Sin resultados nuevos de Heritage, Künker, acsearch, Sixbid ni Spink para estas piezas (constancia, investigación 2).
 
 ## Graduación: puntos de desgaste y problemas típicos
 - Ninguna fuente leída describe el desgaste de estas piezas (constancia: agente de nivel 4).
@@ -181,26 +211,37 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Calidad del oro de Güemes y Comodoro:** "Brilliant Uncirculated" en las comunicaciones [F-1479, F-1482] / "Proof" en los lotes de Río de la Plata [F-1493].
 - **Nombre de la grabadora:** "Patricia Galera" [F-1481], "Mónica P. Galera" [F-1482], "Patricia Mónica Galera" [F-1484], "Mónica Patricia Galera" [F-1483].
 - **Estuche del $5 de Urquiza:** "pana" [F-1484] / "velvetex" [F-1485].
+- **Calidad del oro (amplía la de Güemes y Comodoro):** el BCRA declara "Brilliant Uncirculated" los oros de Güemes, Comodoro y Urquiza [F-1479, F-1482, F-1485], pero NGC los gradúa como proof (PF Cameo o Ultra Cameo) [F-0088 · probable], igual que Río de la Plata [F-1493].
+- **Autor del expediente 4229-D-02:** el proyecto lleva solo la firma de la diputada María Angélica Torrontegui [F-1499]; la OD 907 lo cita como "del diputado Mirabile y otros" [F-1469].
+- **Verbo de la ley:** los proyectos dicen "imprimir" / "impresión" [F-1499, F-1500, F-1469]; el resumen del artículo 1 de la Ley 25.657 dice "acuñar" [F-1497 · a confirmar en literal].
+- **Presentación del $2 de Eva Perón:** "estuche y blíster" en el texto ordenado y en la "A" 4137 [F-0787, F-1498 · a confirmar] / solo "estuche de cartulina" en la ficha web [F-1486].
+- **Cantidad de la presentación del $2 de Borges:** "una pequeña cantidad" de canto liso "para álbum" [F-1496] / 5.000 en estuche de cartulina [F-1477]; no se sabe si son las mismas piezas (ver Supuestos).
 
 ## Pistas para la próxima sesión
-- Ley 25.657 (texto, fechas) y Comunicación "A" 4137 (07/05/2004): no aparecieron en búsquedas. Explicar la demora 2002 → 2004.
-- Expedientes 4229-D-02 (Diputados) y 0072-S-02 (Senado), y proyecto del Senado 1121.02: vistos como títulos o enlaces; leerlos para la historia de la ley de Eva Perón.
-- La Nación "Monedas de $1 para Eva Perón" (nid79179) y Notife sobre las $2 de Evita en la calle: buscar y leer.
-- Comunicación "A" 2974 en literal (diseñador del Borges, si lo tiene) y ficha del Museo de Diputados de la moneda de Borges.
-- Inventario de ensayos del Museo Janson, tramo 0–400.000 (ensayo en aluminio del $5 Güemes).
-- Ficha del lote 291 (ensayo en aluminio) en Río de la Plata.
-- El Cronista sobre la moneda de Borges "que ahora se vende por más de 100.000"; iProfesional 410319 sobre el $2.
-- Blog historiaymonedas (2010), billetesargentinos.com.ar (peso convertible), artículo de FENyMA sobre errores de acuñación, paper "Evita Peron in Numismatics" (ResearchGate).
-- Prensa de Salta, Concepción del Uruguay y Comodoro Rivadavia de 2000–2001; actos de entrega.
+- Ley 25.657: número y fecha del Boletín Oficial y texto literal del artículo 1 ("acuñar" o "imprimir"). En una búsqueda apareció el boletín legislativo de Diputados de fines de octubre de 2002 (BO29-10-02leg.pdf, sin leer) y el Diario de Sesiones del 25–27/09/2002 (sin leer).
+- Sesión de Diputados en que se sancionó la ley (18/09/2002): versión taquigráfica, quién habló.
+- Autor del proyecto del Senado 72-S-02 (y el 1121-S-02 visto como título); expediente 0228-S-02 y 0104-S-04 (2004), vistos como títulos: ver si tratan de la moneda.
+- Motivo de la demora 2002 → 2004: la ley no fija plazo ni la "A" 4137 lo explica; buscar memoria del BCRA 2004 (inf2004.pdf, visto como título) y prensa de mayo de 2004 (La Nación nid79179, "Monedas de $1 para Eva Perón", no apareció en búsquedas).
+- Comunicaciones "A" 3151 y "A" 3383 en PDF: no aparecieron en búsquedas en la investigación 2 (calidad del oro de San Martín; total del $1 de Urquiza en la norma).
+- Canto del 50 c de Güemes: la relectura de la "A" 3125 da la celda "1.695.000 (canto liso) y 5.000 (canto ranurado)"; falta una fuente que asigne expresamente canto y presentación (ficha web de Güemes, piezas de estuche fotografiadas). Fichas de catálogo "plain edge" y "reeded edge" de Güemes y Urquiza en Numisquare (solo títulos).
+- Canto liso "para álbum" del $2 de Borges: cuántas piezas y si son los 5.000 estuches de cartulina.
+- Inventario de ensayos del Museo Janson, tramo 100.000–400.000 (ensayo en aluminio del $5 Güemes); ficha del lote 291 de Río de la Plata.
+- Ficha de la moneda de Borges en el Museo de Diputados (numismatica_037 en www2.hcdn.gob.ar, sin probar; la de diputados.gov.ar, robots).
+- Grabador de la Monnaie de Paris y origen del retrato de Borges; medio y fecha de la frase "pertenece a la literatura fantástica".
+- Prensa de Salta, Concepción del Uruguay y Comodoro Rivadavia de 2000–2001; acto de mayo de 2004.
 - Imagen del reverso de Urquiza ("SAN JOSE" invertido).
-- Canto del $2 de Borges en fuentes oficiales; ver piezas de estuche de Güemes para resolver su canto.
+- Lotes de Künker (archivo 61354 y 78504) y Spink (366000018) vistos sin abrir; tienda "Todo Monedas" de Mercado Libre.
+- Para la serie 38 (r2): la publicación del museo del BCRA "escultura en monedas y billetes" (2006) dice que para el $1 de la Ley 13.010 (1997) "se rescataron los cuños originales" de Mario Baiardi, actualizados por Jorge Nicastro (iniciales J.N.); registrar allí.
 
 ## Supuestos
 - La fecha de emisión de cada pieza se habría elegido por el aniversario: Borges el 24/08 (nacimiento), Güemes en la víspera del 17/06/1821 de su reverso, San Martín el 17/08 (muerte, 1850) y el oro de Urquiza el 18/10. Se apoya en: las fechas de las comunicaciones [F-1477, F-1479, F-1481, F-1484] y las leyendas de las piezas [F-1479, F-1481]; las fechas de nacimiento de Borges y Urquiza no están en las fuentes leídas. · supuesto
-- La Ley 25.657 que invoca el apartado 7.17 sería el resultado del dictamen de Diputados de 2002 (OD 907). Se apoya en: el dictamen trata la misma moneda [F-1469] y el texto ordenado cita esa ley [F-0787 · probable]. · supuesto
+- La Ley 25.657 sería el proyecto del Senado 72-S-02, aprobado por Diputados con el dictamen de la OD 907. Se apoya en: el proyecto del Senado y la ley tienen dos artículos con el mismo objeto [F-1500, F-1497], el dictamen es del 27/08/2002 y la ley se sancionó el 18/09/2002 [F-1469, F-1497]. Falta la versión taquigráfica de la sesión. · supuesto
+- La demora de la emisión hasta mayo de 2004 se explicaría porque la ley no fijó plazo ni denominaciones y dejó todo en manos del BCRA y la Casa de Moneda, en plena crisis de 2002, y porque el Poder Ejecutivo no la promulgó expresamente. Se apoya en: el texto de la ley [F-1497], la promulgación de hecho [F-1497] y la ausencia de explicación en la "A" 4137 [F-1498]. Nada lo afirma. · supuesto
+- Los precios de la "A" 4137 ($385 el oro, $55 la plata) más que duplican los de 1999–2001 ($150 el oro, $35 la plata de Borges) por la salida de la convertibilidad en 2002. Se apoya en: los precios de las comunicaciones [F-1477, F-1482, F-1484, F-1498]. Ninguna fuente lo explica. · supuesto
+- La "pequeña cantidad" de $2 de Borges de canto liso "para álbum" serían las 5.000 piezas en estuche de cartulina. Se apoya en: el patrón estuche liso / suelta ranurada de San Martín, Urquiza y Eva Perón [F-0565, F-1485, F-1486] y las cifras de la "A" 2974 [F-1477, F-1496]. · supuesto
 - El diseño de Garrasi del anverso de 2004 podría ser el boceto de 1952–1953 o un trabajo emparentado. Se apoya en: el diario italiano habla de un boceto de 5 pesos con Evita de esos años y de una moneda de 2004 con diseño suyo [F-0555 · probable], y la ficha del BCRA atribuye el anverso a un diseño de Garrasi [F-1486]. El boceto se dio por hallado en 2011, después de la emisión, lo que deja abierto si se usó ese boceto, una copia u otro dibujo. · supuesto
 - El texto del BCRA sobre Güemes podría tener los cantos invertidos. Se apoya en: San Martín, Urquiza y Eva Perón llevan canto liso en el estuche [F-0565, F-1485, F-1486] y la ANUMLP da 5.000 lisas en sets para Güemes [F-0922]. Hay que ver piezas de estuche. · supuesto
-- Las $2 de Eva Perón se habrían visto en la calle en un momento de escasez de billetes. Se apoya en: solo el título de una nota de Notife [F-1494 · pista]. · supuesto
+- (Resuelto en la investigación 2: la nota de Notife, leída, cuenta que en junio de 2004 las $2 de Eva Perón circularon en Santa Fe por la escasez de billetes [F-1501 · probable]; el supuesto pasa a dato.)
 - Los "dos millones" de $2 en circulación que un informe del BCRA citado por La Nación daba en 2002 podrían sumar el millón de Borges y el de la Convención de 1994. Se apoya en: las dos tiradas suman unos dos millones [F-1444; serie 37] y la cifra de la nota [F-1436 · probable]. · supuesto
 - Los grabadores del $1 de Urquiza serían los mismos del oro (Castillo y Galera). Se apoya en: diseño común a las dos piezas [F-1484, F-1485]. · supuesto
 

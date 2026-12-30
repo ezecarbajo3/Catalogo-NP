@@ -997,6 +997,8 @@ Formato de cada entrada:
 - Usada en: serie 01; serie 37
 
 - Revisión 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen, copia de fecha desconocida): fila "1995 United Nations Anniv.", 5 pesos oro: PF 1; PF Ultra Cameo 25 en total; desglose por grado no alineable. Usada también en serie 37.
+- Nota 2026-12-30 (serie 39, investigación 2; agente de nivel 3, por resumen): filas del $5 de oro de 1999–2002: Borges 1999 "PFUC, 3"; Güemes 2000 "PFCA, 1"; San Martín 2000 "PFUC, 2"; Urquiza 2001 "PFUC, 1"; Comodoro Rivadavia 2001 "PFCA, 2" y "PFUC, 1"; Eva Perón 2002 "PFUC, 3"; desglose por grado ilegible. Usada en: serie 39.
+
 ### F-0089
 - Título: NGC Auction Central — "1888 ARGENTINA G5P MS Coin Auctions" y "1883 ARGENTINA G5P MS Coin Auctions"
 - Autor / institución: NGC (datos de Heritage, Stack's Bowers, Teletrade)
@@ -12478,6 +12480,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-28 (serie 35, investigación 2; agente de nivel 3, por resumen)
 - Cita clave: "comenzaron a circular el 12 de diciembre de 2011": trata el $2 bimetálico (serie 34), no el palo borracho (constancia).
 - Usada en: serie 35
+- Nota 2026-12-30 (serie 39, investigación 2; agente de nivel 2, por resumen): atribuye el diseño del $2 de Eva Perón a Carlos Pedro Rodríguez Dufour y la acuñación a la Casa de Moneda, sin mencionar a Garrasi; la ofrece "desde $6.000" en Mercado Libre. Usada en: serie 39.
 
 ### F-1349
 - Título: "El Central pone en circulación las nuevas monedas de 1 y 5 pesos" (22/12/2017) (solo título)
@@ -13755,6 +13758,7 @@ Formato de cada entrada:
 - Cita clave: OD 907: Exp. 72-S.-2002, moneda por el 50.º aniversario del fallecimiento de Eva Perón, con el 4229-D.-02 (Mirabile y otros); OD 2904: Exp. 563-D.-2010 (dip. Silvia C. Majdalani), otra moneda conmemorativa. Ninguno menciona 1997 ni la Ley 24.872.
 - Usada en: serie 38 (descarte); útil para la serie 39 (Evita 2002)
 - Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (antecedente de la moneda de Eva Perón de 2004).
+- Nota 2026-12-30 (serie 39, investigación 2; agente de la ronda 2, por resumen): proyecto en revisión del Senado: "dispondrán lo necesario para la impresión de una moneda con la imagen de la señora María Eva Duarte de Perón"; 72-S.-2002 sancionado el 01/08/2002; dictamen 27/08/2002, OD impresa el 05/09/2002; informe de Rodolfo A. Frigeri ("cree innecesario abundar en más detalles"); tuvo a la vista el 4.229-D.-02 "del diputado Mirabile y otros".
 
 ### F-1470
 - Título: Página/12, 25/07/1998, p. 4 (cumbre del Mercosur en Ushuaia)
@@ -13837,6 +13841,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave (resumen): $5 oro proof (Au 900) 2.000; $1 plata proof (Ag 900) 5.000; $2 cuproníquel 1.000.000; precios venta / mayorista: oro en estuche 150/120, plata en estuche 35/28, juego oro y plata 170/136, $2 en cartulina 7/5, $2 suelta 2; ceca Monnaie de Paris; sin diseñador ni grabadores; firman José M. Avilés (Subgerente de Emisión) e Ismael A. Salvatore (Gerente del Tesoro).
 - Usada en: serie 39
+- Nota 2026-12-30 (serie 39, investigación 2; agente de la ronda 2, por resumen): la copia de argentina.gob.ar (norma 59679) y el PDF confirman 1.000.000 de $2 (995.000 y 5.000) y la calidad proof del oro y la plata; ni una ni otro traen canto, eje ni diseñador en lo leído.
 
 ### F-1478
 - Título: BCRA, "100th Anniversary of Jorge Luis Borges' Birth" (ficha en inglés de las monedas de 1999)
@@ -13857,6 +13862,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 39, investigación 1; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, por resumen)
 - Cita clave (resumen de la sesión principal): $0,50 Cu-Al calidad circulación, 1.695.000 de canto liso y 5.000 de canto ranurado, total 1.700.000; $5 oro 900 "Brilliant Uncirculated", 1.000, canto ranurado; $0,50 sueltas canjeables por su valor facial o en estuche numerado a $5; oro a $150 en estuche con certificado; anverso perfil a la derecha, reverso con el valor, 2000, "17 de junio de 1821" y laurel, eje vertical; diseño Carlos Pedro Rodríguez Dufour (artista plástico del Banco), modelado Moriyasu Kohakura (escultor de la Casa de Moneda), ajustes, grabados y matricería Jorge Nicastro (maestro grabador); firman José M. Avilés e Ismael A. Salvatore; sin mención del curso legal; referencia interna "CIRMO 2 - 37" y hoja de actualización "A 3125 - CIRMO - 2", versión 7.ª. Solo la lectura del agente trae que es la primera acuñación en oro de la Casa de Moneda en 104 años.
 - Usada en: serie 39
+- Nota 2026-12-30 (serie 39, investigación 2; agente de la ronda 2, dos lecturas por resumen): la celda de la tabla dice "1.695.000 (canto liso) y 5.000 (canto ranurado)"; las monedas "se presentan sueltas" y en estuches de cartulina numerados a $5; el extracto no une expresamente cada canto con la presentación.
 
 ### F-1480
 - Título: BCRA, "Conmemorativa del Gral. Martín Miguel de Güemes" (ficha de las monedas de 2000)
@@ -13917,6 +13923,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave (resumen): $1 1.000.000: 995.000 sueltas (canto ranurado) y 5.000 en estuches de cartulina numerados (canto liso); emisión 07/12/2001; anillo Cu75-Ni25, núcleo Cu92-Al6-Ni2, 6,35 g, 23 mm; $5 oro 1.000, 18/10/2001, Au 900/Cu 100, 8,064 g, 22 mm, BU, estuche de velvetex; Casa de Moneda; según el lector, "SAN JOSE" invertido y eje vertical (a verificar); sin diseñador ni grabadores.
 - Usada en: serie 39
+- Nota 2026-12-30 (serie 39, investigación 2; agente de la ronda 2, por resumen): "995.000 sueltas y 5000 en estuches de cartulina numerados"; estuche canto liso, sueltas canto ranurado; oro 1.000 "Brilliant uncirculated", estuche de vélvetex, canto no indicado.
 
 ### F-1486
 - Título: BCRA, "50° Aniversario Fallecimiento Eva Duarte de Perón" (ficha en castellano) y "50th Anniversary of the Death of Eva Duarte de Perón" (ficha en inglés)
@@ -13927,6 +13934,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 2 (castellano) y agente de nivel 1 (inglés), por resumen)
 - Cita clave (resumen): $2 Cu-Ni 10,4 g, 30 mm, 2.000.000 (1.995.000 para canje y 5.000 en estuches de cartulina); $5 oro proof 8,064 g, 22 mm, 1.000; $1 plata 900 proof 25 g, 37 mm, 5.000; fecha de emisión 07/05/2004; anverso basado en un diseño del maestro italiano Renato Garrasi; reverso de Carlos Pedro Rodríguez Dufour, figuras con carteles ("Evita") y 1952–2002; Casa de Moneda; estuche de cartón con canto liso y sueltas estriadas; sin grabador.
 - Usada en: serie 39
+- Nota 2026-12-30 (serie 39, investigación 2; agente de la ronda 2, por resumen): $2: 1.995.000 para canje y 5.000 en estuche de cartulina (no menciona blíster); estuche liso, sueltas ranurado; oro en estuche de pana, plata en "sobre de pana"; sin precios ni norma.
 
 ### F-1487
 - Título: "El presidente del Banco Central y su curioso peronismo" (21/07/2002)
@@ -14017,3 +14025,113 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 3, solo títulos de resultados, sin abrir)
 - Cita clave: títulos citados; sin precio.
 - Usada en: serie 39 (presencia)
+
+### F-1496
+- Título: "El escritor Jorge Luis Borges en las monedas de Argentina" (serie "BCRA y Vos", diciembre de 2006)
+- Autor / institución: Museo Histórico y Numismático del BCRA "Dr. José Evaristo Uriburu (h)"; investigación y redacción M. Yasmín Fernández Allende y Daniel A. Rey; supervisión Alicia B. Osorio
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/BCRAyVos/2006_borges-monedas.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (publicación institucional del emisor)
+- Consultada: 2026-12-30 (serie 39, investigación 2; abierta por la sesión principal desde un resultado de su búsqueda y por un agente de nivel 2, por resumen)
+- Cita clave (resumen): pedido de la Academia Argentina de Letras; Resolución N.º 92 del Directorio, 25/02/1999; primera moneda dedicada a una personalidad de la cultura; diseño de Carlos Pedro Rodríguez Dufour, "dibujante de la Gerencia de Tesoro"; Casa de Moneda de París, ganadora de una licitación internacional; laberinto con reloj de sol, aleph, 4 y 8 horizontal; canto estriado en todas salvo "una pequeña cantidad" de cuproníquel de canto liso "para álbum"; "reverso medalla"; frase "La moneda argentina no se cotiza, pertenece a la literatura fantástica"; "El Zahir" y "A una moneda".
+- Usada en: serie 39
+
+### F-1497
+- Título: Ley 25.657 (sanción 18/09/2002, promulgación de hecho 15/10/2002): moneda con la imagen de María Eva Duarte de Perón por el cincuentenario de su fallecimiento
+- Autor / institución: Congreso de la Nación; InfoLEG (Ministerio de Justicia)
+- URL: https://servicios.infoleg.gob.ar/infolegInternet/anexos/75000-79999/78721/norma.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 1, por resumen)
+- Cita clave: "Promulgación: de hecho, el 15 de octubre de 2002"; art. 1: BCRA y Casa de Moneda "dispongan lo necesario para acuñar esa moneda" (paráfrasis del lector); sin denominaciones, cantidades ni plazo en lo leído; BO no visto.
+- Usada en: serie 39
+
+### F-1498
+- Título: Comunicación "A" 4137 del BCRA (07/05/2004, Circular CIRMO 3-17): monedas conmemorativas del cincuentenario del fallecimiento de María Eva Duarte de Perón
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/pdfs/comytexord/A4137.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 1, dos lecturas por resumen; un agente de la ronda 2 no la encontró en búsquedas)
+- Cita clave: emisión en virtud de la Ley 25.657; firman Julio C. Pando (Subgerente de Emisión) y Eduardo S. Alvarez (Gerente de Tesoro); anverso "basado en un diseño de Renato Garrasi", reverso de Rodríguez Dufour; oro proof $385 (estuche tipo pana y certificado), plata proof $55 (bolsa de pana), juego $430; $2 "Sueltas, para canje" y un renglón de $7 con estuches de cartulina y blísteres (tabla desordenada); oro 22 mm, 8,064 g, ranurado; plata 37 mm, 25 g, ranurado; cuproníquel 30 mm, 10,4 g, canto liso; 1.995.000 junto al cuproníquel; exhibición en San Martín 216 y venta en Reconquista 266.
+- Usada en: serie 39
+
+### F-1499
+- Título: Cámara de Diputados, expediente 4229-D-02: proyecto de ley de moneda con la imagen de Eva Perón (diputada María Angélica Torrontegui)
+- Autor / institución: Honorable Cámara de Diputados de la Nación
+- URL: https://www4.hcdn.gov.ar/dependencias/dsecretaria/Periodo2002/PDF2002/TP2002/4229-D-02.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 2; sesión principal desde un resultado de su búsqueda y agente de nivel 1, por resumen)
+- Cita clave: firma única "MARIAANGELICATORRONTEGUI", "Diputada de la Nación"; art. 1: imprimir una moneda de curso legal con la imagen de "MARIA EVA DUARTE DE PERON"; art. 2: hacerlo efectivo "antes del 26 de julio del corriente año" e incluir el sistema braille; sin fecha ni fundamentos en la página.
+- Usada en: serie 39
+
+### F-1500
+- Título: Cámara de Diputados, expediente 0072-S-02 (comunicación del Senado del 01/08/2002) y boletín de trámite del 18/09/2002 (Setiembre18_02.pdf, constancia negativa)
+- Autor / institución: Honorable Cámara de Diputados de la Nación / Senado de la Nación
+- URL: https://www4.hcdn.gov.ar/dependencias/dsecretaria/Periodo2002/PDF2002/TP2002/0072-S-02.pdf ; https://www4.hcdn.gov.ar/dependencias/dsecretaria/Periodo2002/PDF2002/BAT2002/Setiembre18_02.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, investigación 2; agentes de nivel 1 y de la ronda 2, por resumen)
+- Cita clave: proyecto sancionado por el Senado; BCRA y Casa de Moneda deben "imprimir una moneda" con la imagen de "la señora María Eva Duarte de Perón"; dos artículos; sin autores visibles. El boletín del 18/09/2002 es un listado de giros a comisión, sin mención de la moneda.
+- Usada en: serie 39
+
+### F-1501
+- Título: "A falta de billetes, circulan monedas de 2 pesos con el rostro de Evita" (17/06/2004)
+- Autor / institución: Notife (redacción), Santa Fe
+- URL: https://www.notife.com/a-falta-de-billetes-circulan-monedas-de-2-pesos-con-el-rostro-de-evita
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 2, por resumen sin texto literal)
+- Cita clave (paráfrasis): por escasez de billetes de $2 los bancos de Santa Fe pusieron en circulación las monedas de Evita; según el gerente local del Banco Nación se agotaron en pocos días; el BCRA vendía también las de oro y plata.
+- Usada en: serie 39
+
+### F-1502
+- Título: "La moneda homenaje a Borges que salió hace 20 años y ahora se vende por más de 100.000" (15/12/2023, modificada 13/09/2025)
+- Autor / institución: El Cronista (Equipo Audiencias Argentina)
+- URL: https://www.cronista.com/informacion-gral/la-moneda-homenaje-a-borges-que-salio-hace-20-anos-y-ahora-se-vende-por-mas-100000
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (divulgación; débil)
+- Consultada: 2026-12-30 (serie 39, investigación 2; agentes de niveles 2 y 4, por resumen)
+- Cita clave: la plata "nunca estuvo en circulación"; los coleccionistas "la ven con muchísimo interés"; precio tomado de Ucoin; error: habla de "una moneda de 1 peso" en tres metales.
+- Usada en: serie 39
+
+### F-1503
+- Título: "Esta es la moneda de 2 pesos que podría elevar su valor hasta a 300 mil: cómo identificarla" (04/07/2023)
+- Autor / institución: Los Andes (redacción)
+- URL: https://www.losandes.com.ar/por-las-redes/esta-es-la-moneda-de-2-pesos-que-podria-elevar-su-valor-hasta-a-300-mil-como-identificarla/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (divulgación; precio pedido)
+- Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: aviso de Mercado Libre "MONEDA MARÍA EVA DUARTE DE PERÓN EDICIÓN LIMITADA ORIGINAL", ≈ $285.000; sin errores ni variantes.
+- Usada en: serie 39
+
+### F-1504
+- Título: "Moneda Peso Convertible" (en_peso_convertible2.htm)
+- Autor / institución: billetesargentinos.com.ar (Marcelo Calniquer Cayani, según metadatos)
+- URL: https://www.billetesargentinos.com.ar/monedas/en_peso_convertible2.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: cantos: 50 c Güemes y San Martín, $2 Borges y Eva Perón "reeds"; $1 Urquiza liso; 50 c "75 % latón / 25 % níquel" (error frente a las fuentes oficiales). Sin distinguir presentaciones.
+- Usada en: serie 39
+
+### F-1505
+- Título: "Nuevo peso argentino" (página personal, geocities.ws/bitusargentina)
+- Autor / institución: sin autor ni fecha visibles
+- URL: https://www.geocities.ws/bitusargentina/nuevo_peso_argentino.htm
+- Archivo (Internet Archive): no corresponde
+- Nivel: 4
+- Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 4, por resumen)
+- Cita clave: lista Eva Perón en 2004 y el "5 Pesos (Oro)" de San Martín en 1999 (error).
+- Usada en: serie 39
+
+### F-1506
+- Título: Pistas de catálogo de la investigación 2 de la serie 39 (no fuente): Numisquare, fichas "plain edge" y "reeded edge" del 50 c Güemes 2000 y del $1 Urquiza 2001; coin-identifier.com (Güemes, dos cantos)
+- Autor / institución: Numisquare, coin-identifier.com (catálogos comunitarios)
+- URL: https://www.numisquare.com/50-centavos-general-guemes-plain-edge-2000-8461026200.html ; https://www.numisquare.com/50-centavos-general-guemes-reeded-edge-2000-6143518130.html ; https://www.numisquare.com/1-peso-general-urquiza-reeded-edge-2001-5595726980.html ; https://www.numisquare.com/1-peso-general-urquiza-plain-edge-2001-1588948010.html
+- Archivo (Internet Archive): no corresponde
+- Nivel: 4 (pista)
+- Consultada: 2026-12-30 (serie 39, investigación 2; agentes de niveles 3 y 4, solo títulos de resultados, sin abrir)
+- Cita clave: títulos citados.
+- Usada en: serie 39 (pistas)
