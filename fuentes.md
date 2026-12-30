@@ -81,6 +81,7 @@ Formato de cada entrada:
 - Nota 2026-12-22 (serie 26, investigación 2; agente de la ronda 2, por resumen): entre 1980 y 1992 marca 1985 (austral, Decreto 1096/85) y 1992 (Decreto 2128/91); no trata la acuñación, máquinas ni cospeles de las monedas de austral (constancia). El lector citó "Se estableció una paridad de un peso ($1) equivalente a mil australes", contra los 10.000 del Decreto 2128 (a confirmar: error de la página o de la lectura). Usada también en serie 26.
 - Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2, por resumen): 1994: "Se compran dos acuñadoras SCHULER MRH 150", de 750 monedas por minuto cada una; 1992: el peso por el Decreto 2128/91 (la equivalencia salió mal transcripta, "mil australes (A 10.000)"); de 1992 a 2012 no menciona cecas extranjeras, cospeles ni monedas de acero. Usada también en serie 30.
 - Revisión 2026-12-29 (serie 38, investigación 1; agente de nivel 2, por resumen): Mario Baiardi entre los maestros técnicos y artistas europeos contratados en 1946; en 1950 diseñó la moneda conmemorativa de San Martín anciano; en 1994 la Casa compró dos acuñadoras Schuler MRH 150, de 750 monedas por minuto cada una; la línea salta de 1994 a 2003. Usada también en serie 38.
+- Nota 2026-12-30 (serie 38, revisión; agente de nivel 2, por resumen): 1946, "Mario Baiardi, Pietro Nicastro", Volumnio Cerichelli y Renato Garrasi entre los maestros más destacados; 1950, la primera moneda conmemorativa confeccionada por Baiardi (San Martín anciano); 1994, dos acuñadoras Schuler MRH 150 de 750 monedas por minuto (no dice para qué piezas); sin entradas de 1995 a 1999.
 
 ### F-0005
 - Título: Supuestos ensayos argentinos de 1880
@@ -2581,6 +2582,7 @@ Formato de cada entrada:
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de nivel 2, tramo 300.000–500.000, por resumen): sin otras piezas de 50 c; el tramo trata de la Ley 18.188 y de un 1 peso de 1975; el valor facial de la ficha 3 (prueba de 1995) sigue sin transcribir.
 - Revisión 2026-12-26 (serie 33, investigación 1; agente de nivel 3, primeros 100.000 caracteres, por resumen): ítem 1, ensayo proof en oro de la South African Mint, 12 g, 23 mm, anverso con armas y 1813, reverso "UN PESO 1995", "Obsequio" al museo, ensayo de la línea peso convertible; sin ensayos bimetálicos de $1 en ese tramo. Usada en: serie 33.
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (ensayo bimetálico de $1 1996 UNICEF, entradas 57–60; muestra de 50 c 1996 UNICEF, fichas 59–60, descrita como de cuproníquel).
+- Nota 2026-12-30 (serie 38, revisión; dos agentes, tramos 0–100.000, 100.000–200.000 y 170.000–500.000, por resumen): fichas 57 y 58 (58 duplicada): ensayo $1 UNICEF 1996, S.E. Casa de Moneda, "Bimetálica", 6,4 g, 23 mm, canto estriado recto; fichas 59 y 60: muestra de 50 c UNICEF 1996, "Cuproníquel", 5,8 g, 25,2 mm, canto estriado recto (una lectura describió la 59 como "moneda de 1 peso"); alta 01/01/1997; mencionan 5.000 estuches numerados; sin autor. Sin fichas del voto femenino ni del Mercosur en lo leído; la extracción se corta a los 500.000 caracteres.
 
 ### F-0232
 - Título: Las monedas de 50 centavos de 1941: un experimento de circulación monetaria (julio de 2019)
@@ -5321,6 +5323,7 @@ Formato de cada entrada:
 - Revisión 2026-12-29 (serie 37, revisión; abierta por la sesión principal desde su propia búsqueda, tramos 0–248.703, por resumen): versión 18a, "A" 8530, vigencia 23/12/2026; las páginas de 7.2 y 7.4 son de la versión 2a, "A" 7572, vigencia 06/08/2022. 7.2: emisión 21.11.94; níquel 1.000.000 + 1.500 proof, plata 900 5.000 + 1.500, oro 900 5.000 + 1.000; canto ranurado; Royal Mint, Inglaterra. 7.4: emisión 3.6.96; oro $5 8,064 g, 22 mm, 250; plata $1 25 g, 37 mm, 500; proof, canto ranurado; diseño Carlos Pedro Rodríguez Dufour (BCRA); Royal Mint. Sin precios, existencias ni nota de curso legal en el resumen. Normas de origen: "7.2. A 2267 Según Com. A 7572"; "7.4. A 2445 Según Com. A 7572"; lista de comunicaciones: "A" 2267 "Emisión de monedas conmemorativas de la Convención Constituyente", "A" 2445 "Emisión de las Monedas Conmemorativas del 50° Aniversario…". Usada también en serie 37.
 - Verificación 2026-12-29 (serie 37, revisión; auditor, tramos 100.000–248.703, por resumen): el $5 de plata de 7.2 figura con 25,0 g; coinciden fechas, tiradas, diámetros, Royal Mint, diseñador de la ONU, pie "2a / A 7572 / 06/08/2022" y normas de origen.
 - Revisión 2026-12-29 (serie 38, investigación 1; agente de nivel 1, caracteres 100.000–200.000 de 248.703, por resumen): 7.5 UNICEF (13/05/1997, 1.000.000 por valor), 7.6 Ley 13.010 ($1 20/10/1997, 1.000.000; $0,50 30/12/1997, 2.000.000) y 7.8 Mercosur (24/07/1998; $1 496.715, $0,50 1.000.000); en el fragmento no aparecen "agotadas" ni normas de origen. Usada también en serie 38.
+- Nota 2026-12-30 (serie 38, revisión; sesión principal, desde el carácter 200.000, por resumen): tabla de origen "7.5. A 2539 Según Com. A 7572."; "7.6. A 2608 Según Com. A 2644."; "7.7. A 2656 Según Com. A 7572."; "7.8. A 2739 Según Com. C 20087.", con las demás columnas en blanco.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -8226,6 +8229,7 @@ Formato de cada entrada:
 - Nota del auditor 2026-12-19 (serie 23; tramo 0–100.000, por resumen): la frase es "Estos valores cesaron su circulación el 2/1/1984", nota puesta después de la fila de las de 20, 50 y 100 pesos (no nombra la plata); el texto compilado muestra tachados los precios de 2001 ($4,5–6,5 la plata suelta, $50 y $40 los estuches, $1 la bolsita).
 - Revisión 2026-12-23 (serie 28, investigación 1; agente de nivel 1, caracteres 0–127.611, por resumen sin citas): punto 1.3.1, $ 0,01 en Cu/Al (dorada) o Cu/Sn/Zn (rojiza), 1,77 o 2,00 g, 16,20 mm, canto liso o estriado; acuñación original octogonal de canto liso; anverso con laurel y "En Unión y Libertad". Sin mención de retiro del 1 centavo en el tramo 100.000–127.611.
 - Nota 2026-12-24 (serie 30, investigación 1; agente de nivel 2, por resumen, caracteres 0–100.000): "el Sol Patrio de 32 rayos para $ 0,05" / "el Escudo Nacional para $ 0,10"; $0,10 en Cu/Al 92/8 (2,25 g, 18,20 mm) y acero electrodepositado con latón (2,20 g), estriado y liso (tabla desordenada). Usada también en serie 30.
+- Nota 2026-12-30 (serie 38, revisión; agente de nivel 1, por resumen): 7.5, 7.6 y 7.8 coinciden con los textos ordenados: estuches a $7 en UNICEF y Ley 13.010; Mercosur sin estuche ni precio, $1 496.715 y 50 c 1.000.000; no dicen "agotadas".
 
 ### F-0765
 - Título: Numisquare, fichas "1 peso" (1974–1976), "10 pesos 1976 1978" y "10 pesos Admiral G. Brown 1977"
@@ -8472,6 +8476,7 @@ Formato de cada entrada:
 
 - Revisión 2026-12-29 (serie 37, investigación 1; abierta por la sesión principal desde su propia búsqueda, caracteres 0–200.000 de 242.876, por resumen): el índice de la sección 7 trae "7.2. Convención Constituyente de 1994, reformadora de la Constitución Nacional" y "7.4. 50° Aniversario de la Organización de las Naciones Unidas"; páginas de esos apartados con pie "Versión 1a, Comunicación 'A' 3208, vigencia 02/01/2001". 7.2: emisión del 21/11/1994, Royal Mint (Inglaterra), canto estriado; $2 y $5 níquel puro 1.000.000 de circulación y 1.500 proof cada una; $2 y $5 plata Ag 900/Cu 100, 5.000 y 1.500; las de níquel y plata "Agotadas"; $25 y $50 oro Au 900/Cu 100, 5.000 y 1.000, sin la nota de agotadas; precios al público $60 y $120 por las de oro sueltas y $225 por el estuche con las dos; pesos de 4,032 a 25 g. 7.4: emisión del 3/6/1996, Royal Mint, calidad proof, canto estriado; $5 oro 8,064 g, 22 mm, 250 piezas; $1 plata 25 g, 37 mm, 500 piezas; existencias agotadas; sin precios. Sin curso legal ni tabla de normas de origen en el tramo leído. Usada también en serie 37.
 - Revisión 2026-12-29 (serie 38, investigación 1; agente de la ronda 2, offsets 100.000 y 200.000, por resumen con citas breves): apartados 7.5 UNICEF (1.000.000 de cada valor; estuche $7), 7.6 Ley 13.010 ($1 1.000.000, $0,50 2.000.000), 7.7 III Serie Iberoamericana 1998 (plata proof $25, "Danzas y trajes típicos", 5.000 mercado local y 6.000 internacional; serie 43) y 7.8 Mercosur ($1 496.715, $0,50 1.000.000, Presidencia Pro Tempore argentina); normas de origen: 7.5 "A" 2539; 7.6 "A" 2608 "Según Com. 'A' 2644."; 7.7 "A" 2656; 7.8 "A" 2739 "Según Com. 'C' 20087." Usada también en serie 38.
+- Nota 2026-12-30 (serie 38, revisión; agente de la ronda 2, desde el carácter 200.000, por resumen): tabla de origen con columnas Sección, Punto, Párrafo, Com., Capítulo, Punto, Párrafo y Observaciones: "7.5. “A” 2539"; "7.6. “A” 2608 Según Com. “A” 2644."; "7.8. “A” 2739 Según Com. “C” 20087." (sin punto de la norma de origen visible); lista de comunicaciones: "“C” 20087: Emisión de monedas alusivas al MERCOSUR."; título de 7.6 "Ley N° 13.010 que instituyó el voto femenino obligatorio".
 
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
@@ -9644,6 +9649,8 @@ Formato de cada entrada:
 
 - Nota 2026-12-29 (serie 37, investigación 1; agente de nivel 2, a3208.pdf, por resumen): la "A" 3208 (texto ordenado vigente desde el 02/01/2001) trae las mismas cifras de 7.2 y 7.4 que F-0787 (níquel 1.000.000 + 1.500, plata 5.000 + 1.500, oro 5.000 + 1.000; ONU 500 de plata y 250 de oro, proof), Royal Mint, canto "ranurado", níquel y plata agotadas; precios del oro $60, $120 y $225. Usada también en serie 37.
 - Verificación del auditor 2026-12-29 (serie 37, a3208.pdf, por resumen): fila del $5 de plata con 25,0 g; el par de oro de 1994 en estuche con cápsulas de acrílico a $225; tiradas y precios $60 y $120 coinciden.
+- Nota 2026-12-30 (serie 38, revisión; agente de nivel 1, a3208.pdf, por resumen): 7.8 Mercosur "496.715 monedas de $ 1 y 1.000.000 de $ 0,50"; tabla de origen: 7.8.1 "A" 2739 puntos 1° a 5°, 7.8.2 "A" 2739 punto 6° y "C" 20087 punto 1° (paráfrasis del lector); 7.8.3 "Comercialización" en el índice, sin texto; 7.5 UNICEF y 7.6 Ley 13.010: estuches a $7, 5.000 estuches, descuentos por compras de 50 a 249 y de 250 o más; 7.6 "1.000.000 para $ 1 y 2.000.000 para $ 0,50"; ninguna dice "agotadas". La ronda 2 no logró que a3208.pdf apareciera en sus búsquedas.
+
 ### F-0900
 - Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
 - Autor / institución: Numista (catálogo colaborativo; solo pista)
@@ -10046,6 +10053,7 @@ Formato de cada entrada:
 - Cita clave: punto 1.3.1, $0,05 solo en "Cu:92 Al:8" dorada 2,02 g y "Cu:75 Ni:25" plateada 2,25 g; nota (2) "en circulación desde 17.6.94"; pie de la tabla "A" 3208, vigencia 02/01/01. Sin "acero" ni "latón" en lo leído.
 - Nota (serie 30, investigación 2, 2026-12-24; agente de nivel 1, por resumen, primeros 100.000 de 156.297 caracteres): texto ordenado al 01/02/2008; "0,10 Cu:92 Al:8 Dorada 2,25 18,20 1,4"; 5 y 10 c "de forma circular con canto acanalado"; sin acero en la tabla; notas "(1) 1.9.94; (2) 17.6.94; (3) 1.9.94".
 - Usada en: serie 29, serie 30
+- Nota 2026-12-30 (serie 38, revisión; agente de nivel 1, caracteres 0–100.000 de 156.303, por resumen): 7.5, 7.6 y 7.8 con las mismas cifras ($1 Mercosur 496.715, 50 c 1.000.000); estuches de UNICEF y de la Ley 13.010: "Su precio de venta es de $ 7. Cantidad de estuches: 5.000."
 
 ### F-0936
 - Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_10-12-06 (última comunicación incorporada "A" 5130)
@@ -13572,6 +13580,7 @@ Formato de cada entrada:
 - Cita clave: emisión 13/05/1997; anverso común con una niña jugando con una muñeca de trapo, "REPUBLICA ARGENTINA" y "EN UNION Y LIBERTAD"; reverso con el isotipo de UNICEF, cinco rostros de niños (uno por lustro), "UNICEF CINCUENTA AÑOS CON LOS NIÑOS", 1946-1996; 1.000.000 de cada valor: 995.000 para canje y 5.000 en "estuches de cartulina numerados" del 1 al 5000 con las dos piezas y una reseña; S.E. Casa de Moneda; calidad circulación; eje vertical (reverso medalla); $1 de 6,35 g, 23 mm, núcleo de 17 mm. No nombra autor.
 - Usada en: serie 38
 - Nota del auditor (2026-12-29, serie 38, lectura propia desde un resultado de búsqueda, por resumen): 50 c Cu 92 Al 8, 5,80 g, 25,2 mm; $1 anillo Cu 75 Ni 25 y núcleo Cu 92 Al 6 Ni 2; en el 50 c, "1946" y "1996" junto al isotipo y "1996" en el exergo; en el $1, "1946-1996"; tiradas, fecha, eje vertical y ausencia de autor, coincidentes.
+- Nota 2026-12-30 (serie 38, revisión; agente de la ronda 2, versión en inglés, por resumen): emisión 13/05/1997; 1.000.000 de cada valor (995.000 + 5.000 en estuche numerado 1–5.000); eje vertical en ambas; 50 c Cu92/Al8, 5,80 g, 25,2 mm; $1 anillo Cu75/Ni25, núcleo Cu92/Al6/Ni2, 6,35 g, 23 mm, núcleo 17 mm; no nombra diseñador ni canto. Coincide con la versión en español.
 
 ### F-1455
 - Título: "50° Aniversario Ley N° 13.010" (ficha de las monedas de $1 y $0,50 del voto femenino); versión en inglés "50th Anniversary of Law 13,010"
@@ -13583,6 +13592,7 @@ Formato de cada entrada:
 - Cita clave: $1 emitido el 20/10/1997, 1.000.000 (995.000 para canje y 5.000 en estuches); $0,50 emitido el 30/12/1997, 2.000.000 (1.995.000 y 5.000); anverso con el rostro de Eva Perón sobre un grabado del "maestro Mario Baiardi del año 1952", "REPUBLICA ARGENTINA" y "MARIA EVA DUARTE de PERON"; reverso "CINCUENTENARIO LEY N° 13.010", "VOTO FEMENINO OBLIGATORIO", 1947 y 1997, laurel; S.E. Casa de Moneda; Ley 13.010 promulgada el 23/09/1947; estuche de cartulina numerado con las dos piezas y una reseña histórica. Según el agente de la ronda 2, no nombra a Rodríguez Dufour ni a Nicastro.
 - Usada en: serie 38
 - Nota del auditor (2026-12-29, serie 38, lectura propia desde un resultado de búsqueda, por resumen): composición, peso y diámetro de los dos valores (50 c Cu 92 Al 8, 5,80 g, 25,2 mm; $1 bimetálico 6,35 g, 23 mm); eje vertical del 50 c (el del $1 no figura); tiradas y fechas coincidentes.
+- Nota 2026-12-30 (serie 38, revisión; agente de la ronda 2, versión en inglés https://www.bcra.gob.ar/en/50th-anniversary-coin-law-no-13010/, por resumen): grabado original de Mario Baiardi (1952); $1 20/10/1997, 1.000.000 (995.000 + 5.000); 50 c 30/12/1997, 2.000.000 (1.995.000 + 5.000); 5.000 estuches; eje vertical para el 50 c, no indicado para el $1; sin canto. Coincide con la versión en español.
 
 ### F-1456
 - Título: Ficha de las monedas del Mercosur de 1998 (el título de la página dice por error "Moneda Conmemorativa 40 años de Democracia")
@@ -13594,6 +13604,7 @@ Formato de cada entrada:
 - Cita clave: emitidas el 24/07/1998 por la Presidencia Pro Tempore argentina; $1: 496.715 (493.215 sueltas y 3.500 en estuches numerados del 1 al 3.500); $0,50: 1.000.000 (996.500 para canje y 3.500 en estuches); anverso común con el isologotipo del Mercosur, "REPUBLICA ARGENTINA" y "DEMOCRACIA: PAZ : INTEGRACION"; reversos con el valor, "EN UNION Y LIBERTAD" y 1998; S.E. Casa de Moneda. No nombra autor ni norma.
 - Usada en: serie 38
 - Nota del auditor (2026-12-29, serie 38, lectura propia desde un resultado de búsqueda, por resumen): 24/07/1998; $1 496.715 (493.215 + 3.500); 50 c 1.000.000 (996.500 + 3.500); leyendas; no nombra autor; la lectura no devolvió eje ni medidas.
+- Nota 2026-12-30 (serie 38, revisión; agente de la ronda 2, versión en inglés https://www.bcra.gob.ar/en/mercosur/, por resumen): 24/07/1998; 50 c 1.000.000 (996.500 + 3.500); $1 496.715 (493.215 + 3.500); estuches 1–3.500; no nombra diseñador, canto ni eje; el título del resultado de búsqueda también dice "Moneda Conmemorativa 40 años de Democracia".
 
 ### F-1457
 - Título: Comunicación "A" 2608 del BCRA (20/10/1997): moneda de $1 del cincuentenario de la Ley 13.010
@@ -13635,6 +13646,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; sesión principal desde un resultado de su propia búsqueda, por resumen; también un agente de nivel 2)
 - Cita clave: sancionada el 20/08/1997; Boletín Oficial n.º 28.733 del 18/09/1997, p. 3; art. 1.º: el BCRA y la Casa de Moneda dispondrán la "impresión" de una moneda de curso legal con la imagen de María Eva Duarte de Perón (23/9/47 – 23/9/97); art. 2.º: reglamentación antes del 23 de septiembre; firman Alberto R. Pierri, Carlos F. Ruckauf, Esther H. Pereyra Arandía de Pérez Pardo y Edgardo Piuzzi. La página no da la fecha de promulgación.
 - Usada en: serie 38
+- Nota 2026-12-30 (serie 38, revisión; dos agentes, por resumen): sanción 20/08/1997, BO 28.733 del 18/09/1997, p. 3; art. 2, reglamentar antes del 23/09/1997; la página sigue sin fecha de promulgación. InfoLEG (servicios.infoleg.gob.ar/…/45815/norma.htm) apareció en una búsqueda de un agente pero no en las de la ronda 2.
 
 ### F-1461
 - Título: CGB Numismatique, fichas "Argentina 1 peso 50e anniversaire du droit de vote des femme 1997" (e-auction 616, fwo_902246; otras: 902200, 902262, 915577, 915581, 1003106)
@@ -13665,6 +13677,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; agente de mercado, solo títulos)
 - Cita clave: números KM 124 y 125 en los títulos.
 - Usada en: serie 38 (referencia cruzada KM)
+- Nota 2026-12-30 (serie 38, revisión; agentes de mercado y de la ronda 2, títulos de resultados y una página): KM# 119 (50 c UNICEF), KM# 120 ($1 UNICEF; ficha "1 Peso 1996", valor de catálogo US$ 1,50–2,50), KM# 121 (50 c voto femenino), KM# 122 ($1 voto femenino). URL: https://coinscatalog.net/argentina/coin-50-centavos-50th-anniversary-of-unicef-km-119-reform-coinage-since1992 ; https://coinscatalog.net/argentina/1-peso-1996 ; https://coinscatalog.net/argentina/coin-50-centavos-50th-anniversary-womens-right-to-vote-km-121-reform-coinage-since1992 ; https://coinscatalog.net/argentina/coin-peso-50th-anniversary-womens-suffrage-law-km-122-reform-coinage-since1992
 
 ### F-1464
 - Título: "Argentina tiene 12 diferentes monedas de 1 peso y estas son las más extrañas" (8/12/2023)
@@ -13735,3 +13748,63 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: habla de "negociaciones para establecer una moneda única para el bloque regional"; no menciona las monedas conmemorativas.
 - Usada en: serie 38 (contexto)
+
+### F-1471
+- Título: Banco Central de la República Argentina, Informe anual 1997 (inf1997.pdf), capítulo VI "Sistema de pagos", 2 "Circulación de billetes y monedas", pp. 59–60
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf1997.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 38, revisión; sesión principal y agente de la ronda 2, tramo 100.000–200.000 de 672.321 caracteres, por resumen)
+- Cita clave: "en octubre y diciembre de 1997 entraron en circulación un millón de monedas de 1 peso y dos millones de monedas de 50 centavos" "en conmemoración del 50° Aniversario de la institución del voto femenino obligatorio". También: casi 30 millones de monedas entregadas a grandes usuarios entre septiembre de 1997 y marzo de 1998 por una transportadora, sin costo; canje en boleterías de subterráneos y trenes hasta el 08/10/1997 (1,4 millones de monedas); cuadro "Billetes y Monedas Incorporados": 964,2 millones de monedas por 425,7 millones de pesos en 1997. En el tramo leído no se menciona UNICEF.
+- Usada en: serie 38
+
+### F-1472
+- Título: Banco Central de la República Argentina, Informe anual 1998 (inf1998.pdf), capítulo VI "Sistema de pagos", 3 "Circulación de billetes y monedas", pp. 104–105
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf1998.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 38, revisión; sesión principal y agente de la ronda 2, tramo 200.000–300.000 de 519.920 caracteres, por resumen; un agente de ronda 1 leyó 0–100.000 sin mención)
+- Cita clave: "durante el año 1998 entraron en circulación las monedas de 1 y 0,50 pesos alusivas a la Presidencia Pro Témpore Argentina", "cuyo lanzamiento se llevó a cabo el día 24.7.98 en Ushuaia durante la Reunión Cumbre del Mercado Común del Sur" (según el lector, con asistencia del presidente de la Nación: paráfrasis). III Serie Iberoamericana "Danzas y trajes típicos Iberoamericanos", lanzada el 21.1.98. "se entregaron 86,7 millones de monedas por un valor total de 56,9 millones de pesos", por tres transportadoras, sin cargo. Sin cantidades de las monedas del Mercosur.
+- Usada en: serie 38 (y dato para la serie 43)
+
+### F-1473
+- Título: Numista, fichas "1 Peso (Mercosur)" (N# 4520), "1 Peso (Unicef)" (N# 8597) y "50 Centavos (UNICEF)" (N# 11420)
+- Autor / institución: Numista (catálogo comunitario; solo pista)
+- URL: https://en.numista.com/catalogue/pieces4520.html ; https://en.numista.com/catalogue/pieces8597.html ; https://en.numista.com/catalogue/pieces11420.html
+- Archivo (Internet Archive): no
+- Nivel: pista (catálogo)
+- Consultada: 2026-12-30 (serie 38, revisión; agente de comunidad, por resumen)
+- Cita clave: $1 Mercosur KM# 125, tirada 496.715, eje medalla, anverso y reverso acreditados a Carlos Pedro Rodríguez Dufour, vinculado con la cumbre de Ushuaia; $1 UNICEF KM# 120 "Previously KM#95", 1.000.000, Rodríguez Dufour, presentación "In Blister"; 50 c UNICEF KM# 119 "Previously KM#94", CJ 5.4, 1.000.000. Sin variantes, errores ni comentarios.
+- Usada en: serie 38 (pista: KM, autoría del Mercosur)
+
+### F-1474
+- Título: Foronum, fichas "1 peso Mercosur" (FO# 1568) y "50 centavos (50 aniversario del Voto Femenino Obligatorio)" (FO# 998)
+- Autor / institución: Foronum (catálogo comunitario; solo pista)
+- URL: https://en.foronum.com/coins-catalog/argentina/n-1568-1-peso-mercosur ; https://en.foronum.com/coins-catalog/argentina/n-998-50-centavos-50-aniversario-del-voto-femenino-obligatorio
+- Archivo (Internet Archive): no
+- Nivel: 4 (comunidad; pista)
+- Consultada: 2026-12-30 (serie 38, revisión; agente de comunidad, por resumen)
+- Cita clave: $1 Mercosur KM# 125, 6,35 g, 23 mm, tirada 496.715, "Rareza: escasa", 76 coleccionistas, UNC 7,64; 50 c Evita KM# 121, 2.000.000, 5,80 g, 25,20 mm, "Rareza: media", 147 coleccionistas, UNC 2,90 (precios calculados 10/2026). Sin variantes ni comentarios.
+- Usada en: serie 38 (percepción de rareza)
+
+### F-1475
+- Título: "Las 24 monedas que no tienen errores pero ya valen $8000: qué tienen de especiales y cómo cotizarlas"
+- Autor / institución: El Cronista (redacción), 04/10/2021
+- URL: https://www.cronista.com/economia-politica/las-24-monedas-que-no-tienen-errores-pero-ya-valen-8000-que-tienen-de-especiales-y-como-cotizarlas
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (divulgación)
+- Consultada: 2026-12-30 (serie 38, revisión; agente de comunidad, por resumen)
+- Cita clave: solo menciona que las de UNICEF y Mercosur salieron en $1 y 50 c; sin datos de escasez, errores ni de las de 1997.
+- Usada en: serie 38 (constancia)
+
+### F-1476
+- Título: BCRA, "El arte de hacer dinero" (ArteHacerDinero.pdf) (constancia)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/ArteHacerDinero.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 38, revisión; agente de la ronda 2, por resumen, sin certeza de haber cubierto el PDF entero)
+- Cita clave: sin menciones de Rodríguez Dufour, Baiardi, Nicastro, UNICEF, voto femenino, Mercosur ni acuñación de bimetálicas.
+- Usada en: serie 38 (constancia)
