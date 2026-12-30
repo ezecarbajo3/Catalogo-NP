@@ -6135,6 +6135,7 @@ Formato de cada entrada:
 - Cita clave: 50 c de 2000, Cu 92 / Al 8, 5,80 g, 25,2 mm, 1.000.000 acuñadas, 17/08/2000; anverso San Martín de frente con "1850" y "2000". No menciona las monedas de 1950. (La página "Piezas destacadas: El Libertador" tampoco trae nada de 1950–1956.)
 - Usada en: serie 15
 - Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada también en serie 39 (50 c San Martín 2000).
+- Revisión 2026-12-30 (serie 39, investigación 1; auditor, fichas en castellano y en inglés, por resumen): las 5.000 en estuche tienen canto liso y las sueltas canto ranurado ("The edge of cased coins is plain, whereas loose coins have a reeded edge"); estuches del 50 c de cartulina, numerados, con una breve biografía; el del oro, de vélvetex; 995.000 + 5.000; oro 1.000; 17/08/2000.
 
 ### F-0566
 - Título: IFINRA — "Monedas no emitidas" (2013)
@@ -8483,6 +8484,7 @@ Formato de cada entrada:
 - Revisión 2026-12-29 (serie 38, investigación 1; agente de la ronda 2, offsets 100.000 y 200.000, por resumen con citas breves): apartados 7.5 UNICEF (1.000.000 de cada valor; estuche $7), 7.6 Ley 13.010 ($1 1.000.000, $0,50 2.000.000), 7.7 III Serie Iberoamericana 1998 (plata proof $25, "Danzas y trajes típicos", 5.000 mercado local y 6.000 internacional; serie 43) y 7.8 Mercosur ($1 496.715, $0,50 1.000.000, Presidencia Pro Tempore argentina); normas de origen: 7.5 "A" 2539; 7.6 "A" 2608 "Según Com. 'A' 2644."; 7.7 "A" 2656; 7.8 "A" 2739 "Según Com. 'C' 20087." Usada también en serie 38.
 - Nota 2026-12-30 (serie 38, revisión; agente de la ronda 2, desde el carácter 200.000, por resumen): tabla de origen con columnas Sección, Punto, Párrafo, Com., Capítulo, Punto, Párrafo y Observaciones: "7.5. “A” 2539"; "7.6. “A” 2608 Según Com. “A” 2644."; "7.8. “A” 2739 Según Com. “C” 20087." (sin punto de la norma de origen visible); lista de comunicaciones: "“C” 20087: Emisión de monedas alusivas al MERCOSUR."; título de 7.6 "Ley N° 13.010 que instituyó el voto femenino obligatorio".
 - Revisión 2026-12-30 (serie 39, investigación 1; agente de la ronda 2, tramos desde 0 y desde 200.000, por resumen): apartados 7.9 Borges ('A' 2974), 7.10 Güemes ('A' 3125), 7.11 San Martín ('A' 3151), 7.12 IV Serie Iberoamericana 'El hombre y su caballo' ('A' 3186, 29/11/2000, $25 plata, 5.000 para el país), 7.13 Comodoro Rivadavia ('A' 3248), 7.14 Urquiza oro ('A' 3346), 7.15 Urquiza $1 ('A' 3383), 7.16 Mundial ('A' 3383) y 7.17 Eva Perón ('A' 4137): emisión 07/05/04, invoca la Ley 25.657; oro $5 proof 700 en estuche con certificado; plata $1 proof 4.700 en bolsa de pana con certificado; 300 juegos de oro y plata; $2 1.995.000 sueltas de canto ranurado y 5.000 en estuches y blísteres de canto liso; oro y plata con canto ranurado; sin precios. Usada también en serie 39.
+- Revisión 2026-12-30 (serie 39, investigación 1; mismo agente, cifras por apartado según la lectura): 7.9 (24/08/99) oro 2.000, plata 5.000, $2 1.000.000; 7.10 (16/06/00) $0,50 1.695.000 de canto liso + 5.000 ranurados, oro $5 1.000; 7.11 (17/08/00) $0,50 995.000 + 5.000 en estuches, oro $5 1.000; 7.13 (03/04/01) oro $5 750; 7.14 (18/10/01) 1.000; 7.15 (07/12/01) sin total claro, estuches numerados del 1 al 5.000.
 
 ### F-0788
 - Título: Boletín de las XXXIV Jornadas Nacionales de Numismática y Medallística (Concordia, 2014), revj34
@@ -13407,6 +13409,8 @@ Formato de cada entrada:
 - Usada en: serie 37
 
 - Revisión 2026-12-29 (serie 37, revisión; auditor, por resumen): "2 millones de monedas de $ 2 en circulación" y cerca de un millón de $5, según un informe del BCRA del 29/05/2002; coinciden Derman y el autor.
+- Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (supuesto de los dos millones de $2).
+
 ### F-1437
 - Título: "La moneda argentina de $ 2 que los coleccionistas venden a $ 20.000 y puede aumentar su valor" (El Cronista, 29/11/2023, actualizada en 2025)
 - Autor / institución: Equipo Audiencias, El Cronista
@@ -13851,7 +13855,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-30 (serie 39, investigación 1; sesión principal desde un resultado de su propia búsqueda y agente de nivel 1, por resumen)
-- Cita clave (resumen de la sesión principal): $0,50 Cu-Al calidad circulación, 1.695.000 de canto liso y 5.000 de canto ranurado, total 1.700.000; $5 oro 900 "Brilliant Uncirculated", 1.000, canto ranurado; $0,50 sueltas canjeables por su valor facial o en estuche numerado a $5; oro a $150 en estuche con certificado; anverso perfil a la derecha, reverso con el valor, 2000, "17 de junio de 1821" y laurel, eje vertical; diseño Carlos Pedro Rodríguez Dufour (artista plástico del Banco), modelado Moriyasu Kohakura (escultor de la Casa de Moneda), ajustes, grabados y matricería Jorge Nicastro (maestro grabador); firman José M. Avilés e Ismael A. Salvatore; sin mención del curso legal. Solo la lectura del agente trae que es la primera acuñación en oro de la Casa de Moneda en 104 años.
+- Cita clave (resumen de la sesión principal): $0,50 Cu-Al calidad circulación, 1.695.000 de canto liso y 5.000 de canto ranurado, total 1.700.000; $5 oro 900 "Brilliant Uncirculated", 1.000, canto ranurado; $0,50 sueltas canjeables por su valor facial o en estuche numerado a $5; oro a $150 en estuche con certificado; anverso perfil a la derecha, reverso con el valor, 2000, "17 de junio de 1821" y laurel, eje vertical; diseño Carlos Pedro Rodríguez Dufour (artista plástico del Banco), modelado Moriyasu Kohakura (escultor de la Casa de Moneda), ajustes, grabados y matricería Jorge Nicastro (maestro grabador); firman José M. Avilés e Ismael A. Salvatore; sin mención del curso legal; referencia interna "CIRMO 2 - 37" y hoja de actualización "A 3125 - CIRMO - 2", versión 7.ª. Solo la lectura del agente trae que es la primera acuñación en oro de la Casa de Moneda en 104 años.
 - Usada en: serie 39
 
 ### F-1480
@@ -13931,7 +13935,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-30 (serie 39, investigación 1; agente de nivel 2, por resumen)
-- Cita clave (resumen): Aldo Pignanelli iba a llevar a su despacho un escritorio y un baúl usados por Eva Perón, guardados en el museo numismático, con un acto el 26/07/2002; memorando del 04/07/2002 de Jorge R. Villar, subdirector del museo: los muebles "fueron ingresados físicamente por las ventanas". No habla de monedas.
+- Cita clave (resumen): Aldo Pignanelli iba a llevar a su despacho un escritorio y un baúl usados por Eva Perón, guardados en el museo numismático, con un acto el 26/07/2002 ante periodistas e invitados; memorando del 04/07/2002 de Jorge R. Villar, subdirector del museo: los muebles "fueron ingresados físicamente por las ventanas", y pedía firmar recibos. No habla de monedas.
 - Usada en: serie 39
 
 ### F-1488
