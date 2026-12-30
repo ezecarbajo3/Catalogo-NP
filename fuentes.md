@@ -13571,6 +13571,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; agentes de nivel 1, 2 y 3, por resumen)
 - Cita clave: emisión 13/05/1997; anverso común con una niña jugando con una muñeca de trapo, "REPUBLICA ARGENTINA" y "EN UNION Y LIBERTAD"; reverso con el isotipo de UNICEF, cinco rostros de niños (uno por lustro), "UNICEF CINCUENTA AÑOS CON LOS NIÑOS", 1946-1996; 1.000.000 de cada valor: 995.000 para canje y 5.000 en "estuches de cartulina numerados" del 1 al 5000 con las dos piezas y una reseña; S.E. Casa de Moneda; calidad circulación; eje vertical (reverso medalla); $1 de 6,35 g, 23 mm, núcleo de 17 mm. No nombra autor.
 - Usada en: serie 38
+- Nota del auditor (2026-12-29, serie 38, lectura propia desde un resultado de búsqueda, por resumen): 50 c Cu 92 Al 8, 5,80 g, 25,2 mm; $1 anillo Cu 75 Ni 25 y núcleo Cu 92 Al 6 Ni 2; en el 50 c, "1946" y "1996" junto al isotipo y "1996" en el exergo; en el $1, "1946-1996"; tiradas, fecha, eje vertical y ausencia de autor, coincidentes.
 
 ### F-1455
 - Título: "50° Aniversario Ley N° 13.010" (ficha de las monedas de $1 y $0,50 del voto femenino); versión en inglés "50th Anniversary of Law 13,010"
@@ -13581,6 +13582,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; agentes de nivel 1, 2 y 3 y de la ronda 2, por resumen)
 - Cita clave: $1 emitido el 20/10/1997, 1.000.000 (995.000 para canje y 5.000 en estuches); $0,50 emitido el 30/12/1997, 2.000.000 (1.995.000 y 5.000); anverso con el rostro de Eva Perón sobre un grabado del "maestro Mario Baiardi del año 1952", "REPUBLICA ARGENTINA" y "MARIA EVA DUARTE de PERON"; reverso "CINCUENTENARIO LEY N° 13.010", "VOTO FEMENINO OBLIGATORIO", 1947 y 1997, laurel; S.E. Casa de Moneda; Ley 13.010 promulgada el 23/09/1947; estuche de cartulina numerado con las dos piezas y una reseña histórica. Según el agente de la ronda 2, no nombra a Rodríguez Dufour ni a Nicastro.
 - Usada en: serie 38
+- Nota del auditor (2026-12-29, serie 38, lectura propia desde un resultado de búsqueda, por resumen): composición, peso y diámetro de los dos valores (50 c Cu 92 Al 8, 5,80 g, 25,2 mm; $1 bimetálico 6,35 g, 23 mm); eje vertical del 50 c (el del $1 no figura); tiradas y fechas coincidentes.
 
 ### F-1456
 - Título: Ficha de las monedas del Mercosur de 1998 (el título de la página dice por error "Moneda Conmemorativa 40 años de Democracia")
@@ -13591,6 +13593,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; agentes de nivel 1, 2 y 3, por resumen)
 - Cita clave: emitidas el 24/07/1998 por la Presidencia Pro Tempore argentina; $1: 496.715 (493.215 sueltas y 3.500 en estuches numerados del 1 al 3.500); $0,50: 1.000.000 (996.500 para canje y 3.500 en estuches); anverso común con el isologotipo del Mercosur, "REPUBLICA ARGENTINA" y "DEMOCRACIA: PAZ : INTEGRACION"; reversos con el valor, "EN UNION Y LIBERTAD" y 1998; S.E. Casa de Moneda. No nombra autor ni norma.
 - Usada en: serie 38
+- Nota del auditor (2026-12-29, serie 38, lectura propia desde un resultado de búsqueda, por resumen): 24/07/1998; $1 496.715 (493.215 + 3.500); 50 c 1.000.000 (996.500 + 3.500); leyendas; no nombra autor; la lectura no devolvió eje ni medidas.
 
 ### F-1457
 - Título: Comunicación "A" 2608 del BCRA (20/10/1997): moneda de $1 del cincuentenario de la Ley 13.010
@@ -13601,6 +13604,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-29 (serie 38, investigación 1; agente de nivel 1, por resumen con citas)
 - Cita clave: Boletín Oficial n.º 28.763 del 30/10/1997, p. 28; el Banco "emite en el día de la fecha"; "La cantidad acuñada asciende a 1 millón de monedas"; reverso de Carlos Pedro Rodríguez Dufour; anverso sobre un grabado de Mario Baiardi (1952); intervino el grabador Jorge Nicastro; S.E. Casa de Moneda; anillo Cu 75 Ni 25, núcleo Cu 92 "A16" Ni 2, 23 mm, núcleo 17 mm, 6,35 g, espesor 2,2 mm, canto ranurado. Sin firmantes en la página.
 - Usada en: serie 38
+- Nota del auditor (2026-12-29, serie 38, lectura propia desde un resultado de búsqueda, por resumen): la "A" 2608 corresponde a la Circular CIRMO 2-18; fecha, BO, 1 millón, Rodríguez Dufour, Nicastro y Baiardi coincidentes; la página escribe "OBUGATORIO" (errata o lectura automática).
 
 ### F-1458
 - Título: Comunicación "A" 2644 del BCRA (29/12/1997, Circular CIRMO 2-20): moneda de $0,50 del cincuentenario de la Ley 13.010
