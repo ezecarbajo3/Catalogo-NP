@@ -14033,7 +14033,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1 (publicación institucional del emisor)
 - Consultada: 2026-12-30 (serie 39, investigación 2; abierta por la sesión principal desde un resultado de su búsqueda y por un agente de nivel 2, por resumen)
-- Cita clave (resumen): pedido de la Academia Argentina de Letras; Resolución N.º 92 del Directorio, 25/02/1999; primera moneda dedicada a una personalidad de la cultura; diseño de Carlos Pedro Rodríguez Dufour, "dibujante de la Gerencia de Tesoro"; Casa de Moneda de París, ganadora de una licitación internacional; laberinto con reloj de sol, aleph, 4 y 8 horizontal; canto estriado en todas salvo "una pequeña cantidad" de cuproníquel de canto liso "para álbum"; "reverso medalla"; frase "La moneda argentina no se cotiza, pertenece a la literatura fantástica"; "El Zahir" y "A una moneda".
+- Cita clave (resumen): pedido de la Academia Argentina de Letras; Resolución N.º 92 del Directorio, 25/02/1999; primera moneda dedicada a una personalidad de la cultura; diseño de Carlos Pedro Rodríguez Dufour, "dibujante de la Gerencia de Tesoro"; Casa de Moneda de París, ganadora de una licitación internacional; laberinto con reloj de sol, aleph, 4 y 8 horizontal; canto estriado en todas salvo "una pequeña cantidad" de cuproníquel de canto liso para encajar en un álbum de cartulina termosellado (lectura del auditor); "reverso medalla"; frase "La moneda argentina no se cotiza, pertenece a la literatura fantástica"; "El Zahir" (moneda de 20 centavos de 1929 que obsesiona al narrador) y "A una moneda" (el narrador arroja una moneda al Río de la Plata desde un barco). Releída por el auditor (2026-12-30).
 - Usada en: serie 39
 
 ### F-1497
@@ -14043,7 +14043,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 1, por resumen)
-- Cita clave: "Promulgación: de hecho, el 15 de octubre de 2002"; art. 1: BCRA y Casa de Moneda "dispongan lo necesario para acuñar esa moneda" (paráfrasis del lector); sin denominaciones, cantidades ni plazo en lo leído; BO no visto.
+- Cita clave: "Promulgación: de hecho, el 15 de octubre de 2002"; art. 1: BCRA y Casa de Moneda dispongan lo necesario para acuñar esa moneda (paráfrasis del lector); sin denominaciones, cantidades ni plazo en lo leído; BO no visto. Releída por el auditor (2026-12-30): fechas confirmadas; firman Eduardo O. Camaño, Marcelo E. López Arias, Eduardo D. Rollano y Juan J. Canals.
 - Usada en: serie 39
 
 ### F-1498
@@ -14053,7 +14053,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 1, dos lecturas por resumen; un agente de la ronda 2 no la encontró en búsquedas)
-- Cita clave: emisión en virtud de la Ley 25.657; firman Julio C. Pando (Subgerente de Emisión) y Eduardo S. Alvarez (Gerente de Tesoro); anverso "basado en un diseño de Renato Garrasi", reverso de Rodríguez Dufour; oro proof $385 (estuche tipo pana y certificado), plata proof $55 (bolsa de pana), juego $430; $2 "Sueltas, para canje" y un renglón de $7 con estuches de cartulina y blísteres (tabla desordenada); oro 22 mm, 8,064 g, ranurado; plata 37 mm, 25 g, ranurado; cuproníquel 30 mm, 10,4 g, canto liso; 1.995.000 junto al cuproníquel; exhibición en San Martín 216 y venta en Reconquista 266.
+- Cita clave: emisión en virtud de la Ley 25.657; firman Julio C. Pando (Subgerente de Emisión) y Eduardo S. Alvarez (Gerente de Tesoro); anverso "basado en un diseño de Renato Garrasi", reverso de Rodríguez Dufour; oro proof $385 (estuche tipo pana y certificado), plata proof $55 (bolsa de pana), juego $430; $2 "Sueltas, para canje" y un renglón de $7 con estuches de cartulina y blísteres (tabla desordenada); oro 22 mm, 8,064 g, ranurado; plata 37 mm, 25 g, ranurado; cuproníquel 30 mm, 10,4 g, canto liso; 1.995.000 junto al cuproníquel; exhibición en el Museo Numismático "José Evaristo Uriburu" (San Martín 216) y venta en el Stand Numismático (Reconquista 266), de 10 a 15 h; leyendas del anverso "MARÍA EVA DUARTE DE PERÓN" y "REPUBLICA ARGENTINA" (todo según el resumen del lector).
 - Usada en: serie 39
 
 ### F-1499
@@ -14063,7 +14063,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-30 (serie 39, investigación 2; sesión principal desde un resultado de su búsqueda y agente de nivel 1, por resumen)
-- Cita clave: firma única "MARIAANGELICATORRONTEGUI", "Diputada de la Nación"; art. 1: imprimir una moneda de curso legal con la imagen de "MARIA EVA DUARTE DE PERON"; art. 2: hacerlo efectivo "antes del 26 de julio del corriente año" e incluir el sistema braille; sin fecha ni fundamentos en la página.
+- Cita clave: firma única "MARIAANGELICATORRONTEGUI", "Diputada de la Nación"; art. 1: BCRA y Casa de Moneda "dispondrán lo necesario" para la impresión de una moneda de curso legal con la imagen de "MARIA EVA DUARTE DE PERON"; art. 2: el PE reglamentará "antes del 26 de julio del corriente año" e incluirá el sistema braille; art. 3, de forma; sin fecha ni fundamentos en la página. Releído por el auditor (2026-12-30).
 - Usada en: serie 39
 
 ### F-1500
@@ -14073,7 +14073,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-30 (serie 39, investigación 2; agentes de nivel 1 y de la ronda 2, por resumen)
-- Cita clave: proyecto sancionado por el Senado; BCRA y Casa de Moneda deben "imprimir una moneda" con la imagen de "la señora María Eva Duarte de Perón"; dos artículos; sin autores visibles. El boletín del 18/09/2002 es un listado de giros a comisión, sin mención de la moneda.
+- Cita clave: proyecto sancionado por el Senado; BCRA y Casa de Moneda "dispondrán lo necesario para la impresión de una moneda" con la imagen de "la señora María Eva Duarte de Perón" (releído por el auditor, 2026-12-30); dos artículos; sin autores visibles. El boletín del 18/09/2002 es un listado de giros a comisión, sin mención de la moneda.
 - Usada en: serie 39
 
 ### F-1501
@@ -14083,7 +14083,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 2 (prensa)
 - Consultada: 2026-12-30 (serie 39, investigación 2; agente de nivel 2, por resumen sin texto literal)
-- Cita clave (paráfrasis): por escasez de billetes de $2 los bancos de Santa Fe pusieron en circulación las monedas de Evita; según el gerente local del Banco Nación se agotaron en pocos días; el BCRA vendía también las de oro y plata.
+- Cita clave (paráfrasis): por escasez de billetes de $2 los bancos de la ciudad de Santa Fe (Nación, Suquía, Bisel, de Santa Fe, Credicoop) pusieron en circulación las monedas de Evita; según Luis Acevedo, gerente del Banco Nación, recibieron unas 10.000 unos 20 días antes, sin reposición, y se agotaron en pocos días; el BCRA vendía las de oro a $385 y las de plata a $55 en Reconquista 266 (detalles de la relectura del auditor, 2026-12-30).
 - Usada en: serie 39
 
 ### F-1502
