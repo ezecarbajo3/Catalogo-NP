@@ -14482,7 +14482,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 40, investigación 2; agente de nivel 1 y sesión principal, por resumen, copia almacenada del 25/12/2026)
-- Cita clave (paráfrasis del lector): firman María Inés Murray (Subgerente de Control, Diseño y Numismática) y Graciela S. Cachorro (Gerente de Planeamiento y Control de Tesoro), con la tabla desordenada; Res. 183 del 09/08/2007 y 7 del 16/01/2008; $5 oro proof 22 mm, 8,064 g, estriado, 1.500, $1.780, Monnaie de Paris; 500 estuches dobles a $1.970; $1 plata proof 37 mm, 25 g, estriado, 4.500, $230; una fila de 5.000 piezas de canto liso en estuche a $10 (el lector no pudo asignarla a una pieza); $2 cuproníquel 30 mm, 10,4 g, estriado, 1.995.000, canje a valor facial, Casa de Moneda; venta en Reconquista 250 PB, Stand Numismático, 10 a 15, 0-800-333-0770; motivo: el Día de los Derechos Humanos (10 de diciembre) y los 30 años del inicio del último gobierno de facto; no nombra diseñador (en el anexo, Rodríguez Dufour figura en el Año Polar).
+- Cita clave (paráfrasis del lector): firman María Inés Murray (Subgerente de Control, Diseño y Numismática) y Graciela S. Cachorro (Gerente de Planeamiento y Control de Tesoro), con la tabla desordenada; Res. 183 del 09/08/2007 y 7 del 16/01/2008; $5 oro proof 22 mm, 8,064 g, estriado, 1.500, $1.780, Monnaie de Paris; 500 estuches dobles a $1.970; $1 plata proof 37 mm, 25 g, estriado, 4.500, $230; una fila de 5.000 piezas de canto liso en estuche a $10 (el lector no pudo asignarla a una pieza); $2 cuproníquel 30 mm, 10,4 g, estriado, 1.995.000, canje a valor facial, Casa de Moneda; venta en Reconquista 250 PB, Stand Numismático, 10 a 15, 0-800-333-0770; motivo: el Día de los Derechos Humanos (10 de diciembre) y los 30 años del inicio del último gobierno de facto; no nombra diseñador (en el anexo, Rodríguez Dufour figura en el Año Polar). Revisión (2026-12-31, agente de nivel 1): la fila de 5.000 piezas de canto liso en estuche a $10 está entre la de la plata y la del cuproníquel y no nombra el metal; 1.995.000 + 5.000 = 2.000.000.
 - Usada en: serie 40
 
 ### F-1540
@@ -14554,4 +14554,144 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 40, investigación 2; auditor, por resumen)
 - Cita clave (paráfrasis del lector): el Senado sancionó el proyecto el 16/03/2005; la Comisión de Finanzas aconseja sancionarlo (dictamen del 03/05/2005, impreso el 12/05/2005); el extracto del art. 1 dice "impresión de una moneda"; el art. 3 es de forma; no trae número de ley.
+- Usada en: serie 40
+
+### F-1547
+- Título: "Leyes Pres. Néstor Kirchner, bloques y fecha pres. y sanc." (listado de leyes sancionadas 2003–2007)
+- Autor / institución: Honorable Cámara de Diputados de la Nación, Dirección General de Información Parlamentaria
+- URL: https://www2.hcdn.gob.ar/export/hcdn/secparl/dgral_info_parlamentaria/dip/archivos/Leyes_Pres_Nestor_Kirchner_bloques_y_fecha_pres_y_sanc.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 1 y sesión principal, por resumen, copia almacenada; leídos 100.000 de 188.377 caracteres)
+- Cita clave: fila de la Ley 26039: fecha de presentación 17/11/2004; título "ACUÑAR UNA MONEDA CONMEMORATIVA DE LOS 25 AÑOS DE LA GESTA DE MALVINAS, A CUMPLIRSE EN EL AÑO 2007."; sin veto; Cámara de inicio S (Senado); iniciativa de los bloques UCR, Justicialista y Cruzada Renovadora; fecha de sanción definitiva 1/6/2005. El listado no da expediente, promulgación ni publicación en el Boletín Oficial.
+- Usada en: serie 40
+
+### F-1548
+- Título: Orden del Día N.º 2364 (2007), expediente 1.434-D.-2007: "Mes del centenario del descubrimiento del petróleo argentino"
+- Autor / institución: Honorable Cámara de Diputados de la Nación, Comisiones de Energía y Combustibles y de Presupuesto y Hacienda
+- URL: https://www4.hcdn.gob.ar/dependencias/dcomisiones/periodo-125/125-2364.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, revisión; sesión principal, por resumen, copia almacenada)
+- Cita clave: dictamen del 24/05/2007, impreso el 08/06/2007; autores del proyecto: García de Moreno, Ingram, Rojkes de Alperovich, Osuna, De Bernardi, González (N. S.), Genem, López, Artola, Gutiérrez (G. B.) y Rossi; dictamen firmado por 37 diputados encabezados por Rosana A. Bertone. Art. 2: "El Banco Central de la República Argentina y la Casa de Moneda dispondrán la acuñación de una moneda conmemorativa". Los fundamentos no mencionan la moneda.
+- Usada en: serie 40
+
+### F-1549
+- Título: Expediente 1434-D-07: sanción de la Cámara de Diputados comunicada al Senado (Orden del Día 2364)
+- Autor / institución: Honorable Cámara de Diputados de la Nación, Secretaría Parlamentaria
+- URL: https://www4.hcdn.gov.ar/dependencias/dsecretaria/Periodo2007/PDF2007/SANCIONES/1434-D-2007.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, revisión; sesión principal, por resumen, copia almacenada)
+- Cita clave: remite en revisión al Senado el proyecto que declara diciembre de 2007 "Mes del centenario del descubrimiento del Petróleo Argentino"; art. 2: el BCRA y la Casa de Moneda "dispondrán la acuñación de una moneda conmemorativa"; sin número de ley, fecha ni firmas en la copia leída.
+- Usada en: serie 40
+
+### F-1550
+- Título: BCRA, Informe al Honorable Congreso de la Nación, año 2009 (inf2009.pdf), apartado VI.2, p. 54
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2009.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, revisión; agente de la segunda ronda, por resumen, tramo 200.000–300.000 de 443.453 caracteres)
+- Cita clave: la emisión de Derechos Humanos del 10/12/2009 está "compuesta por piezas de níquel, oro y plata"; con la del Centenario del Petróleo del 14/12/2009 "se completó el lanzamiento inicial de monedas conmemorativas de circulación", con ejemplares en "calidad proof". Sin cecas, cantidades, precios ni ventas en el tramo leído.
+- Usada en: serie 40
+
+### F-1551
+- Título: BCRA, Informe al Honorable Congreso de la Nación, año 2010 (inf2010.pdf), apartado VI.2, pp. 65–66
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2010.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, revisión; agentes de nivel 1 y de la segunda ronda, por resumen, tramos 0–100.000 y 200.000–300.000 de 524.356 caracteres)
+- Cita clave: el apartado numismático trata solo las emisiones de 2010 (75° aniversario del BCRA, Bicentenario, Mundial de Sudáfrica, serie Iberoamericana); nada de las emisiones de diciembre de 2009 en lo leído.
+- Usada en: serie 40
+
+### F-1552
+- Título: Orden del Día N.º 2721 (2007), expediente 2416-D-2007: proyecto de declaración sobre la falta de monedas en Chubut
+- Autor / institución: Honorable Cámara de Diputados de la Nación, Comisión de Finanzas
+- URL: https://www4.hcdn.gob.ar/dependencias/dcomisiones/periodo-125/125-2721.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, revisión; agente de la segunda ronda, por resumen)
+- Cita clave: dictamen del 07/08/2007, impreso el 23/08/2007; proyecto de declaración de N. S. González, R. E. Ingram y E. García de Moreno sobre la falta de monedas en Chubut. No trata de la moneda del petróleo.
+- Usada en: serie 40
+
+### F-1553
+- Título: "El arte de hacer dinero" (Museo del BCRA, octubre de 2006)
+- Autor / institución: N. J. Dergam Dylon y D. A. Rey, Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/ArteHacerDinero.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 2, por resumen; cita literal a cotejar)
+- Cita clave: nota 4 (pp. 26–27): para las monedas proof el BCRA recurrió a casas de moneda extranjeras, "como las de Reino Unido de Gran Bretaña, España, Francia y México"; un epígrafe muestra la plata de 2005 del 70° aniversario, sin ceca.
+- Usada en: serie 40
+
+### F-1554
+- Título: CGB, "Argentine 5 pesos proof Année polaire internationale 2007 SPL" (ref. fwo_541274)
+- Autor / institución: CGB Numismatique (París)
+- URL: https://www.cgbfr.com/argentine-5-pesos-proof-annee-polaire-internationale-2007-spl,fwo_541274,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 3, por resumen, copia almacenada)
+- Cita clave: "Item sold on our e-shop (2021)": vendido a 65,00 € en la tienda en línea en 2021, sin día ni mes; grado SPL en la dirección, sin certificar; ficha: plata 925, 27 g, 40 mm, canto estriado.
+- Usada en: serie 40
+
+### F-1555
+- Título: Coinsberg, "Argentina 1 pesos Defence of Human Rights PR67 PCGS silver coin 2006" (producto 36028)
+- Autor / institución: Coinsberg
+- URL: https://www.coinsberg.com/shop/product/argentina-1-pesos-defence-of-human-rights-pr67-pcgs-silver-coin-2006-36028
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 3, por resumen)
+- Cita clave: precio pedido US$199,01 (tachado US$230,30); certificado por PCGS como PR67 Deep Cameo; sin número de certificado; disponibilidad dudosa; sin fecha.
+- Usada en: serie 40
+
+### F-1556
+- Título: "La moneda de oro 24k homenaje a los héroes de Malvinas que se consigue a buen precio para coleccionar" (El Cronista, 24/11/2023, actualizada en septiembre de 2025)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/la-moneda-de-oro-24k-homenaje-a-los-heroes-de-malvinas-que-se-consigue-a-buen-precio-para-coleccionar
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-31 (serie 40, revisión; agente de la segunda ronda, por resumen)
+- Cita clave: la pieza es el $2 de cuproníquel de 2007 bañado en oro de 24 quilates ("elaborada con cuni"), no la moneda de oro oficial; publicación de Mercado Libre a $15.000, con cápsula, tres unidades: precio pedido.
+- Usada en: serie 40
+
+### F-1557
+- Título: "La moneda homenaje a los héroes de Malvinas por la que los coleccionistas pagan más de $500.000" (El Cronista, 18/12/2023, modificada el 13/09/2025)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/la-moneda-homenaje-a-los-heroes-de-malvinas-por-la-que-los-coleccionistas-pagan-mas-de-500000
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-31 (serie 40, revisión; agente de la segunda ronda, por resumen)
+- Cita clave: trata del $5 de 2007 proof, "solo 1000 unidades"; dice que puede llegar a venderse por $500.000 según conservación, "según distintos sitios especializados", sin nombrar sitios ni ventas concretas; describe bien anverso y reverso; no menciona el metal en lo resumido.
+- Usada en: serie 40
+
+### F-1558
+- Título: "Folios Numismáticos", boletín electrónico, N.º 31 (enero de 2009, año III)
+- Autor / institución: editor no nombrado en lo leído (biblioteca de monedasuruguay.com)
+- URL: https://monedasuruguay.com/bib/folios/fol031.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-31 (serie 40, revisión; agente de la segunda ronda, por resumen)
+- Cita clave: $5 Año Polar: emitida el 12/12/2008; Ag 925, 27 g, 40 mm, proof, canto estriado; 1.500 piezas; $115; diseño de Carlos Pedro Rodríguez Dufour; FNMT-Real Casa de la Moneda; cápsula, estuche y certificado; anverso Base Marambio, reverso "AÑO POLAR INTERNACIONAL 2007-2008", "5 PESOS" y 2007 en el exergo.
+- Usada en: serie 40
+
+### F-1559
+- Título: "El presidente Kirchner viajará hoy a Ushuaia" (Página/12, 02/04/2007, subnota)
+- Autor / institución: Página/12
+- URL: https://www.pagina12.com.ar/diario/elpais/subnotas/82686-26615-2007-04-02.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 4, por resumen)
+- Cita clave: nota previa al acto del 25° aniversario en Ushuaia; no menciona monedas ni estuches.
+- Usada en: serie 40
+
+### F-1560
+- Título: "Vice president Scioli heads Malvinas war commemoration" (MercoPress, 02/04/2007)
+- Autor / institución: MercoPress
+- URL: https://en.mercopress.com/2007/04/02/vice-president-scioli-heads-malvinas-war-commemoration
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 4, por resumen)
+- Cita clave: crónica del acto del 2 de abril de 2007 en Ushuaia, encabezado por el vicepresidente Scioli; no menciona monedas ni estuches.
 - Usada en: serie 40
