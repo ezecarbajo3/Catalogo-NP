@@ -5330,6 +5330,7 @@ Formato de cada entrada:
 - Revisión 2026-12-29 (serie 38, investigación 1; agente de nivel 1, caracteres 100.000–200.000 de 248.703, por resumen): 7.5 UNICEF (13/05/1997, 1.000.000 por valor), 7.6 Ley 13.010 ($1 20/10/1997, 1.000.000; $0,50 30/12/1997, 2.000.000) y 7.8 Mercosur (24/07/1998; $1 496.715, $0,50 1.000.000); en el fragmento no aparecen "agotadas" ni normas de origen. Usada también en serie 38.
 - Nota 2026-12-30 (serie 38, revisión; sesión principal, desde el carácter 200.000, por resumen): tabla de origen "7.5. A 2539 Según Com. A 7572."; "7.6. A 2608 Según Com. A 2644."; "7.7. A 2656 Según Com. A 7572."; "7.8. A 2739 Según Com. C 20087.", con las demás columnas en blanco.
 - Nota 2026-12-31 (serie 40, investigación 1; leída por la sesión principal, caracteres 0–200.000 de 248.703, por resumen): índice de la sección 7 hasta el 7.54; apartados 7.18 (Mundial 2006: emisión 18.3.05, $5 Ag 925 proof 2.000 cuño 2003 + 2.000 cuño 2004; $10 oro 999 proof 500; FNMT; Rodríguez Dufour), 7.20 (70° BCRA, 2.12.05, $1 Ag 900 proof 2.000, Monnaie de Paris), 7.22 (Borges 20°, $1 Ag 900 proof 2.000, Monnaie de Paris, "El hombre de la esquina rosada"), 7.23 ($2 Malvinas, 3.04.07, 5.000 en estuche de cartulina + 1.995.000 sueltas, Casa de Moneda), 7.24 ($2 petróleo, 7.12.07, 5.000 lisas en estuche + 995.000 estriadas), 7.25 (Malvinas oro 1.000 y plata 3.000, 8.4.08, Kremnica, 300 estuches dobles, Res. 19/07), 7.27 (Año Polar, 12.12.08, $5 Ag 925 1.500, FNMT), 7.28 (Derechos Humanos, 10.12.09: oro 1.500, plata 4.500, $2 5.000 + 1.995.000, 500 estuches dobles, Res. 183/07 y 7/08, ceca no indicada) y 7.29 (petróleo oro 1.000 y plata 2.000, 14.12.09, Monnaie de Paris, 200 estuches dobles, Res. del 4.10.2007); pies de la "A" 7572. Usada también en serie 40.
+- Nota 2026-12-31 (auditor de la serie 40, tramo 100.000–200.000, por resumen): en el 7.18 la fila del oro dice "Oro 999 2004 $ 10 23 6,75 500" (el $10 es de cuño 2004); en el 7.18 el anverso de 2004 es un jugador que va a patear; el 7.23 y el 7.28 no nombran diseñador y el 7.28 no indica ceca.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -14392,6 +14393,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 40, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave (paráfrasis del lector): oro $5 900/100, 22 mm, 8,064 g, proof, canto estriado, 1.000, $1.780; plata $1 900/100, 37 mm, 25 g, proof, estriado, 2.000, $230; estuche doble 200 (incluidas), $1.970; "casa de moneda de Francia, Monnaie de París"; diseño de Carlos P. Rodríguez [Dufour]; el $2 se remite a la "A" 4746 (07/12/2007).
 - Usada en: serie 40
+- Nota 2026-12-31 (auditor de la serie 40): según el agente lector, la venta era en Reconquista 250, planta baja, de 10 a 15; espesor no indicado.
 
 ### F-1532
 - Título: Cuadernillo "Numismática de las Islas Malvinas Argentinas" (BCRA y Vos, 2008; presentado en jornadas del 16 y 17/08/2008)
@@ -14431,4 +14433,24 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 40, investigación 1; agente de la ronda 2, copia almacenada, por resumen)
 - Cita clave (paráfrasis del lector): $5 Ag 925, 27 g, 40 mm, proof, 1.500, emisión 12/12/2008, reverso con el año 2007; diseño de Carlos Pedro Rodríguez Dufour; FNMT-RCM; anverso "REPÚBLICA ARGENTINA BASE VICECOMODORO MARAMBIO"; reverso "AÑO POLAR INTERNACIONAL 2007-2008", logotipo, "5 PESOS"; más de 60 naciones; 50° aniversario del Año Geofísico Internacional y 125° del primer Año Polar.
+- Usada en: serie 40
+
+### F-1536
+- Título: "25° Aniversario de la 'Gesta de las Malvinas'" (ficha de la emisión)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/25-aniversario-de-la-gesta-de-las-malvinas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 1; auditor, por resumen)
+- Cita clave (paráfrasis del lector): las 200 monedas en estuche se entregaron a ex combatientes en Ushuaia el 02/04/2007; 2.000.000 de $2, 3.000 de plata, 1.000 de oro y 300 estuches dobles; no nombra diseñador.
+- Usada en: serie 40
+
+### F-1537
+- Título: "Centenario del Descubrimiento del Petróleo Argentino" (ficha de la emisión)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/centenario-del-descubrimiento-del-petroleo-argentino/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 1; auditor, por resumen)
+- Cita clave (paráfrasis del lector): el anverso muestra la primera torre de extracción de petróleo; plata 2.000 (1.800 en estuche individual y 200 en doble); oro 1.000 (800 y 200); $2 1.000.000 (995.000 + 5.000); diseño "Carlos P. Rodríguez"; fechas coincidentes con el texto ordenado.
 - Usada en: serie 40
