@@ -14563,7 +14563,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 1 y sesión principal, por resumen, copia almacenada; leídos 100.000 de 188.377 caracteres)
-- Cita clave: fila de la Ley 26039: fecha de presentación 17/11/2004; título "ACUÑAR UNA MONEDA CONMEMORATIVA DE LOS 25 AÑOS DE LA GESTA DE MALVINAS, A CUMPLIRSE EN EL AÑO 2007."; sin veto; Cámara de inicio S (Senado); iniciativa de los bloques UCR, Justicialista y Cruzada Renovadora; fecha de sanción definitiva 1/6/2005. El listado no da expediente, promulgación ni publicación en el Boletín Oficial.
+- Cita clave: fila de la Ley 26039: fecha de presentación 17/11/2004; título "ACUÑAR UNA MONEDA CONMEMORATIVA DE LOS 25 AÑOS DE LA GESTA DE MALVINAS, A CUMPLIRSE EN EL AÑO 2007."; sin veto; Cámara de inicio S (Senado); iniciativa de los bloques UCR, Justicialista y Cruzada Renovadora; fecha de sanción definitiva 1/6/2005. El listado no da expediente, promulgación ni publicación en el Boletín Oficial. Fila de la Ley 26278 (tramo desde el carácter 100.000, leído por el auditor, por resumen): presentación 11/4/2007; "Declarar a diciembre de 2007 como mes del Centenario del Descubrimiento del Petróleo Argentino"; inicio en Diputados; bloque Frente para la Victoria-PJ; sanción definitiva 8/8/2007; sin veto.
 - Usada en: serie 40
 
 ### F-1548
@@ -14573,7 +14573,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 40, revisión; sesión principal, por resumen, copia almacenada)
-- Cita clave: dictamen del 24/05/2007, impreso el 08/06/2007; autores del proyecto: García de Moreno, Ingram, Rojkes de Alperovich, Osuna, De Bernardi, González (N. S.), Genem, López, Artola, Gutiérrez (G. B.) y Rossi; dictamen firmado por 37 diputados encabezados por Rosana A. Bertone. Art. 2: "El Banco Central de la República Argentina y la Casa de Moneda dispondrán la acuñación de una moneda conmemorativa". Los fundamentos no mencionan la moneda.
+- Cita clave: dictamen del 24/05/2007, impreso el 08/06/2007; autores del proyecto: García de Moreno, Ingram, Rojkes de Alperovich, Osuna, De Bernardi, González (N. S.), Genem, López, Artola, Gutiérrez (G. B.) y Rossi; dictamen firmado por 37 diputados encabezados por Rosana A. Bertone. Art. 2: "El Banco Central de la República Argentina y la Casa de Moneda dispondrán la acuñación de una moneda conmemorativa". Los fundamentos tratan de la historia de la Patagonia, la colonización, el aporte de los trabajadores y la importancia estratégica del petróleo, y no mencionan la moneda.
 - Usada en: serie 40
 
 ### F-1549
