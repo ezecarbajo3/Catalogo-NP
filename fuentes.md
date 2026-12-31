@@ -4719,7 +4719,8 @@ Formato de cada entrada:
 - Nivel: 1 (publicación institucional de divulgación)
 - Consultada: 2026-11-23 (agente de la ronda 1, nivel 2; lectura por resumen)
 - Cita clave: p. 32, el sistema de 1881 tuvo "piezas de 5 pesos ('argentino oro'), 1 peso ('patacón de plata') y centavos en plata y cobre"; p. 35: "En el año 1939 se agregaron centavos de cobre en los valores de 1 y 2".
-- Usada en: serie 08
+- Nota (serie 39, revisión, 2026-12-30; agente de nivel 2, por resumen): "En 1896, la Caja de Conversión mandó acuñar 'argentinos de oro'"; no dice que no se haya acuñado oro entre 1896 y 2000.
+- Usada en: serie 08, serie 39
 - Revisión 2026-11-26 (serie 11, agente de nivel 2, por resumen): la Caja de Conversión (1890–1935) emitió billetes y "monedas de cuproníquel"; no trata el canje de los billetes fraccionarios. Usada también en serie 11.
 - Usada también en serie 13 (p. 35: "En el año 1939 se agregaron centavos de cobre en los valores de 1 y 2").
 - Revisión 2026-11-28 (serie 13, revisión; agente de nivel 2, lectura por resumen con cita devuelta por el lector): sección "Pesos moneda nacional: nuevos diseños", p. 34 según el lector (la nota anterior decía p. 35): "En el año 1939 se agregaron centavos de cobre en los valores de 1 y 2, con el diseño del escudo nacional en su anverso." También: "La Casa de Moneda de la Nación inauguró una nueva planta de producción en 1944". Contenidos del personal del Museo, supervisión de Daniel A. Rey, revisión histórica de Andrés Musacchio (según el lector).
@@ -5309,7 +5310,8 @@ Formato de cada entrada:
 - Consultada: 2026-11-25 (agente de la ronda 2, investigación 2; primeros 100.000 de 245.991 caracteres, por resumen)
 - Cita clave: constancia negativa: norma vigente (Com. "A" 8132 de 2024 y otras); en el tramo leído no aparecen 1965, 1966, 1967, "cuproníquel" ni "cese de curso legal".
 - Nota (auditor de la serie 30, investigación 2, 2026-12-24): el encabezado de la versión vigente dice "Versión: 18a" con vigencia 23/12/2026 y última comunicación incorporada "A" 8530; la página 20 sigue siendo de la "A" 8132.
-- Usada en: serie 10 (constancia); serie 29, serie 36
+- Nota (serie 39, revisión, 2026-12-30; leída por la sesión principal, caracteres 0–200.000 de 248.703, por resumen): la sección 7 (páginas con encabezado de la "A" 7572) trae los apartados 7.9 (Borges, 24.8.99: oro proof 2.000, plata proof 5.000, Cu-Ni 1.000.000), 7.10 (Güemes, 16.6.00: $0,50 1.695.000 de canto liso y 5.000 de canto ranurado; $5 oro "Brilliant Uncirculated" 1.000, canto ranurado), 7.11 (San Martín, 17.8.00: 995.000 sueltas y 5.000 en estuches; oro "Brilliant Uncirculated" 1.000), 7.13 (Comodoro Rivadavia, 3.4.01: oro BU 750), 7.14 (Urquiza oro, 18.10.01: 1.000), 7.15 (Urquiza $1, 7.12.01: estuches de cartulina numerados del 1 al 5.000 y sueltas, sin total) y 7.17 (Eva Perón, 7.05.04, Ley 25.657: oro proof 700 + 300 en estuches tipo pana; plata proof 300 y 4.700 en bolsa de pana; $2 1.995.000 ranuradas sueltas y 5.000 lisas en estuches o blísteres); ningún apartado trae precios y solo el 7.17 cita una norma.
+- Usada en: serie 10 (constancia); serie 29, serie 36, serie 39
 - Nota 2026-12-18 (serie 21, revisión; agente de la ronda 2, tramo 100.000–246.059, por resumen): constancia negativa: el historial de normas de origen cita la Circular CIRMO-2 (B 6560, C 7777, C 8260, C 8304, C 9955, C 11696) y las "A" 2131 y 3208, pero no los centavos de 1970–1979, el 31/10/1979 ni su desmonetización; "$ Ley 18.188" solo aparece en el apartado 7.16 (conmemorativas del Mundial 1978). Usada también en serie 21 (constancia).
 - Revisión 2026-12-19 (serie 23, investigación 1; abierta por la sesión principal, tramos 0–200.000, por resumen): índice de la sección 7 "Emisiones conmemorativas" con el apartado "7.16. Monedas alusivas al Campeonato Mundial de Fútbol"; el texto del 7.16 (versión 2a, Comunicación "A" 7572, vigencia 06/08/2022, p. 11): se acuñaron en la Casa de Moneda de Chile piezas de plata proof y de circulación en metales comunes; el BCRA tenía un remanente atesorado, lo clasificó y presentó las piezas en buen estado en estuches de cartulina y blísters, y el resto sueltas. No apareció fila de historial de normas para el 7.16 en el tramo leído. Usada en serie 23.
 - Usada también en serie 24 (2026-12-20; agente de la ronda 2, caracteres 0–100.000, por resumen): sección 7 (7.1–7.52) sin entrada de 1979; "Conquista del Desierto" solo como motivo del reverso del billete de $100 con Roca · constancia.
@@ -14135,3 +14137,63 @@ Formato de cada entrada:
 - Consultada: 2026-12-30 (serie 39, investigación 2; agentes de niveles 3 y 4, solo títulos de resultados, sin abrir)
 - Cita clave: títulos citados.
 - Usada en: serie 39 (pistas)
+
+### F-1507
+- Título: Banco Central de la República Argentina, Informe anual 2001 (inf2001.pdf), sección VI "Sistema de pagos", p. 102 (emisiones conmemorativas, Museo Numismático y ventas numismáticas)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2001.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, revisión; agente de la ronda 2 y la sesión principal, tramo desde el carácter 244.000, por resumen)
+- Cita clave: "El 3 de abril se emitió una moneda de oro"; "El 18 de octubre se emitieron monedas conmemorativas del bicentenario" (del nacimiento y sesquicentenario del Pronunciamiento de Urquiza); "se vendieron 40.435 piezas en la Ciudad de Buenos Aires y 280 en Agencias" (ingreso 2.860.243 pesos, ganancia 218.289 pesos); también la IV Serie Iberoamericana el 27 de junio y cinco exposiciones del museo en el interior.
+- Usada en: serie 39
+
+### F-1508
+- Título: Banco Central de la República Argentina, Informe anual 2004 (inf2004.pdf), apartado de numismática (2.5)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/PublicacionesEstadisticas/inf2004.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, revisión; agentes de las rondas 1 y 2, caracteres 0–100.000 y 120.000–320.441, por resumen)
+- Cita clave: "el 7 de mayo de 2004 se emitió una serie de monedas conmemorativas" (oro, plata y cuproníquel, por el 50.º aniversario del fallecimiento de Eva Perón, cumplido en 2002); sin cantidades ni motivo de la demora en lo leído. Mismo apartado: V Serie Iberoamericana "La Náutica" y adhesión al programa del Mundial 2006.
+- Usada en: serie 39
+
+### F-1509
+- Título: Constancias del Congreso y del Boletín Oficial sobre la Ley 25.657 (revisión de la serie 39): boletín legislativo de Diputados del 29/10/2002 (BO N.º 30.014, 1.ª sección); expedientes 0228-S-02 y 0104-S-04; versión taquigráfica de Diputados del 25/09/2002 (27.ª reunión); ficha de la Ley 25.659 en argentina.gob.ar
+- Autor / institución: Honorable Cámara de Diputados de la Nación; Senado de la Nación; Ministerio de Justicia (argentina.gob.ar/normativa)
+- URL: https://www4.hcdn.gob.ar/BO/boletin02/2002-10/BO29-10-02leg.pdf ; https://www4.hcdn.gov.ar/dependencias/dsecretaria/Periodo2002/PDF2002/TP2002/0228-S-02.pdf ; https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2004/PDF2004/TP2004/07setiembre2004/tp126/0104-S-04.pdf ; https://www4.hcdn.gob.ar/dependencias/dtaquigrafos/diarios/periodo-120/diario_2002092527.pdf ; https://www.argentina.gob.ar/normativa/nacional/norma-78762/normas-modifican
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-30 (serie 39, revisión; agentes de las rondas 1 y 2, por resumen)
+- Cita clave: BO N.º 30.014, caracteres 0–300.000 de 444.678: sin la Ley 25.657 (constancia). 0228-S-02 (28/11/2002): "Dispónese la recopilación, clasificación y edición de todo tipo de documentación" sobre Eva Perón. 0104-S-04 (CD-144/04, 25/08/2004): "una moneda con la imagen del Teniente General Juan Domingo PERON". Diario de Sesiones del 25/09/2002: sin la moneda (falta de quórum, juicio político a la Corte). Ley 25.659: BO N.º 30.006 del 17/10/2002.
+- Usada en: serie 39 (constancias)
+
+### F-1510
+- Título: "Monedas de $1 para Eva Perón" (La Nación, 21/10/1997, actualizada 27/06/2020)
+- Autor / institución: La Nación (sin firma)
+- URL: https://www.lanacion.com.ar/economia/monedas-de-1-para-eva-peron-nid79179/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-30 (serie 39, revisión; agente de nivel 2, por resumen, sin cita textual)
+- Cita clave: (resumen) moneda de $1 de la Ley 24.872: un millón de piezas, costo de unos US$46.000, canje en Reconquista 266 de 10 a 16.30, anverso con un grabado de 1952 de Mario Baiardi y reverso de Carlos Rodríguez Dufour. Resuelve que la pista "nid79179" no es de 2004.
+- Usada en: serie 39 (constancia; pista para la serie 38)
+
+### F-1511
+- Título: "La moneda de $2 que puede valer más de 900 mil" (TodoJujuy, 06/07/2026; título aproximado)
+- Autor / institución: TodoJujuy
+- URL: https://www.todojujuy.com/pais/la-moneda-2-pesos-que-puede-valer-mas-900-mil-n270584
+- Archivo (Internet Archive): no corresponde
+- Nivel: 2 (prensa de divulgación que repite avisos y foros)
+- Consultada: 2026-12-30 (serie 39, revisión; agente de nivel 4, por resumen)
+- Cita clave: "puede alcanzar un precio superior a los 900 mil pesos" (atribuido a una "$2 Borges de plata 900", que confunde el $2 de cuproníquel con el $1 de plata).
+- Usada en: serie 39
+
+### F-1512
+- Título: eBay.de, publicación 174088067997 "Moneda Homenaje a Jorge Luis Borges - 2 pesos - 1999" (vendida)
+- Autor / institución: eBay (vendedor de la Ciudad de Buenos Aires)
+- URL: https://www.ebay.de/itm/174088067997
+- Archivo (Internet Archive): no corresponde
+- Nivel: 3
+- Consultada: 2026-12-30 (serie 39, revisión; agente de nivel 3, por resumen)
+- Cita clave: vendida a US$55,00 más US$19 de envío, sin certificar, "Excelente estado."; la ficha indica composición "plata"; sin año de la venta.
+- Usada en: serie 39
