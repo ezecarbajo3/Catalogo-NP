@@ -998,6 +998,7 @@ Formato de cada entrada:
 
 - Revisión 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen, copia de fecha desconocida): fila "1995 United Nations Anniv.", 5 pesos oro: PF 1; PF Ultra Cameo 25 en total; desglose por grado no alineable. Usada también en serie 37.
 - Nota 2026-12-30 (serie 39, investigación 2; agente de nivel 3, por resumen): filas del $5 de oro de 1999–2002: Borges 1999 "PFUC, 3"; Güemes 2000 "PFCA, 1"; San Martín 2000 "PFUC, 2"; Urquiza 2001 "PFUC, 1"; Comodoro Rivadavia 2001 "PFCA, 2" y "PFUC, 1"; Eva Perón 2002 "PFUC, 3"; desglose por grado ilegible. Usada en: serie 39.
+- Nota 2026-12-31 (serie 40, investigación 2; agente de mercado, copia almacenada sin fecha, tabla aplanada): fila "2007 First Oil Well 100th Anniversary" ($5 oro del petróleo), PFUC, total 1; no aparecieron filas de Malvinas ni de Derechos Humanos (no prueba censo cero). Usada también en serie 40.
 
 ### F-0089
 - Título: NGC Auction Central — "1888 ARGENTINA G5P MS Coin Auctions" y "1883 ARGENTINA G5P MS Coin Auctions"
@@ -1965,6 +1966,7 @@ Formato de cada entrada:
 
 - Revisión 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen, copia de fecha desconocida): sin fila "1995 United Nations" para el $1 de plata (solo el ensayo 1994 y las 1995 de circulación). Constancia negativa para la serie 37.
 - Nota 2026-12-29 (serie 38, investigación 1; agente de mercado, copia de fecha desconocida): la página del peso salta de 1995 a 2007, sin filas de 1996–1998. Usada también en serie 38.
+- Nota 2026-12-31 (serie 40, investigación 2; agente de mercado, copia almacenada sin fecha, tabla aplanada): fila "2007 First Oil Well 100th Anniversary" ($1 plata del petróleo), PFUC, total 1; no aparecieron filas de 2005 ni 2006 (70° BCRA, Borges). Usada también en serie 40.
 
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
@@ -10072,6 +10074,7 @@ Formato de cada entrada:
 - Usada en: serie 29, serie 30
 - Nota 2026-12-30 (serie 38, revisión; agente de nivel 1, caracteres 0–100.000 de 156.303, por resumen): 7.5, 7.6 y 7.8 con las mismas cifras ($1 Mercosur 496.715, 50 c 1.000.000); estuches de UNICEF y de la Ley 13.010: "Su precio de venta es de $ 7. Cantidad de estuches: 5.000."
 - Revisión 2026-12-30 (serie 39, investigación 1; agente de nivel 1, caracteres 0–100.000 de 156.303, por resumen): apartados 7.9, 7.10, 7.11, 7.13, 7.14 y 7.17 con las piezas de 1999–2004; 50 c de Güemes y San Martín Cu92/Al8, 25,20 mm, 5,80 g, 1,8 mm; oro 22 mm, 8,064 g, 1,5 mm; en el 7.17 el lector dio 'oro 700 y plata 300' con la tabla desordenada (explicado por F-0787 como desglose por presentación). Tabla de origen no leída. Usada también en serie 39.
+- Nota 2026-12-31 (serie 40, investigación 2; leída por la sesión principal, caracteres 0–156.303, por resumen): versión al 01/02/2008; 7.18 (Mundial, encabezado versión 1a, "A" 4326, vigencia 22/03/2005) solo con $5 de 2003 y 2004 (2.000 por año) y $10 de oro 2004 (500), Res. 430 del 13.11.03, FNMT, diseño Rodríguez Dufour; 7.20 (70° BCRA): "$ 130.-"; 7.22 (Borges 2006, Res. 68 del 27.03.06, emisión 27-10-06): $1 plata 900 proof 2.000, Monnaie de Paris, estuche de pana, "$ 185.-" (junto a una tabla de $25 Ag 925 3.500, Real Casa de Moneda de España, "$ 95.-", que es de la VI Iberoamericana); 7.23 ($2 Malvinas, 03.04.2007): 1.995.000 sueltas y 5.000 en estuche de cartulina a $8; 7.24 ($2 petróleo, 07.12.2007, Ley 26.278 art. 2): 995.000 estriadas y 5.000 lisas en estuche de cartulina con fecha de lanzamiento "a determinar", y una nota que anuncia oro y plata en una segunda etapa; tabla de origen 7.18.1 y 7.19.1 "A" 4326, 7.20.1 y 7.21.1 "A" 4456, 7.22.1 "A" 4590, 7.23.1 "A" 4650, 7.24.1 "A" 4746. Usada también en serie 40.
 
 ### F-0936
 - Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_10-12-06 (última comunicación incorporada "A" 5130)
@@ -10168,6 +10171,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-23 (serie 29, investigación 2; agente de ronda 2, por resumen, tramo 200.000–300.000)
 - Cita clave: "4.198,9 millones de unidades en circulación" (monedas, fin de 2006; +160 millones, +4 %); 238,0 millones pagadas a bancos y 104,6 millones procesadas. Sin desglose por denominación en lo leído.
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
+- Nota 2026-12-31 (serie 40, investigación 2; agente de nivel 2, por resumen): sección "4. Emisiones numismáticas": el Directorio autorizó en 2006 "una nueva moneda conmemorativa en homenaje al escritor Jorge Luis Borges", lanzada el 27/10/2006 por el 20° aniversario de su muerte, de plata 900 proof, acuñada por la Monnaie de Paris tras una licitación (paráfrasis); muestra "Borges: imágenes y manuscritos" ligada al lanzamiento; el museo estuvo cerrado al público todo 2006 por refacciones. Tramo 100.000–200.000 sin numismática (agente de ronda 2). Usada también en serie 40.
 
 ### F-0944
 - Título: BCRA, Informe al Congreso de la Nación, año 2007 (inf2007.pdf)
@@ -10179,6 +10183,7 @@ Formato de cada entrada:
 - Cita clave (paráfrasis del lector): en 2007 la circulación de monedas creció 465,3 millones de unidades (+11,1 %); el BCRA recibió 422 millones de monedas de un proveedor (no nombrado en lo leído) y controló en laboratorio 36 entregas de cospeles.
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
 - Revisión 2026-12-26 (serie 33, ronda 2; agente, por resumen): p. 60, circulación de monedas $1.091,7 millones al 31/12/2007, +11,1 % (465,3 millones de unidades), stock de 4.664,2 millones; p. 61, "Se recibieron del proveedor 422 millones de monedas", 36 entregas de cospeles; nada propio del $1. Usada en: serie 33.
+- Nota 2026-12-31 (serie 40, investigación 2; agentes de nivel 2 y de ronda 2, por resumen): apartado "VI.2 Emisiones numismáticas" (pp. 60–61): el $2 de Malvinas, autorizado por resolución del Directorio en cumplimiento de la Ley 26.039, se lanzó el 03/04/2007; el $2 del "100° Aniversario del Descubrimiento del Petróleo Argentino" (Ley 26.278) el 07/12/2007; piezas de cuproníquel de calidad circulación acuñadas por la Casa de Moneda S.E. (paráfrasis); sin cantidades, ventas ni Borges. El museo custodia "más de 15.000 piezas". Usada también en serie 40.
 
 ### F-0945
 - Título: BCRA, Informe al Congreso de la Nación, año 2008 (inf2008.pdf), punto VI.1.5
@@ -10190,6 +10195,7 @@ Formato de cada entrada:
 - Cita clave: "las piezas metálicas aumentaron un 11,2% (524 millones de unidades)"; monedas en circulación 4.664,2 millones (dic. 2007) y 5.188,2 millones (dic. 2008); "se abasteció a las entidades bancarias... con 429 millones de monedas"; "69 entregas de cospeles para la acuñación de monedas"; 32,9 millones canjeadas en Retiro, Once y Constitución; TBA entregó 5,9 millones y Grupo Plaza 9,2 millones; "Operativo Monedas" con línea 0800; existencias del BCRA 57,7 / 52,9 / 32,8 millones (2006–2008).
 - Usada en: serie 29; temas/escasez-de-monedas-2007-2008.md
 - Revisión 2026-12-26 (serie 33, ronda 2; agente, caracteres 260.000–360.000, por resumen): p. 58, abastecimiento a bancos "con 429 millones de monedas", 69 entregas de cospeles; p. 69, la existencia de papel y cospeles bajó $41 millones; sin dato del $1. Usada en: serie 33.
+- Nota 2026-12-31 (serie 40, investigación 2; agente de ronda 2, por resumen): apartado "VI.2 Emisiones Numismáticas" (p. 59): el oro y la plata de Malvinas, autorizados por resolución del Directorio y la Ley 26.039, completaron el lanzamiento el 08/04/2008; el BCRA participó en el "Programa Oficial de Monedas Conmemorativas del Año Polar Internacional 2007-2008" con una moneda de plata emitida el 12/12/2008 (paráfrasis); sin cecas, cantidades ni ventas. Usada también en serie 40.
 
 ### F-0946
 - Título: El Litoral (Santa Fe), nota sobre la falta de monedas, 29/01/2008 (sin firma)
@@ -14042,6 +14048,7 @@ Formato de cada entrada:
 - Cita clave (resumen): pedido de la Academia Argentina de Letras; Resolución N.º 92 del Directorio, 25/02/1999; primera moneda dedicada a una personalidad de la cultura; diseño de Carlos Pedro Rodríguez Dufour, "dibujante de la Gerencia de Tesoro"; Casa de Moneda de París, ganadora de una licitación internacional; laberinto con reloj de sol, aleph, 4 y 8 horizontal; canto estriado en todas salvo "una pequeña cantidad" de cuproníquel de canto liso para encajar en un álbum de cartulina termosellado (lectura del auditor); "reverso medalla"; frase "La moneda argentina no se cotiza, pertenece a la literatura fantástica"; "El Zahir" (moneda de 20 centavos de 1929 que obsesiona al narrador) y "A una moneda" (el narrador arroja una moneda al Río de la Plata desde un barco). Releída por el auditor (2026-12-30).
 - Usada en: serie 39
 - Nota 2026-12-31 (serie 40, investigación 1; agente de la ronda 2, copia almacenada, por resumen): moneda de 2006: Resolución de Directorio N.º 68 del 27/03/2006; solo plata proof $1, 37 mm, 25 g, 2.000, canto estriado, Casa de Moneda de París; busto de frente con "1986" y "2006"; reverso con una escena de "Hombre de la esquina rosada" (hombre de Palermo de principios del siglo XX en una esquina empedrada); no nombra diseñador de la pieza de 2006. Usada también en serie 40.
+- Nota 2026-12-31 (serie 40, investigación 2; agente de nivel 1, por resumen): confirma para la pieza de 2006 la Res. 68 del 27/03/06, plata 900 de 25 g y 37 mm, proof, canto estriado, cápsula y certificado, 2.000 piezas de la Monnaie de Paris, y el reverso con "Hombre de la esquina rosada".
 
 ### F-1497
 - Título: Ley 25.657 (sanción 18/09/2002, promulgación de hecho 15/10/2002): moneda con la imagen de María Eva Duarte de Perón por el cincuentenario de su fallecimiento
@@ -14343,6 +14350,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 40, investigación 1; agentes de niveles 2, 3 y 4, solo títulos)
 - Cita clave: solo títulos; la URL de PicClick habla de un patacón de 1882 y no coincide con su título.
 - Usada en: serie 40
+- Nota 2026-12-31 (serie 40, investigación 2; agentes de mercado y comunidad, por resumen): la nota de El Cronista (25/10/2023, modificada el 13/09/2025) da publicaciones de Mercado Libre del $2 de Derechos Humanos a $290.000 y de $300.000 a $350.000 (precios pedidos, no ventas), llama a la pieza moneda de "Abuelas de Plaza de Mayo" y mezcla metales y tiradas; la de iProfesional 410319 ("hasta 100 mil") trata un $2 de 2011 con error, ajeno a la serie.
 
 ### F-1527
 - Título: "Copa Mundial de la FIFA Alemania 2006" (ficha de la emisión)
@@ -14453,4 +14461,84 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 40, investigación 1; auditor, por resumen)
 - Cita clave (paráfrasis del lector): el anverso muestra la primera torre de extracción de petróleo; plata 2.000 (1.800 en estuche individual y 200 en doble); oro 1.000 (800 y 200); $2 1.000.000 (995.000 + 5.000); diseño "Carlos P. Rodríguez"; fechas coincidentes con el texto ordenado.
+- Usada en: serie 40
+
+### F-1538
+- Título: BCRA, Informe al Congreso de la Nación, año 2005 (inf2005.pdf), apartado 2.5 "Numismática"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/Pdfs/PublicacionesEstadisticas/inf2005.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 2; leída por la sesión principal, caracteres 230.000–330.000 de 345.567, por resumen, copia almacenada del 22/12/2026)
+- Cita clave (p. 60, textual según el lector): "Se acuñaron un total de 7.000 piezas (6.000 piezas en plata y 1.000 piezas en oro)." (Mundial 2006, emisión del 18/03/2005); 70° BCRA: "una moneda conmemorativa acuñada en plata 900." Las series empezaron el 26/12/1991; la V Iberoamericana ("La Náutica", 18/03/2005) fue la primera en que participó la Casa de Moneda S.E.
+- Usada en: serie 40
+
+### F-1539
+- Título: Comunicación "A" 5014 (10/12/2009), emisión de monedas conmemorativas de la Defensa de los Derechos Humanos
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5014.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 2; agente de nivel 1 y sesión principal, por resumen, copia almacenada del 25/12/2026)
+- Cita clave (paráfrasis del lector): firman María Inés Murray (Subgerente de Control, Diseño y Numismática) y Graciela S. Cachorro (Gerente de Planeamiento y Control de Tesoro), con la tabla desordenada; Res. 183 del 09/08/2007 y 7 del 16/01/2008; $5 oro proof 22 mm, 8,064 g, estriado, 1.500, $1.780, Monnaie de Paris; 500 estuches dobles a $1.970; $1 plata proof 37 mm, 25 g, estriado, 4.500, $230; una fila de 5.000 piezas de canto liso en estuche a $10 (el lector no pudo asignarla a una pieza); $2 cuproníquel 30 mm, 10,4 g, estriado, 1.995.000, canje a valor facial, Casa de Moneda; venta en Reconquista 250 PB, Stand Numismático, 10 a 15, 0-800-333-0770; motivo: el Día de los Derechos Humanos (10 de diciembre) y los 30 años del inicio del último gobierno de facto; no nombra diseñador (en el anexo, Rodríguez Dufour figura en el Año Polar).
+- Usada en: serie 40
+
+### F-1540
+- Título: "El Banco Central emitió monedas por el Mundial de fútbol" (Infobae, 03/04/2006)
+- Autor / institución: Infobae
+- URL: https://www.infobae.com/2006/04/03/246808-el-banco-central-emitio-monedas-el-mundial-futbol/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-31 (serie 40, investigación 2; agente de ronda 2, por resumen)
+- Cita clave (textual según el lector): el BCRA "emitió el viernes monedas de oro y de plata con cuño 2005"; el oro "con un precio de venta al público de 770 pesos"; la plata "se venderá al público en 120 pesos"; "se acuñaron 500 cospeles para el mercado local" (oro) y "se acuñaron 2.000 ejemplares" (plata); venta "en el Stand Numismático en el horario de 10:00 a 15:00"; recuerda las emisiones anteriores de plata 2003 y 2004 y oro 2004; diseño de Carlos P. Rodríguez Dufour, FNMT de España (paráfrasis).
+- Usada en: serie 40
+
+### F-1541
+- Título: Proyecto de ley 0019-S-05, nota de remisión del Senado a la Cámara de Diputados (16/03/2005), moneda conmemorativa del 25° aniversario de la Gesta de Malvinas
+- Autor / institución: Honorable Senado de la Nación (Trámite Parlamentario de Diputados n.º 26, 2005)
+- URL: https://www4.hcdn.gob.ar/dependencias/dsecretaria/Periodo2005/PDF2005/TP2005/02ABRIL2005/tp026/0019-S-05.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 2; sesión principal, por resumen)
+- Cita clave (paráfrasis del lector): art. 1, el BCRA y la Casa de Moneda dispondrán la acuñación de una moneda de curso legal por el 25° aniversario de la "Gesta de Malvinas" en homenaje a los combatientes; art. 2, el Poder Ejecutivo dispondrá y reglamentará la emisión antes del 2 de abril de 2007. Sin denominaciones, metales ni cantidades; no nombra senadores ni número de ley; la página corta antes del art. 3.
+- Usada en: serie 40
+
+### F-1542
+- Título: "70th Anniversary of the Central Bank of Argentina coin" (ficha de la emisión, en inglés)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/en/bcra-70th-anniversary-coin/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 2; agente de nivel 1, por resumen)
+- Cita clave (paráfrasis del lector): plata 900, 25 g, 37 mm, proof, 2.000 piezas "for domestic distribution", Monnaie de Paris; anverso con la Libertad entre laureles, "1935-2005" y "70"; reverso con la fachada sobre la calle San Martín; sin precio.
+- Usada en: serie 40
+
+### F-1543
+- Título: MA-Shops, Coinsberg, "Argentina 5 Pesos 2007 Año Polar Internacional, PCGS PR69" (id 21446, SKU AR57)
+- Autor / institución: Coinsberg (comerciante en MA-Shops)
+- URL: https://www.ma-shops.com/coinsberg/item.php?id=21446
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-31 (serie 40, investigación 2; agente de mercado, por resumen)
+- Cita clave (paráfrasis del lector): $5 de plata del Año Polar certificado PCGS PR69, precio pedido 268,13 € (284,36 US$), una unidad disponible, sin fecha; cita la tirada de 1.500 y el número KM-A154 (referencia cruzada de catálogo).
+- Usada en: serie 40
+
+### F-1544
+- Título: "¿Sabías que Argentina emitió monedas en homenaje a los soldados que lucharon en Malvinas?" (Billiken)
+- Autor / institución: Billiken (Redacción; Melina Sutera)
+- URL: https://billiken.lat/interesante/sabias-que-argentina-emitio-monedas-en-homenaje-a-los-soldados-que-lucharon-en-malvinas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2026-12-31 (serie 40, investigación 2; agente de comunidad, por resumen)
+- Cita clave (textual según el lector): de las monedas de Malvinas "solo la de dos pesos fue de circulación masiva"; da la tirada de 2 millones.
+- Usada en: serie 40
+
+### F-1545
+- Título: "TEXTO ORIGINAL - Comunicación A 4326 / 2005" (ficha de InfoLEG en argentina.gob.ar, norma 106219)
+- Autor / institución: Banco Central de la República Argentina / Ministerio de Justicia (InfoLEG)
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-106219/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 2; agente de ronda 2, por resumen, solo metadatos)
+- Cita clave (paráfrasis del lector): Comunicación "A" 4326, del 22/03/2005, publicada en el Boletín Oficial n.º 30.652 del 12/05/2005, p. 18; Circular CIRMO 3-18; asunto "MONEDAS CONMEMORATIVAS - MUNDIAL DE FUTBOL 2006" (textual); cubre también la V Serie Iberoamericana "La Náutica". Sin el cuerpo de la comunicación.
 - Usada en: serie 40

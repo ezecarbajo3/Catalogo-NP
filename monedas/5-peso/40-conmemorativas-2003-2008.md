@@ -7,14 +7,14 @@ denominaciones: ["1 peso (plata)", "2 pesos (cuproníquel)", "5 pesos (plata 925
 metal: "$1: Ag 900 / Cu 100; $2: Cu 75 / Ni 25; $5 plata: Ag 925; $5 oro: Au 900 / Cu 100; $10: oro 999"
 km: [pistas de catálogo, no fuente: $10 oro del Mundial KM 147 (comerciante) [F-1524]; $2 del petróleo KM 145.1 y 145.2 (coinscatalog) [F-1526]]
 estado: en investigación
-sesiones: [i1 2026-12-31]
+sesiones: [i1 2026-12-31, i2 2026-12-31]
 ultima_actualizacion: "2026-12-31"
 ---
 
 # Conmemorativas de 2003–2008: Mundial 2006, 70° del BCRA, Borges, Malvinas, Petróleo, Año Polar y Derechos Humanos
 
 ## Resumen
-Nueve emisiones del Banco Central, registradas en los apartados 7.18 a 7.29 del texto ordenado "Circulación monetaria" (salvo las series iberoamericanas, que van en la serie 43), lanzadas entre marzo de 2005 y diciembre de 2009 con fechas de 2003 a 2007. Combinan piezas de colección en plata y oro, acuñadas en el exterior (Fábrica Nacional de Moneda y Timbre de España, Monnaie de Paris, Mincovňa Kremnica de Eslovaquia), con tres monedas de $2 de cuproníquel de circulación acuñadas por la Casa de Moneda argentina (Malvinas, petróleo y Derechos Humanos), cada una con 5.000 piezas de canto liso en estuche de cartulina. Varias salieron años después de la fecha que llevan: la de Derechos Humanos, fechada 2006, se emitió el 10/12/2009. La del Mundial tiene una discrepancia abierta sobre sus cuños (dos años según el texto ordenado, tres según la ficha del BCRA).
+Nueve emisiones del Banco Central, registradas en los apartados 7.18 a 7.29 del texto ordenado "Circulación monetaria" (salvo las series iberoamericanas, que van en la serie 43), lanzadas entre marzo de 2005 y diciembre de 2009 con fechas de 2003 a 2007. Combinan piezas de colección en plata y oro, acuñadas en el exterior (Fábrica Nacional de Moneda y Timbre de España, Monnaie de Paris, Mincovňa Kremnica de Eslovaquia), con tres monedas de $2 de cuproníquel de circulación acuñadas por la Casa de Moneda argentina (Malvinas, petróleo y Derechos Humanos), cada una con 5.000 piezas de canto liso en estuche de cartulina. Varias salieron años después de la fecha que llevan: la de Derechos Humanos, fechada 2006, se emitió el 10/12/2009. La del Mundial tiene una discrepancia abierta sobre sus cuños: dos años según las versiones de 2008 y 2010 y la vigente del texto ordenado, tres según la ficha del BCRA, Infobae de 2006 y la cuenta de piezas acuñadas del Informe anual 2005. El $2 de Malvinas, que el texto ordenado solo apoya en una resolución de Directorio, aparece en los informes anuales 2007 y 2008 ligado a una ley, la 26.039.
 
 ---
 
@@ -24,35 +24,42 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 
 ## Normativa
 - Las nueve emisiones figuran en la sección 7 "Emisiones conmemorativas" del texto ordenado "Circulación monetaria" del BCRA: 7.18 (Mundial 2006), 7.20 (70° aniversario del BCRA), 7.22 (20° aniversario de la muerte de Borges), 7.23 y 7.25 (25° aniversario de Malvinas, $2 y luego oro y plata), 7.24 y 7.29 (centenario del petróleo, $2 y luego oro y plata), 7.27 (Año Polar Internacional) y 7.28 (Defensa de los Derechos Humanos). Los apartados 7.19, 7.21 y 7.26 son series iberoamericanas (serie 43). [F-0489] · confirmado
-- Comunicaciones de origen de cada apartado, según la tabla de origen de la versión de 2010 del texto ordenado: "A" 4326 (Mundial), "A" 4456 (70° BCRA), "A" 4590 (Borges), "A" 4650 ($2 Malvinas), "A" 4746 ($2 petróleo), "A" 4791 (Malvinas oro y plata), "A" 4885 (Año Polar), "A" 5014 (Derechos Humanos) y "A" 5017 (petróleo oro y plata). [F-1513] · confirmado
+- Comunicaciones de origen de cada apartado, según la tabla de origen de la versión de 2010 del texto ordenado: "A" 4326 (Mundial), "A" 4456 (70° BCRA), "A" 4590 (Borges), "A" 4650 ($2 Malvinas), "A" 4746 ($2 petróleo), "A" 4791 (Malvinas oro y plata), "A" 4885 (Año Polar), "A" 5014 (Derechos Humanos) y "A" 5017 (petróleo oro y plata). [F-1513; para 7.18 a 7.24, también la versión al 01/02/2008, F-0935] · confirmado
 - Resoluciones de Directorio del BCRA que dispusieron cada emisión: N.º 430 del 13/11/2003 (Mundial), N.º 59 del 17/02/2005 (70° BCRA), N.º 68 del 27/03/2006 (Borges), N.º 19 del 01/02/2007 (Malvinas, $2 y también oro y plata), N.º 209 del 13/09/2007 (Año Polar), N.º 183 del 09/08/2007 y N.º 7 del 16/01/2008 (Derechos Humanos), y una resolución sin número del 04/10/2007 (petróleo oro y plata). [F-1513; Res. 68 también F-1496; Res. 19 también F-1529, F-1532; Res. 183/07, 7/08, 19/07 y la del 4.10.2007 también F-0489] · confirmado
-- El $2 del petróleo es la única emisión de la serie con ley del Congreso: el texto ordenado cita la Ley 26.278, art. 2°, y el art. 31 de la Carta Orgánica del BCRA. [F-1513] · confirmado
+- El $2 del petróleo es la única emisión de la serie para la que el texto ordenado cita una ley del Congreso: la Ley 26.278, art. 2°, y el art. 31 de la Carta Orgánica del BCRA. [F-1513, F-0935] · confirmado (para Malvinas, los informes anuales citan otra ley: ver abajo)
 - Ley 26.278: sancionada el 08/08/2007 y promulgada de hecho el 04/09/2007; declara diciembre de 2007 "Mes del centenario del descubrimiento del Petróleo Argentino" por el hallazgo en Comodoro Rivadavia (Chubut) del 13/12/1907; su art. 2 dispone que el BCRA y la Casa de Moneda hagan la "acuñación de una moneda conmemorativa"; el art. 3 ordena estampillas del Correo Oficial, el art. 4 la leyenda en los documentos oficiales del mes y el art. 5 las reasignaciones presupuestarias. [F-1516] · confirmado
 - Publicación de la Ley 26.278 en el Boletín Oficial: 06/09/2007, n.º 31.233. [F-1516, según el agente que leyó argentina.gob.ar] · probable
 - Prensa: la emisión del $2 del petróleo se hizo "según la Ley 26.278". [F-1519] · confirmado (coincide con F-1513)
 - Firmantes de las comunicaciones leídas: "A" 4456, Marta E. Azzaretti (Jefe de Emisiones Numismáticas) y Luis C. Fiore (Gerente de Tesoro) [F-1528]; "A" 4791 (Circular CIRMO 3-24), Luis C. Fiore y Guillermo A. Zuccolo (Subgerente General de Medios de Pago a/c) [F-1529]; "A" 4885, María Inés Murray y Graciela S. Cachorro (cargos desordenados en la extracción) [F-1530]; "A" 5017, Graciela S. Cachorro y Edgardo F. Arregui (Subgerente General de Medios de Pago a/c) [F-1531]. · confirmado (cargos de la "A" 4885: probable)
 - La "A" 4456 llevaría fecha 15/12/2005, posterior a la fecha de emisión de la moneda (02/12/2005) que da el texto ordenado. [F-1528, F-0489] · a confirmar (fecha de la comunicación dada por el lector; hay que verla en el PDF)
+- La "A" 4326 lleva fecha 22/03/2005, cuatro días después del lanzamiento del 18/03/2005; se publicó en el Boletín Oficial n.º 30.652 del 12/05/2005 (p. 18), como Circular CIRMO 3-18, con el asunto "MONEDAS CONMEMORATIVAS - MUNDIAL DE FUTBOL 2006", y cubría también la V Serie Iberoamericana. [F-1545] · probable (solo metadatos de InfoLEG; el cuerpo no se leyó). El encabezado de la página del 7.18 en la versión de 2008 del texto ordenado da "versión 1a, Comunicación "A" 4326, vigencia 22/03/2005" [F-0935] · confirmado.
+- "A" 5014 (10/12/2009): firman María Inés Murray (Subgerente de Control, Diseño y Numismática) y Graciela S. Cachorro (Gerente de Planeamiento y Control de Tesoro); invoca las Resoluciones 183 del 09/08/2007 y 7 del 16/01/2008. [F-1539] · confirmado (cargos: probable, por la tabla desordenada)
 - La "A" 4456 anunció en la misma comunicación la VI Serie Iberoamericana "Arquitectura y Monumentos" ($25 Ag 925, 3.500, FNMT, $95), que pertenece a la serie 43. [F-1528] · confirmado
-- No se encontró ley ni decreto para Malvinas 25°, Derechos Humanos, Año Polar, Borges 2006 ni 70° BCRA: solo resoluciones de Directorio. El proyecto 1434-D-2007 de Diputados apareció en una búsqueda sin que se sepa de qué trata. [F-1513; constancia de los agentes de nivel 1] · constancia
-- Fechas de emisión (texto ordenado): 18/03/2005 (Mundial), 02/12/2005 (70° BCRA), 03/04/2007 ($2 Malvinas), 07/12/2007 ($2 petróleo), 08/04/2008 (Malvinas oro y plata), 12/12/2008 (Año Polar), 10/12/2009 (Derechos Humanos), 14/12/2009 (petróleo oro y plata). [F-0489, F-1513] · confirmado. Borges: 27/10/2006 [F-1513, F-0922] · confirmado.
-- Segunda emisión del Mundial el 31/03/2006 con los cuños 2005 de plata y oro. [F-1527] · confirmado (ficha del BCRA; el texto ordenado no la registra: ver Discrepancias)
+- No se encontró ley ni decreto para Derechos Humanos, Año Polar, Borges 2006 ni 70° BCRA: solo resoluciones de Directorio. El proyecto 1434-D-2007 de Diputados apareció en una búsqueda sin que se sepa de qué trata. [F-1513; constancia de los agentes de nivel 1] · constancia
+- Malvinas: el Senado remitió a Diputados el 16/03/2005 el proyecto 0019-S-05, cuyo art. 1 manda al BCRA y a la Casa de Moneda acuñar una moneda de curso legal por el 25° aniversario de la "Gesta de Malvinas" en homenaje a los combatientes, y cuyo art. 2 pide al Poder Ejecutivo disponer la emisión antes del 02/04/2007. [F-1541] · confirmado (por resumen; sin denominaciones ni metales; no se vio el art. 3)
+- Los informes anuales 2007 y 2008 dicen que el $2 de Malvinas y después el oro y la plata se autorizaron por resolución del Directorio "en cumplimiento" de la Ley 26.039. [F-0944, F-0945] · probable (paráfrasis del lector en ambos; la ley no se leyó, y su fecha salió en dos lecturas como 1 de junio de 2005 y 1 de junio de 2007: a confirmar)
+- El texto ordenado no cita esa ley en el apartado 7.23 ni en el 7.25: solo la Resolución 19/2007. [F-0935, F-1513, F-0489] · constancia (ver Discrepancias)
+- Fechas de emisión (texto ordenado): 18/03/2005 (Mundial), 02/12/2005 (70° BCRA), 03/04/2007 ($2 Malvinas), 07/12/2007 ($2 petróleo), 08/04/2008 (Malvinas oro y plata), 12/12/2008 (Año Polar), 10/12/2009 (Derechos Humanos), 14/12/2009 (petróleo oro y plata). [F-0489, F-1513; $2 de Malvinas y del petróleo también F-0944; oro y plata de Malvinas y Año Polar también F-0945; Derechos Humanos también F-1539] · confirmado. Borges: 27/10/2006 [F-1513, F-0922, F-0935, F-0943] · confirmado.
+- Segunda emisión del Mundial el 31/03/2006 con los cuños 2005 de plata y oro. [F-1527, F-1540] · confirmado (ficha del BCRA e Infobae del lunes 03/04/2006, que dice que el BCRA la emitió "el viernes"; ninguna versión leída del texto ordenado la registra: ver Discrepancias). No se encontró la comunicación que la anunció. · constancia
 
 ## Contexto histórico y económico
 - El BCRA adhirió en 2004 al programa de monedas del Mundial 2006, según el apartado de numismática de su informe anual de ese año. [F-1508] · confirmado
 - Las monedas del Mundial formaron parte del programa oficial de monedas conmemorativas de la FIFA, aprobado por el Directorio. [F-1527] · confirmado
+- El BCRA participó en el "Programa Oficial de Monedas Conmemorativas del Año Polar Internacional 2007-2008". [F-0945] · probable (nombre del programa según el lector)
 - Año Polar Internacional 2007–2008: participaron más de 60 naciones; coincidió con el 50° aniversario del Año Geofísico Internacional y el 125° del primer Año Polar. [F-1535] · confirmado
 - Centenario del petróleo: el hallazgo fue en Comodoro Rivadavia, Chubut, el 13/12/1907. [F-1516] · confirmado
-- Derechos Humanos: homenaje a las víctimas de la dictadura de 1976–1983 y a treinta años de lucha [F-1514] · confirmado; Página/12 vincula la fecha 2006 con los 30 años del golpe [F-1517] · probable
+- Derechos Humanos: homenaje a las víctimas de la dictadura de 1976–1983 y a treinta años de lucha [F-1514] · confirmado; la "A" 5014 la liga al Día de los Derechos Humanos (10 de diciembre) y a los 30 años del inicio del último gobierno de facto [F-1539] · confirmado; Página/12 vincula la fecha 2006 con los 30 años del golpe [F-1517] · confirmado (coincide con F-1539)
 - Malvinas: el BCRA presentó el $2 para "rendir homenaje a todos aquellos combatientes" y anunció desde el principio una segunda etapa en oro y plata. [F-1533, F-1534] · confirmado (dos medios, probablemente sobre la misma gacetilla)
 - El cuadernillo del BCRA sobre Malvinas compara las piezas argentinas con las británicas del mismo aniversario, de la Pobjoy Mint: 50 peniques con un soldado sobre un mapa y oro y plata con tres reversos ("25° ANNIVERSARY OF LIBERATION"). [F-1532] · confirmado
+- Las series numismáticas del BCRA empezaron el 26/12/1991 con la moneda del V Centenario; en 2005 la V Serie Iberoamericana fue la primera en que participó la Casa de Moneda S.E. (serie 43). [F-1538] · confirmado (por resumen)
 - Prensa de 2010: el BCRA licitaba unos 300 millones de cospeles para una moneda circulante de $2 prevista para 2011, por la escasez de billetes de $2; contexto de la serie 34, no de estas conmemorativas. Pista: el Diario de Cuyo del 31/08/2010 ("Llegan las monedas de $2"), no registrado como fuente. · pista
 
 ## Diseño y grabadores
-- Carlos Pedro Rodríguez Dufour diseñó el Mundial 2006 [F-0489], el 70° BCRA [F-0489, F-1528], el Borges 2006 [F-0489], el Año Polar [F-0489, F-1530, F-1535], el $2 del petróleo [F-1519, F-1520] y el oro y la plata del petróleo [F-1531]. · confirmado (Borges 2006: solo el texto ordenado, por resumen; la publicación del museo no nombra diseñador de la pieza de 2006 [F-1496])
-- No se nombra diseñador del $2 de Malvinas (ni del oro y la plata, que repiten su diseño) ni de Derechos Humanos. [F-0489, F-1532] · constancia
+- Carlos Pedro Rodríguez Dufour diseñó el Mundial 2006 [F-0489, F-0935, F-1540], el 70° BCRA [F-0489, F-1528, F-0935], el Borges 2006 [F-0489, F-0935], el Año Polar [F-0489, F-1530, F-1535], el $2 del petróleo [F-1519, F-1520] y el oro y la plata del petróleo [F-1531]. · confirmado (Borges 2006: solo el texto ordenado, en dos versiones, por resumen; la publicación del museo no nombra diseñador de la pieza de 2006 [F-1496])
+- No se nombra diseñador del $2 de Malvinas (ni del oro y la plata, que repiten su diseño) ni de Derechos Humanos [F-0489, F-0935, F-1532, F-1539]; el texto ordenado tampoco lo nombra para el $2 del petróleo, que la prensa atribuye a Rodríguez Dufour [F-0935, F-1519, F-1520]. · constancia
 - Rodríguez Dufour: "dibujante de la Gerencia de Tesoro" (1999) [F-1496]; "artista plástico del BCRA" [F-1519]; integró la "segunda generación" de diseñadores del BCRA con José Domingo de Rosas y Ricardo Capra y diseñó durante décadas piezas y líneas completas [F-1521] · confirmado / probable (F-1521 solo por la página de presentación)
-- Mundial: anverso de la plata con una pelota detenida y papelitos (cuño 2003), un jugador con la pelota (2004) y un jugador a punto de patear (2005); reverso con "COPA MUNDIAL DE LA FIFA", "ALEMANIA 2006", logotipo y valor. [F-1527; 2003 y 2004 también F-0489] · confirmado (el texto ordenado describe el de 2004 como "jugador a punto de patear": ver Discrepancias)
-- 70° BCRA: anverso con la Libertad con laureles, "1935-2005", "70" y la leyenda del aniversario; reverso con la fachada del Banco sobre la calle San Martín, "1 PESO" y 2005. [F-0489] · confirmado
+- Mundial: anverso de la plata con una pelota detenida y papelitos (cuño 2003), un jugador con la pelota (2004) y un jugador a punto de patear (2005); reverso con "COPA MUNDIAL DE LA FIFA", "ALEMANIA 2006", logotipo y valor. [F-1527; 2003 y 2004 también F-0489, F-0935] · confirmado (el texto ordenado, en las versiones de 2008 y vigente, describe el de 2004 como "jugador a punto de patear": ver Discrepancias)
+- 70° BCRA: anverso con la Libertad con laureles, "1935-2005", "70" y la leyenda del aniversario; reverso con la fachada del Banco sobre la calle San Martín, "1 PESO" y 2005. [F-0489, F-0935, F-1542] · confirmado
 - Borges 2006: anverso con el busto de frente, "1986" y "2006" junto a los hombros, "REPUBLICA ARGENTINA" y "EN UNION Y LIBERTAD"; reverso con una escena del cuento "Hombre de la esquina rosada" (un hombre de Palermo de principios del siglo XX en una esquina empedrada), "1 PESO" y 2006. [F-0489, F-1496] · confirmado
 - Malvinas: anverso con un ex combatiente sobre la Bandera, "LA NACIÓN A SUS HÉROES" y "1982 REPÚBLICA ARGENTINA 2007"; reverso con las islas, "MALVINAS ARGENTINAS", "2 DE ABRIL 1982", valor y año 2007. [F-0489, F-1533, F-1534, F-1532, F-1529] · confirmado (el cuadernillo lo describe como "soldado argentino frente a la bandera")
 - Malvinas oro y plata: mismo diseño que el $2 y año 2007, aunque se emitieron en 2008. [F-0489, F-1532] · confirmado
@@ -65,8 +72,8 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 |---|---|---|---|---|---|---|---|---|
 | $5 Mundial | Ag 925 | 27 g | 40 mm | proof | "ranurado" | FNMT (España) | F-0489, F-1527 | confirmado |
 | $10 Mundial | oro 999 | 6,75 g | 23 mm | proof | sin dato | FNMT | F-0489, F-1527 | confirmado (un comerciante lo da con 6,80 g [F-1525 · a confirmar]) |
-| $1 70° BCRA | Ag 900 | 25 g | 37 mm | proof | sin dato | Monnaie de Paris | F-0489, F-1528 | confirmado |
-| $1 Borges 2006 | Ag 900 | 25 g | 37 mm | proof | estriado | Monnaie de Paris | F-0489, F-1496 | confirmado |
+| $1 70° BCRA | Ag 900 | 25 g | 37 mm | proof | sin dato | Monnaie de Paris | F-0489, F-1528, F-1542 | confirmado |
+| $1 Borges 2006 | Ag 900 | 25 g | 37 mm | proof | estriado | Monnaie de Paris (tras licitación [F-0943 · probable]) | F-0489, F-1496, F-0935 | confirmado |
 | $2 Malvinas | Cu 75 / Ni 25 (cuproníquel) | 10,4 g | 30 mm | circulación | estriado (5.000 lisas en estuche) | Casa de Moneda (S.E.) | F-0489, F-1532, F-1533 | confirmado |
 | $5 oro Malvinas | Au 900 / Cu 100 | 8,064 g | 22 mm | proof | estriado | Kremnica (Eslovaquia) | F-0489, F-1529, F-1532 | confirmado |
 | $1 plata Malvinas | Ag 900 / Cu 100 | 25 g | 37 mm | proof | estriado | Kremnica | F-0489, F-1529, F-1532 | confirmado |
@@ -74,9 +81,9 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | $5 oro petróleo | Au 900 / Cu 100 | 8,064 g | 22 mm | proof | estriado | Monnaie de Paris | F-0489, F-1531 | confirmado |
 | $1 plata petróleo | Ag 900 / Cu 100 | 25 g | 37 mm | proof | estriado | Monnaie de Paris | F-0489, F-1531 | confirmado |
 | $5 Año Polar | Ag 925 | 27 g | 40 mm | proof | estriado | FNMT | F-0489, F-1530, F-1535 | confirmado |
-| $5 oro DD. HH. | Au 900 / Cu 100 | 8,064 g | 22 mm | proof | estriado | Monnaie de Paris | F-0489, F-1514 | confirmado (ceca solo en la ficha [F-1514]) |
-| $1 plata DD. HH. | Ag 900 / Cu 100 | 25 g | 37 mm | proof | estriado | Monnaie de Paris | F-0489, F-1514 | confirmado (ceca solo en la ficha [F-1514]) |
-| $2 DD. HH. | Cu 75 / Ni 25 | 10,4 g | 30 mm | circulación | estriado (5.000 lisas en estuche) | Casa de Moneda (S.E.) | F-0489, F-1514 | confirmado |
+| $5 oro DD. HH. | Au 900 / Cu 100 | 8,064 g | 22 mm | proof | estriado | Monnaie de Paris | F-0489, F-1514, F-1539 | confirmado (ceca en la ficha y en la "A" 5014 [F-1514, F-1539]) |
+| $1 plata DD. HH. | Ag 900 / Cu 100 | 25 g | 37 mm | proof | estriado | Monnaie de Paris | F-0489, F-1514, F-1539 | confirmado (ceca en la ficha y en la "A" 5014 [F-1514, F-1539]) |
+| $2 DD. HH. | Cu 75 / Ni 25 | 10,4 g | 30 mm | circulación | estriado (5.000 lisas en estuche) | Casa de Moneda (S.E.) | F-0489, F-1514, F-1539 | confirmado |
 
 - Espesor y eje: ninguna de las fuentes leídas los da para ninguna pieza de la serie. · constancia
 - Un usuario de foro da para el $2 de Malvinas 10,55 g y 30 mm. [F-1523] · a confirmar (frente a 10,4 g oficial)
@@ -86,11 +93,11 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 |---|---|---|---|---|---|---|
 | Mundial 2006 | $5 plata cuño 2003 | 2.000 | estuche | F-0489, F-1527 | confirmado | |
 | Mundial 2006 | $5 plata cuño 2004 | 2.000 | estuche | F-0489, F-1527 | confirmado | |
-| Mundial 2006 | $5 plata cuño 2005 | 2.000 | estuche | F-1527, F-0922 | confirmado (ficha del BCRA) | el texto ordenado no lo registra: ver Discrepancias |
+| Mundial 2006 | $5 plata cuño 2005 | 2.000 | estuche | F-1527, F-0922, F-1540 | confirmado (ficha del BCRA e Infobae 2006) | el texto ordenado no lo registra: ver Discrepancias; precio $120 [F-1540] |
 | Mundial 2006 | $10 oro cuño 2004 | 500 | estuche, cápsula y certificado | F-0489, F-1527 | confirmado | el texto ordenado da "2004" en la fila del oro |
-| Mundial 2006 | $10 oro cuño 2005 | 500 | ídem | F-1527 | confirmado (ficha del BCRA) | el texto ordenado no lo registra: ver Discrepancias |
-| 70° BCRA | $1 plata 2005 | 2.000 | estuche de pana y certificado | F-0489, F-1528, F-0922 | confirmado | precio $130 |
-| Borges 20° | $1 plata 2006 | 2.000 | estuche de pana y certificado | F-0489, F-1496 | confirmado | |
+| Mundial 2006 | $10 oro cuño 2005 | 500 | ídem | F-1527, F-1540 | confirmado (ficha del BCRA e Infobae 2006, "500 cospeles para el mercado local") | el texto ordenado no lo registra: ver Discrepancias; precio $770 [F-1540] |
+| 70° BCRA | $1 plata 2005 | 2.000 | estuche de pana y certificado | F-0489, F-1528, F-0922, F-0935, F-1542 | confirmado | precio $130 |
+| Borges 20° | $1 plata 2006 | 2.000 | estuche de pana y certificado (cápsula [F-1496]) | F-0489, F-1496, F-0935 | confirmado | precio $185 [F-0935] |
 | Malvinas 25° | $2 cuproníquel 2007 | 2.000.000 (1.995.000 sueltas + 5.000 en estuche de cartulina) | suelta / estuche | F-0489, F-1532, F-1533, F-1534, F-1522 | confirmado | 200 en estuche especial para ex combatientes [F-1533] |
 | Malvinas 25° | $5 oro 2007 | 1.000 | cápsula, estuche y certificado | F-0489, F-1529, F-1515, F-1532 | confirmado | incluye parte de los 300 estuches dobles |
 | Malvinas 25° | $1 plata 2007 | 3.000 | cápsula, estuche y certificado | F-0489, F-1529, F-1515, F-1532 | confirmado | ídem |
@@ -98,35 +105,41 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | Petróleo | $5 oro 2007 | 1.000 (800 en estuche individual + 200 en doble) | cápsula, estuche y certificado | F-0489, F-1531, F-1537 | confirmado | 200 estuches dobles incluidos |
 | Petróleo | $1 plata 2007 | 2.000 (1.800 individuales + 200 en doble) | ídem | F-0489, F-1531, F-1537 | confirmado | ídem |
 | Año Polar | $5 plata 2007 | 1.500 | cápsula, estuche y certificado | F-0489, F-1530, F-1535, F-0922 | confirmado | |
-| Derechos Humanos | $5 oro 2006 | 1.500 (1.000 en estuche individual + 500 en doble) | cápsula, estuche y certificado | F-0489, F-1514, F-1518 | confirmado | |
-| Derechos Humanos | $1 plata 2006 | 4.500 (4.000 individuales + 500 en doble) | ídem | F-0489, F-1514, F-1518 | confirmado | |
-| Derechos Humanos | $2 cuproníquel 2006 | 2.000.000 (1.995.000 estriadas sueltas + 5.000 lisas en estuche) | suelta / estuche | F-0489, F-1514, F-1518, F-0922 | confirmado | |
+| Derechos Humanos | $5 oro 2006 | 1.500 (1.000 en estuche individual + 500 en doble) | cápsula, estuche y certificado | F-0489, F-1514, F-1518, F-1539 | confirmado | |
+| Derechos Humanos | $1 plata 2006 | 4.500 (4.000 individuales + 500 en doble) | ídem | F-0489, F-1514, F-1518, F-1539 | confirmado | |
+| Derechos Humanos | $2 cuproníquel 2006 | 2.000.000 (1.995.000 estriadas sueltas + 5.000 lisas en estuche) | suelta / estuche | F-0489, F-1514, F-1518, F-0922, F-1539 | confirmado | estuche liso a $10 [F-1539 · probable] |
 
+- Informe anual 2005: del Mundial "se acuñaron un total de 7.000 piezas (6.000 piezas en plata y 1.000 piezas en oro)". [F-1538] · confirmado (cita según el lector). La cifra coincide con tres cuños de plata de 2.000 y dos de oro de 500 (cuenta propia: ver Supuestos y Discrepancias).
 - Estuches dobles (oro y plata juntos): 300 de Malvinas [F-0489, F-1515, F-1529], 200 de petróleo [F-0489, F-1531], 500 de Derechos Humanos [F-0489, F-1514]. · confirmado
-- Precios de venta oficiales: 70° BCRA $130 [F-1528]; Malvinas oro $1.200, plata $230, estuche doble $1.400 [F-1529] (el doble, leído "$ 1.40d0a": probable); $2 de Malvinas de canto liso en estuche $8 y estriada a valor facial [F-1533, F-1534, F-1522]; Año Polar $115 [F-1530]; petróleo oro $1.780, plata $230, doble $1.970 [F-1531]; Derechos Humanos oro $1.780, plata $230, cuproníquel $10 según Página/12 [F-1517 · probable]. Sin precios del Mundial ni de Borges en lo leído. · confirmado salvo lo marcado
+- Precios de venta oficiales: Mundial cuño 2005, oro $770 y plata $120 [F-1540 · probable: prensa, una sola fuente]; 70° BCRA $130 [F-1528, F-0935]; Borges 2006 $185 [F-0935]; Malvinas oro $1.200, plata $230, estuche doble $1.400 [F-1529] (el doble, leído "$ 1.40d0a": probable); $2 de Malvinas de canto liso en estuche $8 y estriada a valor facial [F-1533, F-1534, F-1522, F-0935]; Año Polar $115 [F-1530]; petróleo oro $1.780, plata $230, doble $1.970 [F-1531]; Derechos Humanos oro $1.780, plata $230 y estuche doble $1.970 [F-1539], y $10 para una fila de 5.000 piezas de canto liso en estuche que el lector no pudo asignar [F-1539 · probable], que coincide con los $10 del cuproníquel de Página/12 [F-1517]. Sin precios de la primera emisión del Mundial (cuños 2003 y 2004). · confirmado salvo lo marcado
 
 ## Circulación, retiro, desmonetización y fundiciones
 - $2 de Malvinas: 1.995.000 sueltas de canto estriado, a valor facial [F-0489, F-1533, F-1534] · confirmado.
 - $2 del petróleo: las 995.000 estriadas, "sueltas para canje" [F-0489]; distribución por la red bancaria de todo el país y canje en el BCRA, Reconquista 266, de 10 a 15 [F-1519; canje en la sede también F-1520] · confirmado.
 - $2 de Derechos Humanos: 1.995.000 estriadas para canje a valor facial [F-0489, F-1514] · confirmado.
 - Lugar de venta de las piezas de colección: Reconquista 266, "Stand Numismático", de 10 a 15 (2005) [F-1528]; Reconquista 240/250, planta baja, de lunes a viernes de 10 a 15 (2008) [F-1515, F-1529, F-1530]; Reconquista 250 PB (2009) [F-1531] · confirmado.
-- Venta del oro y la plata de Malvinas desde el 09/04/2008; ese mismo día empezó la venta del $2 del petróleo en estuche de cartulina. [F-1515] · confirmado (por resumen)
+- Venta del oro y la plata de Malvinas desde el 09/04/2008; ese mismo día empezó la venta del $2 del petróleo en estuche de cartulina. [F-1515] · confirmado (por resumen). En el texto ordenado al 01/02/2008 la fecha de lanzamiento de ese estuche figuraba "a determinar", y una nota anunciaba el oro y la plata para una segunda etapa. [F-0935] · confirmado
+- Mundial, segunda emisión (2006): venta en el Stand Numismático de 10 a 15 [F-1540] · probable. Derechos Humanos (2009): Reconquista 250 PB, Stand Numismático, de lunes a viernes de 10 a 15, y línea 0-800-333-0770 [F-1539] · confirmado.
+- De las monedas de Malvinas "solo la de dos pesos fue de circulación masiva" (Billiken). [F-1544] · probable (coincide con F-0489)
 - No se encontró dato de retiro, desmonetización ni fundición de ninguna pieza de la serie. · constancia
 
 ## Rareza real y supervivencia
 - Las tiradas más bajas de la serie son las del $10 de oro del Mundial (500 por cuño: 2004 y, según la ficha, 2005) [F-0489, F-1527] y, entre las de circulación, las 5.000 de canto liso de cada $2 [F-0489]. · confirmado (tiradas)
-- Sin datos de supervivencia, censos ni rareza por estado. El censo de NGC no se pudo leer (pendientes-chrome #381). · constancia
+- Censo de NGC (copias sin fecha, tablas aplanadas): una sola pieza certificada del $5 de oro del petróleo y una del $1 de plata del petróleo, ambas proof Ultra Cameo; en lo devuelto no aparecen filas de Malvinas, Derechos Humanos, 70° BCRA ni Borges, lo que no prueba que no haya. El censo del $5 de plata (Mundial, Año Polar) sigue sin leerse (pendientes-chrome #381). [F-0088, F-0179] · probable
+- Sin datos de supervivencia ni rareza por estado; el bajo número certificado solo indica que estas piezas casi no se mandan a graduar. · constancia
 - Titulares de prensa de 2023–2024 hablan de precios muy altos pedidos por el $2 de Malvinas y el de Derechos Humanos ("3 millones", "más de 500 mil", "hasta 290.000", "100 mil"); son solo títulos sin leer y precios de publicación, no ventas [F-1526] · a confirmar (pista).
 
 ## Por emisión
 ### Mundial de la FIFA Alemania 2006 (cuños 2003, 2004 y 2005; emisiones 18/03/2005 y 31/03/2006)
-- Resolución 430 del 13/11/2003; adhesión al programa en 2004; primera emisión el 18/03/2005 ("A" 4326) con los $5 de 2003 y 2004 y el $10 de 2004 [F-1513, F-1508, F-1527, F-0489] · confirmado; segunda emisión el 31/03/2006 con los cuños 2005 [F-1527] · confirmado (ficha del BCRA; ausente del texto ordenado).
+- Resolución 430 del 13/11/2003; adhesión al programa en 2004; primera emisión el 18/03/2005 ("A" 4326) con los $5 de 2003 y 2004 y el $10 de 2004 [F-1513, F-1508, F-1527, F-0489] · confirmado; segunda emisión el 31/03/2006 con los cuños 2005 [F-1527, F-1540] · confirmado (ficha del BCRA e Infobae; ausente del texto ordenado), a $770 el oro y $120 la plata [F-1540 · probable].
 - FNMT de España [F-0489, F-1527] · confirmado.
 ### 70° aniversario del BCRA (2005; emisión 02/12/2005)
 - $1 plata proof, 2.000, Monnaie de Paris, $130, "A" 4456, Resolución 59/2005 [F-0489, F-1528, F-1513] · confirmado.
 ### 20° aniversario de la muerte de Borges (2006; emisión 27/10/2006)
-- Solo plata, a diferencia del centenario de 1999 (serie 39), que tuvo oro, plata y cuproníquel [F-1496, F-0489] · confirmado. "A" 4590, Resolución 68/2006 [F-1513, F-1496] · confirmado.
+- Solo plata, a diferencia del centenario de 1999 (serie 39), que tuvo oro, plata y cuproníquel [F-1496, F-0489] · confirmado. "A" 4590, Resolución 68/2006 [F-1513, F-1496, F-0935] · confirmado. Precio $185 [F-0935] · confirmado.
+- El Informe anual 2006 la cuenta como "nueva moneda conmemorativa en homenaje al escritor", acuñada por la Monnaie de Paris tras una licitación, y liga su lanzamiento a la muestra "Borges: imágenes y manuscritos"; ese año el museo del BCRA estuvo cerrado al público por refacciones. [F-0943] · probable (licitación y muestra por paráfrasis; cierre del museo textual)
 ### 25° aniversario de la Gesta de Malvinas ($2: 03/04/2007; oro y plata: 08/04/2008)
+- Antecedente legislativo: proyecto 0019-S-05 (16/03/2005), que pedía la emisión antes del 02/04/2007 [F-1541] · confirmado; los informes anuales citan la Ley 26.039 [F-0944, F-0945] · probable.
 - La emisión se presentó a fines de marzo de 2007, antes del 2 de abril: La Gaceta del 30/03 y Infobae y Río Negro del 31/03 [F-1533, F-1534, F-1522] · confirmado.
 - 200 piezas en estuche especial, entregadas a ex combatientes en Ushuaia el 02/04/2007 [F-1536; anunciado antes en F-1533, F-1534, F-1522] · confirmado.
 - La ficha del BCRA confirma 2.000.000 de $2, 1.000 de oro, 3.000 de plata y 300 estuches dobles, y no nombra diseñador. [F-1536] · confirmado
@@ -134,9 +147,9 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Anuncio del $2 el mismo 07/12/2007 [F-1520]; nota de Infobae del 13/12/2007, día del centenario [F-1519, F-1516] · confirmado.
 - Oro y plata dispuestos por resolución del 04/10/2007 y emitidos más de dos años después [F-0489, F-1513, F-1531] · confirmado.
 ### Año Polar Internacional (2007; emisión 12/12/2008)
-- Resolución 209 del 13/09/2007; "A" 4885 del 12/12/2008; $115 [F-1513, F-1530] · confirmado.
+- Resolución 209 del 13/09/2007; "A" 4885 del 12/12/2008; $115 [F-1513, F-1530] · confirmado. Parte del programa oficial de monedas del Año Polar [F-0945 · probable].
 ### Defensa de los Derechos Humanos (2006; emisión 10/12/2009)
-- Lanzamiento el 10/12/2009, confirmado por el texto ordenado, la ficha y Página/12 [F-0489, F-1513, F-1514, F-1517] · confirmado.
+- Lanzamiento el 10/12/2009, confirmado por el texto ordenado, la ficha, la "A" 5014 y Página/12 [F-0489, F-1513, F-1514, F-1539, F-1517] · confirmado.
 - Asistieron al acto Nilda Garré (ministra de Defensa), Estela de Carlotto (Abuelas de Plaza de Mayo), Martín Redrado (BCRA) y Carlos Pellegrini (secretario de la Comisión Interna del Banco). [F-1517] · probable
 
 ## Variantes y errores
@@ -148,26 +161,27 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | $5 Mundial, tres anversos (cuños 2003, 2004, 2005) | escena del anverso y año | F-1527 (2003 y 2004 también F-0489) | confirmada (2005 solo en la ficha: ver Discrepancias) |
 | $10 Mundial, cuños 2004 y 2005 | año | F-1527 (2004 también F-0489) | confirmada (2005 solo en la ficha: ver Discrepancias) |
 | $2 del petróleo "canto liso" en blíster de comerciante (Stanic, BL44) | blíster | F-1526 (solo título) | a revisar (ver Supuestos) |
-- Errores (doble cuño, rotación, descentrados, cospeles): no se encontró nada en foros ni en Reddit; los resultados de "2 pesos" con error eran de monedas mexicanas. · constancia
-- Rumor de foro: el BCRA habría hecho medallas con los mismos cuños del $2 de Malvinas. [F-1523] · a confirmar
+- Errores (doble cuño, rotación, descentrados, cospeles): no se encontró nada en foros ni en Reddit; los resultados de "2 pesos" con error eran de monedas mexicanas (investigación 1) o del $2 de 2011 y del Bicentenario (investigación 2). Tampoco cómo distinguir una pieza lisa genuina de una estriada limada. · constancia
+- Rumor de foro: el BCRA habría hecho medallas con los mismos cuños del $2 de Malvinas. [F-1523] · a confirmar (sin confirmación ni desmentida en la investigación 2)
 
 ## Falsificaciones conocidas
-- No se encontró ninguna mención de falsificaciones de los $2 ni de las piezas de plata y oro. · constancia
+- No se encontró ninguna mención de falsificaciones ni réplicas de los $2 ni de las piezas de plata y oro (dos sesiones). · constancia
 
 ## Personajes
 - Carlos Pedro Rodríguez Dufour: diseñador de seis de las emisiones (ver Diseño) [F-0489, F-1519, F-1520, F-1528, F-1530, F-1531, F-1535]; segunda generación de diseñadores del BCRA [F-1521 · probable].
 - Martín Redrado (BCRA), Nilda Garré (ministra de Defensa), Estela de Carlotto (Abuelas de Plaza de Mayo) y Carlos Pellegrini (Comisión Interna del Banco), en el lanzamiento de Derechos Humanos. [F-1517] · probable
-- Funcionarios del BCRA firmantes: Marta E. Azzaretti, Luis C. Fiore, Guillermo A. Zuccolo, María Inés Murray, Graciela S. Cachorro, Edgardo F. Arregui (ver Normativa). [F-1528, F-1529, F-1530, F-1531] · confirmado
+- Funcionarios del BCRA firmantes: Marta E. Azzaretti, Luis C. Fiore, Guillermo A. Zuccolo, María Inés Murray, Graciela S. Cachorro, Edgardo F. Arregui (ver Normativa). [F-1528, F-1529, F-1530, F-1531, F-1539] · confirmado. En la "A" 5014 (2009) Murray figura como Subgerente de Control, Diseño y Numismática y Cachorro como Gerente de Planeamiento y Control de Tesoro [F-1539 · probable].
 - Sin datos biográficos de ellos en lo leído. · constancia
 
 ## Fabricación
 - Cecas extranjeras para las piezas de colección (FNMT, Monnaie de Paris, Kremnica) y Casa de Moneda argentina para los tres $2 de cuproníquel. [F-0489, F-1514, F-1528, F-1529, F-1530, F-1531, F-1532] · confirmado
 - La Mincovňa Kremnica (Eslovaquia), que acuñó el oro y la plata de Malvinas, no había acuñado ninguna de las conmemorativas anteriores de esta base (series 37 a 39). [F-0489, F-1529] · confirmado (comparación propia con las series anteriores)
-- No se encontró cómo se adjudicó cada ceca (licitación u otro) ni memoria de la Casa de Moneda sobre los $2. · constancia
+- Borges 2006: la Monnaie de Paris la acuñó tras una licitación, según el Informe anual 2006 [F-0943] · probable (paráfrasis). Para las demás no se encontró cómo se adjudicó cada ceca, ni memoria de la Casa de Moneda sobre los $2 (el Informe 2007 solo dice que los $2 de cuproníquel los hizo la Casa de Moneda S.E. [F-0944]). · constancia
 
 ## La voz de la época (prensa, debates, testimonios)
 - La Gaceta (30/03/2007) e Infobae (31/03/2007): el BCRA quería "rendir homenaje a todos aquellos combatientes"; "en una segunda etapa se acuñarán piezas en oro y en plata". [F-1533, F-1534] · confirmado
-- Un título de prensa de 2007 ("Lanzan una moneda de dos pesos que conmemora una derrota", Periódico Tribuna) sugiere una polémica sobre el $2 de Malvinas; no se pudo leer (pendientes-chrome #407). · a confirmar
+- Un título de prensa de 2007 ("Lanzan una moneda de dos pesos que conmemora una derrota", Periódico Tribuna) sugiere una polémica sobre el $2 de Malvinas; no se pudo leer (pendientes-chrome #407) ni volvió a aparecer en dos búsquedas de la investigación 2, que tampoco hallaron críticas de ex combatientes ni de organismos. · a confirmar
+- Infobae (03/04/2006) anunció la segunda emisión del Mundial con precios y cantidades, sin frases de funcionarios. [F-1540] · constancia
 - Página/12 tituló "La moneda del pañuelo blanco" (11/12/2009) [F-1517]; ni esa nota ni la de Infobae mencionan polémica [F-1517, F-1518] · constancia.
 - El Cronista e Infobae sobre el $2 del petróleo no traen frases de funcionarios ni acto. [F-1519, F-1520] · constancia
 
@@ -178,46 +192,54 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Varias piezas salieron con un año distinto al de su emisión: los cuños 2003 y 2004 del Mundial (emitidos en 2005) [F-0489] y los de 2005 (emitidos en 2006) [F-1527], el Año Polar (2007, emitida en 2008) y Derechos Humanos (2006, emitida en 2009); también el oro y la plata de Malvinas y del petróleo llevan 2007 y salieron en 2008 y 2009. [F-0489, F-1513, F-1532, F-1514] · confirmado
 - El $2 del petróleo salió seis días antes del centenario del 13/12/1907. [F-0489, F-1516] · confirmado
 - El cuadernillo del BCRA de 2008 compara las monedas argentinas con las británicas del mismo aniversario. [F-1532] · confirmado
+- La "A" 4326 y la "A" 4456 tienen fecha posterior al lanzamiento de sus monedas (22/03/2005 frente al 18/03/2005; 15/12/2005 frente al 02/12/2005). [F-1545, F-1528, F-0489] · probable (fechas de las comunicaciones por metadatos o por resumen)
+- El museo del BCRA, que custodia "más de 15.000 piezas", estuvo cerrado al público durante 2006, el año de la moneda de Borges. [F-0943, F-0944] · confirmado
 
 ## Observaciones de mercado
 - $10 oro del Mundial fechado 2004: un ejemplar certificado por NGC como PF 64 Ultra Cameo, ofrecido sin precio por Rare Coin Collector [F-1524] · probable; otro proof sin certificar, con certificado, marcado vendido a 475 € (US$503,74) en MA-Shops (Pollandt), sin fecha [F-1525] · probable.
 - $1 plata de Malvinas: un título de PicClick habla de un PCGS PR69DCAM a US$399, sin fecha, en una página que no coincide [F-1526] · a confirmar.
-- $5 Año Polar en eBay (316117656892), solo presencia [F-1526] · a confirmar.
-- Sin subastas con lote y precio realizado, sin censos y sin precios de Mercado Libre en lo leído. · constancia
+- $5 Año Polar en eBay (316117656892), solo presencia [F-1526] · a confirmar. Otro, certificado PCGS PR69, ofrecido a 268,13 € (US$284,36) por Coinsberg en MA-Shops, sin fecha [F-1543] · probable (precio pedido).
+- $2 de Derechos Humanos: El Cronista (2023, actualizada en 2025) cita publicaciones de Mercado Libre a $290.000 y de $300.000 a $350.000, sin decir canto ni estado y con datos técnicos errados [F-1526] · a confirmar (precios pedidos).
+- Sin subastas con lote y precio realizado ni ventas concretadas en Mercado Libre en lo leído (búsquedas en inglés y en español de España para las piezas de la FNMT, sin lotes de Áureo, Cayón, Vico, Soler y Llach ni Tauler). · constancia
 
 ## Graduación: puntos de desgaste y problemas típicos
-- No se encontró ninguna fuente que describa el desgaste de los $2 de cuproníquel ni los problemas de las piezas proof de la serie. · constancia
+- No se encontró ninguna fuente que describa el desgaste de los $2 de cuproníquel ni los problemas de las piezas proof de la serie (manchas, toning, PVC), en dos sesiones. · constancia
 
 ## Discrepancias
-- **Cuños del Mundial:** el texto ordenado vigente da solo $5 de 2003 y 2004 (2.000 cada uno) y 500 $10 de oro de cuño 2004, todo con emisión 18/03/2005 [F-0489]; la ficha del BCRA da también un cuño 2005 del $5 y del $10, 500 piezas por cuño de oro (2004 y 2005) y una segunda emisión el 31/03/2006 [F-1527]; el boletín de La Plata coincide en los tres cuños de plata [F-0922]. Los comerciantes fechan el oro en 2004 [F-1524, F-1525] y un título lo fecha en 2005 [F-1526].
-- **Anverso del $5 de 2004 del Mundial:** "jugador a punto de patear" según el texto ordenado (por resumen) [F-0489]; "jugador con la pelota" (2004) y "a punto de patear" (2005) según la ficha [F-1527].
-- **Ceca del oro y la plata de Derechos Humanos:** no indicada en el texto ordenado [F-0489, F-1513]; Monnaie de Paris en la ficha [F-1514].
-- **Fecha de la "A" 4456:** 15/12/2005 según el lector, frente a la emisión del 02/12/2005 [F-1528, F-0489].
-- **Peso del $2 de Malvinas:** 10,4 g oficial [F-0489, F-1532] frente a 10,55 g de un foro [F-1523].
-- **Precio del $2 de Derechos Humanos:** $10 según Página/12 [F-1517], cuando las sueltas eran a valor facial [F-1514]; no se sabe si los $10 son del estuche de canto liso.
+- **Cuños del Mundial:** el texto ordenado, en su versión al 01/02/2008, en la de 2010 y en la vigente, da solo $5 de 2003 y 2004 (2.000 cada uno) y 500 $10 de oro de cuño 2004, con emisión 18/03/2005 [F-0935, F-1513, F-0489]; la ficha del BCRA da también un cuño 2005 del $5 y del $10, 500 piezas por cuño de oro (2004 y 2005) y una segunda emisión el 31/03/2006 [F-1527]; Infobae del 03/04/2006 confirma esa segunda emisión "con cuño 2005", con precios y cantidades [F-1540]; el Informe anual 2005 da 7.000 piezas acuñadas, 6.000 de plata y 1.000 de oro, que es justo lo que suman tres cuños de plata y dos de oro [F-1538]; el boletín de La Plata coincide en los tres cuños de plata [F-0922]. Los comerciantes fechan el oro en 2004 [F-1524, F-1525] y un título lo fecha en 2005 [F-1526]. El peso de las fuentes está ahora del lado de los tres cuños; queda abierta porque la norma (el texto ordenado) no los registra.
+- **Anverso del $5 de 2004 del Mundial:** "jugador a punto de patear" según el texto ordenado en dos versiones (por resumen) [F-0935, F-0489]; "jugador con la pelota" (2004) y "a punto de patear" (2005) según la ficha [F-1527].
+- **Ceca del oro y la plata de Derechos Humanos:** resuelta. El texto ordenado no la indica [F-0489, F-1513], pero la ficha y la "A" 5014 dan la Monnaie de Paris [F-1514, F-1539].
+- **Fechas de las comunicaciones frente a los lanzamientos:** "A" 4456 del 15/12/2005 según el lector, frente a la emisión del 02/12/2005 [F-1528, F-0489]; "A" 4326 del 22/03/2005 según InfoLEG, frente a la del 18/03/2005 [F-1545, F-0489]. Ya no parece un error de lectura aislado (ver Supuestos).
+- **Peso del $2 de Malvinas:** 10,4 g oficial [F-0489, F-1532, F-0935] frente a 10,55 g de un foro [F-1523].
+- **Precio de $10 del cuproníquel de Derechos Humanos:** casi resuelta. Página/12 da $10 [F-1517], cuando las sueltas eran a valor facial [F-1514]; la "A" 5014 tiene una fila de 5.000 piezas de canto liso en estuche a $10, que el lector no pudo asignar a una pieza pero que solo puede ser el estuche liso del $2, el único con 5.000 [F-1539] (ver Supuestos).
+- **Ley de Malvinas:** los informes anuales 2007 y 2008 ligan el $2 y el oro y la plata a la Ley 26.039 [F-0944, F-0945]; el texto ordenado solo cita la Resolución 19/2007 [F-0935, F-1513, F-0489], y en la investigación 1 no se había encontrado ninguna ley. La fecha de la ley salió como 1 de junio de 2005 en una lectura y como 1 de junio de 2007 en otra [F-0944, F-0945]: a confirmar en InfoLEG.
 
 ## Pistas para la próxima sesión
-- Comunicaciones sin leer: "A" 4326 (Mundial, no apareció), "A" 4590 (Borges, norma-122812 de argentina.gob.ar), "A" 4650 ($2 Malvinas, norma-127963), "A" 4746 ($2 petróleo, norma-136045/texto) y "A" 5014 (Derechos Humanos, bcra.gob.ar/pdfs/comytexord/A5014.pdf); y la comunicación de la segunda emisión del Mundial (marzo de 2006). Buscar precios del Mundial y de Borges.
-- Comunicados de prensa del BCRA P 48756 (2007), P 49465 y P 49491 (2009): no se sabe de qué tratan.
-- Texto ordenado v-cirmo3_09-12-13.pdf (última "A" 5014) y otras versiones de 2005–2006: ver si alguna registró los cuños 2005 del Mundial.
-- Fichas del BCRA sin leer: 70° BCRA y 20° Borges (en español e inglés); las de Malvinas y del petróleo las leyó el auditor [F-1536, F-1537].
-- Informes anuales 2005 (no apareció), 2006–2008 (solo leídos para circulación) y 2009 (leídos 300.000–400.000): apartado numismático y ventas.
-- Prensa: Infobae 03/04/2006 (monedas del Mundial, probablemente la segunda emisión), Ámbito ("Lanzan monedas conmemoratorias por 25 años de la guerra de Malvinas", "Emiten moneda por centenario del descubrimiento del petróleo"), MinutoUno, Biobiochile 10/12/2009, Perfil 11/09/2010 ("Ya hay monedas de $2 para coleccionar"); diarios de Chubut y de Tierra del Fuego.
-- IFINRA: el PDF del artículo de Jorge Madonna sobre Rodríguez Dufour.
-- Ficha del museo de Diputados del $2 de 2007 (numismatica_109.html) y los dictámenes 125-2364 y 126-1573 de Diputados (posibles proyectos del petróleo y de Derechos Humanos); proyecto 1434-D-2007.
-- Mercado: CoinArchives ("argentina", "fifa", "falkland"), NumisBids (Río de la Plata 14 y 18), Mercado Libre (DD. HH. y petróleo), Uniphila ($2 DD. HH.), Numismática Stanic (blíster BL44), notas de valor de Infobae 2021 y El Cronista.
-- Comunidad: errores y desgaste de los $2 (sin resultados), polémica de 2007 (Periódico Tribuna).
+- **Ley 26.039:** texto, fechas de sanción, promulgación y publicación en InfoLEG o el Boletín Oficial, y qué dice de la moneda (denominación, metales); trámite del 0019-S-05 en Diputados (dictamen de comisión, quizá el 123-2298 de hcdn.gob.ar, sin abrir); resolución 159/04 y asunto 364/04 de la Legislatura de Tierra del Fuego (aparecieron al buscar la ley; posible antecedente provincial).
+- Comunicaciones: el cuerpo de la "A" 4326 (A4326.pdf, no apareció en una búsqueda; precios de la primera emisión del Mundial); "A" 4590, 4650 y 4746 en argentina.gob.ar (normas 122812, 127963 y 136045, que aparecieron pero no se leyeron); la comunicación de la segunda emisión del Mundial (marzo de 2006: no apareció en ocho búsquedas); la tabla de la "A" 5014 en el PDF, para asignar la fila de $10.
+- Comunicados de prensa P 48756 (2007), P 49465 y P 49491 (2009): no aparecieron en la investigación 2; apareció el P 50771, sin saber de qué trata.
+- Texto ordenado v-cirmo3_10-05-30.pdf (última "A" 5017) y otras versiones de 2005–2006 (no aparecieron): ver si alguna registró los cuños 2005 del Mundial.
+- Fichas del BCRA: Borges 20° en español (falló: pendientes-chrome #409) y en inglés (apareció, sin leer); la del 70° en español.
+- Informe anual 2009 (inf2009.pdf no volvió a aparecer en tres búsquedas; su apartado numismático estaría antes del carácter 300.000): Derechos Humanos y oro y plata del petróleo. Informe 2005, caracteres 330.000–345.567. Ninguno de los informes leídos trae cantidades vendidas ni ingresos de estas piezas.
+- IFINRA: el PDF del artículo de Jorge Madonna sobre Rodríguez Dufour (no apareció en tres búsquedas); BCRA y Vos "2006_escultura_mon_bill.pdf" y "ArteHacerDinero.pdf" (aparecieron, sin leer).
+- Prensa: Ámbito (Malvinas y petróleo), MinutoUno, Biobiochile 10/12/2009, Perfil 11/09/2010, diarios de Chubut y de Tierra del Fuego (no aparecieron en la investigación 2); notas de El Cronista sobre el oro de Malvinas "24 kilates" (dos URL, sin leer) y sobre colecciones de más de $300.000; Infobae 2021.
+- Ficha del museo de Diputados del $2 de 2007 (numismatica_109.html) y dictámenes 125-2364 y 126-1573 de Diputados; proyecto 1434-D-2007.
+- Mercado: CoinArchives, NumisBids (Río de la Plata 14, 18 y 19), Mercado Libre (ventas concretadas), CGB (Año Polar, sin leer), eBay.de 176533253451 y 375581622352 (sin leer), Numismática Stanic (blíster BL44: sin resultados), Uniphila (sin resultados), PCGS Population (no buscado).
+- Comunidad: errores, falsificaciones y desgaste de los $2 (sin resultados en dos sesiones), polémica de 2007 (Periódico Tribuna, pendientes-chrome #407), medallas con los cuños del $2 de Malvinas.
 
 ## Supuestos
 - Los años 2003 y 2004 del Mundial serían los años del programa en que el Directorio y el BCRA se comprometieron (Res. 430 de noviembre de 2003, adhesión en 2004), no los de la emisión. Se apoya en: la resolución de 2003, la adhesión de 2004 y la emisión recién en 2005 [F-1513, F-1508, F-0489]. · supuesto
-- El texto ordenado no registraría la emisión del 31/03/2006 porque su apartado 7.18 se armó con la "A" 4326 y no incorporó una comunicación posterior. Se apoya en: la tabla de origen solo da la "A" 4326 [F-1513] y la ficha y el boletín dan la segunda emisión [F-1527, F-0922]. · supuesto
-- La nota de Infobae del 03/04/2006 sobre las monedas del Mundial (no leída) sería la de la segunda emisión. Se apoya en: la fecha, tres días después del 31/03/2006 [F-1527]. · supuesto
+- El texto ordenado no registraría la emisión del 31/03/2006 porque su apartado 7.18 se armó con la "A" 4326 y no incorporó una comunicación posterior. Se apoya en: la tabla de origen solo da la "A" 4326 en 2008 y en 2010 [F-0935, F-1513], la página del 7.18 sigue en su "versión 1a" de 2005 en el texto de 2008 [F-0935], y la ficha, Infobae y el boletín dan la segunda emisión [F-1527, F-1540, F-0922]. · supuesto
+- Las 7.000 piezas del Informe anual 2005 (6.000 de plata y 1.000 de oro) incluirían ya los cuños 2005, acuñados en 2005 y guardados hasta su emisión del 31/03/2006. Se apoya en: la cuenta (tres cuños de plata de 2.000 y dos de oro de 500) [F-1538, F-1527] y en que Infobae habla de piezas ya acuñadas [F-1540]. Para confirmarlo haría falta el texto del informe con el desglose o la comunicación de 2006. · supuesto
+- Resuelto: la nota de Infobae del 03/04/2006 sobre las monedas del Mundial sí es la de la segunda emisión [F-1540] (antes supuesto, investigación 1).
 - El comunicado P 48756 (2007, no leído; solo se sabe el año) podría ser la gacetilla del $2 de Malvinas. Se apoya en: el año y la coincidencia de las notas [F-1533, F-1534]. · supuesto
-- El blíster del $2 del petróleo de canto liso que vende un comerciante sería un reenvase comercial. Se apoya en: las fuentes oficiales solo dan estuche de cartulina para las 5.000 lisas [F-0489]. · supuesto
+- El blíster del $2 del petróleo de canto liso que vende un comerciante sería un reenvase comercial. Se apoya en: las fuentes oficiales solo dan estuche de cartulina para las 5.000 lisas [F-0489, F-0935]. · supuesto
 - La Gaceta, Infobae y Río Negro habrían publicado la misma gacetilla del BCRA (vía DyN) sobre el $2 de Malvinas. Se apoya en: datos idénticos y la firma DyN en dos de ellas [F-1533, F-1534, F-1522]. · supuesto
-- Los $10 que Página/12 da para el cuproníquel de Derechos Humanos serían el precio del estuche de canto liso. Se apoya en: las sueltas eran a valor facial [F-1514] y el estuche liso de Malvinas costaba $8 [F-1533]. · supuesto
-- El oro y la plata de Malvinas y del petróleo llevan 2007 porque se acuñaron con el diseño y el año del $2. Se apoya en: el cuadernillo y el texto ordenado dicen que repiten el diseño [F-1532, F-0489]. · supuesto
-- La suba del oro de $1.200 (Malvinas, abril de 2008) a $1.780 (petróleo y Derechos Humanos, diciembre de 2009), con la plata fija en $230, respondería al precio internacional del metal. Se apoya en: los precios oficiales y de prensa [F-1529, F-1531, F-1517]; ninguna fuente da la causa. · supuesto
+- Los $10 que Página/12 da para el cuproníquel de Derechos Humanos serían el precio del estuche de canto liso. Se apoya en: las sueltas eran a valor facial [F-1514], el estuche liso de Malvinas costaba $8 [F-1533, F-0935] y la "A" 5014 tiene una fila de 5.000 piezas de canto liso en estuche a $10 [F-1539]. Reforzado en la investigación 2; falta ver la tabla en el PDF. · supuesto
+- El oro y la plata de Malvinas y del petróleo llevan 2007 porque se acuñaron con el diseño y el año del $2. Se apoya en: el cuadernillo y el texto ordenado dicen que repiten el diseño [F-1532, F-0489], y el texto ordenado de 2008 ya anunciaba el oro y la plata del petróleo como "segunda etapa" [F-0935]. · supuesto
+- La suba del oro de $1.200 (Malvinas, abril de 2008) a $1.780 (petróleo y Derechos Humanos, diciembre de 2009), con la plata fija en $230, respondería al precio internacional del metal. Se apoya en: los precios oficiales y de prensa [F-1529, F-1531, F-1539]; ninguna fuente da la causa. · supuesto
+- La Ley 26.039 que citan los informes anuales sería la sanción del proyecto 0019-S-05 del Senado. Se apoya en: los informes ligan una ley al $2 de Malvinas [F-0944, F-0945] y el proyecto de marzo de 2005 pedía esa moneda antes del 02/04/2007 [F-1541]; la emisión salió el 03/04/2007, un día después del plazo [F-0489]. Para confirmarlo hay que leer la ley. · supuesto
+- El BCRA habría formalizado algunas emisiones por comunicación días después del acto de lanzamiento. Se apoya en: la "A" 4326 (22/03/2005) y la "A" 4456 (15/12/2005) son posteriores a sus lanzamientos del 18/03 y el 02/12 [F-1545, F-1528, F-0489]; ninguna fuente lo explica. · supuesto
 
 ---
 
