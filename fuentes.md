@@ -10075,6 +10075,7 @@ Formato de cada entrada:
 - Nota 2026-12-30 (serie 38, revisión; agente de nivel 1, caracteres 0–100.000 de 156.303, por resumen): 7.5, 7.6 y 7.8 con las mismas cifras ($1 Mercosur 496.715, 50 c 1.000.000); estuches de UNICEF y de la Ley 13.010: "Su precio de venta es de $ 7. Cantidad de estuches: 5.000."
 - Revisión 2026-12-30 (serie 39, investigación 1; agente de nivel 1, caracteres 0–100.000 de 156.303, por resumen): apartados 7.9, 7.10, 7.11, 7.13, 7.14 y 7.17 con las piezas de 1999–2004; 50 c de Güemes y San Martín Cu92/Al8, 25,20 mm, 5,80 g, 1,8 mm; oro 22 mm, 8,064 g, 1,5 mm; en el 7.17 el lector dio 'oro 700 y plata 300' con la tabla desordenada (explicado por F-0787 como desglose por presentación). Tabla de origen no leída. Usada también en serie 39.
 - Nota 2026-12-31 (serie 40, investigación 2; leída por la sesión principal, caracteres 0–156.303, por resumen): versión al 01/02/2008; 7.18 (Mundial, encabezado versión 1a, "A" 4326, vigencia 22/03/2005) solo con $5 de 2003 y 2004 (2.000 por año) y $10 de oro 2004 (500), Res. 430 del 13.11.03, FNMT, diseño Rodríguez Dufour; 7.20 (70° BCRA): "$ 130.-"; 7.22 (Borges 2006, Res. 68 del 27.03.06, emisión 27-10-06): $1 plata 900 proof 2.000, Monnaie de Paris, estuche de pana, "$ 185.-" (junto a una tabla de $25 Ag 925 3.500, Real Casa de Moneda de España, "$ 95.-", que es de la VI Iberoamericana); 7.23 ($2 Malvinas, 03.04.2007): 1.995.000 sueltas y 5.000 en estuche de cartulina a $8; 7.24 ($2 petróleo, 07.12.2007, Ley 26.278 art. 2): 995.000 estriadas y 5.000 lisas en estuche de cartulina con fecha de lanzamiento "a determinar", y una nota que anuncia oro y plata en una segunda etapa; tabla de origen 7.18.1 y 7.19.1 "A" 4326, 7.20.1 y 7.21.1 "A" 4456, 7.22.1 "A" 4590, 7.23.1 "A" 4650, 7.24.1 "A" 4746. Usada también en serie 40.
+- Nota 2026-12-31 (serie 40, investigación 2, misma lectura de la sesión principal): créditos de diseño Rodríguez Dufour en 7.18, 7.20 y 7.22; ninguno en 7.23 ni en 7.24; los anversos y reversos del 7.18 al 7.24 coinciden con la versión vigente (F-0489).
 
 ### F-0936
 - Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_10-12-06 (última comunicación incorporada "A" 5130)
@@ -14361,6 +14362,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 40, investigación 1; dos agentes de la ronda 2, copia almacenada del 2026-11-04, por resumen; la ficha antigua .asp dio client_error a la sesión principal)
 - Cita clave (paráfrasis de los lectores): parte del programa oficial de monedas de la FIFA aprobado por el Directorio; $5 Ag 925, 27 g, 40 mm, proof, cuños 2003, 2004 y 2005, 2.000 por cuño; $10 oro 999, 6,75 g, 23 mm, proof, cuños 2004 y 2005, 500 por cuño; FNMT-Real Casa de la Moneda; emisión 18/03/2005 ($5 de 2003 y 2004, $10 de 2004) y 31/03/2006 (cuños 2005); anversos: 2003 pelota detenida y papelitos, 2004 jugador con la pelota, 2005 jugador a punto de patear; estuche, cápsula y certificado; sin autor ni precios.
 - Usada en: serie 40
+- Nota 2026-12-31 (serie 40, investigación 2; auditor y agente de ronda 2, por resumen): da las cantidades como "acuñadas para distribución nacional"; sin precios.
 
 ### F-1528
 - Título: Comunicación "A" 4456 (15/12/2005): moneda del 70° aniversario del BCRA y VI Serie Iberoamericana
@@ -14502,6 +14504,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 40, investigación 2; sesión principal, por resumen)
 - Cita clave (paráfrasis del lector): art. 1, el BCRA y la Casa de Moneda dispondrán la acuñación de una moneda de curso legal por el 25° aniversario de la "Gesta de Malvinas" en homenaje a los combatientes; art. 2, el Poder Ejecutivo dispondrá y reglamentará la emisión antes del 2 de abril de 2007. Sin denominaciones, metales ni cantidades; no nombra senadores ni número de ley; la página corta antes del art. 3.
 - Usada en: serie 40
+- Nota 2026-12-31 (auditor): según el dictamen F-1546, el art. 3 es de forma.
 
 ### F-1542
 - Título: "70th Anniversary of the Central Bank of Argentina coin" (ficha de la emisión, en inglés)
@@ -14541,4 +14544,14 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 40, investigación 2; agente de ronda 2, por resumen, solo metadatos)
 - Cita clave (paráfrasis del lector): Comunicación "A" 4326, del 22/03/2005, publicada en el Boletín Oficial n.º 30.652 del 12/05/2005, p. 18; Circular CIRMO 3-18; asunto "MONEDAS CONMEMORATIVAS - MUNDIAL DE FUTBOL 2006" (textual); cubre también la V Serie Iberoamericana "La Náutica". Sin el cuerpo de la comunicación.
+- Usada en: serie 40
+
+### F-1546
+- Título: Orden del Día 2298 (2005), Cámara de Diputados, Comisión de Finanzas: dictamen sobre el proyecto del Senado de moneda conmemorativa del 25° aniversario de la Gesta de Malvinas
+- Autor / institución: Honorable Cámara de Diputados de la Nación
+- URL: https://www3.hcdn.gob.ar/dependencias/dcomisiones/periodo-123/123-2298.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 40, investigación 2; auditor, por resumen)
+- Cita clave (paráfrasis del lector): el Senado sancionó el proyecto el 16/03/2005; la Comisión de Finanzas aconseja sancionarlo (dictamen del 03/05/2005, impreso el 12/05/2005); el extracto del art. 1 dice "impresión de una moneda"; el art. 3 es de forma; no trae número de ley.
 - Usada en: serie 40
