@@ -14723,6 +14723,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 41, investigación 1; leída por la sesión principal y por el agente de nivel 1, por resumen)
 - Cita clave (paráfrasis del lector): firman María Inés Murray (Subgerente de Control, Diseño y Numismática) y Edgardo Fabián Arregui (Subgerente General de Medios de Pago); oro 900 $5 proof, 22 mm, 8,064 g, 250 piezas, estriado, $1.900; plata 900 $1 proof, 37 mm, 25 g, 750, estriado, $230; ambas Mint of Finland, estuche, cápsula y certificado; $2 Cu 75/Ni 25, circulación, 30 mm, 10,4 g, 5.000 de canto liso en estuche, a valor facial, Casa de Moneda de la República Argentina, "fecha de lanzamiento a determinar"; fila desalineada con "995.000", "Estriado" y "Canje unitario"; remite a la "A" 5080 del 31/05/2010. El anexo reproduce también el apartado del petróleo (Monnaie de Paris, otra serie).
 - Usada en: serie 41
+- Nota 2027-01-01 (auditor de la revisión de la serie 41, por resumen): el anexo trae hojas de reemplazo del texto ordenado, versión 3a, vigencia 29/06/2010, págs. 27 (7.30) y 28 (7.31).
 
 ### F-1562
 - Título: BCRA, Comunicación "A" 5090 (24/06/2010), Circular CIRMO 3-35 (Copa Mundial de la FIFA Sudáfrica 2010)
@@ -15087,6 +15088,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 41, revisión; agente de nivel 1 y sesión principal, por resumen, desde el carácter 100.000; columnas desordenadas en el texto extraído)
 - Cita clave (paráfrasis del lector): 7.30 (vigencia 29/06/2010, versión 3a, "A" 5080 según "A" 5092): $2 de 995.000 de canto estriado "para canje unitario a su valor facial" y 5.000 de canto liso con "(*) Fecha de lanzamiento a determinar"; oro $5 250 a $1.900 y plata $1 750 a $230. 7.31 ("A" 5084): 300 millones, plata "en una segunda etapa". 7.34 (vigencia 20/09/2012, versión 2a, "A" 5353 y "C" 61914): 15.000 en estuche de cartulina (*) y 4.985.000 para canje; canto ranurado/liso alternado; "(*) No está prevista la fecha de lanzamiento". Las dos lecturas atribuyeron las 995.000 a Mint of Finland, confusión de columnas (las versiones de 2010 y 2011 y la "A" 5092 dan la Casa de Moneda).
 - Usada en: serie 41
+- Nota 2027-01-01 (auditor de la revisión de la serie 41, por resumen): 7.34: 15.000 de canto "Liso" en estuche de cartulina (calidad no legible con claridad en esa fila); 4.985.000 calidad "Circulación", canto ranurado/liso alternado, para canje.
 
 ### F-1598
 - Título: "Monedas de 1 peso argentino por el Bicentenario" (05/06/2010; actualizada 04/05/2023)
