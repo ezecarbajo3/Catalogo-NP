@@ -5333,6 +5333,7 @@ Formato de cada entrada:
 - Nota 2026-12-30 (serie 38, revisión; sesión principal, desde el carácter 200.000, por resumen): tabla de origen "7.5. A 2539 Según Com. A 7572."; "7.6. A 2608 Según Com. A 2644."; "7.7. A 2656 Según Com. A 7572."; "7.8. A 2739 Según Com. C 20087.", con las demás columnas en blanco.
 - Nota 2026-12-31 (serie 40, investigación 1; leída por la sesión principal, caracteres 0–200.000 de 248.703, por resumen): índice de la sección 7 hasta el 7.54; apartados 7.18 (Mundial 2006: emisión 18.3.05, $5 Ag 925 proof 2.000 cuño 2003 + 2.000 cuño 2004; $10 oro 999 proof 500; FNMT; Rodríguez Dufour), 7.20 (70° BCRA, 2.12.05, $1 Ag 900 proof 2.000, Monnaie de Paris), 7.22 (Borges 20°, $1 Ag 900 proof 2.000, Monnaie de Paris, "El hombre de la esquina rosada"), 7.23 ($2 Malvinas, 3.04.07, 5.000 en estuche de cartulina + 1.995.000 sueltas, Casa de Moneda), 7.24 ($2 petróleo, 7.12.07, 5.000 lisas en estuche + 995.000 estriadas), 7.25 (Malvinas oro 1.000 y plata 3.000, 8.4.08, Kremnica, 300 estuches dobles, Res. 19/07), 7.27 (Año Polar, 12.12.08, $5 Ag 925 1.500, FNMT), 7.28 (Derechos Humanos, 10.12.09: oro 1.500, plata 4.500, $2 5.000 + 1.995.000, 500 estuches dobles, Res. 183/07 y 7/08, ceca no indicada) y 7.29 (petróleo oro 1.000 y plata 2.000, 14.12.09, Monnaie de Paris, 200 estuches dobles, Res. del 4.10.2007); pies de la "A" 7572. Usada también en serie 40.
 - Nota 2026-12-31 (auditor de la serie 40, tramo 100.000–200.000, por resumen): en el 7.18 la fila del oro dice "Oro 999 2004 $ 10 23 6,75 500" (el $10 es de cuño 2004); en el 7.18 el anverso de 2004 es un jugador que va a patear; el 7.23 y el 7.28 no nombran diseñador y el 7.28 no indica ceca.
+- Nota 2026-12-31 (serie 41, investigación 1; agente de nivel 1, tramo desde el carácter 200.000, por resumen): tabla de origen: 7.30 "A" 5080 (75° BCRA), 7.31 "A" 5084 ($1 Bicentenario), 7.32 "A" 5090 (Mundial), 7.33 "A" 5159 (VIII Iberoamericana), 7.34 "A" 5353 (Malvinas), 7.36 "A" 5383 (Dakar); el tramo no trae las fichas técnicas de 2010–2012. Usada también en serie 41.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -9969,6 +9970,7 @@ Formato de cada entrada:
 - Nota 2026-12-27 (serie 35, investigación 1; sin nueva lectura): usada también en serie 35.
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (lista de conmemorativas de $1 y características "similares" de las de $0,50).
 - Nota 2026-12-30 (serie 39, investigación 1; sin nueva lectura): usada en serie 39 (Borges plata 5.000, Urquiza estuches numerados, Borges 2006).
+- Nota 2026-12-31 (serie 41, investigación 1): usada en serie 41 (Bicentenario 04/06/2010, 300 millones en cinco versiones más 15.000 en estuche, según la "A" 7572).
 
 ### F-0926
 - Título: Índice de comunicaciones del BCRA hasta 12/2007 (indhasta1207.pdf)
@@ -10415,6 +10417,7 @@ Formato de cada entrada:
 - Usada en: serie 29, serie 34
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de la ronda 2, caracteres 200.000–300.000, por resumen): p. 66, el Tesoro "recibió 152,4 millones de monedas entregadas por la Casa de Moneda de Argentina"; p. 65, "se adjudicó la compra de 300 millones de cospeles para acuñar monedas de $2" y un stock de 182 millones de piezas (denominación no aclarada en la cita); sin compras de $0,50 ni proveedores extranjeros nombrados en el tramo. Usada también en serie 32.
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1, tramos 215.000–400.000, por resumen): p. 63: 6.989,7 millones de monedas en circulación al 30/12/2011 (+5,1 %); p. 64: stock de monedas del BCRA de 182 millones (218,5 un año antes) y "Las monedas de $0,25; $0,50 y $1 acompañaron" (en bloque, sin cifras propias); 300 millones de cospeles adjudicados para el $2; p. 65: además de las 152,4 millones de la Casa de Moneda, 67,8 millones de $1 del Bicentenario; pagadas 276,8 millones a entidades. El único proveedor externo nombrado es de billetes (UTE de Casa de Moneda y Casa da Moeda do Brasil).
+- Nota 2026-12-31 (serie 41, investigación 1): el estuche de la $2 de cuproníquel del 75° aniversario, a la venta desde el 17/11/2011 (p. 67), se usa en la serie 41. Usada también en serie 41.
 
 ### F-0966
 - Título: "La moneda de 1994 por la que pagan 500 mil" (título según la URL)
@@ -11101,6 +11104,7 @@ Formato de cada entrada:
 - Usada en: serie 31, serie 34
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 1 (caracteres 0–100.000 y 300.000–400.000), agente de la ronda 2 y sesión principal (220.000–320.000), por resumen): p. 70: "Durante el año 2012 se adjudicó la compra de 800 millones de cospeles para acuñar monedas de $0,25, $0,5 y $1", sin adjudicatario ni reparto por valor; p. 69: la circulación de monedas creció menos por el servicio de acuñación contratado a la Casa de Moneda y "la compra de monedas terminadas a proveedores del exterior" (sin nombres), junto con la tarjeta SUBE, que redujo la necesidad de monedas en el transporte (el auditor, en el PDF, relaciona esos factores con un crecimiento más lento de la circulación; la relación exacta entre las compras y la desaceleración queda por ver a ojo); Cuadro VI.3 (sin desglose por valor): circulación de 6.649,3, 6.989,7 y 7.402,0 millones de monedas a dic-10, dic-11 y dic-12 y disponibilidades del BCRA de 218,5, 182,0 y 151,7 millones; stock de la moneda de $2, 69,3 millones; p. 71: el Tesoro recibió 477,3 millones de monedas de la Casa de Moneda y pagó 409,1 millones a los bancos. Chile figura solo por billetes de $2 (p. 70). Usada también en serie 32.
 - Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): compra de 800 millones de cospeles para $0,25, $0,5 y $1 en 2012. Usada también en serie 33.
+- Nota 2026-12-31 (serie 41, investigación 1): el dato de p. 73 (5 millones de unidades "con idénticas características" a la $2 de circulación) se usa para la $2 de Malvinas. Usada también en serie 41.
 
 ### F-1031
 - Título: Titulares de notas virales sobre el 25 c de 1994 (solo títulos en el buscador, sin leer)
@@ -11516,6 +11520,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-26 (serie 33, investigación 2; agente de la ronda 2, por resumen)
 - Cita clave (paráfrasis): anuncio del 03/06/2010; 300 millones de monedas a distribuir durante 2010; primera partida de 60 millones en junio (12 millones de cada uno de los cinco diseños), en el interior sobre todo por el Banco Nación; no dice dónde se acuñaron.
 - Usada en: serie 33 (pista para la serie 41)
+- Nota 2026-12-31 (serie 41, investigación 1): usada en serie 41 (300 millones, primera partida de 60 millones).
 
 ### F-1253
 - Título: "Gran Bretaña le venderá a la Argentina materiales y máquinas para acuñar 150 millones de monedas de $1" (04/08/2017)
@@ -11882,6 +11887,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
 - Cita clave: Emisión de las monedas de $1 del Bicentenario; el anexo menciona otra moneda de $2, la del 75° aniversario del BCRA (Cu 75/Ni 25, 30 mm, 10,4 g, canto liso). No trata de la bimetálica.
 - Usada en: serie 34
+- Nota 2026-12-31 (serie 41, investigación 1): usada en serie 41 (norma de emisión del $1 del Bicentenario, apartado 7.31).
 
 ### F-1289
 - Título: BCRA, Comunicación "B" 10773 (01/04/2014)
@@ -11892,6 +11898,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
 - Cita clave: Trata de la moneda conmemorativa de $2 del 30° aniversario de Malvinas (bimetálica, 24,50 mm, 7,20 g, año 2012, emitida el 20/09/2012 por la "A" 5353) y de su venta en estuche. No menciona la bimetálica del Bicentenario.
 - Usada en: serie 34
+- Nota 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda, por resumen): vigencia 02/04/2014; precio $20; venta en Reconquista 250 PB, Stand Numismático, de 10 a 15; 15.000 piezas (el resumen no aclara si son estuches ni si el precio es por estuche); canto "Liso" en una tabla y "Ranurado/Liso (alternado)" en otra; firman René Luis Gracia y Julio César Pando. Usada también en serie 41.
 
 ### F-1290
 - Título: "Challenging year for Mint of Finland" (16/07/2013)
@@ -14605,6 +14612,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 40, revisión; agentes de nivel 1 y de la segunda ronda, por resumen, tramos 0–100.000 y 200.000–300.000 de 524.356 caracteres)
 - Cita clave: el apartado numismático trata solo las emisiones de 2010 (75° aniversario del BCRA, Bicentenario, Mundial de Sudáfrica, serie Iberoamericana); nada de las emisiones de diciembre de 2009 en lo leído.
 - Usada en: serie 40
+- Nota 2026-12-31 (serie 41, investigación 1; agente de nivel 1, tramo desde el carácter 290.000, por resumen): VI.2: el $1 del Bicentenario emitido el 04/06/2010 en cinco versiones (Pucará de Tilcara, Jujuy; El Palmar, Entre Ríos; Aconcagua, Mendoza; Mar del Plata, Buenos Aires; Glaciar Perito Moreno, Santa Cruz), con el sol naciente en el reverso; las $2 del 75° aniversario lanzadas el 31/05/2010 y la serie completada el 29/06 con oro y plata proof; las del Mundial lanzadas el 25/06/2010; VIII Serie Iberoamericana, plata, 16/12/2010 (serie 43). Sin tiradas en el tramo. Usada también en serie 41.
 
 ### F-1552
 - Título: Orden del Día N.º 2721 (2007), expediente 2416-D-2007: proyecto de declaración sobre la falta de monedas en Chubut
@@ -14695,3 +14703,223 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 40, revisión; agente de nivel 4, por resumen)
 - Cita clave: crónica del acto del 2 de abril de 2007 en Ushuaia, encabezado por el vicepresidente Scioli; no menciona monedas ni estuches.
 - Usada en: serie 40
+
+### F-1561
+- Título: BCRA, Comunicación "A" 5092 (29/06/2010), Circular CIRMO 3-36 (75° aniversario del BCRA)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5092.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; leída por la sesión principal y por el agente de nivel 1, por resumen)
+- Cita clave (paráfrasis del lector): firman María Inés Murray (Subgerente de Control, Diseño y Numismática) y Edgardo Fabián Arregui (Subgerente General de Medios de Pago); oro 900 $5 proof, 22 mm, 8,064 g, 250 piezas, estriado, $1.900; plata 900 $1 proof, 37 mm, 25 g, 750, estriado, $230; ambas Mint of Finland, estuche, cápsula y certificado; $2 Cu 75/Ni 25, circulación, 30 mm, 10,4 g, 5.000 de canto liso en estuche, a valor facial, Casa de Moneda de la República Argentina, "fecha de lanzamiento a determinar"; fila desalineada con "995.000", "Estriado" y "Canje unitario"; remite a la "A" 5080 del 31/05/2010. El anexo reproduce también el apartado del petróleo (Monnaie de Paris, otra serie).
+- Usada en: serie 41
+
+### F-1562
+- Título: BCRA, Comunicación "A" 5090 (24/06/2010), Circular CIRMO 3-35 (Copa Mundial de la FIFA Sudáfrica 2010)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5090.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; leída por la sesión principal y por el agente de nivel 1, por resumen)
+- Cita clave (paráfrasis del lector): el Directorio autorizó la participación argentina en el programa (sin número de resolución); oro 999 $10 proof, 23 mm, 6,75 g, 175 piezas, estriado, $1.900; plata 925 $5 proof, 40 mm, 27 g, 1.025 piezas, estriado, $230; cecas "Fábrica Nacional de Moneda y Timbre" y "Real Casa de la Moneda" (el lector las repartió por el orden de la tabla; es el nombre de una sola institución española, ver F-1567); estuche, cápsula y certificado; venta en Reconquista 250 PB, Stand Numismático, de 10 a 15; emisión 24/06/2010; anverso del oro con la pelota en la red, del de plata con la hinchada y la bandera; reverso con el isotipo del Mundial y "COPA MUNDIAL DE LA FIFA SUDÁFRICA 2010". Firman Murray y Arregui.
+- Usada en: serie 41
+
+### F-1563
+- Título: BCRA, ficha web "Moneda de $1 Peso | Bicentenario de la Revolución de Mayo"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/moneda-de-1-peso-bicentenario-de-la-revolucion-de-mayo/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; leída por la sesión principal y por el agente de nivel 3, por resumen; publicación web 09/10/2025)
+- Cita clave (paráfrasis del lector): cantidad "300.000.000", "15.000 unidades presentadas en estuche de cartulina" (75.000 piezas en 15.000 estuches de cinco); anillo Cu 75/Ni 25 plateado, núcleo Cu 92/Al 6/Ni 2 dorado; 6,35 g; 23 mm (núcleo 17); 2,2 mm; canto liso; Sociedad del Estado Casa de Moneda; diseño de la Subgerencia de Control, Diseño y Numismática del BCRA; anversos "PUCARA DE TILCARA", "EL PALMAR", "ACONCAGUA", "MAR DEL PLATA" y "GLACIAR PERITO MORENO", una por región (Noroeste, Noreste, Cuyo, Pampeana y Patagónica), con "REPÚBLICA ARGENTINA" y "BICENTENARIO" en el anillo; reverso común con sol naciente, "1810-2010", "1 PESO", y en el anillo "EN UNIÓN Y LIBERTAD" y "2010". Sin fecha de emisión ni normas.
+- Usada en: serie 41
+
+### F-1564
+- Título: BCRA, Comunicación "A" 5383 (27/12/2012) (Rally Dakar Argentina-Chile 2010)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/pdfs/comytexord/a5383.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 1, por resumen)
+- Cita clave (paráfrasis del lector): firman Cecilia Mabel Scalise (Gerente Principal de Tesoro) y Julio César Pando (Subgerente General de Medios de Pago a/c); Resolución de Directorio 272/09; $1 plata 900/Cu 100, proof, 25 g, 37 mm, canto estriado, 750 piezas, $350, Mincovňa Kremnica (Eslovaquia); estuche, cápsula y certificado; venta en Reconquista 250 PB, Stand Numismático; anverso con una motocicleta, "RALLY DAKAR ARGENTINA - CHILE" y "2010"; reverso con sol naciente, "1810 - 2010", "REPÚBLICA ARGENTINA" y "1 PESO".
+- Usada en: serie 41
+
+### F-1565
+- Título: BCRA, ficha web "Rally Dakar Argentina-Chile 2010"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/rally-dakar-argentina-chile-2010/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; agentes de niveles 3 y 4 y de la segunda ronda, por resumen)
+- Cita clave (paráfrasis): $1 plata 900/Cu 100, 25 g, 37 mm, canto estriado, proof, 750 unidades, emisión 27/12/2012, ceca Kremnica, estuche, cápsula y certificado, emitida en el marco del Bicentenario; anverso "2010", reverso "1810 - 2010". No menciona acto, precio ni oro.
+- Usada en: serie 41
+
+### F-1566
+- Título: BCRA, ficha web "30° aniversario de la recuperación de las Islas Malvinas, Georgias y Sandwich del Sur"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/30-aniversario-de-la-recuperacion-de-las-islas-malvinas-georgias-y-sandwich-del-sur/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 1, por resumen)
+- Cita clave (paráfrasis): $2 bimetálica, anillo Cu 92/Al 6/Ni 2, núcleo Cu 75/Ni 25, 7,20 g, 24,50 mm (núcleo 17), 2,2 mm; canto ranurado y liso alternados; emisión 20/09/2012; S.E. Casa de Moneda; 5.000.000, de ellas 15.000 en estuche de cartulina con sobre y muestrario (con canto liso, según el lector); diseño del arquitecto Fernando González Llanos, ex combatiente de Malvinas que trabaja en el BCRA; anverso con el mapa de las islas, el isotipo de UNASUR, "1833" y "1982-2012", y en el anillo "MALVINAS" y "CAUSA REGIONAL AMERICANA"; reverso con el mapa oficial de la República según la Ley 26.651.
+- Usada en: serie 41
+
+### F-1567
+- Título: BCRA, ficha web "Mundial de Fútbol de Sudáfrica 2010"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/mundial-de-futbol-de-sudafrica-2010/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda, por resumen)
+- Cita clave (paráfrasis): oro $10 (175 unidades) y plata $5 (1.025), ambas de "Fábrica Nacional de Moneda y Timbre - Real Casa de la Moneda"; emisión 24/06/2010; anversos elaborados en la Subgerencia de Control, Diseño y Numismática del BCRA, sin nombre de diseñador.
+- Usada en: serie 41
+
+### F-1568
+- Título: Texto ordenado "Circulación monetaria", versión con última comunicación incorporada "A" 5414 (v-cirmo3_13-06-25.pdf), apartados 7.30–7.37
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_13-06-25.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda, dos tramos, por resumen)
+- Cita clave (paráfrasis): 7.30 (75° BCRA; origen "A" 5080, CIRMO 3-33; texto según "A" 5092; emisiones 31/05/2010 y 29/06/2010): oro $5 250, plata $1 750, $2 Cu-Ni 995.000 de canto estriado a canje por valor facial y 5.000 de canto liso en estuche, Casa de Moneda, "fecha de lanzamiento a determinar"; Mint of Finland sin quedar claro si para el oro o la plata; 7.35: billete conmemorativo de $100 del 60° aniversario del fallecimiento de Eva Perón ("A" 5354, CIRMO 3-47, 20/09/2012); 7.36: Dakar ("A" 5383), Kremnica; 7.37: monedas conmemorativas de plata del Bicentenario de la Revolución de Mayo ("A" 5414, CIRMO 3-50, 09/04/2013): $1 Ag 900/Cu 100 proof, 37 mm, 25 g, estriado, Kremnica, 5.000 piezas en cinco versiones de 1.000 (800 estuches individuales por versión y 200 estuches conjuntos), anversos Pucará de Tilcara, El Palmar, Aconcagua, Mar del Plata y Glaciar Perito Moreno, reverso con el sol, "1810-2010", "EN UNIÓN Y LIBERTAD" y "1 PESO".
+- Usada en: serie 41
+
+### F-1569
+- Título: "Comunicación A 5080 / 2010", ficha de la norma 168481 en argentina.gob.ar (Información Legislativa)
+- Autor / institución: Presidencia de la Nación / BCRA
+- URL: https://www.argentina.gob.ar/normativa/nacional/norma-168481/texto
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda, por resumen; solo metadatos, sin el cuerpo)
+- Cita clave (paráfrasis): Comunicación "A" 5080, del 31/05/2010, publicada en el Boletín Oficial n.º 31.926, p. 42, el 17/06/2010.
+- Usada en: serie 41
+
+### F-1570
+- Título: "Entran en circulación monedas acuñadas por el Bicentenario" (03/06/2010)
+- Autor / institución: Diario de Cuyo (San Juan)
+- URL: https://www.diariodecuyo.com.ar/noticias/entran-en-circulacion-monedas-acunadas-por-el-bicentenario-955447.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 2, por resumen)
+- Cita clave (según el lector): Cristina Fernández de Kirchner anunció las monedas al inaugurar en el BCRA, con Mercedes Marcó del Pont, el seminario "Bancos Centrales, Desarrollo y Política Monetaria Nacional en el Bicentenario", por los 75 años del banco: "Mañana entran en circulación cinco monedas nuevas con paisajes de nuestro país"; Mar del Plata con los lobos marinos de José Fioravanti; 300 millones, primera partida de 60 millones (12 por diseño) en junio, en el interior sobre todo por el Banco Nación; mismas características técnicas que las monedas vigentes.
+- Usada en: serie 41
+
+### F-1571
+- Título: "Ya circulan en la provincia las monedas del Bicentenario" (04/06/2010)
+- Autor / institución: Diario de Cuyo (San Juan)
+- URL: https://www.diariodecuyo.com.ar/noticias/ya-circulan-en-la-provincia-las-monedas-del-bicentenario-957000.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agentes de niveles 2 y 4, por resumen)
+- Cita clave (según el lector): el Banco Nación de San Juan recibió unas 500.000 monedas; su subgerente Eduardo Estrada: "hemos llamado a los comercios... para ofrecerles el cambio"; ya había monedas en súper e hipermercados; reverso común con sol naciente, "1810-2010" y "En unión y libertad"; se encargaron 300 millones.
+- Usada en: serie 41
+
+### F-1572
+- Título: "Las 5 versiones de las de 1 peso" (09/12/2011)
+- Autor / institución: Diario de Cuyo (San Juan)
+- URL: https://www.diariodecuyo.com.ar/noticias/las-5-versiones-de-las-de-1-peso-878695.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 2, por resumen; copia que indica recuperación del 22/11/2026)
+- Cita clave (paráfrasis): descripción de cada paisaje (El Palmar sobre el río Uruguay; el Pucará en la Quebrada de Humahuaca; el Perito Moreno, patrimonio de la Unesco desde 1981); sin autores ni ceca.
+- Usada en: serie 41
+
+### F-1573
+- Título: Página/12, "Últimas noticias", 20/09/2012 (billete de Eva Perón y moneda de Malvinas)
+- Autor / institución: Página/12
+- URL: https://www.pagina12.com.ar/diario/ultimas/20-203860-2012-09-20.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 2, por resumen)
+- Cita clave (paráfrasis): el 20/09/2012 el BCRA empezó a distribuir, con un comunicado, la moneda de $2 "30° aniversario de la Recuperación de las Islas Malvinas, Georgias y Sandwich del Sur", junto con el billete de $100 de Eva Perón; no describe la moneda.
+- Usada en: serie 41
+
+### F-1574
+- Título: "Argentina issues 2 pesos coin to commemorate 30th anniversary of the Malvinas landing" (21/09/2012)
+- Autor / institución: MercoPress
+- URL: https://en.mercopress.com/2012/09/21/argentina-issues-2-pesos-coin-to-commemorate-30th-anniversary-of-the-malvinas-landing
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: "The issue is of 4.9 million units"; acuñada por la Casa de Moneda argentina; describe el mapa con la Antártida en el anverso y las islas, "1833", "1982-2012" y UNASUR en el reverso (reparto de caras distinto del BCRA); unos 175 comentarios de lectores, algunos burlones.
+- Usada en: serie 41
+
+### F-1575
+- Título: "La moneda especial por el aniversario del Banco Central que los coleccionistas valuaron en más de $800.000" (15/12/2023, modificada en 2025)
+- Autor / institución: El Cronista (Equipo Audiencias)
+- URL: https://www.cronista.com/informacion-gral/la-moneda-especial-por-el-aniversario-del-banco-central-que-los-coleccionistas-valuaron-en-mas-de-800000
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa tardía de divulgación)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 2, por resumen)
+- Cita clave (paráfrasis): $5 de oro proof de 2010 del 75° aniversario, 250 piezas, anverso con la puerta de Reconquista 266, "31/V/1935" y "31/V/2010"; "en subasta" se la valuaba en unos $800.000 (sin casa ni fecha).
+- Usada en: serie 41
+
+### F-1576
+- Título: "Argentina pone en circulación billete de Evita y moneda de Malvinas" (20/09/2012; título según el resultado)
+- Autor / institución: El Universo (Guayaquil), con despacho de EFE basado en el comunicado del BCRA
+- URL: https://www.eluniverso.com/2012/09/20/1/1356/argentina-pone-circulacion-billete-evita-moneda-malvinas.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda, por resumen)
+- Cita clave (paráfrasis): 4,9 millones de monedas; anverso con el mapa de las islas cubierto en parte por el isotipo de UNASUR, "1833" arriba y "1982-2012" abajo; anillo con "Malvinas" y "causa regional americana"; reverso con el mapa oficial argentino; sin diseñador ni reacciones.
+- Usada en: serie 41
+
+### F-1577
+- Título: "Argentine proposal to issue coins commemorative of the Falkland/Malvinas war 30 anniversary" (08/10/2011; título según la URL)
+- Autor / institución: MercoPress
+- URL: https://en.mercopress.com/2011/10/08/argentine-proposal-to-issue-coins-commemorative-of-the-fakland-malvinas-war-30-anniversary/comments
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa de época)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda, por resumen, 100.000 de 167.722 caracteres)
+- Cita clave (paráfrasis): una comisión de Relaciones Exteriores del Congreso apoyó la iniciativa de un diputado de Tierra del Fuego (nombre no visto) para emitir monedas por los 30 años; el resto son comentarios de lectores.
+- Usada en: serie 41
+
+### F-1578
+- Título: "¿Las tenés en tu casa? Estas monedas de $2 se pagan $88.000: cómo identificarlas" (07/02/2024, modificada 13/09/2025)
+- Autor / institución: El Cronista
+- URL: https://www.cronista.com/informacion-gral/las-tenes-en-tu-casa-estas-monedas-de-2-se-pagan-88000-como-identificarlas
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (nota de mercado en prensa)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agentes de niveles 3 y 4, por resumen)
+- Cita clave (paráfrasis): la $2 de Malvinas 2012 casi no circula por su emisión reducida; en eBay se pedía hasta $88.000 (US$ 75) en estado perfecto (un subtítulo dice $76.000); no menciona errores.
+- Usada en: serie 41
+
+### F-1579
+- Título: "Ofrecen hasta $300.000 por monedas de $1 lanzadas en 2010: qué características deben tener" (30/10/2024)
+- Autor / institución: La Gaceta (Tucumán)
+- URL: https://www.lagaceta.com.ar/nota/1057755/sociedad/ofrecen-hasta-300000-monedas-1-lanzadas-2010-caracteristicas-deben-tener.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (nota viral de mercado)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agentes de niveles 3 y 4, por resumen)
+- Cita clave (paráfrasis): atribuye al $1 del Bicentenario "El Palmar" el error "PROVINGIAS", con "unos 200.000 ejemplares" y ofertas de hasta $300.000. Constancia negativa: el error "PROVINGIAS" es del $1 de circulación de 1995 (F-1580; serie 33), y la leyenda del anillo del Bicentenario no lleva la palabra "provincias" (F-1563).
+- Usada en: serie 41 (constancia)
+
+### F-1580
+- Título: "Aseguran que las monedas de $1 con error no tienen ningún valor: hay 56 millones" (23/09/2021)
+- Autor / institución: La Voz de San Justo; cita a Silvina Masalles, especialista en numismática
+- URL: https://www.lavozdesanjusto.com.ar/aseguran-que-las-monedas-de--1-con-error-no-tienen-ningun-valor-hay-56-millones-112196
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: ubica el error "PROVINGIAS" en el $1 de 1995 acuñado en Inglaterra: "Hay 56 millones".
+- Usada en: serie 41 (constancia)
+
+### F-1581
+- Título: "La moneda argentina de $1 con un insólito error que podés vender a más de un millón de pesos" (08/06/2024)
+- Autor / institución: Ámbito
+- URL: https://www.ambito.com/economia/la-moneda-argentina-1-un-insolito-error-que-podes-vender-mas-un-millon-pesos-n6010419
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (nota viral de mercado)
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 4, lectura parcial por muro de pago, por resumen)
+- Cita clave: un $1 con "el sol del centro es totalmente liso" ofrecido hasta $1.300.000; dice que la moneda se emitió el 12/12/2011 y no cita coleccionista ni documento. Lo leído no la vincula con el $1 del Bicentenario (constancia).
+- Usada en: serie 41 (constancia)
+
+### F-1582
+- Título: CGB Numismatique, fichas de $1 2010 "Bicentenaire de la Révolution de Mai" (Glaciar Perito Moreno, Aconcagua) y de $2 2012 "30e anniversaire de la guerre des Malouines"
+- Autor / institución: CGB Numismatique (París)
+- URL: https://www.cgbfr.com/argentina-1-peso-bicentenaire-de-la-revolution-de-mai-aconcagua-symbole-du-bicentenaire-2010-ms,fwo_749586,a.html ; https://www.cgbfr.com/argentina-1-peso-bicentenaire-de-la-revolution-de-mai-le-glacier-perito-moreno-2010-ms,fwo_997173,a.html ; https://www.cgbfr.com/argentine-2-pesos-30e-anniversaire-de-la-guerre-des-malouines-2012-sup,EA_102_119_111_95_49_49_51_52_50_48_49,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 3; una abierta, sin precio ni estado de venta; las otras vistas solo como resultado)
+- Cita clave: presencia en el mercado europeo del $1 Perito Moreno y Aconcagua en grado MS y del $2 de Malvinas en SUP; sin precios realizados.
+- Usada en: serie 41
