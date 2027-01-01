@@ -14880,6 +14880,7 @@ Formato de cada entrada:
 - Cita clave (paráfrasis): una comisión de Relaciones Exteriores del Congreso apoyó la iniciativa de un diputado de Tierra del Fuego (nombre no visto) para emitir monedas por los 30 años; el resto son comentarios de lectores.
 - Usada en: serie 41
 - Nota 2027-01-01 (serie 41, investigación 2; agente de la ronda 2, por resumen de la nota, URL sin /comments: https://en.mercopress.com/2011/10/08/argentine-proposal-to-issue-coins-commemorative-of-the-fakland-malvinas-war-30-anniversary): la autora es la diputada Liliana Fadul (Partido Federal Fueguino); el proyecto estaba aprobado en Relaciones Exteriores y pendiente de Presupuesto y Finanzas; la moneda debía estar lista para 2012; frase de Fadul: "We must continue to honour those who bravely defended the Argentine sovereignty".
+- Verificación del auditor (2027-01-01, serie 41, investigación 2; por resumen): la nota también da las leyendas del proyecto: anverso con los 30 años de la gesta y "loor a los caídos"; reverso con que las islas y los espacios marítimos son argentinos; coincide con F-1588.
 
 ### F-1578
 - Título: "¿Las tenés en tu casa? Estas monedas de $2 se pagan $88.000: cómo identificarlas" (07/02/2024, modificada 13/09/2025)
@@ -14980,6 +14981,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 41, investigación 2; agente de la ronda 2 y sesión principal, por resumen)
 - Cita clave (paráfrasis del lector, celda por celda): tabla de la $2 de Malvinas con dos filas: 15.000 (*), canto "Liso", "Estuche de cartulina"; 4.985.000, canto "Ranurado/Liso (alternado)", "Para canje"; nota (*): "No está prevista la fecha de lanzamiento."; bimetálica, 24,50 mm, 7,20 g, emisión 20/09/2012. Hojas de reemplazo del texto ordenado, sin lista de erratas. Tabla de correlaciones: 7.30.1 de la "A" 5080 con la nota "Según Com. 'A' 5092". Firman Marta E. Azzaretti (Gerente de Planeamiento Estratégico de Tesoro) y Cecilia M. Scalise (Gerente Principal de Tesoro).
 - Usada en: serie 41
+- Verificación del auditor (2027-01-01, serie 41, investigación 2; argentina.gob.ar, norma 203136, por resumen): Boletín Oficial n.º 32.498, p. 27, 11/10/2012; la ficha no muestra el número de aviso ni el texto.
 
 ### F-1588
 - Título: recorte de prensa sobre el proyecto de moneda "Año 2012: a treinta años de la gesta de las Islas Malvinas Argentinas" de la diputada Liliana Fadul (Avanza.pdf, fechado jueves 16/06/2011)
