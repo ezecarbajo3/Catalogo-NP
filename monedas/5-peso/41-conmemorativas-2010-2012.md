@@ -7,8 +7,8 @@ denominaciones: ["1 peso (bimetálica de circulación, cinco paisajes)", "1 peso
 metal: "Bimetálica Cu-Ni / Cu-Al-Ni; cuproníquel 75/25; plata 900 y 925; oro 900 y 999"
 km: []
 estado: en investigación
-sesiones: [i1 2026-12-31]
-ultima_actualizacion: "2026-12-31"
+sesiones: [i1 2026-12-31, i2 2027-01-01]
+ultima_actualizacion: "2027-01-01"
 ---
 
 # Conmemorativas 2010–2012: Bicentenario (paisajes), 75° aniversario del BCRA, Mundial de Sudáfrica, Rally Dakar y 30° aniversario de Malvinas
@@ -26,27 +26,29 @@ Alcance: quedan fuera la $2 bimetálica de circulación del sol del Bicentenario
 
 ## Normativa
 - Apartados del texto ordenado "Circulación monetaria": 7.30 = "A" 5080 (75° BCRA), 7.31 = "A" 5084 ($1 Bicentenario), 7.32 = "A" 5090 (Mundial), 7.33 = "A" 5159 (Iberoamericana, otra serie), 7.34 = "A" 5353 (Malvinas), 7.36 = "A" 5383 (Dakar) [F-0489] · confirmado; 7.35 = billete de $100 de Eva Perón ("A" 5354) y 7.37 = plata del Bicentenario ("A" 5414, CIRMO 3-50, 09/04/2013) [F-1568] · confirmado (por resumen).
-- **75° BCRA:** Comunicación "A" 5080, CIRMO 3-33, del 31/05/2010, publicada en el Boletín Oficial n.º 31.926, p. 42, el 17/06/2010 [F-1569] · confirmado (solo metadatos; el cuerpo no se leyó). Comunicación "A" 5092, CIRMO 3-36, del 29/06/2010, firmada por María Inés Murray (Subgerente de Control, Diseño y Numismática) y Edgardo Fabián Arregui (Subgerente General de Medios de Pago), que agrega el oro y la plata [F-1561] · confirmado. Emisiones del 31/05/2010 y 29/06/2010 [F-1568] · confirmado.
-- **$1 Bicentenario:** Comunicación "A" 5084, CIRMO 3-34, del 04/06/2010 [F-1288] · confirmado; la "A" 7572 (2022) la registra con fecha 04/06/2010, 300 millones en cinco versiones y 15.000 en estuche [F-0925] · confirmado.
+- **75° BCRA:** Comunicación "A" 5080, CIRMO 3-33, del 31/05/2010, publicada en el Boletín Oficial n.º 31.926, p. 42, el 17/06/2010 [F-1569] · confirmado (solo metadatos; el cuerpo no se leyó). Su contenido se conoce por el texto ordenado de junio de 2010 (apartado 7.30): $2 de cuproníquel, 995.000 de canto estriado "para canje" unitario a valor facial y 5.000 de canto liso en estuche con fecha de lanzamiento "a determinar", emisión del 31/05/2010; las piezas de oro y plata "quedan para una segunda etapa" [F-1513] · confirmado (por resumen). La tabla de correlaciones del texto ordenado de septiembre de 2012 atribuye el 7.30.1 a la "A" 5080 con la nota "Según Com. 'A' 5092", sin ninguna comunicación posterior que lo modifique [F-1587] · probable. Comunicación "A" 5092, CIRMO 3-36, del 29/06/2010, firmada por María Inés Murray (Subgerente de Control, Diseño y Numismática) y Edgardo Fabián Arregui (Subgerente General de Medios de Pago), que agrega el oro y la plata [F-1561] · confirmado. Emisiones del 31/05/2010 y 29/06/2010 [F-1568] · confirmado.
+- **$1 Bicentenario:** Comunicación "A" 5084, CIRMO 3-34, del 04/06/2010 [F-1288] · confirmado; el texto ordenado de junio de 2010 (apartado 7.31) ya anunciaba que las piezas de plata "quedan para una segunda etapa" [F-1513] · confirmado (por resumen); la "A" 7572 (2022) la registra con fecha 04/06/2010, 300 millones en cinco versiones y 15.000 en estuche [F-0925] · confirmado.
 - **Mundial de Sudáfrica:** Comunicación "A" 5090, CIRMO 3-35, del 24/06/2010, firmada por Murray y Arregui; el Directorio autorizó la participación argentina en el programa de monedas, sin número de resolución en el texto [F-1562] · confirmado.
-- **Malvinas 30°:** Comunicación "A" 5353, emisión del 20/09/2012 [F-1289, F-1566] · confirmado. Venta del estuche: Comunicación "B" 10773, del 01/04/2014 (la hoja lleva vigencia 02/04/2014; no consta desde cuándo se vendió), firmada por René Luis Gracia y Julio César Pando [F-1289] · confirmado (por resumen).
-- No se encontró ley ni decreto de emisión para Malvinas 30°; el reverso remite a la Ley 26.651 (mapa oficial de la República), que no es una ley de emisión [F-1566] · confirmado (constancia). En octubre de 2011 una comisión de Relaciones Exteriores del Congreso habría apoyado la iniciativa de un diputado de Tierra del Fuego para emitir monedas por los 30 años [F-1577] · a confirmar (solo el resumen de MercoPress; sin nombre ni número de expediente).
-- **Rally Dakar:** Comunicación "A" 5383, del 27/12/2012, firmada por Cecilia Mabel Scalise (Gerente Principal de Tesoro) y Julio César Pando (Subgerente General de Medios de Pago a/c); cita la Resolución de Directorio 272/09 [F-1564] · confirmado (por resumen). Sin ley.
+- **Malvinas 30°:** Comunicación "A" 5353, emisión del 20/09/2012 [F-1289, F-1566, F-1585] · confirmado. Cita la Resolución de Directorio 46/12; firman Marta Elisabet Azzaretti (Gerente de Planeamiento Estratégico de Tesoro) y Cecilia Mabel Scalise (Gerente Principal de Tesoro) [F-1585, F-1587] · confirmado (por resumen). La Comunicación "C" 61.914, del 21/09/2012, publicada en el Boletín Oficial el 11/10/2012 (aviso n.º 102406/12), es una fe de erratas de las "A" 5353 y "A" 5354 con hojas de reemplazo del texto ordenado; no trae lista de erratas, así que no se sabe qué corrigió [F-1587] · confirmado (leída por la sesión principal, por resumen). Venta del estuche: Comunicación "B" 10773, del 01/04/2014 (la hoja lleva vigencia 02/04/2014; no consta desde cuándo se vendió), firmada por René Luis Gracia y Julio César Pando [F-1289] · confirmado (por resumen).
+- No se encontró ley ni decreto de emisión para Malvinas 30°; el reverso remite a la Ley 26.651 (mapa oficial de la República), que no es una ley de emisión [F-1566] · confirmado (constancia). Hubo un proyecto previo de la diputada Liliana "Chispita" Fadul (Partido Federal Fueguino, Tierra del Fuego) para que el BCRA y la Casa de Moneda emitieran una moneda "Año 2012: a treinta años de la gesta de las Islas Malvinas Argentinas" [F-1577, F-1588] · probable (dos notas de prensa). Según un recorte del 16/06/2011, el anverso diría "Loor a los caídos" y el reverso una frase sobre la soberanía sobre las islas y los espacios marítimos, y la Comisión de Finanzas ya había dictaminado por unanimidad [F-1588] · a confirmar; según MercoPress, el 08/10/2011 estaba aprobado en Relaciones Exteriores y faltaba Presupuesto y Finanzas [F-1577] · a confirmar (ver Discrepancias). No se encontró número de expediente ni sanción (constancia: agente de la ronda 2 en hcdn.gob.ar y senado.gob.ar). La moneda emitida lleva otras leyendas; ninguna fuente vincula el proyecto con ella.
+- **Rally Dakar:** Comunicación "A" 5383, del 27/12/2012, CIRMO 3-48, firmada por Cecilia Mabel Scalise (Gerente Principal de Tesoro) y Julio César Pando (Subgerente General de Medios de Pago a/c); cita la Resolución de Directorio 272/09 [F-1564, F-1586] · confirmado. Publicada en el Boletín Oficial el 23/01/2013, aviso n.º 3361/13 [F-1586] · confirmado (leída por la sesión principal, por resumen). Sin ley.
 - **Plata del Bicentenario:** Comunicación "A" 5414, CIRMO 3-50, del 09/04/2013, publicada en el Boletín Oficial el 24/04/2013, firmada por Cecilia M. Scalise y Julio C. Pando; cita la Resolución de Directorio 199/09, que autorizó la emisión [F-1568, F-1583] · confirmado (por resumen).
-- No se encontró ley para ninguna de las emisiones de la serie (constancia); las normas leídas citan resoluciones del Directorio para el Mundial (sin número), el Dakar (272/09) y la plata del Bicentenario (199/09) [F-1562, F-1564, F-1583].
+- No se encontró ley para ninguna de las emisiones de la serie (constancia); las normas leídas citan resoluciones del Directorio para el Mundial (sin número), Malvinas (46/12), el Dakar (272/09) y la plata del Bicentenario (199/09) [F-1562, F-1585, F-1564, F-1583].
 
 ## Contexto histórico y económico
 - El $1 del Bicentenario fue anunciado por la presidenta Cristina Fernández de Kirchner el 03/06/2010, al inaugurar en el BCRA, junto a la presidenta del Banco, Mercedes Marcó del Pont, el seminario "Bancos Centrales, Desarrollo y Política Monetaria Nacional en el Bicentenario", en el marco de los 75 años del banco [F-1570] · probable (prensa).
 - El 75° aniversario: la moneda lleva las fechas "31/V/1935" y "31/V/2010" [F-1561, F-1575] · confirmado.
 - La $2 de Malvinas se distribuyó el mismo día que el billete conmemorativo de $100 de Eva Perón (20/09/2012) [F-1573, F-1576, F-1568] · confirmado.
-- La pieza del Dakar se emitió "en el marco del Bicentenario", según la ficha [F-1565] · confirmado (por resumen); su reverso es el mismo sol con "1810 - 2010" [F-1564].
+- La pieza del Dakar se emitió "en el marco del Bicentenario", según la ficha [F-1565] y el Informe al Congreso 2012 [F-1030] · confirmado; su reverso es el mismo sol con "1810 - 2010" [F-1564].
+- Mundial: según un blog de noticias numismáticas, el BCRA participó del programa de monedas por invitación de la FIFA y solo acuñó oro y plata [F-1590] · a confirmar (blog); la misma nota nombra como otros emisores a Brasil, Sudáfrica, España, Francia, Alemania y Portugal [F-1590] · a confirmar. La South African Mint presentó su propia serie el 23/11/2009 en el estadio Soccer City [F-1591] · confirmado (solo contexto), y Croacia emitió 150 kuna de plata por el mismo Mundial, a la venta el 26/04/2010 [F-1592] · confirmado (solo contexto). No se identificó quién organizó el programa ni el papel de la FNMT (constancia: agente de nivel 2).
+- A fines de septiembre de 2012 el BCRA suspendió la venta al público de conmemorativas de oro y plata; los voceros hablaron de una "cuestión estacional por los precios de los metales" [F-0017] · probable (prensa).
 
 ## Diseño y grabadores
 - **$1 Bicentenario:** anverso con un paisaje por región: "PUCARA DE TILCARA" (Noroeste; Jujuy), "EL PALMAR" (Noreste; Entre Ríos), "ACONCAGUA" (Cuyo; Mendoza), "MAR DEL PLATA" (Pampeana; Buenos Aires) y "GLACIAR PERITO MORENO" (Patagónica; Santa Cruz); anillo con "REPÚBLICA ARGENTINA" y "BICENTENARIO". Reverso común: sol naciente, "1810-2010", "1 PESO"; anillo con "EN UNIÓN Y LIBERTAD" y "2010" [F-1563, F-1551] · confirmado. El BCRA presenta el sol naciente como "símbolo de nuestra patria en constante crecimiento" [F-1563] · confirmado. Diseño de la Subgerencia de Control, Diseño y Numismática del BCRA, sin nombre de autor [F-1563] · confirmado.
 - Mar del Plata muestra los lobos marinos, obra escultórica de José Fioravanti [F-1570] · probable (prensa). El Palmar sobre el río Uruguay; el Pucará en la Quebrada de Humahuaca; el Perito Moreno, patrimonio de la Unesco desde 1981 [F-1572] · probable (prensa).
 - **75° BCRA (las tres piezas):** anverso con la puerta principal del edificio de Reconquista 266, "31/V/1935" y "31/V/2010"; reverso con parte del isologotipo del BCRA, el valor y "2010" [F-1561, F-1568, F-1575] · confirmado. Diseño de la Gerencia de Planeamiento y Control de Tesoro, Subgerencia de Control, Diseño y Numismática del BCRA, sin nombre de autor [F-1584] · confirmado (por resumen).
 - **Mundial:** oro con una pelota en la red, "REPÚBLICA ARGENTINA" y 2010 en el exergo; plata con una efigie múltiple de la hinchada argentina con la bandera; reverso común con el isotipo oficial del Mundial, el valor y "COPA MUNDIAL DE LA FIFA SUDÁFRICA 2010" [F-1562] · confirmado. Anversos elaborados en la Subgerencia de Control, Diseño y Numismática del BCRA [F-1567] · confirmado.
-- **Malvinas 30°:** diseño del arquitecto Fernando González Llanos, ex combatiente de Malvinas que trabaja en el BCRA [F-1566] · confirmado (ficha oficial, por resumen; no confirmado en prensa). Anverso: mapa de las islas con el isotipo de UNASUR, "1833" y "1982-2012"; anillo con "MALVINAS" y "CAUSA REGIONAL AMERICANA". Reverso: mapa oficial de la República según la Ley 26.651 [F-1566, F-1576] · confirmado.
+- **Malvinas 30°:** diseño del arquitecto Fernando González Llanos, ex combatiente de Malvinas que trabaja en el BCRA [F-1566] · confirmado (ficha oficial, por resumen; no confirmado en prensa). Anverso: mapa de las islas con el isotipo de UNASUR, "1833" y "1982-2012"; anillo con "MALVINAS" y "CAUSA REGIONAL AMERICANA". Reverso: mapa oficial de la República según la Ley 26.651, "2 PESOS" y 2012 [F-1566, F-1576, F-1585] · confirmado. La "A" 5353 pone el mapa de las islas en el anverso [F-1585]; el lector no encontró en ella el nombre del diseñador [F-1585] · probable (constancia).
 - **Dakar:** anverso con una motocicleta, "RALLY DAKAR ARGENTINA - CHILE" y "2010"; reverso con sol naciente, "1810 - 2010", "REPÚBLICA ARGENTINA" y "1 PESO" [F-1564, F-1568] · confirmado.
 - **Plata del Bicentenario:** los mismos cinco paisajes en el anverso; reverso con el sol, "1810-2010", "EN UNIÓN Y LIBERTAD" y "1 PESO" [F-1568] · confirmado (por resumen).
 
@@ -60,7 +62,7 @@ Alcance: quedan fuera la $2 bimetálica de circulación del sol del Bicentenario
 | $5 oro 75° BCRA | Au 900 / Cu 100 | 8,064 g | 22 mm | estriado | proof | Mint of Finland | F-1561 | confirmado |
 | $5 plata Mundial | Ag 925 | 27 g | 40 mm | estriado | proof | FNMT – Real Casa de la Moneda (España) | F-1562, F-1567 | confirmado |
 | $10 oro Mundial | Au 999 | 6,75 g | 23 mm | estriado | proof | FNMT – Real Casa de la Moneda (España) | F-1562, F-1567 | confirmado |
-| $2 Malvinas 30° | anillo Cu 92/Al 6/Ni 2; núcleo Cu 75/Ni 25 | 7,20 g | 24,50 mm (núcleo 17); espesor 2,2 mm | ranurado y liso alternados (estuche: liso, a confirmar) | circulación | S.E. Casa de Moneda | F-1566, F-1289 | confirmado |
+| $2 Malvinas 30° | anillo Cu 92/Al 6/Ni 2; núcleo Cu 75/Ni 25 | 7,20 g | 24,50 mm (núcleo 17); espesor 2,2 mm | ranurado y liso alternados (4.985.000 para canje); liso (15.000 en estuche) | circulación | S.E. Casa de Moneda | F-1566, F-1289, F-1587 | confirmado |
 | $1 plata Dakar | Ag 900 / Cu 100 | 25 g | 37 mm | estriado | proof | Mincovňa Kremnica (Eslovaquia) | F-1564, F-1565 | confirmado |
 
 - Eje: no consta en las fuentes leídas.
@@ -70,51 +72,56 @@ Alcance: quedan fuera la $2 bimetálica de circulación del sol del Bicentenario
 ## Acuñación y tiradas
 | Pieza | Tirada | Presentación | Precio oficial | Fecha de emisión | Fuente | Confianza |
 |---|---|---|---|---|---|---|
-| $1 Bicentenario, cinco paisajes | 300.000.000 en total (primera partida de 60 M, 12 M por diseño) | suelta; 15.000 estuches de cartulina con las cinco (75.000 piezas) | valor facial | 04/06/2010 | F-1563, F-0925, F-1252, F-1570 | confirmado el total; probable el reparto de la primera partida |
-| $2 75° BCRA, canto estriado | 995.000 (texto ordenado); la ficha web da 995.000 en total incluidas las 5.000 de estuche, y también "1.995.000 para canje" | suelta, canje a valor facial | valor facial | 31/05/2010 | F-1568, F-1551, F-1584 | confirmado el texto ordenado; total en discrepancia |
+| $1 Bicentenario, cinco paisajes | 300.000.000 en total (primera partida de 60 M, 12 M por diseño; 67,8 M recibidos por el Tesoro en 2011 [F-0965]) | suelta; 15.000 estuches de cartulina con las cinco (75.000 piezas) | valor facial | 04/06/2010 | F-1563, F-0925, F-1252, F-1570 | confirmado el total; probable el reparto de la primera partida |
+| $2 75° BCRA, canto estriado | 995.000 (texto ordenado de 2010 y de 2013 y el vigente); la ficha web da 995.000 en total incluidas las 5.000 de estuche, y también "1.995.000 para canje" | suelta, canje unitario a valor facial | valor facial | 31/05/2010 | F-1513, F-1568, F-0489, F-1551, F-1584 | confirmado el texto ordenado; total en discrepancia |
 | $2 75° BCRA, canto liso | 5.000 | estuche | valor facial según la "A" 5092 | "a determinar"; estuche a la venta desde el 17/11/2011 | F-1561, F-1568, F-0965 | confirmado |
 | $1 plata 75° BCRA | 750 | estuche, cápsula y certificado | $230 | 29/06/2010 | F-1561, F-1568 | confirmado |
 | $5 oro 75° BCRA | 250 | estuche, cápsula y certificado | $1.900 | 29/06/2010 | F-1561, F-1568 | confirmado |
 | $5 plata Mundial | 1.025 | estuche, cápsula y certificado | $230 | 24/06/2010 (lanzada el 25/06) | F-1562, F-1567, F-1551 | confirmado |
 | $10 oro Mundial | 175 | estuche, cápsula y certificado | $1.900 | 24/06/2010 (lanzada el 25/06) | F-1562, F-1567, F-1551 | confirmado |
-| $2 Malvinas 30° | 5.000.000, de ellas 15.000 en estuche | suelta; estuche de cartulina con sobre y muestrario | estuche: $20 ("B" 10773, a confirmar si por estuche) | 20/09/2012; venta del estuche comunicada el 01/04/2014 | F-1566, F-1030, F-1289 | confirmado el total; a confirmar el precio |
-| $1 plata Dakar | 750 | estuche, cápsula y certificado | $350 | 27/12/2012 | F-1564, F-1565 | confirmado |
-| $1 plata Bicentenario | 5.000 (1.000 por paisaje): 800 estuches individuales por paisaje y 200 estuches con las cinco | estuches | $350 el estuche individual; $1.690 el conjunto | 09/04/2013 (BO 24/04/2013) | F-1568, F-1583 | confirmado (por resumen) |
+| $2 Malvinas 30° | 5.000.000: 4.985.000 "para canje" (canto alternado) y 15.000 en estuche (canto liso, "No está prevista la fecha de lanzamiento") | suelta; estuche de cartulina con sobre y muestrario | estuche: $20 ("B" 10773, a confirmar si por estuche) | 20/09/2012; venta del estuche comunicada el 01/04/2014 | F-1566, F-1030, F-1585, F-1587, F-1289 | confirmado el total y el reparto; a confirmar el precio |
+| $1 plata Dakar | 750 | estuche, cápsula y certificado | $350 | 27/12/2012 (BO 23/01/2013) | F-1564, F-1565, F-1586, F-1030 | confirmado |
+| $1 plata Bicentenario | 5.000 (1.000 por paisaje): 800 estuches individuales por paisaje y 200 estuches con las cinco | estuches | $350 el estuche individual; $1.690 el conjunto | 09/04/2013 (BO 24/04/2013) | F-1568, F-1583, F-1004 | confirmado |
 
 - Lugar de venta de las piezas de colección: sede del BCRA, Reconquista 250, planta baja, Stand Numismático, de lunes a viernes de 10 a 15 [F-1562, F-1564, F-1289] · confirmado.
-- MercoPress y EFE dieron 4,9 millones para la $2 de Malvinas [F-1574, F-1576] · probable (ver Discrepancias).
-- No se encontró reparto de los 300 millones del $1 por paisaje más allá de la primera partida (constancia: agentes de niveles 1, 2 y 4).
+- MercoPress y EFE dieron 4,9 millones para la $2 de Malvinas [F-1574, F-1576] · probable; la cifra coincide con las 4.985.000 "para canje" de la norma [F-1585, F-1587] (ver Discrepancias y Supuestos).
+- El Informe al Congreso 2012 registra las 750 monedas del Dakar emitidas el 27/12/2012 [F-1030] y el de 2013, las 5.000 de plata del Bicentenario del 09/04/2013, acuñadas por la Casa de Moneda de Eslovaquia [F-1004] · confirmado (por resumen). Ninguno explica por qué salieron tarde (constancia).
+- No se encontró reparto de los 300 millones del $1 por paisaje más allá de la primera partida (constancia: agentes de niveles 1, 2 y 4; el apartado 7.31 del texto ordenado de 2010 tampoco lo trae [F-1513]).
 
 ## Circulación, retiro, desmonetización y fundiciones
 - El $1 del Bicentenario salió a circulación el 04/06/2010 [F-1551, F-0925]; la presidenta lo anunció el día anterior como "cinco monedas nuevas con paisajes" que entraban en circulación "mañana" [F-1570] · probable (prensa). En el interior se distribuyó sobre todo por el Banco Nación [F-1252, F-1570] · probable.
 - En San Juan el Banco Nación recibió unas 500.000 y llamó a los comercios clientes para ofrecerles cambio; ya había monedas en súper e hipermercados [F-1571] · probable (prensa).
 - La $2 de Malvinas "casi no circula" por su emisión reducida, según una nota de mercado de 2024 [F-1578] · a confirmar.
+- La $5 de plata del Mundial seguía a la venta en el BCRA a fines de septiembre de 2012, como una de las tres piezas de plata disponibles (con la de Borges y la de Malvinas de 2007), a $220 y $270 (la nota no dice qué precio es de cuál) [F-0017] · probable (prensa).
 - No se encontró norma de retiro de ninguna pieza de la serie (constancia). Las conmemorativas de circulación siguen en el texto ordenado vigente [F-0489] · confirmado.
 
 ## Rareza real y supervivencia
 - Piezas de tirada mínima: $10 oro Mundial (175), $5 oro 75° (250), $1 plata 75° y $1 plata Dakar (750 cada una), $1 plata Bicentenario (1.000 por paisaje), $5 plata Mundial (1.025) [F-1562, F-1561, F-1564, F-1568] · confirmado.
-- No se encontraron censos de PCGS o NGC ni ventas de subasta realizadas de piezas de la serie (constancia: agentes de nivel 3 y segunda ronda).
+- Censo NGC: una pieza MS de cada uno de los cinco pesos de paisaje de 2010 y una más sin subtítulo; NGC los rotula por error "100th Anniversary" [F-0179] · probable (lectura por resumen; el resumen no trajo grados ni filas de oro, plata, Dakar o Malvinas, lo que no prueba que no haya).
+- Una $5 de plata del Mundial graduada PCGS PR67CAM se ofrecía como "TOP POP" (afirmación del vendedor) [F-1593] · probable (la oferta); a confirmar (que sea la más alta).
+- No se encontraron ventas de subasta realizadas de piezas de la serie (constancia: agentes de nivel 3 de las investigaciones 1 y 2).
 
 ## Por año
 ### 2010
-- 31/05: "A" 5080 y lanzamiento de la $2 de cuproníquel del 75° [F-1569, F-1551]. 03/06: anuncio presidencial de los cinco pesos [F-1570]. 04/06: "A" 5084 y puesta en circulación del $1 [F-1288, F-1551]. 24/06: "A" 5090, Mundial [F-1562]; 25/06: lanzamiento del Mundial según el Informe 2010 [F-1551]. 29/06: "A" 5092, oro y plata del 75° [F-1561, F-1568].
+- 31/05: "A" 5080 y lanzamiento de la $2 de cuproníquel del 75° [F-1569, F-1551]. 03/06: anuncio presidencial de los cinco pesos [F-1570]. 04/06: "A" 5084 y puesta en circulación del $1 [F-1288, F-1551]. 24/06: "A" 5090, Mundial [F-1562]; 25/06: lanzamiento del Mundial según el Informe 2010 [F-1551]. 29/06: "A" 5092, oro y plata del 75° [F-1561, F-1568]. Versión del texto ordenado con la "A" 5084 como última comunicación (23/06), con los apartados 7.30 y 7.31 y la plata y el oro "para una segunda etapa" [F-1513]. 24/09: tema de trivia sobre los cinco pesos en el foro CoinTalk [F-1594].
 ### 2011
+- 16/06: un recorte de prensa da por dictaminado en Finanzas el proyecto de moneda de Malvinas de la diputada Liliana Fadul [F-1588] · a confirmar. 08/10: MercoPress informa del proyecto, aprobado en Relaciones Exteriores [F-1577] · a confirmar. En el año el Tesoro recibió 67,8 millones de pesos del Bicentenario [F-0965] · confirmado (por resumen).
 - 17/11: sale a la venta el estuche de la $2 de cuproníquel del 75° aniversario [F-0965] · confirmado.
 ### 2012
-- 20/09: $2 de Malvinas ("A" 5353) junto al billete de $100 de Eva Perón [F-1566, F-1573, F-1568]. 27/12: "A" 5383, peso de plata del Dakar fechado 2010 [F-1564].
+- 20/09: $2 de Malvinas ("A" 5353, Res. 46/12) junto al billete de $100 de Eva Perón [F-1566, F-1573, F-1568, F-1585]. 21/09: "C" 61.914, fe de erratas de las "A" 5353 y 5354 (BO 11/10/2012) [F-1587]. Fines de septiembre: el BCRA suspende la venta al público de conmemorativas de oro y plata [F-0017] · probable. 27/12: "A" 5383, peso de plata del Dakar fechado 2010 [F-1564].
 ### 2013–2014
-- 09/04/2013: "A" 5414, cinco pesos de plata del Bicentenario [F-1568]. 01/04/2014: "B" 10773, venta del estuche de Malvinas (sin fecha de inicio) [F-1289].
+- 23/01/2013: la "A" 5383 se publica en el Boletín Oficial [F-1586]. 09/04/2013: "A" 5414, cinco pesos de plata del Bicentenario [F-1568, F-1004]. 01/04/2014: "B" 10773, venta del estuche de Malvinas (sin fecha de inicio) [F-1289].
 
 ## Variantes y errores
 | Variante | Cómo se identifica | Documentada por | Estado |
 |---|---|---|---|
 | $2 75° BCRA, canto estriado / canto liso | Estriado: las 995.000 de canje; liso: las 5.000 del estuche | F-1568, F-1561 | confirmada |
-| $2 Malvinas, canto alternado / canto liso | Alternado en la circulación; liso en las 15.000 del estuche, según la ficha y una tabla de la "B" 10773 | F-1566, F-1289 | a confirmar (lectura por resumen) |
+| $2 Malvinas, canto alternado / canto liso | Ranurado y liso alternados en las 4.985.000 "para canje"; liso en las 15.000 del estuche | F-1587, F-1566, F-1289 | confirmada (fe de erratas "C" 61.914, leída por la sesión principal, y ficha) |
 | $1 Bicentenario, cinco paisajes | Nombre del paisaje en el anverso | F-1563 | confirmada (son tipos, no variantes) |
 | "PROVINGIAS" en el $1 Bicentenario "El Palmar" | — | F-1579 | descartada: el error es del $1 de 1995 [F-1580] y el anillo del Bicentenario no dice "provincias" [F-1563] |
 | $1 con "sol liso" | — | F-1581 | a revisar: la nota no la vincula con esta serie |
 
-- No se encontraron errores de acuñación documentados (núcleo desplazado, sin núcleo, rotación) de ninguna pieza (constancia: agentes de niveles 3 y 4).
+- No se encontraron errores de acuñación documentados (núcleo desplazado, sin núcleo, rotación) de ninguna pieza, ni cantos lisos de Malvinas fuera de estuche (constancia: agentes de niveles 3 y 4 de las investigaciones 1 y 2).
 
 ## Falsificaciones conocidas
 - No se encontraron falsificaciones documentadas (constancia: agentes de niveles 3 y 4).
@@ -125,6 +132,8 @@ Alcance: quedan fuera la $2 bimetálica de circulación del sol del Bicentenario
 - María Inés Murray (Subgerente de Control, Diseño y Numismática) y Edgardo Fabián Arregui (Subgerente General de Medios de Pago): firman las "A" 5090 y 5092 [F-1561, F-1562] · confirmado.
 - Cecilia Mabel Scalise (Gerente Principal de Tesoro) y Julio César Pando (Subgerente General de Medios de Pago a/c): firman la "A" 5383 [F-1564] y la "A" 5414 [F-1583] · confirmado.
 - René Luis Gracia y Julio César Pando: firman la "B" 10773 [F-1289] · confirmado.
+- Marta Elisabet Azzaretti, Gerente de Planeamiento Estratégico de Tesoro: firma con Scalise la "A" 5353 y la "C" 61.914 [F-1585, F-1587] · confirmado.
+- Liliana "Chispita" Fadul, diputada nacional por Tierra del Fuego (Partido Federal Fueguino), candidata a intendente de Ushuaia en 2011: autora del proyecto de moneda por los 30 años de Malvinas [F-1577, F-1588] · probable.
 - Fernando González Llanos, arquitecto, ex combatiente de Malvinas, empleado del BCRA: diseñador de la $2 de Malvinas [F-1566] · confirmado (ficha).
 - José Fioravanti, escultor de los lobos marinos de Mar del Plata que aparecen en uno de los pesos [F-1570] · probable.
 - Eduardo Estrada, subgerente del Banco Nación en San Juan en 2010 [F-1571] · probable.
@@ -133,12 +142,16 @@ Alcance: quedan fuera la $2 bimetálica de circulación del sol del Bicentenario
 - Cecas: Casa de Moneda argentina para las piezas de circulación ($1 Bicentenario, $2 75°, $2 Malvinas) [F-1563, F-1561, F-1566]; Mint of Finland para el oro y la plata del 75° [F-1561]; FNMT–Real Casa de la Moneda (España) para el Mundial [F-1567]; Mincovňa Kremnica (Eslovaquia) para el Dakar y la plata del Bicentenario [F-1564, F-1568] · confirmado.
 - MercoPress atribuye la $2 de Malvinas a la Casa de Moneda argentina [F-1574] · coincide con la ficha.
 - No se encontró de dónde vinieron los cospeles del $1 del Bicentenario (constancia: agente de nivel 2).
+- No se encontró nada sobre los encargos argentinos en informes o noticias de Mincovňa Kremnica, Mint of Finland o la FNMT (constancia: agente de nivel 2, búsquedas en eslovaco, finés, inglés y español).
 
 ## La voz de la época (prensa, debates, testimonios)
 - "Mañana entran en circulación cinco monedas nuevas con paisajes de nuestro país" (Cristina Fernández de Kirchner, 03/06/2010, según Diario de Cuyo) [F-1570] · probable.
 - "Hemos llamado a los comercios... para ofrecerles el cambio" (Eduardo Estrada, Banco Nación San Juan) [F-1571] · probable.
 - MercoPress cubrió la $2 de Malvinas; la nota juntó unos 175 comentarios de lectores, algunos burlones desde la postura británica y uno que criticaba celebrar una derrota [F-1574] · probable (comentarios anónimos, sin valor de dato).
-- No se encontró prensa de época sobre el lanzamiento de la $2 del 75°, del Mundial ni del Dakar (constancia: agentes de nivel 2 y segunda ronda).
+- Fadul, según MercoPress (en inglés): había que seguir honrando a quienes defendieron con valentía la soberanía argentina [F-1577] · probable (paráfrasis).
+- Foro CoinTalk, 24/09/2010: el usuario "Clinker" abre un tema de trivia sobre los cinco pesos; el 01/12/2010 "markcen", que se presenta como argentino, comenta que a los numismáticos les alegra ver monedas nuevas en circulación [F-1594] · probable (testimonio individual).
+- El Diario de Cuyo del 04/06/2010 repite el anuncio de los 300 millones en cinco versiones en el seminario de los 75 años [F-1595] · probable.
+- No se encontró prensa de época sobre el lanzamiento de la $2 del 75°, del Mundial ni del Dakar, ni en Télam, La Nación, Clarín, Infobae o Ámbito, ni en World Coin News o Coin World (constancia: agentes de nivel 2 de las investigaciones 1 y 2).
 
 ## Vida posterior (existencias guardadas, ventas oficiales, tesoros, colecciones célebres)
 - El estuche de la $2 del 75° se vendió desde el 17/11/2011, un año y medio después de la emisión [F-0965] · confirmado; la venta del de Malvinas la informó la "B" 10773 del 01/04/2014, sin fecha de inicio [F-1289] · confirmado.
@@ -154,34 +167,39 @@ Alcance: quedan fuera la $2 bimetálica de circulación del sol del Bicentenario
 - $2 Malvinas: precios pedidos en eBay de hasta $88.000 (US$ 75) según El Cronista, febrero de 2024 [F-1578] · a confirmar (precio pedido).
 - $5 oro 75°: "valuada" en unos $800.000 "en subasta" según El Cronista, diciembre de 2023, sin casa ni fecha [F-1575] · a confirmar.
 - Presencia en CGB (París) del $1 Perito Moreno y Aconcagua (MS) y del $2 Malvinas (SUP), sin precios [F-1582] · confirmado como presencia.
+- $5 plata Mundial, PCGS PR67CAM: precio pedido US$ 308,75 (rebajado de US$ 325) más US$ 15 de envío, en MA-Shops (Alexander's Coins); sin constancia de venta [F-1593] · probable (precio pedido).
 
 ## Graduación: puntos de desgaste y problemas típicos
-- No se encontró ninguna fuente que describa el desgaste de estas piezas (constancia: agente de nivel 4).
+- No se encontró ninguna fuente que describa el desgaste de estas piezas (constancia: agentes de nivel 4 de las investigaciones 1 y 2).
 
 ## Discrepancias
-- **Tirada de la $2 de Malvinas:** 5.000.000, con 15.000 en estuche (ficha del BCRA) [F-1566] y 5 millones (Informe 2012) [F-1030] frente a 4,9 millones (MercoPress y EFE, basadas en el comunicado) [F-1574, F-1576]. La segunda tabla de la "B" 10773 trae las cifras "15.000" y "4.985.000" (sin asignar con certeza las columnas) [F-1289], que suman 5.000.000.
-- **Tirada de la $2 del 75°:** 995.000 de canto estriado más 5.000 lisas en estuche (texto ordenado) [F-1568] frente a 995.000 en total incluidas las 5.000 de estuche, y "1.995.000 para canje" en otro lugar (ficha web) [F-1584].
+- **Tirada de la $2 de Malvinas (casi resuelta):** 5.000.000 (ficha del BCRA e Informe 2012) [F-1566, F-1030] frente a 4,9 millones (MercoPress y EFE) [F-1574, F-1576]. La "A" 5353 y su fe de erratas "C" 61.914 dan dos filas: 15.000 en estuche de cartulina y 4.985.000 "para canje" [F-1585, F-1587]; la "B" 10773 repite esas cifras [F-1289]. La prensa habría tomado solo las piezas para canje (ver Supuestos).
+- **Tirada de la $2 del 75°:** 995.000 de canto estriado más 5.000 lisas en estuche (texto ordenado de junio de 2010, de 2013 y vigente) [F-1513, F-1568, F-0489] frente a 995.000 en total incluidas las 5.000 de estuche, y "1.995.000 para canje" en otro lugar (ficha web) [F-1584]. No se encontró ninguna comunicación que amplíe la emisión (constancia: agente de la ronda 2; la tabla de correlaciones de 2012 solo remite a la "A" 5080 y a la "A" 5092 [F-1587]). Las versiones del texto ordenado de diciembre de 2010, 2011 y 2012 no aparecieron en las búsquedas.
 - **Lanzamiento de la $2 del 75°:** el Informe 2010 dice que se lanzó el 31/05/2010 [F-1551]; la "A" 5092 da "fecha de lanzamiento a determinar" [F-1561]. El texto ordenado de 2013 muestra que la fecha pendiente es la de las 5.000 lisas en estuche [F-1568], que salieron a la venta el 17/11/2011 [F-0965]. Casi resuelta.
 - **Fecha del Mundial:** emisión 24/06/2010 ("A" 5090 y ficha) [F-1562, F-1567] frente a lanzamiento 25/06/2010 (Informe 2010) [F-1551]; puede ser norma y venta.
-- **Caras de la $2 de Malvinas:** el BCRA y EFE ponen el mapa de las islas con UNASUR en el anverso [F-1566, F-1576]; MercoPress lo pone en el reverso [F-1574].
-- **Canto del estuche de Malvinas:** liso (ficha y una tabla de la "B" 10773) frente a alternado (otra tabla) [F-1566, F-1289].
+- **Caras de la $2 de Malvinas (resuelta):** la norma, la ficha y EFE ponen el mapa de las islas con UNASUR en el anverso [F-1585, F-1566, F-1576]; MercoPress lo pone en el reverso [F-1574]. Prevalece la norma.
+- **Canto del estuche de Malvinas (resuelta):** liso, según la tabla de la fe de erratas "C" 61.914, fila por fila [F-1587], la ficha [F-1566] y una tabla de la "B" 10773 [F-1289]; la otra tabla de la "B" 10773 y la lectura de la "A" 5353 por resumen no distinguían filas [F-1289, F-1585]. Queda sin saber si la fe de erratas corrigió justamente esa tabla.
+- **Trámite del proyecto de Fadul:** dictamen unánime de la Comisión de Finanzas ya en junio de 2011 (recorte "Avanza") [F-1588] frente a aprobado en Relaciones Exteriores y pendiente de Presupuesto y Finanzas en octubre de 2011 (MercoPress) [F-1577].
 - **Ceca del Mundial (resuelta):** la lectura de la "A" 5090 repartía el oro a la "Fábrica Nacional de Moneda y Timbre" y la plata a la "Real Casa de la Moneda" [F-1562]; la ficha da las dos a "Fábrica Nacional de Moneda y Timbre - Real Casa de la Moneda" [F-1567], que es el nombre de una sola ceca española.
 
 ## Pistas para la próxima sesión
-- Cuerpo de la "A" 5080 (PDF A5080.pdf; BO 17/06/2010, n.º 31.926, p. 42) y de la "A" 5353 (Malvinas); relectura de la ficha del 75° para entender sus cifras de la $2 (995.000 / 1.995.000).
-- Boletín Oficial del 23/01/2013 (https://www.boletinoficial.gob.ar/detalleAviso/primera/82874/20130123): probable publicación de la "A" 5383.
-- Índice https://www.bcra.gob.ar/emisiones-conmemorativas/ y https://www.bcra.gob.ar/bicentenario-de-la-revolucion-de-mayo/: otras piezas (¿oro del Bicentenario?).
-- Informes al Congreso 2012 y 2013 (apartado numismático): Malvinas, Dakar y plata del Bicentenario; Informe 2011 sobre el Dakar.
-- Expedientes de Diputados 8518-D-2012 y 131-2323 (¿moneda de Malvinas?); MercoPress 08/10/2011: nombre del diputado fueguino.
-- Prensa: Diario de Cuyo "Monedas del Bicentenario" (957357); Télam y La Nación sobre Malvinas 2012 y González Llanos; presentación del Dakar (¿2013?).
-- Mercado: censo NGC (https://ngccoin.com/census/world/argentina/sc-23/peso), NumisBids, CoinArchives; Numisquare lista cantos liso y estriado para la $2 del 75° y la de Malvinas (solo pista).
-- Por qué la plata del Bicentenario y el Dakar salieron dos y tres años después de su fecha.
+- Versiones del texto ordenado "Circulación monetaria" de diciembre de 2010, 2011 y 2012 (v-cirmo3_10-12-06, v-cirmo3_11-12-06, v-cirmo3_12-12-26): no aparecieron en WebSearch (investigación 2). Podrían mostrar si el 7.30 cambió (1.995.000) y la tabla original del 7.34 antes de la fe de erratas. También c61914.pdf (hojas de reemplazo).
+- Texto de la "A" 5353 en argentina.gob.ar (norma 203138) y PDF de la "A" 5080: comparar con la "C" 61.914 para saber qué corrigió.
+- Ficha vieja del 75° (web2.bcra.gob.ar/MediosPago/Monedas_75_Aniversario_BCRA.asp): dónde y cómo se canjeaba la $2; origen del "1.995.000".
+- Proyecto de Fadul: dictámenes 129-2345, 129-2346 y 129-2347 de hcdn.gob.ar y la nota de Microjuris del 13/08/2012 sobre proyectos de monedas aprobados en Finanzas (aparecieron en búsquedas, sin leer).
+- Mercado: NumisBids y CoinArchives con búsquedas dirigidas (Heritage, Künker, Áureo & Calicó, Cayón, Soler y Llach); publicaciones de eBay.de 177231742760 y 125995278504 (sin abrir); censo NGC de oro y plata 2010 y del $2 2012.
+- Prensa: Diario de Cuyo "Desde el lunes se comenzará a emitir una moneda de dos pesos" (876460) y Unidiversidad "Desde hoy entra en circulación la nueva moneda de dos pesos" (¿$2 del 75° o de circulación?); Ámbito n5844989 (precios).
+- Revistas numismáticas en monedasuruguay.com (revj30, revj32, tel072): contenido desconocido.
+- Informe 2013 (p. 72): leyenda "1813-2013" en el $1 de circulación (23/07/2013) y 1.500 monedas de la IX Serie Iberoamericana (30/10/2013): sirven para las series 42 y 43. El 8518-D-2012 es la media sanción de una $2 por los 30 años de la democracia (pista para la serie 42) [F-1589].
+- Por qué la plata del Bicentenario y el Dakar salieron dos y tres años después de su fecha (los informes 2012 y 2013 no lo dicen).
 
 ## Supuestos
-- La diferencia entre 5 y 4,9 millones de la $2 de Malvinas podría deberse a que el comunicado de prensa contó solo las piezas sueltas (5.000.000 menos 15.000 de estuche dan 4.985.000). Se apoya en: F-1566, F-1574, F-1576, y en las cifras 15.000 y 4.985.000 de la "B" 10773 [F-1289]. · supuesto
+- Los 4,9 millones que dio la prensa para la $2 de Malvinas serían las 4.985.000 piezas "para canje", redondeadas hacia abajo, sin las 15.000 del estuche. Se apoya en: la tabla de la "A" 5353 y de la "C" 61.914 [F-1585, F-1587] y en F-1574, F-1576. Falta el comunicado de prensa del BCRA del 20/09/2012. · supuesto
 - El Dakar y la plata del Bicentenario pudieron acuñarse en Kremnica dentro de un mismo encargo o un mismo programa. Se apoya en: misma ceca, mismo metal y módulo, reversos con el sol naciente, "1810-2010" y "1 PESO", mismo precio de $350 por estuche, resoluciones de Directorio del mismo año (272/09 y 199/09) y salida tardía de las dos [F-1564, F-1568, F-1583]. En contra: son resoluciones distintas. · supuesto
 - La diferencia de un día en el Mundial (emisión 24/06, lanzamiento 25/06) puede ser la que hay entre la norma y la venta. Se apoya en: F-1562, F-1551. · supuesto
-- La $2 del 75° de canto estriado habría circulado poco, porque se entregaba por canje unitario en el BCRA. Se apoya en: "canje a valor facial" [F-1568] y ninguna mención de distribución bancaria. · supuesto
+- La $2 del 75° de canto estriado habría circulado poco, porque se entregaba por canje unitario. Se apoya en: "canje unitario a valor facial" [F-1513, F-1568] y ninguna mención de distribución bancaria. · supuesto
+- El "1.995.000 para canje" de la ficha web del 75° sería una errata por 995.000. Se apoya en: los textos ordenados de 2010, 2012, 2013 y el vigente dan 995.000 y no se encontró comunicación que amplíe la emisión [F-1513, F-1587, F-1568, F-0489]; la misma ficha da 995.000 en otro lugar [F-1584]. · supuesto
+- La plata del Bicentenario y el oro y la plata del 75° estaban previstos desde junio de 2010 como "segunda etapa", y la del Bicentenario tardó casi tres años en llegar. Se apoya en: el texto ordenado del 23/06/2010 [F-1513] y la "A" 5414 de 2013 [F-1568]. Lo que no se sabe es por qué tardó. · supuesto (la previsión es un hecho; la continuidad entre anuncio y emisión es deducción)
 
 ---
 
