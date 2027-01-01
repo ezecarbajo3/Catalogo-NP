@@ -282,6 +282,7 @@ Formato de cada entrada:
 - Consultada: 2026-11-04 (releída por la sesión principal)
 - Cita clave: re-acuñación de 1896 "por iniciativa del Banco de Londres y del Río de la Plata", seguida por bancos que "atesoraban buena cantidad de 'cóndores de oro' chilenos"; gastos "calculados en 80 pesos de curso legal por cada 1.000 pesos oro" (cita a Taullard, 1924, p. 143). Nota 2 (cita a Cunietti-Ferrando, 1989, p. 156): "los de 1896 son de color amarillo pálido por haberse empleado otra aleación de oro. También encontramos variantes de color en los años 1885, 1887 y 1888". Cuadro de tiradas con 1883 = 906.042 (suma 6.343.022, aunque el texto dice total 6.346.022). p. 10: "aquellas eran parte del circulante de uso local"; "no volvió a acuñar monedas de oro sino hasta 1994".
 - Usada en: serie 01
+- Nota 2027-01-01 (serie 42, investigación 1; agente de nivel 2, por resumen): el mismo número (julio de 2017) reseña la XI Iberoamericana ($25, plata 925, proof, Serranías del Hornocal, "Maravillas Naturales") y dos medallas de 2017: "Bicentenario del Cruce de los Andes 1817-2017" (FENyMA, bronce, 55 mm, 120 piezas) y la del centenario de la muerte de Rosario Grande (Academia Argentina de Numismática y Medallística, 50 piezas). Usada también en serie 42.
 
 ### F-0023
 - Título: Monedas de curso legal en nuestro país (Parte II) — Boletín Digital El Sitio N.º 54
@@ -1844,6 +1845,7 @@ Formato de cada entrada:
 - Cita clave: moneda de $1 "UN PESO", plata 900, 25 gramos, 37 mm, proof, canto estriado, emitida el 10/06/2015, acuñada en la "Fábrica Nacional de Moneda y Timbre - Real Casa de Moneda (España)"; "en cuyo diseño se replica la pieza de 50 centavos moneda nacional de plata conocida como «Medio Patacón»"; escudo con "un total de 14 banderas" y dos cañones; efigie de la Libertad de Oudiné.
 - Usada en: serie 03, serie 04
 - Revisión 2026-12-21 (serie 25, investigación 2; agente, por resumen): no menciona el 50 pesos de 1985 ni el cincuentenario · constancia. Usada también en serie 25.
+- Nota 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen): la ficha no trae tirada, precio ni diseñador; presentación en cápsula acrílica, bolsita de pana y certificado; Libertad "grabada por Eugène André Oudiné". Usada también en serie 42.
 
 ### F-0169
 - Título: Colección Janson | Destacados (30/05/2018)
@@ -5338,6 +5340,7 @@ Formato de cada entrada:
 - Nota 2026-12-31 (serie 40, investigación 1; leída por la sesión principal, caracteres 0–200.000 de 248.703, por resumen): índice de la sección 7 hasta el 7.54; apartados 7.18 (Mundial 2006: emisión 18.3.05, $5 Ag 925 proof 2.000 cuño 2003 + 2.000 cuño 2004; $10 oro 999 proof 500; FNMT; Rodríguez Dufour), 7.20 (70° BCRA, 2.12.05, $1 Ag 900 proof 2.000, Monnaie de Paris), 7.22 (Borges 20°, $1 Ag 900 proof 2.000, Monnaie de Paris, "El hombre de la esquina rosada"), 7.23 ($2 Malvinas, 3.04.07, 5.000 en estuche de cartulina + 1.995.000 sueltas, Casa de Moneda), 7.24 ($2 petróleo, 7.12.07, 5.000 lisas en estuche + 995.000 estriadas), 7.25 (Malvinas oro 1.000 y plata 3.000, 8.4.08, Kremnica, 300 estuches dobles, Res. 19/07), 7.27 (Año Polar, 12.12.08, $5 Ag 925 1.500, FNMT), 7.28 (Derechos Humanos, 10.12.09: oro 1.500, plata 4.500, $2 5.000 + 1.995.000, 500 estuches dobles, Res. 183/07 y 7/08, ceca no indicada) y 7.29 (petróleo oro 1.000 y plata 2.000, 14.12.09, Monnaie de Paris, 200 estuches dobles, Res. del 4.10.2007); pies de la "A" 7572. Usada también en serie 40.
 - Nota 2026-12-31 (auditor de la serie 40, tramo 100.000–200.000, por resumen): en el 7.18 la fila del oro dice "Oro 999 2004 $ 10 23 6,75 500" (el $10 es de cuño 2004); en el 7.18 el anverso de 2004 es un jugador que va a patear; el 7.23 y el 7.28 no nombran diseñador y el 7.28 no indica ceca.
 - Nota 2026-12-31 (serie 41, investigación 1; agente de nivel 1, tramo desde el carácter 200.000, por resumen): tabla de origen: 7.30 "A" 5080 (75° BCRA), 7.31 "A" 5084 ($1 Bicentenario), 7.32 "A" 5090 (Mundial), 7.33 "A" 5159 (VIII Iberoamericana), 7.34 "A" 5353 (Malvinas), 7.36 "A" 5383 (Dakar); el tramo no trae las fichas técnicas de 2010–2012. Usada también en serie 41.
+- Nota 2027-01-01 (serie 42, investigación 1; leída por la sesión principal, caracteres 100.000–200.000, por resumen, y por un agente de nivel 1, tramos 100.000–248.703): 7.38 (23.7.13, $1 de la línea vigente con "1813-2013", sol incaico y sello de la Asamblea, sin tabla ni cantidad; 3a, "A" 7572, 06/08/2022, p. 26); 7.40 (Brasil 2014, 11.6.14, $5 Ag 925 proof 33 mm 13,5 g, canto "estriado" según la sesión principal y "ranurado" según el agente, 2.500, FNMT, reverso 2013; 4a, p. 27); 7.41 (Tango, 25.8.14, 1.500, ranurado, reverso 2013; 5a, p. 28); 7.42 (Payador, 10.11.14, 1.000, reverso 2014; pp. 28–29); 7.43 (80° BCRA, 10.6.15, $1 Ag 900 proof 37 mm 25 g estriado, "Cantidad acuñada: 7.000", cápsula, bolsita de pana y certificado, FNMT; 4a, p. 29); 7.44 ($2 Independencia, 7.7.16, Casa de Moneda, sin cantidad; 3a, p. 30); 7.47 (Rusia 2018, 8.6.18, $5 Ag 925 proof 40 mm 27 g estriado, 1.900, FNMT; 3a, p. 32). Ningún apartado nombra diseñador. Tabla de origen: 7.37 "A" 5414, 7.38 "A" 5463, 7.39 "A" 5490, 7.40 "A" 5594, 7.41 "A" 5621, 7.42 "A" 5662, 7.43 "A" 5762, 7.44 "A" 6010, 7.45 "A" 6073, 7.46 "A" 6287 (XI Iberoamericana, 24.7.17), 7.47 "A" 6520, 7.48 "A" 7180, 7.51 "A" 7912 (40° democracia, 7.12.23). Sin conmemorativas de 2019. Usada también en serie 42.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -6165,6 +6168,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 32, investigación 1; agentes de niveles 2, 3 y 4, por resumen con citas cortas): 50 c 2013: "78 millones de $ 0,50, las cuales no fueron acuñadas"; 64.653 acuñadas según el BCRA (sigla "SEDCD M"); "por no resultar aptos los cospeles"; "acero enchapado en níquel (Fe92, Ni8)", 5,51 g según el BCRA; Janson CJ 5.11: 75.000.000, Cu75/Ni25, 25,17 mm, 5,5 g, canto liso; "respetando el diseño del cono monetario vigente"; 64.718 destruidas en 2022; "Algunas de ellas (especialmente las de 50 centavos) presentan daños". Opinión del autor sobre el costo del cuproníquel y la reprogramación de máquinas; primer caso desde 1881 de tipos completos no emitidos. Usada en: serie 32.
 - Revisión 2026-12-26 (serie 32, investigación 2; agente de nivel 2, copia de ifinra.org, por resumen): la campaña y la reprogramación de máquinas aparecen como razonamiento hipotético del autor sobre por qué no se emitió la serie (un tipo nuevo "hubiera requerido una campaña informativa" y "la reprogramación de todas las máquinas de transporte público y expendio"), no como hecho documentado ni como razón de la elección del acero; según el lector, el autor agrega como inferencia que con la devaluación las piezas se habrían fundido al poco de circular. Ficha de Janson citada: CJ 5.11, 25,17 mm, 5,5 g, canto liso, Cu75/Ni25, 75 M. Imagen 3 (25 y 50 c de 2013, foto del autor) e Imagen 5 (todos los tipos no emitidos); Cuadro 2, "Valores metálicos destruidos por el BCRA en 2022" (solicitud 3720), con valores no extraídos. La copia de monedasuruguay.com no apareció en búsquedas.
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 3, relectura por resumen): mismas cifras (64.653 acuñadas, 64.718 destruidas, Fe92/Ni8, 5,51 g; Janson 75.000.000, Cu75/Ni25, 25,17 mm, 5,5 g, canto liso) y cospeles "de procedencia chilena"; trituradora en la provincia de Buenos Aires.
+- Usada también en serie 42 (2027-01-01, sin releer): la nota de la serie 15 dice que el estudio trata piezas de 2 pesos de 2017; apoyo del supuesto sobre las "emisiones 2017" del índice.
 
 ### F-0567
 - Título: Comunicación "A" 20 (22/04/1981), CIRMO 1 - 4, "Circulación monetaria" — hoja del punto I "Billetes y monedas en circulación"
@@ -7641,6 +7645,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-17 (serie 20, investigación 1; un agente de la ronda 1, por resumen)
 - Cita clave: decreto de la Asamblea del 13/04/1813; ensayador José Antonio de la Sierra ("J"); ceca "PTS"; "8S"; "EN UNION Y LIBERTAD". No menciona la moneda de 25 pesos.
 - Usada en: serie 20
+- Usada también en serie 42 (2027-01-01): antecedentes de 1813 (decreto del 13/04/1813, ensayador "J", Potosí, lema).
 
 ### F-0708
 - Título: *La Casa de Moneda de Potosí durante las guerras por la Independencia* (ANH, 2014; 2.ª ed., Potosí, 2016)
@@ -7685,6 +7690,7 @@ Formato de cada entrada:
 - Usada también en serie 23 (2026-12-19): "Monedas alusivas al Campeonato Mundial de Fútbol 1978" con fecha 31/12/1978.
 - Usada también en serie 24 (2026-12-20; agente de la ronda 2, por resumen): antes de 1983 lista solo el Mundial 1978 y el 50.º aniversario de la Ley 13.010; ninguna moneda de 1979 (Conquista del Desierto) · constancia.
 - Revisión 2026-12-21 (serie 25, investigación 1; agente de nivel 1, por resumen): no tiene fila para la moneda de 50 pesos argentinos de 1985 ni para otra de 1983–1985 · constancia. Usada también en serie 25.
+- Nota 2027-01-01 (serie 42, investigación 1; abierta por la sesión principal, copia del 30/12/2026, por resumen): de 2013 a 2019 lista Bicentenario de la primera moneda patria (2013), Bicentenario de la Revolución de Mayo (2013, "Disponible: blíster"), Mundial de Brasil 2014, Fabulosos 15 "El Tango" y "El Payador" (2014), 80° aniversario del BCRA (2015), Bicentenario de la Declaración de la Independencia (2016) y Copa Mundial Rusia 2018, todas "No disponible" salvo la de Mayo; ninguna de 2017 ni de 2019; nada de Antártida, Iguazú ni Bandera. Usada también en serie 42.
 
 ### F-0712
 - Título: Boletín Estadístico, noviembre de 1964 (publicado el 16/11/1964) y octubre de 1964 (14/10/1964)
@@ -10835,6 +10841,7 @@ Formato de cada entrada:
 - Revisión 2026-12-25 (serie 32, investigación 1; sin nueva lectura): usada en la serie 32.
 - Nota 2026-12-26 (serie 33, investigación 1; sin nueva lectura): contrato del 28/08/2013 con $1 entre los valores. Usada también en serie 33.
 - Nota 2027-01-01 (serie 41, investigación 2; agente de la ronda 2, por resumen): VI.2, p. 72: "5.000 monedas de plata alusivas al Bicentenario de la Revolución de Mayo", emitidas el 09/04/2013 y acuñadas por la Casa de Moneda de Eslovaquia; el 23/07/2013, leyenda "1813-2013" en el $1 de circulación; el 30/10/2013, 1.500 monedas de la IX Serie Iberoamericana de la FNMT (cifra a verificar). Usada también en serie 41.
+- Usada también en serie 42 (2027-01-01): fecha del $1 con leyenda "1813-2013" (23/07/2013), según la nota de la serie 41.
 
 ### F-1005
 - Título: Boletín Oficial, primera sección, aviso del 20/11/2013 (n.º 92204/13): Comunicación "A" 5490 del BCRA (30/10/2013, CIRMO 3-54)
@@ -11682,6 +11689,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 34, investigación 1; agente de nivel 1, por resumen)
 - Cita clave: "Ref.: Circular CIRMO 3 - 45."; aprobada por el Directorio "mediante Resolución Nº 117/10"; disponible "a partir del 12 de diciembre próximo"; 7,20 g; 24,50 mm (núcleo 17,00 mm); 2,2 mm; anillo "Cu: 92 Al: 6 Ni: 2" dorado; núcleo "Cu: 75 Ni 25" plateado; canto "Alternado (ranurado y liso)". Según la lectura, firman Cecilia M. Scalise (Gerente Principal de Tesoro) y Benigno A. Vélez (Gerente General); el anexo comunica además un cambio tipográfico de la numeración de los billetes de $100 series "S" y "T".
 - Usada en: serie 34
+- Usada también en serie 42 (2027-01-01): comparación del cospel de la $2 2016 con el de la línea corriente.
 
 ### F-1268
 - Título: Boletín Oficial, aviso N.º 8597/12 (01/02/2012): Comunicación "A" 5258 del BCRA
@@ -11835,6 +11843,7 @@ Formato de cada entrada:
 - Cita clave: Aviso de una $2 de 2011 cuyo sol central "salió con un error" (no detalla cuál); precio pedido de $5.000.000 en Mercado Libre. La nota no dice "bimetálica"; el año y el sol son compatibles con ella.
 - Usada en: serie 34, serie 35
 - Revisión 2026-12-28 (serie 35, revisión; agente, por resumen): trata el $2 bimetálico de 2011 ("el sol salió con un error"), no el palo borracho; el precio es un pedido en Mercado Libre (constancia: descartada).
+- Usada también en serie 42 (2027-01-01; agentes de niveles 1 y 4, por resumen): la "$2 con error" de la nota es de 2011, no la del Bicentenario de 2016 · constancia para no confundirlas.
 
 ### F-1283
 - Título: "Monedas millonarias: son de $2, tienen estos errores y si las tenés te pueden pagar una fortuna" (15/05/2023)
@@ -11957,6 +11966,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 34, revisión; agente de nivel 4, por resumen)
 - Cita clave: Tipología general de errores de bimetálicas: perforación del núcleo descentrada, perforación incompleta del anillo (medialuna), inserción descentrada del núcleo, acuñación sin núcleo, núcleo acuñado sin anillo, núcleo o anillo "capado". No trae ejemplos de la $2.
 - Usada en: serie 34
+- Usada también en serie 42 (2027-01-01): tipología de errores de bimetálicas como guía para la $2 2016.
 
 ### F-1295
 - Título: NumisCorner, "Coin Argentina 2 Pesos 2010 Buenos Aires EF(40-45) Bi-Metallic KM:165"
@@ -14774,6 +14784,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 1, por resumen)
 - Cita clave (paráfrasis): $2 bimetálica, anillo Cu 92/Al 6/Ni 2, núcleo Cu 75/Ni 25, 7,20 g, 24,50 mm (núcleo 17), 2,2 mm; canto ranurado y liso alternados; emisión 20/09/2012; S.E. Casa de Moneda; 5.000.000, de ellas 15.000 en estuche de cartulina con sobre y muestrario (con canto liso, según el lector); diseño del arquitecto Fernando González Llanos, ex combatiente de Malvinas que trabaja en el BCRA; anverso con el mapa de las islas, el isotipo de UNASUR, "1833" y "1982-2012", y en el anillo "MALVINAS" y "CAUSA REGIONAL AMERICANA"; reverso con el mapa oficial de la República según la Ley 26.651.
 - Usada en: serie 41
+- Usada también en serie 42 (2027-01-01): comparación del cospel de la $2 2016 con el de Malvinas.
 
 ### F-1567
 - Título: BCRA, ficha web "Mundial de Fútbol de Sudáfrica 2010"
@@ -15008,6 +15019,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 41, investigación 2; agente de la ronda 2, por resumen)
 - Cita clave (paráfrasis): media sanción de una moneda de $2 por los 30 años de la democracia. No trata de Malvinas (se descarta para la serie 41); pista para la serie 42.
 - Usada en: serie 41 (constancia)
+- Nota 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen): media sanción remitida al Senado (expte. 8518-D-12, OD 2323) que ordena al BCRA emitir una moneda de curso legal de $2 con el perfil de Raúl Alfonsín y la leyenda "1983-2013, 30 años de la recuperación de la democracia"; la copia tiene la fecha en blanco y sin firmas; nada del Senado. Usada también en serie 42.
 
 ### F-1590
 - Título: "Argentina's coin of Fifa World Cup 2010" (29/06/2010)
@@ -15100,3 +15112,183 @@ Formato de cada entrada:
 - Cita clave (paráfrasis): emisión inicial de 60 millones de monedas, 12 millones por diseño; no dice que algún paisaje sea más escaso; sin comentarios de lectores.
 - Usada en: serie 41
 
+
+### F-1599
+- Título: "Mundial de Fútbol de Brasil 2014" (ficha de la moneda conmemorativa)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/mundial-de-futbol-de-brasil-2014/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 1, por resumen)
+- Cita clave (paráfrasis): emisión 11/06/2014; $5 plata 925 proof, 13,5 g, 33 mm, canto ranurado; 2.500 piezas; FNMT-Real Casa de Moneda (España); estuche, cápsula acrílica y certificado; anverso "Abrazo de Gol" con público geométrico y orla de años de los Mundiales (1978 y 1986 destacados); reverso Escudo y año 2013; diseño de la Gerencia de Planeamiento Estratégico de Tesoro, Subgerencia de Emisiones Numismáticas. Según el lector, la imagen tiene texto alternativo "40 años de Democracia" y archivo "rusia". Sin precio.
+- Usada en: serie 42
+
+### F-1600
+- Título: "Programa Internacional de Monedas Fabulosos 15 'El Tango'" (ficha)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/programa-internacional-de-monedas-fabulosos-15-el-tango/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, copia almacenada del 28/12/2026, por resumen)
+- Cita clave (paráfrasis): emisión 25/08/2014; 1.500 piezas; FNMT-RCM; año 2013 en el reverso; $5 plata 925 proof, 13,5 g, 33 mm, canto ranurado; estuche, cápsula y certificado; diseño de la Subgerencia de Emisiones Numismáticas; el programa es una serie internacional de monedas de plata que difunde aspectos culturales de cada país participante y nombra a España, Canadá, México, Austria, Reino Unido, Francia, China y Sudáfrica. Sin precio.
+- Usada en: serie 42
+
+### F-1601
+- Título: "Programa Internacional de Monedas Fabulosos 15 'El Payador'" (ficha)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/programa-internacional-de-monedas-fabulosos-15-el-payador/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (paráfrasis): emisión 10/11/2014; 1.000 piezas; FNMT-RCM; mismo diseñador institucional y misma descripción del programa que la del Tango; sin precio.
+- Usada en: serie 42
+
+### F-1602
+- Título: Comunicado de prensa "P" 50771 (07/07/2016): nueva moneda de $2 conmemorativa del Bicentenario de la Declaración de la Independencia
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/Pdfs/comytexord/P50771.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 1, por resumen)
+- Cita clave (paráfrasis): bimetálica, anillo dorado Cu 92 / Al 6 / Ni 2, núcleo plateado Cu 75 / Ni 25, 7,2 g, 24,5 mm (núcleo 17 mm); emisión de 200 millones de unidades que coexistirán con billetes y monedas del mismo valor; distribución a los bancos "a partir del próximo lunes"; diseño del BCRA, acuñada por Casa de Moneda; anverso gorro frigio en pica y manos entrelazadas, "1816 *INDEPENDENCIA* 2016"; reverso "PESOS", sol de la charretera de San Martín, "EN UNIÓN Y LIBERTAD", 2016. No describe el canto.
+- Usada en: serie 42
+
+### F-1603
+- Título: "Moneda conmemorativa del Bicentenario de la Declaración de la Independencia Argentina" (noticia, 07/07/2016)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/noticias/moneda-conmemorativa-del-bicentenario-de-la-declaracion-de-la-independencia-argentina/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "La emisión de esta moneda será de 200 millones de unidades y coexistirá con los billetes y monedas actuales del mismo valor." Diseñada por el BCRA, acuñada por Casa de Moneda; mismas medidas y aleaciones que el "P" 50771; homenaje al 9 de julio de 1816; sin frases de funcionarios.
+- Usada en: serie 42
+
+### F-1604
+- Título: "Copa Mundial de Fútbol Rusia 2018 | Moneda conmemorativa" (noticia)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/noticias/copa-mundial-de-futbol-rusia-2018-moneda-conmemorativa/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 1, por resumen)
+- Cita clave (paráfrasis): presentada el 8/6/2018 en la muestra "Fútbol, una pasión de multitudes" del Museo Histórico y Numismático Héctor C. Janson; parte del programa internacional de monedas de la FIFA; venta en el stand numismático, Reconquista 250 PB, lunes a viernes de 10 a 15; sin precio, tirada ni frases de funcionarios.
+- Usada en: serie 42
+
+### F-1605
+- Título: "Así es la moneda coleccionable de $5 que lanzó el Banco Central por el Mundial" (08/06/2018)
+- Autor / institución: iProfesional
+- URL: https://www.iprofesional.com/actualidad/269687-asi-es-la-moneda-coleccionable-de-5-que-lanzo-el-banco-central-por-el-mundial
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
+- Cita clave: "valor facial $5"; "acuñada en Plata 925 calidad 'proof'"; jugador en movimiento con pelota; reverso con campo de juego, "República Argentina" y dos estrellas (1978 y 1986); cápsula, estuche y certificado; venta en el "stand numismático"; muestra en el Museo Janson. Sin precio, peso, tirada ni ceca.
+- Usada en: serie 42
+
+### F-1606
+- Título: "El Bcra presentó la moneda conmemorativa del Mundial" (09/06/2018)
+- Autor / institución: La Voz de San Justo (con la agencia NA)
+- URL: https://www.lavozdesanjusto.com.ar/el-bcra-presento-la-moneda-conmemorativa-del-mundial--40529
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (paráfrasis): stand numismático, horario, plata 925 proof, dos estrellas (1978 y 1986) en el reverso; sin precio ni tirada.
+- Usada en: serie 42
+
+### F-1607
+- Título: "Conocé las nuevas monedas de 2 pesos" (08/07/2016)
+- Autor / institución: Diario de Cuyo (San Juan)
+- URL: https://www.diariodecuyo.com.ar/noticias/conoce-las-nuevas-monedas-de-2-pesos-517662.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: "a partir del lunes 11 para su puesta en circulación"; "coexistirá con los billetes y monedas actuales del mismo valor"; 200 millones; anillo con "REPÚBLICA ARGENTINA" y "1816 INDEPENDENCIA 2016"; sol de la charretera; diseñada en el BCRA y acuñada por Casa de Moneda; sin quejas ni funcionarios.
+- Usada en: serie 42
+
+### F-1608
+- Título: "Una nueva moneda" (08/07/2016)
+- Autor / institución: Diario de Cuyo (San Juan)
+- URL: https://www.diariodecuyo.com.ar/noticias/una-nueva-moneda-518625.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "La emisión será de 200 millones de unidades y coexistirá con los billetes y monedas actuales"; sin Sturzenegger ni reacciones.
+- Usada en: serie 42
+
+### F-1609
+- Título: "En Argentina se emitieron monedas en honor al tango" (nota de divulgación)
+- Autor / institución: Billiken
+- URL: https://billiken.lat/interesante/sabias-que-en-argentina-se-emitieron-monedas-de-plata-para-homenajear-al-tango/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (paráfrasis): tirada 1.500, $5, estuche con certificado, fechada 2013, oficializada el 25/08/2014; otros países del programa: España, Canadá, México, Austria, Reino Unido, Francia, China y Sudáfrica. Sin precio ni ceca. Hay una nota hermana sobre los payadores (https://billiken.lat/interesante/en-argentina-se-emitieron-monedas-de-plata-para-homenajear-a-los-payadores/, sin leer).
+- Usada en: serie 42
+
+### F-1610
+- Título: "International Commemorative Coin Program Fabulous 15" (página de la serie Fabulosos 15)
+- Autor / institución: billetesargentinos.com.ar (autor en metadatos: Marcelo Calniquer Cayani)
+- URL: https://www.billetesargentinos.com.ar/monedas/en_serie_fabulosos_15.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (sitio de coleccionista)
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 2, por resumen)
+- Cita clave (paráfrasis): Tango y Payador, $5 plata 925, 13,5 g, 33 mm, canto estriado; Tango acuñada en 2013 y emitida en 2014; Payador emitida en 2014; la serie reúne países de larga tradición numismática (España, Canadá, México, Austria, Reino Unido, Francia, China y Sudáfrica) con la Argentina como "anfitriona"; no nombra organizador, cecas, tiradas ni precios.
+- Usada en: serie 42
+
+### F-1611
+- Título: "The Fabulous 15 Collection 2014" (ficha de producto)
+- Autor / institución: Royal Canadian Mint
+- URL: https://www.mint.ca/en/shop/coins/2014/the-fabulous-15-collection-2014-pack-132061
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (sobre su propio producto)
+- Consultada: 2027-01-01 (serie 42, investigación 1; agentes de nivel 2 y de la ronda 2, por resumen)
+- Cita clave: "a collection of some of the world's most famous silver coins"; suscripción de 15 monedas de plata .999, una por mes, 10.000 colecciones; primera (Silver Eagle) 59,95 CAD, las siguientes 94,95 CAD; nombra Maple Leaf, Silver Eagle y Britannia; no menciona la Argentina. Posible homónimo del programa argentino.
+- Usada en: serie 42 (contexto)
+
+### F-1612
+- Título: "500 Pesos, Argentine Antarctica" (exonumia, fantasía "PRUEBA SIN CURSO LEGAL", 2015; N# 98783)
+- Autor / institución: Numista (catálogo; foto de usuario)
+- URL: https://en.numista.com/catalogue/exonumia98783.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista de existencia)
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 2, por resumen)
+- Cita clave (paráfrasis): anverso "ANTARTIDA ARGENTINA", reverso "PRUEBA SIN CURSO LEGAL"; bimetálica, 13,8 g, 35 mm, canto estriado; fechada 2015; sin tirada; la misma familia tiene 10, 100 y 1000 pesos (N# 98780, 98782, 98784; solo la de 500 leída).
+- Usada en: serie 42 (constancia para no confundir)
+
+### F-1613
+- Título: "Argentina 5 pesos 2013, NGC PF68 UC, 'Tango' Top Pop" (publicación 205048256157)
+- Autor / institución: vendedor de eBay.de
+- URL: https://www.ebay.de/itm/205048256157
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 3, por resumen)
+- Cita clave (paráfrasis): pedido USD 199 u oferta, envío USD 20; NGC PF68 UC (la ficha dice "PR 68"); "Top Pop" según el vendedor; KM#179 según el vendedor; publicación activa, actualizada el 17/12/2025. Oferta, no venta.
+- Usada en: serie 42
+
+### F-1614
+- Título: Dilmarks (MA-Shops), catálogo de tienda, categoría 230 (5 pesos 2014 "El Payador", NGC PF70 UC)
+- Autor / institución: Dilmarks, vía MA-Shops
+- URL: https://www.ma-shops.com/dilmarks/cat.php?catid=230
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 3, por resumen)
+- Cita clave (paráfrasis): pedido USD 421,86 más USD 41,23 de envío, NGC PF70 UC, "Top Pop"; sin fecha de publicación, metal ni KM. Oferta, no venta.
+- Usada en: serie 42
+
+### F-1615
+- Título: Títulos de publicaciones vistas en resultados de búsqueda (constancia de presencia, sin precio): eBay.de 256348336101 ("NGC PF69UC Argentina 2018 FIFA World Cup Russia Silver 5 Pesos"), eBay.de 305718373171 ("Argentinien 5 Pesos 2013, FIFA WM 2014 - Copa do Mundo…") y CGB "Argentina 2 pesos Bicentenaire de l'Indépendance 2016 MS"
+- Autor / institución: vendedores de eBay.de; CGB (Francia)
+- URL: https://www.ebay.de/itm/256348336101 ; https://www.ebay.de/itm/305718373171 ; https://www.cgbfr.com/argentina-2-pesos-bicentaire-de-lindependance-2016-ms,fwo_437633,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 3, solo títulos)
+- Cita clave: solo títulos; sin precio ni fecha.
+- Usada en: serie 42
+
+### F-1616
+- Título: "Gestión Vanoli" (informe institucional)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/Pdfs/Prensa_comunicacion/Gesti%C3%B3n_Vanoli.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave (paráfrasis): menciona las Jornadas del 80° aniversario (p. 30); nada sobre la moneda del 80° · constancia.
+- Usada en: serie 42 (constancia)
