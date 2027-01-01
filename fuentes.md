@@ -227,6 +227,7 @@ Formato de cada entrada:
 - Cita clave: bancos con argentinos de oro en vidriera: "ahora, sólo están en exhibición"; "No podemos venderlas"; BCRA: "la cantidad de monedas que queda es muy poca".
 - Usada en: serie 01
 - Nota 2027-01-01 (serie 41, investigación 2; agente de nivel 2, por resumen): la $5 de plata del Mundial 2010 seguía a la venta en el BCRA, como una de las tres piezas de plata disponibles (con Borges y Malvinas 25°), a $220 y $270 sin asignar; el BCRA suspendió la venta al público de conmemorativas de oro y plata y los voceros alegaron una "cuestión estacional por los precios de los metales". Usada también en serie 41.
+- Nota 2027-01-01 (serie 41, revisión; agente de nivel 2, por resumen): de una lista de 33 monedas, solo tres de plata seguían a la venta (Malvinas 25°, Borges y Mundial, $220 o $270); los voceros atribuían la suspensión en parte al precio de los metales y en parte a que quedaban pocas unidades; con información de DyN, 30/09/2012. Usada también en serie 41.
 
 ### F-0018
 - Título: Hilo sobre Argentina 5 pesos oro (Collectors Universe / PCGS forums)
@@ -1000,6 +1001,7 @@ Formato de cada entrada:
 - Revisión 2026-12-29 (serie 37, revisión; agente de nivel 3, por resumen, copia de fecha desconocida): fila "1995 United Nations Anniv.", 5 pesos oro: PF 1; PF Ultra Cameo 25 en total; desglose por grado no alineable. Usada también en serie 37.
 - Nota 2026-12-30 (serie 39, investigación 2; agente de nivel 3, por resumen): filas del $5 de oro de 1999–2002: Borges 1999 "PFUC, 3"; Güemes 2000 "PFCA, 1"; San Martín 2000 "PFUC, 2"; Urquiza 2001 "PFUC, 1"; Comodoro Rivadavia 2001 "PFCA, 2" y "PFUC, 1"; Eva Perón 2002 "PFUC, 3"; desglose por grado ilegible. Usada en: serie 39.
 - Nota 2026-12-31 (serie 40, investigación 2; agente de mercado, copia almacenada sin fecha, tabla aplanada): fila "2007 First Oil Well 100th Anniversary" ($5 oro del petróleo), PFUC, total 1; no aparecieron filas de Malvinas ni de Derechos Humanos (no prueba censo cero). Usada también en serie 40.
+- Nota 2027-01-01 (serie 41, revisión; agente de mercado, copia almacenada sin fecha): en la página de los 5 pesos de oro no figura ninguna fila de 2010 (las filas van de 1881 a 2007); no prueba que no haya piezas certificadas. Usada también en serie 41.
 
 ### F-0089
 - Título: NGC Auction Central — "1888 ARGENTINA G5P MS Coin Auctions" y "1883 ARGENTINA G5P MS Coin Auctions"
@@ -10092,6 +10094,7 @@ Formato de cada entrada:
 - Nota (serie 30, investigación 2, 2026-12-24; agente de nivel 1, por resumen, primeros 100.000 de 168.111 caracteres): texto actualizado al 22/10/2010; sección 1.3 bajo la "A" 3208, vigente desde 02/01/2001; $0,10 con 2,25 g, 18,20 mm, 1,4 mm, canto acanalado; sin fila de acero.
 - Usada en: serie 29, serie 30
 - Revisión 2026-12-24 (serie 30, revisión; agente de nivel 1, caracteres 0–100.000 de 168.111, por resumen): Cu 92/Al 8, dorada, 2,25 g, 18,20 mm, 1,4 mm; sin fila de acero; hoja de la tabla (Sección 1, p. 6) "Versión 1a. Comunicación 'A' 3208, Vigencia 02/01/2001".
+- Nota 2027-01-01 (serie 41, revisión; agente de nivel 1, por resumen, desde el carácter 100.000): apartado 7.30: $2 del 75°, 995.000 de canje unitario a valor facial y 5.000 de canto liso en estuche, "fecha de lanzamiento a determinar"; Casa de Moneda para la $2 y Mint of Finland para oro y plata; fechas 31/05/2010 y 29/06/2010. Apartado 7.31: 300 millones "en esta primera etapa", plata en segunda etapa; 23 mm (núcleo 17), 6,35 g, canto liso. Apartado 7.32: oro $10 175 (23 mm, 6,75 g), plata $5 1.025 (40 mm, 27 g), FNMT. Usada también en serie 41.
 
 ### F-0937
 - Título: BCRA, Comunicación "A" 5454 (Circular CIRMO 3-52), 01/07/2013, "Emisión de un nuevo billete de circulación de $ 100."
@@ -14427,6 +14430,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-31 (serie 40, investigación 1; agente de la ronda 2, copia almacenada, por resumen)
 - Cita clave (paráfrasis del lector): Resolución de Directorio 19 del 01/02/2007; $2 de 30 mm, 10,4 g, canto estriado, Casa de Moneda; 5.000 de canto liso en estuches de cartulina; oro $5 proof, 1.000, Kremnica, estriado; plata $1 proof, 3.000, estriado; oro y plata con el diseño y el año 2007 del $2; compara con las piezas británicas del mismo aniversario de la Pobjoy Mint ("25° ANNIVERSARY OF LIBERATION"); sin autor ni grabador.
 - Usada en: serie 40
+- Nota 2027-01-01 (serie 41, revisión; sesión principal, por resumen): otra copia en https://www.bcra.gob.ar/archivos/Pdfs/Publicaciones/cuadernillo_malvinas_web.pdf; título "Numismática de las Islas Malvinas Argentinas", © 2008, XXVIII Jornadas Nacionales de Numismática y Medallística (Córdoba, 16–17/08/2008); investigación y redacción de Ramiro I. Frutos y Daniel A. Rey, Museo Histórico y Numismático del BCRA, edición supervisada por Alicia B. Osorio; pp. 24–25 sobre la $2 de 2007 ("un soldado argentino delante de una bandera nacional"). Anterior a la $2 de 2012, que no menciona.
 
 ### F-1533
 - Título: "Presentan monedas de $ 2 para homenajear a los caídos en Malvinas"
@@ -14961,6 +14965,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 41, investigación 2; agente de nivel 1, por resumen)
 - Cita clave (paráfrasis del lector): Resolución de Directorio 46/12; S.E. Casa de Moneda; tabla con 15.000 y 4.985.000 unidades (el lector no distinguió bien las filas); canto "Ranurado/Liso (alternado)"; anverso: mapa de Malvinas con isotipo UNASUR, "1833", "1982-2012", "MALVINAS" / "CAUSA REGIONAL AMERICANA"; reverso: mapa de la República (Ley 26.651), "2 PESOS", 2012; firman Marta Elisabet Azzaretti y Cecilia Mabel Scalise; sin mención del diseñador.
 - Usada en: serie 41
+- Nota 2027-01-01 (serie 41, revisión; agente de la ronda 2, por resumen): el lector rotula las 4.985.000 como "circulación" y las 15.000 con asterisco, da calidad "lisa" y no sabe a qué columna va "para canje"; en la "C" 61.914 el mismo lector da 15.000 y 4.985.000 "canje", calidad "circulación", canto liso en las 15.000 y alternado en el resto. Columnas posiblemente cruzadas en las dos lecturas.
 
 ### F-1586
 - Título: Boletín Oficial, primera sección, 23/01/2013: BCRA, Comunicación "A" 5383 (27/12/2012), CIRMO 3-48, moneda de plata Rally Dakar Argentina-Chile 2010 (aviso n.º 3361/13)
@@ -15062,3 +15067,34 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 41, investigación 2; agente de nivel 4, por resumen)
 - Cita clave (paráfrasis): el BCRA dispuso 300 millones de $1 en cinco versiones; el anuncio lo hizo Cristina Kirchner en el seminario por los 75 años del BCRA, con Mercedes Marcó del Pont.
 - Usada en: serie 41
+
+### F-1596
+- Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_11-12-06 (última comunicación incorporada "A" 5200)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_11-12-06.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 41, revisión; agente de nivel 1, por resumen, desde el carácter 100.000)
+- Cita clave (paráfrasis del lector): apartado 7.30: $2 de Cu 75/Ni 25, 30 mm, 10,4 g; 995.000 de canje unitario a valor facial y 5.000 de canto liso en estuche, "fecha de lanzamiento a determinar"; la $2, Casa de Moneda; oro y plata, Mint of Finland.
+- Usada en: serie 41
+
+### F-1597
+- Título: BCRA, texto ordenado "Circulación monetaria", versión archivada v-cirmo3_12-12-26 (última comunicación incorporada "A" 5354)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/texord/texord_viejos/v-cirmo3_12-12-26.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 41, revisión; agente de nivel 1 y sesión principal, por resumen, desde el carácter 100.000; columnas desordenadas en el texto extraído)
+- Cita clave (paráfrasis del lector): 7.30 (vigencia 29/06/2010, versión 3a, "A" 5080 según "A" 5092): $2 de 995.000 de canto estriado "para canje unitario a su valor facial" y 5.000 de canto liso con "(*) Fecha de lanzamiento a determinar"; oro $5 250 a $1.900 y plata $1 750 a $230. 7.31 ("A" 5084): 300 millones, plata "en una segunda etapa". 7.34 (vigencia 20/09/2012, versión 2a, "A" 5353 y "C" 61914): 15.000 en estuche de cartulina (*) y 4.985.000 para canje; canto ranurado/liso alternado; "(*) No está prevista la fecha de lanzamiento". Las dos lecturas atribuyeron las 995.000 a Mint of Finland, confusión de columnas (las versiones de 2010 y 2011 y la "A" 5092 dan la Casa de Moneda).
+- Usada en: serie 41
+
+### F-1598
+- Título: "Monedas de 1 peso argentino por el Bicentenario" (05/06/2010; actualizada 04/05/2023)
+- Autor / institución: Graciela Sabio, econoblog
+- URL: https://www.econoblog.com.ar/7267/monedas-de-1-peso-argentino-por-el-bicentenario
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (blog de divulgación económica)
+- Consultada: 2027-01-01 (serie 41, revisión; agente de nivel 4, por resumen)
+- Cita clave (paráfrasis): emisión inicial de 60 millones de monedas, 12 millones por diseño; no dice que algún paisaje sea más escaso; sin comentarios de lectores.
+- Usada en: serie 41
+
