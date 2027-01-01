@@ -5341,6 +5341,7 @@ Formato de cada entrada:
 - Nota 2026-12-31 (auditor de la serie 40, tramo 100.000–200.000, por resumen): en el 7.18 la fila del oro dice "Oro 999 2004 $ 10 23 6,75 500" (el $10 es de cuño 2004); en el 7.18 el anverso de 2004 es un jugador que va a patear; el 7.23 y el 7.28 no nombran diseñador y el 7.28 no indica ceca.
 - Nota 2026-12-31 (serie 41, investigación 1; agente de nivel 1, tramo desde el carácter 200.000, por resumen): tabla de origen: 7.30 "A" 5080 (75° BCRA), 7.31 "A" 5084 ($1 Bicentenario), 7.32 "A" 5090 (Mundial), 7.33 "A" 5159 (VIII Iberoamericana), 7.34 "A" 5353 (Malvinas), 7.36 "A" 5383 (Dakar); el tramo no trae las fichas técnicas de 2010–2012. Usada también en serie 41.
 - Nota 2027-01-01 (serie 42, investigación 1; leída por la sesión principal, caracteres 100.000–200.000, por resumen, y por un agente de nivel 1, tramos 100.000–248.703): 7.38 (23.7.13, $1 de la línea vigente con "1813-2013", sol incaico y sello de la Asamblea, sin tabla ni cantidad; 3a, "A" 7572, 06/08/2022, p. 26); 7.40 (Brasil 2014, 11.6.14, $5 Ag 925 proof 33 mm 13,5 g, canto "estriado" según la sesión principal y "ranurado" según el agente, 2.500, FNMT, reverso 2013; 4a, p. 27); 7.41 (Tango, 25.8.14, 1.500, ranurado, reverso 2013; 5a, p. 28); 7.42 (Payador, 10.11.14, 1.000, reverso 2014; pp. 28–29); 7.43 (80° BCRA, 10.6.15, $1 Ag 900 proof 37 mm 25 g estriado, "Cantidad acuñada: 7.000", cápsula, bolsita de pana y certificado, FNMT; 4a, p. 29); 7.44 ($2 Independencia, 7.7.16, Casa de Moneda, sin cantidad; 3a, p. 30); 7.47 (Rusia 2018, 8.6.18, $5 Ag 925 proof 40 mm 27 g estriado, 1.900, FNMT; 3a, p. 32). Ningún apartado nombra diseñador. Tabla de origen: 7.37 "A" 5414, 7.38 "A" 5463, 7.39 "A" 5490, 7.40 "A" 5594, 7.41 "A" 5621, 7.42 "A" 5662, 7.43 "A" 5762, 7.44 "A" 6010, 7.45 "A" 6073, 7.46 "A" 6287 (XI Iberoamericana, 24.7.17), 7.47 "A" 6520, 7.48 "A" 7180, 7.51 "A" 7912 (40° democracia, 7.12.23). Sin conmemorativas de 2019. Usada también en serie 42.
+- Verificación 2027-01-01 (auditor de la serie 42, investigación 1; tres tramos, por resumen): el 7.40 dice canto "Ranurado" en dos lecturas (corrige la primera lectura de la sesión principal, que había dado "estriado"); 7.42: plata 925, 13,5 g, 33 mm, ranurado, 1.000; 7.43: 7.000 verificado; el 7.44 menciona "una gráfila de 8 puntos" junto a un motivo del diseño (cara no clara) y "REPÚBLICA ARGENTINA" en el anillo; tabla de origen 7.38–7.47 verificada.
 
 ### F-0490
 - Título: Argentina 10 Centavos 1896, NGC MS62 (ficha de venta)
@@ -15152,6 +15153,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 1, por resumen)
 - Cita clave (paráfrasis): bimetálica, anillo dorado Cu 92 / Al 6 / Ni 2, núcleo plateado Cu 75 / Ni 25, 7,2 g, 24,5 mm (núcleo 17 mm); emisión de 200 millones de unidades que coexistirán con billetes y monedas del mismo valor; distribución a los bancos "a partir del próximo lunes"; diseño del BCRA, acuñada por Casa de Moneda; anverso gorro frigio en pica y manos entrelazadas, "1816 *INDEPENDENCIA* 2016"; reverso "PESOS", sol de la charretera de San Martín, "EN UNIÓN Y LIBERTAD", 2016. No describe el canto.
 - Usada en: serie 42
+- Verificación 2027-01-01 (auditor de la serie 42, por resumen): el comunicado dice que el anillo lleva "REPÚBLICA ARGENTINA".
 
 ### F-1603
 - Título: "Moneda conmemorativa del Bicentenario de la Declaración de la Independencia Argentina" (noticia, 07/07/2016)
@@ -15292,3 +15294,23 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave (paráfrasis): menciona las Jornadas del 80° aniversario (p. 30); nada sobre la moneda del 80° · constancia.
 - Usada en: serie 42 (constancia)
+
+### F-1617
+- Título: Títulos de prensa vistos en resultados de búsqueda sobre la moneda de plata de las Cataratas del Iguazú del BCRA (constancia, sin abrir): La Nación, "El Banco Central lanza una moneda conmemorativa de las Cataratas del Iguazú…" (URL con "nid26122026"); Los Andes, "El Banco Central presentó una moneda de colección dedicada a las Cataratas del Iguazú" (fechada 23/12/2026); El Litoral (URL con "seriesiberoamericanas" y "plata925")
+- Autor / institución: La Nación; Los Andes; El Litoral
+- URL: https://www.lanacion.com.ar/economia/el-banco-central-lanza-una-moneda-conmemorativa-de-las-cataratas-del-iguazu-cuanto-cuesta-y-como-nid26122026/ ; https://losandes.com.ar/economia/el-banco-central-presento-una-moneda-coleccion-dedicada-las-cataratas-del-iguazu-n6019007 ; https://www.ellitoral.com/economia/cataratasdeliguazu-bcra-monedaconmemorativa-seriesiberoamericanas-bancocentraldelarepublicaargentina-parquenacionaliguazu-misiones-plata925-unesco-patrimonioiberoamericano_0_RzGNMOxQi4.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 1; agentes de niveles 2, 3 y 4, solo títulos y URL)
+- Cita clave: solo títulos; indican que la moneda de Iguazú es de diciembre de 2026 y de la Serie Iberoamericana (serie 43), no de 2017.
+- Usada en: serie 42 (constancia)
+
+### F-1618
+- Título: Numista, "2 Pesos (Bicentenario de la Independencia)" 2016, N# 89870 (catálogo: solo pista)
+- Autor / institución: Numista
+- URL: https://numista.com/89870
+- Archivo (Internet Archive): a buscar
+- Nivel: 4 (catálogo: solo pista, nunca fuente de un dato)
+- Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 4, por resumen)
+- Cita clave (paráfrasis): KM#184; tirada 200.000.000; alineación medalla; "segmented reeding" en las especificaciones y "milled edge with 8 points" en la descripción; sin variantes ni comentarios. Foronum (n-15914) repite KM#184 y 200.000.000 acuñadas en Buenos Aires.
+- Usada en: serie 42 (pista)
