@@ -11898,7 +11898,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-27 (serie 34, revisión; agente de la ronda 2, por resumen)
 - Cita clave: Trata de la moneda conmemorativa de $2 del 30° aniversario de Malvinas (bimetálica, 24,50 mm, 7,20 g, año 2012, emitida el 20/09/2012 por la "A" 5353) y de su venta en estuche. No menciona la bimetálica del Bicentenario.
 - Usada en: serie 34
-- Nota 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda, por resumen): vigencia 02/04/2014; precio $20; venta en Reconquista 250 PB, Stand Numismático, de 10 a 15; 15.000 piezas (el resumen no aclara si son estuches ni si el precio es por estuche); canto "Liso" en una tabla y "Ranurado/Liso (alternado)" en otra; firman René Luis Gracia y Julio César Pando. Usada también en serie 41.
+- Nota 2026-12-31 (serie 41, investigación 1; agente de la segunda ronda y auditor, por resumen): la fecha 02/04/2014 es la vigencia de la hoja ("Versión: 3a"), no el inicio de la venta, que no consta; la segunda tabla trae las cifras "15.000" y "4.985.000" (columnas no asignadas con certeza); precio $20; venta en Reconquista 250 PB, Stand Numismático, de 10 a 15; 15.000 piezas (el resumen no aclara si son estuches ni si el precio es por estuche); canto "Liso" en una tabla y "Ranurado/Liso (alternado)" en otra; firman René Luis Gracia y Julio César Pando. Usada también en serie 41.
 
 ### F-1290
 - Título: "Challenging year for Mint of Finland" (16/07/2013)
@@ -14731,7 +14731,7 @@ Formato de cada entrada:
 - Archivo (Internet Archive): a buscar
 - Nivel: 1
 - Consultada: 2026-12-31 (serie 41, investigación 1; leída por la sesión principal y por el agente de nivel 3, por resumen; publicación web 09/10/2025)
-- Cita clave (paráfrasis del lector): cantidad "300.000.000", "15.000 unidades presentadas en estuche de cartulina" (75.000 piezas en 15.000 estuches de cinco); anillo Cu 75/Ni 25 plateado, núcleo Cu 92/Al 6/Ni 2 dorado; 6,35 g; 23 mm (núcleo 17); 2,2 mm; canto liso; Sociedad del Estado Casa de Moneda; diseño de la Subgerencia de Control, Diseño y Numismática del BCRA; anversos "PUCARA DE TILCARA", "EL PALMAR", "ACONCAGUA", "MAR DEL PLATA" y "GLACIAR PERITO MORENO", una por región (Noroeste, Noreste, Cuyo, Pampeana y Patagónica), con "REPÚBLICA ARGENTINA" y "BICENTENARIO" en el anillo; reverso común con sol naciente, "1810-2010", "1 PESO", y en el anillo "EN UNIÓN Y LIBERTAD" y "2010". Sin fecha de emisión ni normas.
+- Cita clave (paráfrasis del lector): cantidad "300.000.000", "15.000 unidades presentadas en estuche de cartulina" (75.000 piezas en 15.000 estuches de cinco); anillo Cu 75/Ni 25 plateado, núcleo Cu 92/Al 6/Ni 2 dorado; 6,35 g; 23 mm (núcleo 17); 2,2 mm; canto liso; Sociedad del Estado Casa de Moneda; diseño de la Subgerencia de Control, Diseño y Numismática del BCRA; "sol naciente como símbolo de nuestra patria en constante crecimiento" (verificado por el auditor); anversos "PUCARA DE TILCARA", "EL PALMAR", "ACONCAGUA", "MAR DEL PLATA" y "GLACIAR PERITO MORENO", una por región (Noroeste, Noreste, Cuyo, Pampeana y Patagónica), con "REPÚBLICA ARGENTINA" y "BICENTENARIO" en el anillo; reverso común con sol naciente, "1810-2010", "1 PESO", y en el anillo "EN UNIÓN Y LIBERTAD" y "2010". Sin fecha de emisión ni normas.
 - Usada en: serie 41
 
 ### F-1564
@@ -14922,4 +14922,24 @@ Formato de cada entrada:
 - Nivel: 3
 - Consultada: 2026-12-31 (serie 41, investigación 1; agente de nivel 3; una abierta, sin precio ni estado de venta; las otras vistas solo como resultado)
 - Cita clave: presencia en el mercado europeo del $1 Perito Moreno y Aconcagua en grado MS y del $2 de Malvinas en SUP; sin precios realizados.
+- Usada en: serie 41
+
+### F-1583
+- Título: BCRA, Comunicación "A" 5414 (09/04/2013), Circular CIRMO 3-50, publicada en el Boletín Oficial (monedas conmemorativas de plata del Bicentenario de la Revolución de Mayo)
+- Autor / institución: Banco Central de la República Argentina / Boletín Oficial de la República Argentina
+- URL: https://www.boletinoficial.gob.ar/pdf/linkQR/dmhMSDJ2eitxYlk9
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; apareció en la búsqueda de chequeo de la sesión principal; leída por el auditor, por resumen)
+- Cita clave (paráfrasis del lector): Resolución de Directorio 199/09 que autorizó la emisión; 5.000 piezas, 800 estuches individuales por versión y 200 estuches conjuntos; Mincovňa Kremnica; precio $350 el estuche individual y $1.690 el conjunto; firman Cecilia M. Scalise (Gerente Principal de Tesoro) y Julio C. Pando (Subgerente General de Medios de Pago a/c); publicada en el BO el 24/04/2013.
+- Usada en: serie 41
+
+### F-1584
+- Título: BCRA, ficha web "75° aniversario de la creación del Banco Central de la República Argentina" (y versión en inglés "Coin 75th anniversary of the creation of the Central Bank of the Argentine Republic")
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/75-aniversario-de-la-creacion-del-banco-central-de-la-republica-argentina/ ; https://www.bcra.gob.ar/en/coin-75th-anniversary-of-the-creation-of-the-central-bank-of-the-argentine-republic/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2026-12-31 (serie 41, investigación 1; leída por el auditor, por resumen)
+- Cita clave (paráfrasis): oro 250 y plata 750; para la $2 de cuproníquel da como cantidad acuñada 995.000, incluidas las 5.000 del estuche, y en otro lugar "1.995.000 para canje" (cifras que no cierran entre sí ni con el texto ordenado); diseño de la Gerencia de Planeamiento y Control de Tesoro, Subgerencia de Control, Diseño y Numismática del BCRA.
 - Usada en: serie 41

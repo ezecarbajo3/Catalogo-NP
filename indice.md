@@ -85,7 +85,7 @@ Orden: cronológico por año de inicio del tipo y, dentro de un mismo período, 
 | 38 | UNICEF, Voto Femenino, 50 c 1998, Mercosur | 1996–1998 | 5.4–5.6, 6.3.2, 6.4, 6.5 | 1i+1r | 1i+1r | completa | monedas/5-peso/38-conmemorativas-1996-1998.md |
 | 39 | Borges (1999), Güemes y San Martín (2000), Urquiza y Comodoro Rivadavia (2001), Evita (2002) | 1999–2002 | 5.7–5.8, 6.6–6.8, 7.2–7.3, 8.3–8.8 | 2i+1r | 2i+1r | completa | monedas/5-peso/39-conmemorativas-1999-2002.md |
 | 40 | Mundial 2006, 70° BCRA, Borges 20°, Derechos Humanos, Malvinas 25°, Petróleo, Año Polar | 2003–2008 | 6.9–6.14, 7.4–7.6, 8.9–8.15, 9.1–9.2 | 2i+1r | 2i+1r | completa | monedas/5-peso/40-conmemorativas-2003-2008.md |
-| 41 | Bicentenario 2010 (paisajes), 75° BCRA, Dakar, Mundial 2010, Malvinas 30° | 2010–2012 | 6.18–6.29, 6.23–6.24, 7.7, 7.10, 8.16–8.17, 9.3 | 2i+1r | — | pendiente | monedas/5-peso/41-conmemorativas-2010-2012.md |
+| 41 | Bicentenario 2010 (paisajes), 75° BCRA, Dakar, Mundial 2010, Malvinas 30° | 2010–2012 | 6.18–6.29, 6.23–6.24, 7.7, 7.10, 8.16–8.17, 9.3 | 2i+1r | 1i | en investigación | monedas/5-peso/41-conmemorativas-2010-2012.md |
 | 42 | Tango, Payador, Mundial 2014, 80° BCRA, Bicentenario de la Independencia, emisiones 2017 (Antártida, Iguazú, Bandera), Mundial 2018 | 2013–2019 | 6.30, 7.14–7.17, 8.18–8.20, 8.22 | 2i+1r | — | pendiente | monedas/5-peso/42-conmemorativas-2013-2019.md |
 | 43 | Serie Iberoamericana (1000 australes 1991 y 25 pesos 1994–2017) | 1991–2017 | 371, 10.1–10.10 | 1i+1r | — | pendiente | monedas/5-peso/43-serie-iberoamericana-1991-2017.md |
 | 44 | Conmemorativas y de colección 2020 en adelante (relevar todas) | 2020–hoy | — (no figura) | 2i+1r | — | pendiente | monedas/5-peso/44-conmemorativas-2020-en-adelante.md |
