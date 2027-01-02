@@ -10860,6 +10860,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-25 (serie 31, investigación 2; agente de nivel 1, por resumen)
 - Cita clave: "COMUNICACION "A" 5490. 30/10/2013." Trata de la moneda de plata de $25 de la IX Serie Iberoamericana; no menciona 25 ni 50 centavos ni cospeles (descarte).
 - Usada en: serie 31
+- Nota 2027-01-02 (serie 43, investigación 1; agente de nivel 2, por resumen): IX Serie, lema "20 Aniversario", $25, plata 925, proof, 40 mm, 27 g, canto ranurado, 1.500 piezas, $350, FNMT; países: Argentina, Cuba, España, Guatemala, México, Nicaragua, Paraguay, Perú y Portugal; bolsa de pana, cápsula acrílica y certificado; venta en Reconquista 250 PB (Stand Numismático), lunes a viernes de 10 a 15. Usada en serie 43.
 
 ### F-1006
 - Título: "Treinta años del peso", *El Reverso* n.º 74 (febrero de 2022), pp. 3–4
@@ -14259,6 +14260,7 @@ Formato de cada entrada:
 - Cita clave (paráfrasis del lector): fechas de emisión 18/03/2005 (Mundial), 02/12/2005 (70° BCRA), 27/10/2006 (Borges), 03/04/2007 ($2 Malvinas), 07/12/2007 ($2 petróleo), 08/04/2008 (Malvinas oro y plata), 12/12/2008 (Año Polar), 10/12/2009 (Derechos Humanos), 14/12/2009 (petróleo oro y plata); resoluciones de Directorio 430 del 13/11/2003, 59 del 17/02/2005, 68 del 27/03/2006, 19 del 01/02/2007, 209 del 13/09/2007, 183 del 09/08/2007, 7 del 16/01/2008 y sin número del 04/10/2007; el $2 del petróleo cita la Ley 26.278, art. 2°, y la Carta Orgánica, art. 31; comunicaciones de origen "A" 4326, 4456, 4590, 4650, 4746, 4791, 4885, 5014 y 5017.
 - Usada en: serie 40
 - Nota 2027-01-01 (serie 41, investigación 2; agente de nivel 1, por resumen, segunda mitad del PDF): apartado 7.30 (75° BCRA, "A" 5080): $2 Cu75/Ni25, 30 mm, 10,4 g, 995.000 de canto estriado con canje unitario "a su valor facial" y 5.000 de canto liso en estuche con fecha de lanzamiento "a determinar", emisión 31/05/2010; las piezas de oro y plata quedan "para una segunda etapa". Apartado 7.31 ($1 Bicentenario, "A" 5084): 300 millones, emisión 04/06/2010, canto liso, sin reparto por paisaje; las piezas de plata quedan para una segunda etapa. Usada también en serie 41.
+- Nota 2027-01-02 (serie 43, investigación 1; leída por la sesión principal en dos tramos, 0–100.000 y 100.000–173.546, por resumen): 7.1 I Serie (26.12.91, A 1000, plata 925, ranurado, 27 g, 5.000 mercado local y 20.000 internacional, Casa de Moneda de Chile, $35, cápsula; columnas de Hércules sobre "MAR OCEANO", "PLVS VLTRA"); 7.3 II (12.2.96, $25, 40 mm, 27 g, 5.000 + 8.000, Casa de Moneda de México, diseño Carlos Pedro Rodríguez Dufour, $35, tatú guazú); 7.7 III (21.1.98, 5.000 + 6.000, FNMT, $35, colecciones completas $500, zamba); 7.12 IV (29.11.00, canto estriado, 5.000 para venta en el país, Imprensa Nacional-Casa da Moeda, anverso de Rodríguez Dufour, $35, "LA DOMA CRIOLLA"); 7.19 V (18/03/2005, Res. Dir. 295 del 26/07/2001, proof, 5.000 en estuches, Casa de Moneda S.E., tres tipos de cuño, fragata ARA Presidente Sarmiento de Rodríguez Dufour, reverso "REPVBLICA ARGENTINA : 2002 : $25", sin precio); 7.21 VI (02/12/2005, Res. Dir. 60 del 17/02/2005, 3.500, $95, bolsa de pana y certificado, FNMT, Teatro Colón, diez países, Rodríguez Dufour); 7.26 VII (17/07/2008, Res. Dir. 249 del 02/11/2006, 3.500, $115, bolsa, cápsula y certificado, Casa de Moneda de Cuba, básquet "MEDALLA DE ORO 2004", reverso con 2007, nueve países, sin diseñador). Tabla de origen: 7.1.1 "A" 1919, 7.3.1 "A" 2416, 7.7.1 "A" 2656, 7.12.1 "A" 3186, 7.19.1 "A" 4326, 7.21.1 "A" 4456, 7.26.1 "A" 4829; la "A" 2656 no está en la lista de comunicaciones. Usada también en serie 43.
 
 ### F-1514
 - Título: "Moneda Defensa de los Derechos Humanos" (ficha de la emisión)
@@ -15342,6 +15344,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 2; agente de la ronda 2 y la sesión principal, por resumen del lector; copia almacenada)
 - Cita clave (paráfrasis de la lectura de la sesión principal): junto a la hoja del 7.44 ($2 del Bicentenario de la Independencia: gorro frigio en una pica, manos entrelazadas, "1816 *INDEPENDENCIA* 2016"; sol de la charretera, "EN UNIÓN Y LIBERTAD") aparece una tabla de moneda bimetálica de $2 con las cantidades "199.985.000" y "15.000 (*)" y la nota "(*) No está prevista la fecha de lanzamiento"; el lector la ve debajo del encabezado del 7.45 (Iberoamericana de plata), pero por contenido es la del 7.44. El agente leyó además anillo Cu92/Al6/Ni2, núcleo Cu75/Ni25, 24,50 mm, 7,20 g, canto liso y ranurado alternado; $25 Iberoamericana 2016 de plata 925, 33 mm, 13,5 g, ranurado, 3.000 piezas, $460, FNMT; y la $5 del Mundial 2014 con 2.500.
 - Usada en: serie 42 (y serie 43 para la X Iberoamericana, sin cargar)
+- Nota 2027-01-02 (serie 43, investigación 1; agente de nivel 2, versión HTML del aviso 153674 del BO del 10/11/2016, https://www.boletinoficial.gob.ar/detalleAviso/primera/153674/20161110, por resumen): X Serie "Raíces Culturales", emisión 30/09/2016, $25, plata 925, proof, 33 mm, 13,5 g, canto ranurado, 3.000 piezas, $460, FNMT; anverso con la Wiphala y el Pabellón Nacional; reverso con el Escudo Nacional, "$ 25" y 2015; países: Argentina, Cuba, Ecuador, España, Guatemala, Nicaragua, Paraguay, Perú y Portugal; bolsa de pana, cápsula y certificado; venta en Reconquista 250 PB, de 10 a 15. Usada también en serie 43 (cargada).
 
 ### F-1620
 - Título: BCRA, Comunicación "A" 6010 (Circular CIRMO 3-68), 07/07/2016, vigencia 08/07/2016: texto ordenado "Circulación monetaria", publicada en el Boletín Oficial el 04/08/2016
@@ -15383,6 +15386,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 2; agentes de nivel 2, nivel 3 y de la ronda 2, por resumen)
 - Cita clave (paráfrasis): $25 de plata 925, proof, 33 mm, 13,5 g, canto ranurado, 2.500 ejemplares, FNMT, XIV Serie Iberoamericana, año 2026, a la venta desde el 23/12/2026; el stand la lista a $200.000; no menciona monedas de $2 de 2017. El stand no da precios de piezas de 2013–2018.
 - Usada en: serie 42 (para no confundirla con la $2 de Iguazú de 2017); corresponde a la serie 43 o 44
+- Nota 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen): XIV Serie (patrimonio iberoamericano); países: Argentina, Bolivia, España, Guatemala, Nicaragua, Paraguay, Perú, Portugal y República Dominicana; venta en el stand desde el 23/12 y en el interior por formulario web del 23 al 29/12, por orden de recepción. Usada también en serie 43 (contexto).
 
 ### F-1624
 - Título: BCRA, Licitación Abreviada 22/17 y pliego del Expte. 614/4011/17: "Adquisición de 7.500 sobres para la presentación de monedas conmemorativas"
@@ -15503,3 +15507,183 @@ Formato de cada entrada:
 - Consultada: 2027-01-02 (serie 42, revisión; agente de nivel 3, por resumen)
 - Cita clave (paráfrasis del lector): Áureo & Calicó, subasta 422, lote 3164, Barcelona, diciembre de 2023, vendida en 20 € (proof en cápsula, sin certificar; no queda claro si es martillo). Da KM#180 y tirada desconocida (solo pista).
 - Usada en: serie 42 (a confirmar: no se vio el lote en la casa)
+
+### F-1636
+- Título: BCRA, "Series Iberoamericanas" (página en castellano) e "Ibero-American Series" (página en inglés)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/series-iberoamericanas/ ; https://www.bcra.gob.ar/en/ibero-american-series/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; castellano leído por la sesión principal, copia almacenada del 28/12/2026; inglés por un agente, copia del 10/11/2026; por resumen)
+- Cita clave: (paráfrasis) tabla de las series I a XIV con tema, fecha de emisión, $25 (A 1000 la I), plata 925, peso, diámetro, tirada, ceca, diseño y presentación: I 26/12/1991, 5.000, Chile; II 12/02/1996, 5.000, Casa de Moneda de Chile; III 21/01/1998, FNMT, diseño Rodríguez Dufour premiado por votación de los países; IV 29/11/2000, Portugal; V 2005, Casa de Moneda S.E.; VI 02/12/2005, 3.500, FNMT; VII 17/07/2008, 3.500, Cuba; VIII 16/12/2010, 1.500, FNMT; IX 30/10/2013, 1.500; X 30/09/2016, 3.000, 13,5 g, 33 mm; XI 24/07/2017, mín. 2.500 / máx. 10.000, estuche de 9 monedas y 1 medalla, solo mercado internacional; XIII 10/10/2024; XIV 23/12/2026. Sin XII. Diseño de la IX: Subgerencia de Emisiones Numismáticas (es) / Gerencia de Planeamiento Estratégico de Tesoro (en).
+- Usada en: serie 43
+
+### F-1637
+- Título: BCRA, Comunicación "A" 1919 (30/12/1991), Circular CIRMO 1-55, "Emisión de una moneda conmemorativa del V Centenario"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A1919.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de nivel 1, por resumen)
+- Cita clave: (paráfrasis) emisión iniciada el 26/12/1991, proyecto conjunto de catorce países; plata 925, 40 mm, 2,07 mm; anverso con columnas de Hércules sobre "MAR OCEANO", "PLUS ULTRA", sol, cuatro coronas (virreinatos), cuatro estrellas (capitanías generales), "ENCUENTRO DE DOS MUNDOS", "1492-1992"; reverso común con "A 1.000", "REPUBLICA ARGENTINA" y el escudo rodeado por los de los demás países. Sin tirada, ceca ni precio en lo leído.
+- Usada en: serie 43
+
+### F-1638
+- Título: BCRA, Comunicación "A" 5159 (16/12/2010), Circular CIRMO 3-41: VIII Serie Iberoamericana "Monedas Históricas Iberoamericanas"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5159.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: (paráfrasis) $25, plata 925, proof, 40 mm, 27 g, canto ranurado; reproduce el anverso del patacón de $1 de 1881 (Ley 1130); 1.500 piezas; precio $190 (el lector advierte que en el texto ordenado figura "$ XXX"); FNMT-Real Casa de Moneda; bolsa de pana, cápsula y certificado; países: Argentina, Cuba, España, Guatemala, México, Nicaragua, Paraguay, Perú y Portugal.
+- Usada en: serie 43
+
+### F-1639
+- Título: BCRA, Comunicación "A" 6287 (24/07/2017): XI Serie Iberoamericana "Maravillas Naturales"
+- Autor / institución: Banco Central de la República Argentina (copia también en argentina.gob.ar)
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A6287.pdf ; https://argentina.gob.ar/normativa/278423_comA6287_pdf/archivo ; BO: https://www.boletinoficial.gob.ar/detalleAviso/primera/169372/20170818 (sin abrir)
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "únicamente para el mercado internacional" (según el lector); $25 proof, 13,5 g, 33 mm, canto ranurado; anverso "SERRANIAS DEL HORNOCAL"; mínimo 2.500 y máximo 10.000 colecciones de 9 monedas y 1 medalla; sin precio; acuña y comercializa la FNMT; países: Argentina, Cuba, Ecuador, España, Guatemala, Nicaragua, Paraguay, Perú y Portugal.
+- Usada en: serie 43
+
+### F-1640
+- Título: FNMT-Real Casa de Moneda, "XI Serie Iberoamericana" (emisiones 2017)
+- Autor / institución: Fábrica Nacional de Moneda y Timbre – Real Casa de Moneda (España)
+- URL: https://www.fnmt.es/coleccionista/emisiones-2017/xi-serie-iberoamericana
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: (paráfrasis) en 1991 catorce países acordaron acuñar una moneda común; XI: 9 monedas y 1 medalla, plata 925, tirada máxima 10.000, maravillas naturales con reversos en color; Argentina 25 pesos; anversos con el escudo del emisor rodeado por los de los participantes; 4 reales, 13,5 g, 33 mm; remite a la Orden EIC/149/2017.
+- Usada en: serie 43
+
+### F-1641
+- Título: FNMT, comunicado de prensa "XI Serie Iberoamericana" (25/07/2017)
+- Autor / institución: FNMT-RCM, Dirección de Relaciones Institucionales, Comunicación y Protocolo
+- URL: https://www.fnmt.es/documents/10179/10590557/20170725+-+Comunicado+XI+Serie+Iberoamericana.pdf/284b3567-fb33-4b84-a624-f486fc4c3942
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: (paráfrasis) Argentina: 25 pesos, Serranías de Hornocal; tirada máxima 10.000 colecciones; colección completa 360 € IVA incluido; 9 monedas y medalla, proof; el lector dio 35 mm (la página de la FNMT dice 33 mm).
+- Usada en: serie 43
+
+### F-1642
+- Título: FNMT-Real Casa de Moneda, "X Serie Iberoamericana" (emisiones 2015)
+- Autor / institución: FNMT-RCM (España)
+- URL: https://www.fnmt.es/coleccionista/emisiones-2015/x-serie-iberoamericana
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: "En el año 1992 y culminando un proceso de cerca de 4 años de conversaciones, se emitió la I Serie Iberoamericana." "La tirada máxima es de 10.000 colecciones." Países: Argentina, Cuba, Ecuador, España, Guatemala, Nicaragua, Paraguay, Perú y Portugal, más una medalla; Argentina: wiphala, 25 pesos, 4 reales, 13,50 g, 33 mm.
+- Usada en: serie 43
+
+### F-1643
+- Título: FNMT, "Folleto de la IX Serie Iberoamericana" (PDF)
+- Autor / institución: FNMT-RCM (España)
+- URL: https://www.fnmt.es/documents/10179/129160/Folleto+de+la+IX+Serie+Iberoamericana.pdf/e7d7a70e-705a-4e3d-ba3d-fa187619bc24?t=1436969029250
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: (paráfrasis) la I Serie llegó tras unos cuatro años de proceso (el folleto dice 1991 en un lugar y 1992 en otro); países IX: Argentina, Cuba, España, Guatemala, México, Nicaragua, Paraguay, Perú y Portugal; pieza argentina "Comunión de Voluntades": manos que forman un árbol (origen, desarrollo y frutos del programa), con motivos de las series anteriores en la orla (tatú guazú, zamba, doma criolla, fragata Presidente Sarmiento, Teatro Colón, oro de básquet 2004, patacón).
+- Usada en: serie 43
+
+### F-1644
+- Título: Banco de México, "Serie Iberoamericana, plata"
+- Autor / institución: Banco de México
+- URL: https://www.banxico.org.mx/billetes-y-monedas/serie-iberoamericana-plata-ba.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de nivel 2, por resumen)
+- Cita clave: (paráfrasis) temas: II fauna en peligro, III danza tradicional, IV suerte charra (el hombre y su caballo), V la navegación, VI arquitectura y monumentos, VII Juegos Olímpicos, VIII monedas históricas; países VI: México, Argentina, Cuba, Ecuador, España, Guatemala, Nicaragua, Paraguay, Perú, Portugal; VII: sin Paraguay; VIII: sin Ecuador; anverso común con el escudo rodeado por los de los participantes (piezas mexicanas).
+- Usada en: serie 43
+
+### F-1645
+- Título: Banco Central de Reserva del Perú, "Serie Iberoamericana" (PDF de monedas de colección)
+- Autor / institución: Banco Central de Reserva del Perú
+- URL: https://www.bcrp.gob.pe/docs/Billetes-Monedas/Monedas-de-Coleccion/Serie-Iberoamericana.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
+- Cita clave: (paráfrasis) las piezas peruanas de la II Serie (1994) y la III (1997) se acuñaron en la Casa de Moneda de México. No trata de la pieza argentina.
+- Usada en: serie 43
+
+### F-1646
+- Título: Blog Numismático, "Primera Serie Iberoamericana 'Encuentro de Dos Mundos', 1991" (12/03/2022)
+- Autor / institución: blognumismatico.com
+- URL: https://blognumismatico.com/2022/03/12/serie-iberoamericana-encuentro-de-dos-mundos/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2027-01-02 (serie 43, investigación 1; agentes de nivel 2 y 4, por resumen)
+- Cita clave: (paráfrasis) propuesta de la FNMT para una emisión conjunta por el V Centenario; se eligió "Encuentro" y no "Descubrimiento" para evitar polémicas; coordinar a catorce países fue complicado; plata, 27 g, 40 mm (módulo de 8 reales), "se fabricaron todas en Madrid" (un lector lo discute); lista de trece países distintos; series cada tres años aprox.; Chile no participó en la II; la XII tuvo siete países.
+- Usada en: serie 43
+
+### F-1647
+- Título: billetesargentinos.com.ar, "Serie Iberoamericana"
+- Autor / institución: sitio de coleccionista (billetesargentinos.com.ar)
+- URL: https://www.billetesargentinos.com.ar/monedas/serie_iberoamericana.htm
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2027-01-02 (serie 43, investigación 1; agentes de nivel 2 y 4, por resumen)
+- Cita clave: (paráfrasis) temas por serie (columnas de Hércules, tatú guazú "serie de 1996", zamba "serie de 1998", doma, fragata Sarmiento con cinco estrellas, Teatro Colón, básquet emitida 17/07/2008, patacón con escudo entre 14 banderas, árbol, Wiphala, Hornocal "solo para el mercado internacional"); 27 g / 40 mm hasta la IX, 13,5 g / 33 mm desde la X; la Argentina no participó en la XII (2020); XIII 2024 Puente de la Mujer.
+- Usada en: serie 43
+
+### F-1648
+- Título: conuvi.net, "Iberoamericanas: todos los países, monedas y series" (03/02/2014)
+- Autor / institución: Conuvi (blog de coleccionistas)
+- URL: https://conuvi.net/2014/02/03/iberoamericanas-todos-los-paises-monedas-series/
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de nivel 4, por resumen)
+- Cita clave: (paráfrasis) tiradas y cecas de las piezas argentinas I a IX: I 70.000 "(5.000+20.000)", Chile; II 5.000+8.000*, México; III 5.000+6.000*, FNMT; IV 5.000, Portugal; V 5.000+10.000*, Birmingham Mint; VI 3.500, FNMT; VII 3.500, Cuba; VIII 1.500, FNMT; IX 1.500, FNMT (asteriscos sin explicar).
+- Usada en: serie 43
+
+### F-1649
+- Título: Río de la Plata Numismática, "Argentina. 25 Pesos 2015 Proof, X Serie Iberoamericana, CJ 10.9"
+- Autor / institución: Río de la Plata (auction.rpnumis.com)
+- URL: https://auction.rpnumis.com/lots/view/4-XQCJK/argentina-25-pesos-2015-proof-x-serie-iberoamericana-cj-109
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: "En cápsula con certificado y bolsa de pana BCRA"; plata .900, 13,50 g, 33,0 mm; lote "Out of Stock"; metadato "USD 20.00" sin fecha ni aclaración (no es precio realizado confirmado).
+- Usada en: serie 43
+
+### F-1650
+- Título: Cayón Subastas, "Argentina. Encuentro entre dos mundos 1492-1992. 1000 australes 1991"
+- Autor / institución: Cayón (live.cayon.com)
+- URL: https://live.cayon.com/lots/view/1-2J8U4X/argentina-encuentro-entre-dos-mundos-1492-1992-1000-australes-1991
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: (paráfrasis) "PROOF SC", en cápsula, con mención de un estuche de regalo para autoridades; sin certificado mencionado; agotado, sin precio visible ("K106 (65 $)" es referencia de catálogo).
+- Usada en: serie 43
+
+### F-1651
+- Título: Aletheia Subastas (Barcelona), lote 549 (24/07/2024): "I Serie Iberoamericana. Encuentro de Dos Mundos", vía Invaluable
+- Autor / institución: Aletheia Subastas / Invaluable
+- URL: https://www.invaluable.com/auction-lot/i-serie-iberoamericana-encuentro-de-dos-mundos-an-549-c-be54d61969
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-02 (serie 43, investigación 1; agente de nivel 3, por resumen)
+- Cita clave: (paráfrasis) colección de 14 países, plata 925, expositor de madera y certificado; estimación 250–400 €; "Sold: Log in to view"; comisión indicada en forma contradictoria (25,5 % y 20,5 % + IVA).
+- Usada en: serie 43
+
+### F-1652
+- Título: Títulos de ofertas y lotes de la Serie Iberoamericana argentina vistos en resultados de búsqueda (constancia, sin abrir)
+- Autor / institución: varios: Río de la Plata, Al Sur del Mundo, eBay, Coinsberg, BINUMIS, todocoleccion, MercadoLibre
+- URL: https://auction.rpnumis.com/lots/view/4-DOU81B/argentina-1000-australes-1991-encuentro-dos-mundos-cj-371 ; https://auction.rpnumis.com/lots/view/4-576QYG/argentina-1000-australes-1991-encuentro-dos-mundos-cj-371 ; https://auction.alsurdelmundosubastas.com/lots/view/5-1858C0/argentina-serie-encuentro-de-dos-mundos-1000-australes-1991 ; https://auction.rpnumis.com/lots/view/4-576QYU/argentina-25-pesos-2000-la-doma-criolla-cj-1031 ; https://auction.rpnumis.com/lots/view/4-2ZVVKI/argentina-25-pesos-2010-viii-serie-iberoamericana-cj-107 ; https://www.ebay.com/itm/165985404238 ; https://www.coinsberg.com/shop/product/ar66-argentina-25-pesos-zamba-km-123-ibero-american-dances-pf69-ngc-silver-coin-1997-52706 ; https://www.numismaticabinumis.com.ar/monedas/argentinas/monedas-de-plata-proof/monedas-series-iberoamericanas/argentina-25-pesos-2007-juegos-olimpicos-vii-serie-iberoamericana ; https://www.todocoleccion.net/monedas-antiguas-america/argentina-ano-2002-25-pesos-5-serie-iberoamericana-dos-mundos-nautica~x414217244 ; https://articulo.mercadolibre.com.ar/MLA-872778315-moneda-plata-iberoamericana-8-certificado-y-estuche-proof-_JM
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-02 (serie 43, investigación 1; agentes de nivel 3 y 4, solo títulos)
+- Cita clave: solo títulos: lotes del 1000 australes (CJ 371), doma criolla (CJ 10.3.1) y VIII (CJ 10.7); $25 2005 Teatro Colón NGC PF69 Ultra Cameo (eBay); $25 1997 Zamba NGC PF69 (Coinsberg, "KM 123"); $25 2007 VII Serie (BINUMIS); $25 2002 V Serie (todocoleccion); VIII con certificado y estuche (MercadoLibre).
+- Usada en: serie 43
+
+### F-1653
+- Título: Títulos oficiales y de prensa especializada sobre las series XII y XIII vistos en resultados de búsqueda (constancia, sin abrir)
+- Autor / institución: Banco Central de Reserva del Perú (El Peruano); BOE; Numismática Visual
+- URL: https://busquedas.elperuano.pe/normaslegales/ponen-en-circulacion-monedas-de-plata-de-la-xii-serie-iberoa-circular-n-0031-2020-bcrp-1905945-1 ; https://www.boe.es/eli/es/o/2024/03/27/ecm292 ; https://www.numismatica-visual.es/2020/04/trenes-historicos-para-la-xii-serie-iberoamericana-de-monedas/ ; https://www.numismatica-visual.es/2024/10/argentina-ha-emitido-su-moneda-de-la-xiii-serie-iberoamericana/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (títulos oficiales) / 2
+- Consultada: 2027-01-02 (serie 43, investigación 1; solo títulos)
+- Cita clave: solo títulos: Circular N.º 0031-2020-BCRP, puesta en circulación de la XII Serie Iberoamericana; Orden ECM/292/2024 (XIII en España); "Trenes históricos para la XII Serie Iberoamericana de monedas" (04/2020); "Argentina ha emitido su moneda de la XIII Serie Iberoamericana" (10/2024).
+- Usada en: serie 43 (y pista para la serie 44)
