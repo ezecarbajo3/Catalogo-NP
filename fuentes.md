@@ -1922,6 +1922,7 @@ Formato de cada entrada:
 - Cita clave: p. 12, reseña de Horacio Morero, *Numismática y metamorfosis: la reacuñación de los patacones de las Provincias del Río de la Plata en Brasil* (8 reales de Potosí 1813 y 1815 reacuñados como 960 réis); p. 13: la moneda del 80.º aniversario del BCRA tuvo una tirada de 7.000 piezas, no se vendió al público y se repartió entre el personal.
 - Usada en: serie 03
 - Revisión 2026-11-26 (serie 11, investigación 2; agente de la ronda 2, por resumen): p. 14, sección "Leído o escuchado...": reseña sin autor de que el Centro Numismático Colonia San Carlos publicó un artículo sobre "variantes de cuño en los 10 centavos de 1937". Usada también en serie 10 (pista).
+- Nota 2027-01-02 (serie 42, revisión; lectura de la sesión principal y de dos agentes, por resumen): p. 13, sobre el $1 del 80° aniversario: "Esta pieza tampoco ha sido lanzada por el Banco Central, ni siquiera su imagen" y "ha trascendido que la moneda del 80° anversario ha sido distribuida por el Banco entre su personal" (el reparto es un trascendido, no una afirmación; el "tampoco" remite a la $25 de la X Iberoamericana, Wiphala, de la que "aún no ha comenzado la comercialización oficial"). p. 3, "Convención Internacional de Numismática 2015": el $5 "El Payador" (2014) entre las monedas premiadas de "Los Mejores Billetes y Monedas Latinoamericanos 2014/2015" (segundo puesto según los dos lectores); billete ganador, el $50 Malvinas. Usada también en serie 42.
 
 ### F-0176
 - Título: The E-Sylum v19n46 (13/11/2016), nota sobre el libro de Horacio Morero
@@ -9592,6 +9593,7 @@ Formato de cada entrada:
 - Consultada: 2026-12-22 (serie 26, revisión; agentes de nivel 1 y de la ronda 2, por resumen, caracteres 0–200.000 de 209.612)
 - Cita clave: sin mención a la línea austral ni a las "A" 730, 768, 783, 1429, 1523, 1562 o 1914; la tabla de origen de las disposiciones empieza por la "A" 1919. Los últimos 9.612 caracteres no se leyeron.
 - Usada en: serie 26 (constancia)
+- Nota 2027-01-02 (serie 42, revisión; agente de la ronda 2, por resumen): apartado 7.44 con anverso, reverso y acuñadora (S.E. Casa de Moneda); la tabla de cantidades sale cortada y el lector la atribuye al 7.45 (lectura contradictoria, no usada). Usada también en serie 42 (constancia).
 
 ### F-0892
 - Título: "ARGENTINA COIN 10 AUSTRALES 1989 ERROR MEDAL ALIGMENT ALUMINIUM CJ# 378.2"
@@ -10310,6 +10312,7 @@ Formato de cada entrada:
 - Cita clave: "Texto ordenado al 22/12/2017"; tabla 1.3.1, p. 15, "Versión: 3a. COMUNICACIÓN 'A' 6400", vigencia 23/12/2017: $0,05 Cu/Al 92/8 dorada 2,02 g estriado; Cu/Ni 75/25 plateada 2,25 g estriado; "Acero electrodepositado con Latón" dorada 2,00 g liso; 17,20 mm una sola vez para las tres filas. Correlaciones: "1.3.1. 'A' 2062 I 3° Según Com. 'A' 2131, 2219, 2239, 5258, 6400 y 'B' 10255."
 - Usada en: serie 29
 - Nota 2026-12-24 (serie 30, investigación 1; agente de la ronda 2, por resumen): las dos filas del $0,10, la de acero con 18,20 mm; sin espesor. Usada también en serie 30.
+- Nota 2027-01-02 (serie 42, revisión; agente de nivel 1, por resumen, sin los últimos 20.543 caracteres): apartados 7.38–7.46 con las fechas y tiradas conocidas; lo único fechado en 2017 es el 7.46 (XI Iberoamericana, 24/07/2017); ninguna $2 de 2017. La tabla del 7.44 sale cortada. Usada también en serie 42 (constancia).
 
 ### F-0955
 - Título: "Circulación monetaria", versión archivada del texto ordenado al 03/10/2017 (última comunicación incorporada "A" 6335), archivo v-cirmo3_17-11-29
@@ -11564,6 +11567,7 @@ Formato de cada entrada:
 - Cita clave: cap. 4, p. 25: en 2017 "se pusieron en circulación las nuevas monedas de $1 y $5" (nota 49: Com. "A" 6400 y nota de prensa del 22/12/2017); cap. 6, p. 31: se destrabó la venta de "más de 3.300 tambores de cospeles defectuosos" (sin denominación); gastos de emisión de 3.205.778 miles de pesos en 2016 y 2.233.992 miles en 2017 (todos los valores).
 - Usada en: serie 33
 - Nota 2026-12-27 (serie 35, investigación 1; sin nueva lectura): usada también en serie 35.
+- Nota 2027-01-02 (serie 42, revisión; agente de nivel 1, por resumen, primeros 100.000 de 220.365 caracteres): sin conmemorativas, $2 de 2017 (Antártida, Iguazú, Bandera) ni contratos con Casa de Moneda; p. 25, puesta en circulación de las nuevas $1 y $5. Usada también en serie 42 (constancia).
 
 ### F-1255
 - Título: Sénat, Rapport général sur le projet de loi de finances pour 1997, Tome III, Annexe n° 42 "Monnaies et médailles" (n° 86, 1996-1997; anexo al acta del 21/11/1996)
@@ -12085,6 +12089,7 @@ Formato de cada entrada:
 - Cita clave: sección 4, pp. 31–32: "Se introdujeron los billetes de $50 (Cóndor Andino) y $100 (Taruca)"; "Complementariamente, en 2018 fueron emitidas las monedas de $2 (Palo Borracho) y de $10 (Caldén)", del "nuevo cono monetario, cuya temática es 'Árboles de la República Argentina'", según las "Resoluciones de Directorio Nros. 451 y 514/16"; nota 52: Comunicación "A" 6520. Estados contables: monedas en circulación 4.320.527 (2018) y 3.763.851 (2017) (nota 4.8.1.1, p. 67); gastos "Billetes y Monedas" 2.858.130 y 2.047.344 (nota 4.22.8, p. 78); existencia de papel y cospeles 4.030.940 y 2.750.828 (nota 4.7.1, p. 65); cuentas de orden, papel y cospeles para acuñar 36.877 y 309.990 (nota 5, p. 80); donación de Héctor Carlos Janson (2.800 piezas, 1813–2016). Sin cantidades por denominación.
 - Usada en: serie 35
 - Nota 2026-12-28 (serie 35, investigación 2; agente de la ronda 2, por resumen): la mención de las monedas de $2 y $10 está en la sección 4, p. ~32; nota 4.7.1 (p. 66) "Existencia de papel y cospeles para emisión monetaria 4.030.940 2.750.828"; nota 4.8.1.1 (pp. 67–68) "Monedas 4.320.527 3.763.851"; nota 5 (pp. 79–80) "cospeles para acuñar moneda por $ 36.877"; el tramo 200.000–final (233.041) son anexos contables, pp. 82–108, sin monedas (constancia).
+- Nota 2027-01-02 (serie 42, revisión; agente de nivel 1, por resumen, primeros 100.000 de 233.042 caracteres): sin $2 de 2017; p. 31, "en 2018 fueron emitidas las monedas de $2 (Palo Borracho) y de $10 (Caldén)". Usada también en serie 42 (constancia).
 
 ### F-1306
 - Título: BCRA, Informe al Congreso de la Nación 2019 (inf2019.pdf)
@@ -15140,6 +15145,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 1; agente de la ronda 2, copia almacenada del 28/12/2026, por resumen)
 - Cita clave (paráfrasis): emisión 25/08/2014; 1.500 piezas; FNMT-RCM; año 2013 en el reverso; $5 plata 925 proof, 13,5 g, 33 mm, canto ranurado; estuche, cápsula y certificado; diseño de la Subgerencia de Emisiones Numismáticas; el programa es una serie internacional de monedas de plata que difunde aspectos culturales de cada país participante y nombra a España, Canadá, México, Austria, Reino Unido, Francia, China y Sudáfrica. Sin precio.
 - Usada en: serie 42
+- Nota 2027-01-02 (serie 42, revisión): versión en inglés de la ficha, https://www.bcra.gob.ar/en/programa-internacional-de-monedas-fabulosos-15-el-tango/ (mismos datos: 1.500 unidades, FNMT, los mismos ocho países; sin organizador ni precio).
 
 ### F-1601
 - Título: "Programa Internacional de Monedas Fabulosos 15 'El Payador'" (ficha)
@@ -15282,6 +15288,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 3, por resumen)
 - Cita clave (paráfrasis): pedido USD 421,86 más USD 41,23 de envío, NGC PF70 UC, "Top Pop"; sin fecha de publicación, metal ni KM. Oferta, no venta.
 - Usada en: serie 42
+- Nota 2027-01-02 (serie 42, revisión; agente de nivel 3): la versión alemana de la página (https://www.ma-shops.de/dilmarks/cat.php?catid=230, id 11269) pide 399,00 € más 18 € de envío por el mismo Payador NGC PF70 UC; sin fecha. Probablemente la misma oferta.
 
 ### F-1615
 - Título: Títulos de publicaciones vistas en resultados de búsqueda (constancia de presencia, sin precio): eBay.de 256348336101 ("NGC PF69UC Argentina 2018 FIFA World Cup Russia Silver 5 Pesos"), eBay.de 305718373171 ("Argentinien 5 Pesos 2013, FIFA WM 2014 - Copa do Mundo…") y CGB "Argentina 2 pesos Bicentenaire de l'Indépendance 2016 MS"
@@ -15345,6 +15352,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 2; agentes de nivel 1 y de la ronda 2, por resumen)
 - Cita clave (paráfrasis): el 7.44 anuncia que el Banco "emite la moneda conmemorativa de circulación de $ 2" del Bicentenario, con emisión el 07/07/2016 y año de acuñación 2016; nota "(*) No está prevista la fecha de lanzamiento" en el 7.44; el punto 9.6 es el afiche de esa moneda (sección 9, difusión); una tabla vecina "Plata 900 $ 1 Proof 37 mm 25 g Estriado 7.000" corresponde al 7.43. La lectura no devolvió la cantidad del 7.44.
 - Usada en: serie 42
+- Nota 2027-01-02 (serie 42, revisión; agente de la ronda 2, por resumen): el PDF original de la "A" 6010 en el sitio del BCRA (https://www.bcra.gob.ar/pdfs/comytexord/A6010.pdf) ya trae las cifras 15.000 y 199.985.000, "Ranurado/Liso", "Estuche" y "Para canje", desordenadas: la correspondencia fila por fila es ambigua. Repite ficha y firmantes.
 
 ### F-1621
 - Título: "Moneda argentina conmemorativa del Mundial de Brasil 2014" (nota, 13/06/2014)
@@ -15435,3 +15443,63 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 2; agente de nivel 3; abierto solo el 954066, por resumen)
 - Cita clave (paráfrasis): $1 2013 del bicentenario de la primera moneda nacional, MS, en subasta electrónica con cierre el 08/06/2026; sin resultado visible (un importe de 5,00 € no queda asociado con claridad al lote).
 - Usada en: serie 42 (presencia en el mercado)
+
+### F-1630
+- Título: BCRA, Comunicación "A" 5762 (CIRMO 3-60), 10/06/2015, emisión de la moneda conmemorativa del 80° aniversario de la creación del Banco Central (A5762.pdf)
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/comytexord/A5762.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-02 (serie 42, revisión; agente de la ronda 2 y la sesión principal, por resumen)
+- Cita clave (paráfrasis del lector): $1 plata 900, proof, 37 mm, 25 g, canto estriado, 7.000 piezas acuñadas por la FNMT-RCM, en cápsula de acrílico, bolsita de pana y certificado; se podrá adquirir en Reconquista 250 PB (Stand Numismático), de lunes a viernes de 10 a 15, "a partir del 01/07/15"; el precio "se comunicará oportunamente". Firman Marta Elisabet Azzaretti (Gerente de Planeamiento Estratégico de Tesoro) y René Luis Gracia (Gerente Principal de Tesoro). Anexo: hoja 7.43, versión 2a, vigencia 11/06/2015, p. 37, fecha de emisión 10/06/2015; sin la nota "No está prevista la fecha de lanzamiento".
+- Usada en: serie 42
+
+### F-1631
+- Título: Gacetilla del Centro Numismático Buenos Aires (El Telégrafo del Centro), año 21, n.º 68 (septiembre de 2016)
+- Autor / institución: Centro Numismático Buenos Aires — biblioteca de monedasuruguay.com
+- URL: https://monedasuruguay.com/bib/tel/tel068.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-02 (serie 42, revisión; agente de nivel 2, por resumen)
+- Cita clave (paráfrasis): p. 9, reseña de la $2 del Bicentenario de la Independencia: 200 millones; anillo Cu 92 / Al 6 / Ni 2 y núcleo Cu 75 / Ni 25; gorro frigio en pica y manos entrelazadas, "1816 *INDEPENDENCIA* 2016"; sol de la charretera de San Martín y "EN UNIÓN Y LIBERTAD". Menciona además medallas del Bicentenario de FENyMA, del CNBA y de la Academia (esta a $500).
+- Usada en: serie 42
+
+### F-1632
+- Título: Royal Canadian Mint, "The Fabulous 15" (2013, producto 125489)
+- Autor / institución: Royal Canadian Mint
+- URL: https://www.mint.ca/en/shop/coins/2013/the-fabulous-15-pack-125489
+- Archivo (Internet Archive): a buscar
+- Nivel: 1 (sobre su propio producto)
+- Consultada: 2027-01-02 (serie 42, revisión; agentes de nivel 2 y 4, por resumen)
+- Cita clave: "with only 10,000 complete collections for sale worldwide" (según un agente). Paráfrasis: colección de 15 monedas de plata de distintos emisores (entre ellos Canadá, Estados Unidos, Reino Unido, Armenia, Andorra, México y Francia), primera moneda a CAD 59,95 (precio regular 94,95) y el resto en envíos mensuales durante 14 meses, con caja de madera; no nombra a la Argentina.
+- Usada en: serie 42 (contexto; resuelve la fila #427 de pendientes-chrome)
+
+### F-1633
+- Título: CoinTalk, hilo "My 'Fab15' Reverse Proof Maple Leaf" (abril de 2022)
+- Autor / institución: usuarios ddddd y Paddy54, CoinTalk
+- URL: https://www.cointalk.com/goto/post?id=8313023
+- Archivo (Internet Archive): a buscar
+- Nivel: 4
+- Consultada: 2027-01-02 (serie 42, revisión; agente de nivel 4, por resumen)
+- Cita clave: "the F15 privy to 15 different world bullion coins" (ddddd, 23/04/2022); la marca "identifies a bullion coin as being part of the 'Fabulous 15 Collection'" (Paddy54, 24/04/2022). No menciona a la Argentina.
+- Usada en: serie 42 (contexto)
+
+### F-1634
+- Título: Canal 26, nota sobre la primera moneda patria y el $1 de 2013 (30/11/2026), por Yasmin Ali
+- Autor / institución: Canal 26
+- URL: https://www.canal26.com/historia/2026/11/30/abandono-la-carrera-religiosa-para-estudiar-derecho-e-impulso-la-primera-moneda-patria-a-los-36-anos-dos-siglos-despues-emitieron-154-millones-de-monedas-en-su-homenaje/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (prensa)
+- Consultada: 2027-01-02 (serie 42, revisión; agente de nivel 2, por resumen)
+- Cita clave (según el lector): "154 millones de monedas de un peso"; "comenzaron a circular el 23 de julio"; da 6,35 g y 23 mm. No cita fuente de la cantidad.
+- Usada en: serie 42 (a confirmar)
+
+### F-1635
+- Título: coinvarieties.com, "Argentina 2013 5 pesos" (Mundial de Brasil 2014)
+- Autor / institución: coinvarieties.com (wiki colaborativa)
+- URL: https://coinvarieties.com/index.php/Argentina_2013_5_pesos
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (dato de mercado de segunda mano)
+- Consultada: 2027-01-02 (serie 42, revisión; agente de nivel 3, por resumen)
+- Cita clave (paráfrasis del lector): Áureo & Calicó, subasta 422, lote 3164, Barcelona, diciembre de 2023, vendida en 20 € (proof en cápsula, sin certificar; no queda claro si es martillo). Da KM#180 y tirada desconocida (solo pista).
+- Usada en: serie 42 (a confirmar: no se vio el lote en la casa)
