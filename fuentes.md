@@ -1922,7 +1922,7 @@ Formato de cada entrada:
 - Cita clave: p. 12, reseña de Horacio Morero, *Numismática y metamorfosis: la reacuñación de los patacones de las Provincias del Río de la Plata en Brasil* (8 reales de Potosí 1813 y 1815 reacuñados como 960 réis); p. 13: la moneda del 80.º aniversario del BCRA tuvo una tirada de 7.000 piezas, no se vendió al público y se repartió entre el personal.
 - Usada en: serie 03
 - Revisión 2026-11-26 (serie 11, investigación 2; agente de la ronda 2, por resumen): p. 14, sección "Leído o escuchado...": reseña sin autor de que el Centro Numismático Colonia San Carlos publicó un artículo sobre "variantes de cuño en los 10 centavos de 1937". Usada también en serie 10 (pista).
-- Nota 2027-01-02 (serie 42, revisión; lectura de la sesión principal y de dos agentes, por resumen): p. 13, sobre el $1 del 80° aniversario: "Esta pieza tampoco ha sido lanzada por el Banco Central, ni siquiera su imagen" y "ha trascendido que la moneda del 80° anversario ha sido distribuida por el Banco entre su personal" (el reparto es un trascendido, no una afirmación; el "tampoco" remite a la $25 de la X Iberoamericana, Wiphala, de la que "aún no ha comenzado la comercialización oficial"). p. 3, "Convención Internacional de Numismática 2015": el $5 "El Payador" (2014) entre las monedas premiadas de "Los Mejores Billetes y Monedas Latinoamericanos 2014/2015" (segundo puesto según los dos lectores); billete ganador, el $50 Malvinas. Usada también en serie 42.
+- Nota 2027-01-02 (serie 42, revisión; lectura de la sesión principal y de dos agentes, por resumen): p. 13, sobre el $1 del 80° aniversario: "Esta pieza tampoco ha sido lanzada por el Banco Central, ni siquiera su imagen" y "ha trascendido que la moneda del 80° anversario ha sido distribuida por el Banco entre su personal" (el reparto es un trascendido, no una afirmación; el "tampoco" remite a la $25 de la X Iberoamericana, Wiphala, de la que "aún no ha comenzado la comercialización oficial"). p. 3, "Convención Internacional de Numismática 2015": el $5 "El Payador" (2014) entre las monedas premiadas de "Los Mejores Billetes y Monedas Latinoamericanos 2014/2015" (uno de los dos primeros lugares de monedas, junto con el nuevo sol de Perú de los petroglifos de Pusharo; el orden no queda claro en las lecturas por resumen); billete ganador, el $50 Malvinas. Usada también en serie 42.
 
 ### F-0176
 - Título: The E-Sylum v19n46 (13/11/2016), nota sobre el libro de Horacio Morero
@@ -15452,7 +15452,7 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2027-01-02 (serie 42, revisión; agente de la ronda 2 y la sesión principal, por resumen)
 - Cita clave (paráfrasis del lector): $1 plata 900, proof, 37 mm, 25 g, canto estriado, 7.000 piezas acuñadas por la FNMT-RCM, en cápsula de acrílico, bolsita de pana y certificado; se podrá adquirir en Reconquista 250 PB (Stand Numismático), de lunes a viernes de 10 a 15, "a partir del 01/07/15"; el precio "se comunicará oportunamente". Firman Marta Elisabet Azzaretti (Gerente de Planeamiento Estratégico de Tesoro) y René Luis Gracia (Gerente Principal de Tesoro). Anexo: hoja 7.43, versión 2a, vigencia 11/06/2015, p. 37, fecha de emisión 10/06/2015; sin la nota "No está prevista la fecha de lanzamiento".
-- Usada en: serie 42
+- Usada en: series 42 y 03
 
 ### F-1631
 - Título: Gacetilla del Centro Numismático Buenos Aires (El Telégrafo del Centro), año 21, n.º 68 (septiembre de 2016)
