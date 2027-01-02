@@ -9683,6 +9683,7 @@ Formato de cada entrada:
 - Nota 2026-12-29 (serie 37, investigación 1; agente de nivel 2, a3208.pdf, por resumen): la "A" 3208 (texto ordenado vigente desde el 02/01/2001) trae las mismas cifras de 7.2 y 7.4 que F-0787 (níquel 1.000.000 + 1.500, plata 5.000 + 1.500, oro 5.000 + 1.000; ONU 500 de plata y 250 de oro, proof), Royal Mint, canto "ranurado", níquel y plata agotadas; precios del oro $60, $120 y $225. Usada también en serie 37.
 - Verificación del auditor 2026-12-29 (serie 37, a3208.pdf, por resumen): fila del $5 de plata con 25,0 g; el par de oro de 1994 en estuche con cápsulas de acrílico a $225; tiradas y precios $60 y $120 coinciden.
 - Nota 2026-12-30 (serie 38, revisión; agente de nivel 1, a3208.pdf, por resumen): 7.8 Mercosur "496.715 monedas de $ 1 y 1.000.000 de $ 0,50"; tabla de origen: 7.8.1 "A" 2739 puntos 1° a 5°, 7.8.2 "A" 2739 punto 6° y "C" 20087 punto 1° (paráfrasis del lector); 7.8.3 "Comercialización" en el índice, sin texto; 7.5 UNICEF y 7.6 Ley 13.010: estuches a $7, 5.000 estuches, descuentos por compras de 50 a 249 y de 250 o más; 7.6 "1.000.000 para $ 1 y 2.000.000 para $ 0,50"; ninguna dice "agotadas". La ronda 2 no logró que a3208.pdf apareciera en sus búsquedas.
+- Nota 2027-01-02 (serie 43, investigación 1; lectura del auditor de v-cirmo3_10-05-30, caracteres 0–100.000, por resumen): 7.1 I Serie: Casa de Moneda de Chile, 5.000 + 20.000; 7.3 II Serie: Casa de Moneda de México, canto ranurado, 5.000 + 8.000, $35. Usada en serie 43.
 
 ### F-0900
 - Título: Numista, fichas "10 Australes - Argentina" (pieces5245), "100 Australes - Argentina" (pieces5246), "500 Australes - Argentina" (pieces5247) y "1000 Australes - Argentina" (pieces5248)
@@ -13430,6 +13431,8 @@ Formato de cada entrada:
 - Usada en: serie 37
 
 - Verificación del auditor 2026-12-29 (por resumen): confirma $5 plata 25,5 g y el resto de la tabla. Nota del V Centenario: moneda de plata 925, 40 mm, 2,07 mm, en circulación desde el 26/12/1991.
+- Nota 2027-01-02 (serie 43, investigación 1; sin nueva lectura): la nota del V Centenario (925, 40 mm, 2,07 mm, desde el 26/12/1991) registrada por el auditor de la serie 37 se usa en la serie 43 (espesor de la I).
+
 ### F-1434
 - Título: Comunicación "A" 2445 (04/06/1996): monedas del 50° aniversario de la ONU (y de plata "Tatú Guazú")
 - Autor / institución: Banco Central de la República Argentina (firman Avilés y Riccardi)
@@ -13440,6 +13443,7 @@ Formato de cada entrada:
 - Cita clave: emisión a partir del 3/6/96; $5 oro Au 900/Cu 100, 22 mm, proof; $1 plata 900/Cu 100, 37 mm, proof; precios: estuche con la de oro $175, con la de plata $40, con ambas $210; descuentos "importantes" desde 25 piezas de oro o 50 de plata; diseño de "Carlos Pedro Rodríguez Dufour", artista plástico del Banco. No menciona curso legal ni ceca. Incluye la moneda de plata Tatú Guazú ($25, emitida el 12/2/96, 40 mm, 27 g, $35).
 - Usada en: serie 37 (Tatú Guazú, pista para la serie 38)
 - Nota 2026-12-29 (serie 38, investigación 1; sin nueva lectura): usada también en serie 38 (Rodríguez Dufour).
+- Nota 2027-01-02 (serie 43, investigación 1; relectura del auditor, por resumen): hoja de la Tatú Guazú: emisión 12/2/96, $35, 40 mm, 27 g, canto estriado, diseño de Rodríguez Dufour, leyenda "ENCVENTRO DE DOS MVNDOS: 1492 TATU GUAZU 1992", reverso con 1994; países: Argentina, Portugal, México, Cuba, España, Ecuador, Guatemala, Nicaragua, Perú y Uruguay (diez); no nombra la ceca. Usada en serie 43.
 
 ### F-1435
 - Título: "50° Aniversario de la ONU" (ficha de las monedas); versión en inglés "50th Anniversary of the UN"
@@ -15517,6 +15521,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-02 (serie 43, investigación 1; castellano leído por la sesión principal, copia almacenada del 28/12/2026; inglés por un agente, copia del 10/11/2026; por resumen)
 - Cita clave: (paráfrasis) tabla de las series I a XIV con tema, fecha de emisión, $25 (A 1000 la I), plata 925, peso, diámetro, tirada, ceca, diseño y presentación: I 26/12/1991, 5.000, Chile; II 12/02/1996, 5.000, Casa de Moneda de Chile; III 21/01/1998, FNMT, diseño Rodríguez Dufour premiado por votación de los países; IV 29/11/2000, Portugal; V 2005, Casa de Moneda S.E.; VI 02/12/2005, 3.500, FNMT; VII 17/07/2008, 3.500, Cuba; VIII 16/12/2010, 1.500, FNMT; IX 30/10/2013, 1.500; X 30/09/2016, 3.000, 13,5 g, 33 mm; XI 24/07/2017, mín. 2.500 / máx. 10.000, estuche de 9 monedas y 1 medalla, solo mercado internacional; XIII 10/10/2024; XIV 23/12/2026. Sin XII. Diseño de la IX: Subgerencia de Emisiones Numismáticas (es) / Gerencia de Planeamiento Estratégico de Tesoro (en).
 - Usada en: serie 43
+- Nota 2027-01-02 (serie 43, investigación 1; verificación del auditor, por resumen): la XIII (10/10/2024) tiene 2.500 piezas y FNMT; cantidad de países por serie en la página en castellano: I 14, II 10, III 12, IV 11, V 9; diseño de la IX: "Gerencia de Planeamiento Estratégico de Tesoro, Subgerencia de Emisiones Numismáticas" (las dos áreas); cápsula acrílica también en la VI. La página no da precios.
 
 ### F-1637
 - Título: BCRA, Comunicación "A" 1919 (30/12/1991), Circular CIRMO 1-55, "Emisión de una moneda conmemorativa del V Centenario"
@@ -15536,7 +15541,8 @@ Formato de cada entrada:
 - Nivel: 1
 - Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: (paráfrasis) $25, plata 925, proof, 40 mm, 27 g, canto ranurado; reproduce el anverso del patacón de $1 de 1881 (Ley 1130); 1.500 piezas; precio $190 (el lector advierte que en el texto ordenado figura "$ XXX"); FNMT-Real Casa de Moneda; bolsa de pana, cápsula y certificado; países: Argentina, Cuba, España, Guatemala, México, Nicaragua, Paraguay, Perú y Portugal.
-- Usada en: serie 43
+- Usada en: serie 43, serie 03 (corrección del patacón iberoamericano)
+- Nota 2027-01-02 (serie 43, investigación 1; relectura del auditor, por resumen): describe el escudo nacional flanqueado por catorce banderas.
 
 ### F-1639
 - Título: BCRA, Comunicación "A" 6287 (24/07/2017): XI Serie Iberoamericana "Maravillas Naturales"
@@ -15547,6 +15553,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-02 (serie 43, investigación 1; agente de la ronda 2, por resumen)
 - Cita clave: "únicamente para el mercado internacional" (según el lector); $25 proof, 13,5 g, 33 mm, canto ranurado; anverso "SERRANIAS DEL HORNOCAL"; mínimo 2.500 y máximo 10.000 colecciones de 9 monedas y 1 medalla; sin precio; acuña y comercializa la FNMT; países: Argentina, Cuba, Ecuador, España, Guatemala, Nicaragua, Paraguay, Perú y Portugal.
 - Usada en: serie 43
+- Nota 2027-01-02 (serie 43, investigación 1; relectura del auditor, por resumen): "La particularidad de esta serie es la incorporación del color en el diseño principal". La norma no dice expresamente que las cifras mínima y máxima sean colecciones; la FNMT sí lo dice para el máximo.
 
 ### F-1640
 - Título: FNMT-Real Casa de Moneda, "XI Serie Iberoamericana" (emisiones 2017)
@@ -15677,6 +15684,7 @@ Formato de cada entrada:
 - Consultada: 2027-01-02 (serie 43, investigación 1; agentes de nivel 3 y 4, solo títulos)
 - Cita clave: solo títulos: lotes del 1000 australes (CJ 371), doma criolla (CJ 10.3.1) y VIII (CJ 10.7); $25 2005 Teatro Colón NGC PF69 Ultra Cameo (eBay); $25 1997 Zamba NGC PF69 (Coinsberg, "KM 123"); $25 2007 VII Serie (BINUMIS); $25 2002 V Serie (todocoleccion); VIII con certificado y estuche (MercadoLibre).
 - Usada en: serie 43
+- Nota 2027-01-02 (serie 43): casas y comercios de las URL: Río de la Plata (rpnumis: dos lotes del 1000 australes, doma criolla, VIII), Al Sur del Mundo (1000 australes), eBay, Coinsberg, BINUMIS, todocoleccion y MercadoLibre.
 
 ### F-1653
 - Título: Títulos oficiales y de prensa especializada sobre las series XII y XIII vistos en resultados de búsqueda (constancia, sin abrir)
