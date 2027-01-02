@@ -1974,6 +1974,7 @@ Formato de cada entrada:
 - Nota 2026-12-31 (serie 40, investigación 2; agente de mercado, copia almacenada sin fecha, tabla aplanada): fila "2007 First Oil Well 100th Anniversary" ($1 plata del petróleo), PFUC, total 1; no aparecieron filas de 2005 ni 2006 (70° BCRA, Borges). Usada también en serie 40.
 - Nota 2027-01-01 (serie 41, investigación 2; agente de nivel 3, por resumen): filas de 2010: una pieza MS por cada $1 de paisaje (Pucará de Tilcara, Mar del Plata, Aconcagua, El Palmar, Perito Moreno) y una "2010 Argentina Peso" sin subtítulo, rotuladas por NGC "100th Anniversary" (error por Bicentenario); grados no alineados en el resumen. Usada también en serie 41.
 
+- Nota 2027-01-01 (serie 42, investigación 2; agente de nivel 3, copia almacenada sin fecha): filas 2013 MS total 1 y 2016 MS total 25; sin filas 2014, 2015 ni 2017 ni una entrada aparte de 2 pesos; no se puede saber si la de 2013 es el $1 "1813-2013" ni si la de 2016 es la $2 del Bicentenario.
 ### F-0180
 - Título: Argentina: Republic Peso 1882 MS63 NGC — Heritage NYINC World Coins Signature Auction #3061, lote 30012 (7/01/2018)
 - Autor / institución: Heritage Auctions
@@ -6171,6 +6172,7 @@ Formato de cada entrada:
 - Revisión 2026-12-26 (serie 32, revisión; agente de nivel 3, relectura por resumen): mismas cifras (64.653 acuñadas, 64.718 destruidas, Fe92/Ni8, 5,51 g; Janson 75.000.000, Cu75/Ni25, 25,17 mm, 5,5 g, canto liso) y cospeles "de procedencia chilena"; trituradora en la provincia de Buenos Aires.
 - Usada también en serie 42 (2027-01-01, sin releer): la nota de la serie 15 dice que el estudio trata piezas de 2 pesos de 2017; apoyo del supuesto sobre las "emisiones 2017" del índice.
 
+- Revisión 2027-01-01 (serie 42, investigación 2; tres agentes y la sesión principal, por resumen, Cuadros 4 y 5): tres monedas conmemorativas de $2 de 2017, "Permanencia en la Antártida" (CJ 7.15), "Cataratas del Iguazú" (CJ 7.16) y "Monumento Nacional a la Bandera" (CJ 7.17), Cu75/Ni25, 30 mm, 10,4 g, ceca "SEDCD M"; Cuadro 5, Acuñación CJ / Acuñación BCRA: Antártida estriado 995.000 / 995.000, liso 0 / 5.000; Bandera estriado 995.000 / 2.970.800, liso 0 / 5.000; Iguazú estriado 995.000 / 1.995.100, liso 0 / 5.000. "Se hacían 5000 piezas con canto liso para ser utilizadas en la presentación de tipo “Blister”" (el BCRA lo confirmó al autor); lo destruido en 2022 de estas piezas "es muy inferior a lo acuñado" (Cuadro 2 sin filas legibles); no da motivo de la no emisión: "quedará en manos de las autoridades de la entidad monetaria decidir si serán finalmente emitidas" o vendidas en estuche; cierre: lo más probable es que "acabaran en las fauces de una trituradora de metal". Sin fecha visible en el texto. Usada en: serie 42.
 ### F-0567
 - Título: Comunicación "A" 20 (22/04/1981), CIRMO 1 - 4, "Circulación monetaria" — hoja del punto I "Billetes y monedas en circulación"
 - Autor / institución: Banco Central de la República Argentina (firman M. C. Bruzón y E. Salama)
@@ -10149,6 +10151,7 @@ Formato de cada entrada:
 - Usada en: — (consultada para la serie 29, sin dato utilizable)
 - Revisión 2026-12-24 (serie 30, revisión; agente de la ronda 2, por resumen): fila del $0,10 "Cu:92 Al:8, dorada", 2,25 g, 18,20 mm, 1,4 mm; "En los restantes valores el canto es ranurado."; ninguna fila de acero con latón. Usada en serie 30.
 
+- Nota 2027-01-01 (serie 42, investigación 2; agente de la ronda 2): la misma comunicación publicada en el Boletín Oficial el 08/05/2015 (CIRMO 3-59, https://www.boletinoficial.gob.ar/pdf/linkQR/WUpGT3d1VXYrbTQrdTVReEh2ZkU0dz09) trae en el índice de la sección 7 los puntos 7.38 a 7.42 y el canto de la $2 de circulación: alternado, cuatro secciones lisas y cuatro ranuradas.
 ### F-0941
 - Título: Resolución 142/2008 del Ministerio de Economía y Producción (13/03/2008, BO 19/03/2008): plan de acción y presupuesto 2008 de Casa de Moneda S.E.
 - Autor / institución: Ministerio de Economía y Producción
@@ -15245,6 +15248,7 @@ Formato de cada entrada:
 - Cita clave: "a collection of some of the world's most famous silver coins"; suscripción de 15 monedas de plata .999, una por mes, 10.000 colecciones; primera (Silver Eagle) 59,95 CAD, las siguientes 94,95 CAD; nombra Maple Leaf, Silver Eagle y Britannia; no menciona la Argentina. Posible homónimo del programa argentino.
 - Usada en: serie 42 (contexto)
 
+- Nota 2027-01-01 (serie 42, investigación 2): otra ficha de la misma ceca, "The Fabulous 15 of 2014" [F-1626], muestra un set de monedas de inversión de varios países; existen monedas de 2013 de Andorra y de Canadá con marca "F15" [F-1625]. La relación con el "F15" de las piezas argentinas sigue a confirmar.
 ### F-1612
 - Título: "500 Pesos, Argentine Antarctica" (exonumia, fantasía "PRUEBA SIN CURSO LEGAL", 2015; N# 98783)
 - Autor / institución: Numista (catálogo; foto de usuario)
@@ -15285,6 +15289,7 @@ Formato de cada entrada:
 - Cita clave: solo títulos; sin precio ni fecha.
 - Usada en: serie 42
 
+- Nota 2027-01-01 (serie 42, investigación 2; agente de nivel 3): otra publicación, https://www.ebay.de/itm/205048260714 ("Argentinien 5 Pesos 2014, NGC PF70 UC, \"El Payador\" Top Pop-"), vista solo por el título (client_error al abrirla; #422 de pendientes-chrome).
 ### F-1616
 - Título: "Gestión Vanoli" (informe institucional)
 - Autor / institución: Banco Central de la República Argentina
@@ -15305,6 +15310,7 @@ Formato de cada entrada:
 - Cita clave: solo títulos; indican que la moneda de Iguazú es de diciembre de 2026 y de la Serie Iberoamericana (serie 43), no de 2017.
 - Usada en: serie 42 (constancia)
 
+- Nota 2027-01-01 (serie 42, investigación 2): la noticia del BCRA del 23/12/2026 [F-1623] confirma la $25 de plata 2026 de las Cataratas (XIV Iberoamericana).
 ### F-1618
 - Título: Numista, "2 Pesos (Bicentenario de la Independencia)" 2016, N# 89870 (catálogo: solo pista)
 - Autor / institución: Numista
@@ -15314,3 +15320,114 @@ Formato de cada entrada:
 - Consultada: 2027-01-01 (serie 42, investigación 1; agente de nivel 4, por resumen)
 - Cita clave (paráfrasis): KM#184; tirada 200.000.000; alineación medalla; "segmented reeding" en las especificaciones y "milled edge with 8 points" en la descripción; sin variantes ni comentarios. Foronum (n-15914) repite KM#184 y 200.000.000 acuñadas en Buenos Aires.
 - Usada en: serie 42 (pista)
+
+- Nota 2027-01-01 (serie 42, investigación 2; agente de nivel 4): la ficha de Foronum (https://en.foronum.com/coins-catalog/argentina/n-15914-2-pesos-bicentenario-de-la-independencia) la califica "Very common" y no muestra comentarios, variantes ni errores (pista).
+### F-1619
+- Título: BCRA, Comunicación "A" 6073 (Circular CIRMO 3-70), 30/09/2016, vigencia 01/10/2016: hojas del texto ordenado "Circulación monetaria" (X Serie Iberoamericana y reemplazos de la sección 7), publicada en el Boletín Oficial el 10/11/2016
+- Autor / institución: Banco Central de la República Argentina (firman René Luis Gracia, Gerente Principal de Tesoro, y Julio César Pando, Subgerente General de Medios de Pago)
+- URL: https://www.boletinoficial.gob.ar/pdf/linkQR/RzJzajAwWE9XNEUrdTVReEh2ZkU0dz09
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 2; agente de la ronda 2 y la sesión principal, por resumen del lector; copia almacenada)
+- Cita clave (paráfrasis de la lectura de la sesión principal): junto a la hoja del 7.44 ($2 del Bicentenario de la Independencia: gorro frigio en una pica, manos entrelazadas, "1816 *INDEPENDENCIA* 2016"; sol de la charretera, "EN UNIÓN Y LIBERTAD") aparece una tabla de moneda bimetálica de $2 con las cantidades "199.985.000" y "15.000 (*)" y la nota "(*) No está prevista la fecha de lanzamiento"; el lector la ve debajo del encabezado del 7.45 (Iberoamericana de plata), pero por contenido es la del 7.44. El agente leyó además anillo Cu92/Al6/Ni2, núcleo Cu75/Ni25, 24,50 mm, 7,20 g, canto liso y ranurado alternado; $25 Iberoamericana 2016 de plata 925, 33 mm, 13,5 g, ranurado, 3.000 piezas, $460, FNMT; y la $5 del Mundial 2014 con 2.500.
+- Usada en: serie 42 (y serie 43 para la X Iberoamericana, sin cargar)
+
+### F-1620
+- Título: BCRA, Comunicación "A" 6010 (Circular CIRMO 3-68), 07/07/2016, vigencia 08/07/2016: texto ordenado "Circulación monetaria", publicada en el Boletín Oficial el 04/08/2016
+- Autor / institución: Banco Central de la República Argentina (firman René Luis Gracia y Julio César Pando)
+- URL: https://www.boletinoficial.gob.ar/pdf/linkQR/NXl1dkZYK08vYnMrdTVReEh2ZkU0dz09
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 2; agentes de nivel 1 y de la ronda 2, por resumen)
+- Cita clave (paráfrasis): el 7.44 anuncia que el Banco "emite la moneda conmemorativa de circulación de $ 2" del Bicentenario, con emisión el 07/07/2016 y año de acuñación 2016; nota "(*) No está prevista la fecha de lanzamiento" en el 7.44; el punto 9.6 es el afiche de esa moneda (sección 9, difusión); una tabla vecina "Plata 900 $ 1 Proof 37 mm 25 g Estriado 7.000" corresponde al 7.43. La lectura no devolvió la cantidad del 7.44.
+- Usada en: serie 42
+
+### F-1621
+- Título: "Moneda argentina conmemorativa del Mundial de Brasil 2014" (nota, 13/06/2014)
+- Autor / institución: EconoBlog
+- URL: https://www.econoblog.com.ar/23752/moneda-argentina-conmemorativa-del-mundial-de-brasil-2014
+- Archivo (Internet Archive): a buscar
+- Nivel: 2 (blog económico; prensa)
+- Consultada: 2027-01-01 (serie 42, investigación 2; agentes de niveles 2 y 4, por resumen)
+- Cita clave (paráfrasis): el BCRA presentó la moneda "el día de ayer" en su Museo Histórico y Numismático, al inaugurar la muestra "Campeonatos mundiales de fútbol en la numismática"; el anverso muestra "el abrazo de gol"; a la venta desde el jueves 12/06/2014 en el Stand Numismático del hall de Reconquista 250, en estuche, "a $290".
+- Usada en: serie 42
+
+### F-1622
+- Título: "Moneda conmemorativa del Mundial en Rusia" (nota, 08/06/2018)
+- Autor / institución: Diario de Cuyo
+- URL: https://www.diariodecuyo.com.ar/noticias/moneda-conmemorativa-del-mundial-en-rusia-327677.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 2; agente de nivel 2, por resumen)
+- Cita clave (paráfrasis): el BCRA presentó "ayer" la moneda del Mundial; venta en el stand del hall del Banco; sin precio, tirada ni frases.
+- Usada en: serie 42
+
+### F-1623
+- Título: BCRA, "El BCRA emite una moneda conmemorativa de las Cataratas del Iguazú" (noticia, 23/12/2026) y página "Stand de emisiones numismáticas"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/noticias/moneda-conmemorativa-cataratas-del-iguazu/ ; https://www.bcra.gob.ar/stand-de-emisiones-numismaticas/
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 2; agentes de nivel 2, nivel 3 y de la ronda 2, por resumen)
+- Cita clave (paráfrasis): $25 de plata 925, proof, 33 mm, 13,5 g, canto ranurado, 2.500 ejemplares, FNMT, XIV Serie Iberoamericana, año 2026, a la venta desde el 23/12/2026; el stand la lista a $200.000; no menciona monedas de $2 de 2017. El stand no da precios de piezas de 2013–2018.
+- Usada en: serie 42 (para no confundirla con la $2 de Iguazú de 2017); corresponde a la serie 43 o 44
+
+### F-1624
+- Título: BCRA, Licitación Abreviada 22/17 y pliego del Expte. 614/4011/17: "Adquisición de 7.500 sobres para la presentación de monedas conmemorativas"
+- Autor / institución: Banco Central de la República Argentina
+- URL: https://www.bcra.gob.ar/archivos/Pdfs/Institucional/Lic_Abrev_22_17.pdf ; https://www.bcra.gob.ar/archivos/Pdfs/Institucional/Pliego614_4011_17_sobres_monedas.pdf
+- Archivo (Internet Archive): a buscar
+- Nivel: 1
+- Consultada: 2027-01-01 (serie 42, investigación 2; agentes de nivel 1 y de la ronda 2, por resumen)
+- Cita clave: "Adquisición de 7.500 sobres para la presentación de monedas conmemorativas"; apertura de ofertas el 24/08/2017; el pliego no nombra ninguna moneda, blíster ni canto.
+- Usada en: serie 42 (constancia)
+
+### F-1625
+- Título: "2013 Andorra Golden Eagle F15 Privy Silver Proof Coin" (ficha de producto) y títulos vistos de un Maple Leaf 2013 con marca F15 (Silver Gold Bull; Greysheet gsid 402541, "Fabulous 15 privy")
+- Autor / institución: Silver Gold Bull (comerciante canadiense); Greysheet (guía de precios)
+- URL: https://silvergoldbull.ca/1-oz-2013-andorra-gold-eagle-f15-privy-silver-proof-coin ; https://silvergoldbull.ca/1-oz-2013-canadian-maple-leaf-f15-privy-silver-coin ; https://www.greysheet.com/prices/item/canadian-maple-leaf-five-dollars-2013-one-ounce-silver-bullion-fabulous-15-privy-specimen-strike/gsid/402541
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (comercio; solo pista sobre el programa)
+- Consultada: 2027-01-01 (serie 42, investigación 2; agente de la ronda 2; solo la ficha de Andorra se abrió, por resumen)
+- Cita clave: "The F15 collection is a limited mintage group of silver coins from 15 countries around the world"; habla de la "Fabulous 15 annual collection of 2013"; 5 diners de Andorra, plata 999, proof, con marca F15.
+- Usada en: serie 42 (pista)
+
+### F-1626
+- Título: "The Fabulous 15 of 2014" (pack, ficha de producto 131684)
+- Autor / institución: Royal Canadian Mint
+- URL: https://www.mint.ca/en/shop/coins/2014/the-fabulous-15-of-2014-pack-131684
+- Archivo (Internet Archive): a buscar
+- Nivel: 3 (ficha comercial de una ceca extranjera)
+- Consultada: 2027-01-01 (serie 42, investigación 2; agente de nivel 2, por resumen)
+- Cita clave (paráfrasis): set de monedas de plata de inversión de varios países (Maple Leaf, Silver Eagle, Britannia; imágenes de Ruanda, China, Austria, México y Ucrania), "10,000 complete collections", CAD 59,95; no menciona la Argentina, el tango ni el payador.
+- Usada en: serie 42 (pista)
+
+### F-1627
+- Título: "En Argentina se emitieron monedas de plata para homenajear a los Payadores" (08/02/2023)
+- Autor / institución: Melina Sutera, Billiken
+- URL: https://billiken.lat/interesante/en-argentina-se-emitieron-monedas-de-plata-para-homenajear-a-los-payadores/
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave: "El 10 de noviembre de 2014, el Banco Central de la República Argentina emitió mil monedas de plata"; repite los ocho países de la ficha del BCRA; sin organizador ni precio.
+- Usada en: serie 42
+
+### F-1628
+- Título: "La extraña moneda argentina de $5 que fue pensada para los coleccionistas de toda América Latina" (18/10/2023)
+- Autor / institución: Redacción El Cronista
+- URL: https://www.cronista.com/finanzas-mercados/la-extrana-moneda-argentina-de-5-que-fue-pensada-para-los-coleccionistas-de-toda-america-latina
+- Archivo (Internet Archive): a buscar
+- Nivel: 2
+- Consultada: 2027-01-01 (serie 42, investigación 2; agente de la ronda 2, por resumen)
+- Cita clave (paráfrasis): trata el $5 del Payador y evoca la payada de 1884 entre Juan Nava y Gabino Ezeiza en Paysandú; menciona también la moneda de Malvinas de 2007; sin tirada, precio ni programa.
+- Usada en: serie 42
+
+### F-1629
+- Título: CGB Numismatique, lotes "Argentina 1 peso 200e anniversaire de la première monnaie nationale 2013 Buenos Aires MS" (fwo_954056, 954061, 954066)
+- Autor / institución: CGB (París)
+- URL: https://www.cgbfr.com/,fwo_954066,a.html ; https://cgbfr.com/argentina-1-peso-200e-anniversaire-de-la-premiere-monnaie-nationale-2013-buenos-aires-ms,fwo_954056,a.html ; https://www.cgbfr.com/argentina-1-peso-200e-anniversaire-de-la-premiere-monnaie-nationale-2013-buenos-aires-ms,fwo_954061,a.html
+- Archivo (Internet Archive): a buscar
+- Nivel: 3
+- Consultada: 2027-01-01 (serie 42, investigación 2; agente de nivel 3; abierto solo el 954066, por resumen)
+- Cita clave (paráfrasis): $1 2013 del bicentenario de la primera moneda nacional, MS, en subasta electrónica con cierre el 08/06/2026; sin resultado visible (un importe de 5,00 € no queda asociado con claridad al lote).
+- Usada en: serie 42 (presencia en el mercado)

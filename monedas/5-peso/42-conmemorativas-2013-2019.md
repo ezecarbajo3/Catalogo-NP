@@ -2,19 +2,19 @@
 serie: "42"
 nombre: "Tango, Payador, Mundial 2014, 80° BCRA, Bicentenario de la Independencia, emisiones 2017 (Antártida, Iguazú, Bandera), Mundial 2018"
 sistema: "peso"
-anios: "2013–2019 (con piezas fechadas 2013 emitidas en 2014; en el texto ordenado del BCRA no hay emisiones de 2017 ni de 2019 fuera de la Serie Iberoamericana)"
-denominaciones: ["1 peso de circulación con leyenda 1813-2013 (Bicentenario de la primera moneda patria)", "5 pesos plata (Mundial Brasil 2014)", "5 pesos plata (Fabulosos 15: El Tango)", "5 pesos plata (Fabulosos 15: El Payador)", "1 peso plata (80° BCRA)", "2 pesos bimetálica (Bicentenario de la Independencia)", "5 pesos plata (Mundial Rusia 2018)"]
+anios: "2013–2019 (con piezas fechadas 2013 emitidas en 2014; tres $2 de 2017 acuñadas y no emitidas; en el texto ordenado del BCRA no hay emisiones de 2017 ni de 2019 fuera de la Serie Iberoamericana)"
+denominaciones: ["1 peso de circulación con leyenda 1813-2013 (Bicentenario de la primera moneda patria)", "5 pesos plata (Mundial Brasil 2014)", "5 pesos plata (Fabulosos 15: El Tango)", "5 pesos plata (Fabulosos 15: El Payador)", "1 peso plata (80° BCRA)", "2 pesos bimetálica (Bicentenario de la Independencia)", "5 pesos plata (Mundial Rusia 2018)", "2 pesos cuproníquel 2017 no emitidas (Permanencia en la Antártida, Cataratas del Iguazú, Monumento Nacional a la Bandera)"]
 metal: "plata 925 y 900; bimetálica Cu-Al-Ni / Cu-Ni; $1 de circulación de la línea vigente"
-km: ["KM#179 ($5 Tango, según un vendedor)", "KM#182 ($1 plata 80° BCRA, título de coinscatalog.net)", "KM#184 ($2 2016, Numista y Foronum)"]  # referencia cruzada, solo pista, sin verificar
+km: ["KM#179 ($5 Tango, según un vendedor)", "KM#182 ($1 plata 80° BCRA, título de coinscatalog.net)", "KM#184 ($2 2016, Numista y Foronum)", "CJ 7.15–7.17 ($2 2017 no emitidas, según Dabbah)"]  # referencia cruzada, solo pista, sin verificar
 estado: en investigación
-sesiones: [i1 2027-01-01]
+sesiones: [i1 2027-01-01, i2 2027-01-01]
 ultima_actualizacion: "2027-01-01"
 ---
 
 # Conmemorativas 2013–2019: primera moneda patria, Mundial de Brasil, Tango y Payador (Fabulosos 15), 80° aniversario del BCRA, Bicentenario de la Independencia y Mundial de Rusia
 
 ## Resumen
-Siete emisiones en seis años, todas registradas en la sección 7 del texto ordenado "Circulación monetaria" del BCRA (apartados 7.38, 7.40–7.44 y 7.47) [F-0489]. Cinco son piezas de plata proof acuñadas en España por la FNMT-Real Casa de Moneda, con tiradas mínimas: 1.000 ejemplares del Payador, 1.500 del Tango, 1.900 del Mundial de Rusia, 2.500 del de Brasil y 7.000 del peso del 80° aniversario del Banco Central, que reproduce el Medio Patacón de 1881 [F-0489]. Las otras dos son de circulación y salieron de la Casa de Moneda argentina: el peso bimetálico de 2013 con la leyenda "1813-2013" y la moneda de 2 pesos del Bicentenario de la Independencia (julio de 2016), anunciada en 200 millones de unidades [F-0489, F-1602]. Dos piezas de plata llevan en el reverso un año anterior al de su emisión (2013 en las de Brasil y del Tango, emitidas en 2014) [F-0489]. Las "emisiones 2017 (Antártida, Iguazú, Bandera)" del índice de trabajo no aparecieron en ninguna fuente oficial ni de prensa: quedan sin identificar (ver Discrepancias y Pistas).
+Siete emisiones en seis años, todas registradas en la sección 7 del texto ordenado "Circulación monetaria" del BCRA (apartados 7.38, 7.40–7.44 y 7.47) [F-0489]. Cinco son piezas de plata proof acuñadas en España por la FNMT-Real Casa de Moneda, con tiradas mínimas: 1.000 ejemplares del Payador, 1.500 del Tango, 1.900 del Mundial de Rusia, 2.500 del de Brasil y 7.000 del peso del 80° aniversario del Banco Central, que reproduce el Medio Patacón de 1881 [F-0489]. Las otras dos son de circulación y salieron de la Casa de Moneda argentina: el peso bimetálico de 2013 con la leyenda "1813-2013" y la moneda de 2 pesos del Bicentenario de la Independencia (julio de 2016), anunciada en 200 millones de unidades, que las hojas del texto ordenado reparten en 199.985.000 y 15.000 (estas sin fecha de lanzamiento prevista) [F-0489, F-1602, F-1619]. Dos piezas de plata llevan en el reverso un año anterior al de su emisión (2013 en las de Brasil y del Tango, emitidas en 2014) [F-0489]. Las "emisiones 2017 (Antártida, Iguazú, Bandera)" del índice de trabajo quedaron identificadas: según el estudio de Ariel Dabbah (IFINRA, 2022), con datos que el BCRA le dio por un pedido de información pública, son tres monedas conmemorativas de 2 pesos de cuproníquel fechadas 2017, "Permanencia en la Antártida", "Cataratas del Iguazú" y "Monumento Nacional a la Bandera", acuñadas en la Casa de Moneda (995.000, 1.995.100 y 2.970.800 de canto estriado, más 5.000 de canto liso por tipo para blíster) y nunca emitidas [F-0566 · probable]. Ninguna fuente oficial publicada las registra.
 
 ---
 
@@ -27,8 +27,11 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Tabla de origen de las disposiciones: 7.38 "A" 5463 (Primera Moneda Patria), 7.40 "A" 5594 (Brasil 2014), 7.41 "A" 5621 (Tango), 7.42 "A" 5662 (Payador), 7.43 "A" 5762 (80° BCRA), 7.44 "A" 6010 ($2 Independencia), 7.47 "A" 6520 (Rusia 2018) [F-0489] · confirmado (lectura de un agente; los títulos salen de la lista de comunicaciones que "dieron origen").
 - Intercaladas, fuera de esta serie: 7.37 "A" 5414 (cinco $1 de plata del Bicentenario de la Revolución de Mayo, 09/04/2013, serie 41), 7.39 "A" 5490 (IX Iberoamericana, 30/10/2013), 7.45 "A" 6073 (X Iberoamericana, 30/09/2016) y 7.46 "A" 6287 (XI Iberoamericana, 24/07/2017) (serie 43) [F-0489] · confirmado.
 - Fechas de emisión: 7.38, 23/07/2013; 7.40, 11/06/2014; 7.41, 25/08/2014; 7.42, 10/11/2014; 7.43, 10/06/2015; 7.44, 07/07/2016; 7.47, 08/06/2018 [F-0489] · confirmado. Coinciden las fichas del BCRA para Brasil [F-1599], Tango [F-1600], Payador [F-1601], 80° [F-0168] y la noticia del Bicentenario [F-1603].
-- $2 del Bicentenario de la Independencia: Comunicado de prensa "P" 50771 del 07/07/2016 [F-1602] · confirmado. El texto de la "A" 6010 no se leyó.
-- Ninguna de las comunicaciones "A" 5463, 5594, 5621, 5662, 5762, 6010 y 6520 apareció en los resultados de búsqueda de esta sesión: no se conocen sus firmantes, precios ni textos · constancia.
+- $2 del Bicentenario de la Independencia: Comunicado de prensa "P" 50771 del 07/07/2016 [F-1602] · confirmado. Com. "A" 6010 (CIRMO 3-68), 07/07/2016, vigencia 08/07/2016, publicada en el Boletín Oficial el 04/08/2016, firmada por René Luis Gracia (Gerente Principal de Tesoro) y Julio César Pando (Subgerente General de Medios de Pago): el 7.44 dice que el Banco "emite la moneda conmemorativa de circulación de $ 2" y trae la nota "(*) No está prevista la fecha de lanzamiento"; el punto 9.6 es el afiche de la moneda [F-1620] · confirmado (lectura por resumen de dos agentes).
+- Com. "A" 6073 (CIRMO 3-70), 30/09/2016, vigencia 01/10/2016, BO 10/11/2016, mismos firmantes: hojas de la sección 7 con la tabla de la $2 bimetálica del 7.44 (199.985.000 y 15.000 (*)) [F-1619] · confirmado (leída por la sesión principal y un agente; la extracción ubica la tabla debajo del encabezado del 7.45, pero es la de la $2 del Bicentenario por contenido).
+- Com. "A" 5722 (CIRMO 3-59), 02/03/2015, BO 08/05/2015: su índice de la sección 7 ya llega al 7.42 (Payador) y da para la $2 de circulación un canto alternado de cuatro secciones lisas y cuatro ranuradas [F-0940] · confirmado (lectura de un agente).
+- De las comunicaciones de origen solo se leyó la "A" 6010 (en su publicación del Boletín Oficial) [F-1620]; la "A" 5463, 5594, 5621, 5662, 5762 y 6520 no aparecieron en las búsquedas de las dos investigaciones: no se conocen sus firmantes, precios ni textos · constancia.
+- $2 de 2017 (Antártida, Iguazú, Bandera): ninguna comunicación, resolución, anuncio, informe al Congreso ni nota de prensa de época las registra en lo buscado (BCRA, Boletín Oficial, prensa 2016–2018); la única fuente es el estudio de Dabbah, que cita el pedido de información pública al BCRA Nº 3720 [F-0566] · constancia.
 - Proyecto de ley 8518-D-2012 (Orden del Día 2323): media sanción de Diputados, remitida al Senado, que ordenaba al BCRA emitir una moneda de curso legal de $2 con el perfil de Raúl Alfonsín y la leyenda "1983-2013, 30 años de la recuperación de la democracia" [F-1589] · confirmado (la copia leída tiene la fecha en blanco y sin firmas). El texto ordenado no registra ninguna moneda de ese tipo; la de la democracia que figura es la $1 de plata de los 40 años (7.51, 07/12/2023) [F-0489] · probable que no se acuñó (no se encontró el trámite en el Senado).
 
 ## Contexto histórico y económico
@@ -38,6 +41,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Fabulosos 15: el BCRA lo presenta como una serie internacional de monedas de plata que difunde aspectos culturales de cada país participante; las fichas nombran a España, Canadá, México, Austria, Reino Unido, Francia, China y Sudáfrica [F-1600, F-1601] · confirmado (lo que dice el BCRA). No se encontró quién organizaba el programa ni la lista completa de los quince participantes · constancia.
 - La Royal Canadian Mint vendió en 2014 "The Fabulous 15 Collection", una suscripción de 15 monedas de plata famosas del mundo (10.000 colecciones), que no nombra a la Argentina [F-1611] · confirmado para el producto canadiense; a confirmar si tiene relación con el programa argentino (puede ser un homónimo).
 - 80° aniversario del BCRA (1935–2015): el informe institucional "Gestión Vanoli" del BCRA menciona las Jornadas del 80° aniversario (p. 30), no la moneda [F-1616] · constancia.
+- 2017: el BCRA licitó la compra de 7.500 sobres "para la presentación de monedas conmemorativas" (Licitación Abreviada 22/17, apertura 24/08/2017), sin nombrar qué monedas [F-1624] · confirmado (ver Supuestos).
 - 2016, año del Bicentenario de la Declaración de la Independencia: la $2 homenajea el 9 de julio de 1816 [F-1603] · confirmado. Iba a convivir con los billetes y monedas de $2 existentes [F-1602, F-1607, F-1608] · confirmado.
 
 ## Diseño y grabadores
@@ -48,6 +52,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **$1 plata 80° BCRA (7.43):** anverso con el Escudo Nacional entre catorce banderas y dos cañones, "BANCO CENTRAL DE LA REPÚBLICA ARGENTINA" y "80° ANIVERSARIO 1935 - 2015"; reverso con la Libertad de Oudiné, "UN PESO" y 2015; réplica del Medio Patacón [F-0489, F-0168] · confirmado.
 - **$2 Bicentenario de la Independencia (7.44):** anverso con el gorro frigio en una pica y manos entrelazadas, "1816 *INDEPENDENCIA* 2016" y "REPÚBLICA ARGENTINA" en el anillo; reverso con "PESOS" en vertical, el sol estilizado de la charretera del uniforme de San Martín, "EN UNIÓN Y LIBERTAD" y 2016 [F-0489, F-1602, F-1607] · confirmado. El 7.44 menciona además una gráfila (línea de puntos) de 8 puntos junto a uno de los motivos [F-0489] · probable (la cara no quedó clara en la lectura por resumen). Diseñada por el BCRA [F-1602, F-1603] · confirmado.
 - **$5 Rusia 2018 (7.47):** anverso con un jugador con la pelota y "COPA MUNDIAL DE LA FIFA RUSIA 2018™"; reverso con parte de un campo de juego, "REPÚBLICA ARGENTINA" entre dos estrellas por los títulos de 1978 y 1986, "5 PESOS" y 2018 en el exergo; sin Escudo en la descripción [F-0489, F-1605] · confirmado.
+- **$2 2017 no emitidas:** tres tipos, "Permanencia en la Antártida", "Cataratas del Iguazú" y "Monumento Nacional a la Bandera" [F-0566] · probable. No se encontró descripción de anverso y reverso ni diseñador; el estudio trae una foto del autor ("Imagen 5: Monedas no emitidas de todos los tipos") [F-0566] · constancia.
 - Ningún apartado del texto ordenado nombra diseñador para estas piezas [F-0489] · constancia.
 
 ## Ficha técnica
@@ -58,11 +63,12 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | $5 El Tango | plata 925 | 13,5 g | 33 mm | ranurado | proof | FNMT-RCM | F-0489, F-1600 | confirmado |
 | $5 El Payador | plata 925 | 13,5 g | 33 mm | ranurado | proof | FNMT-RCM | F-0489, F-1601 | confirmado |
 | $1 80° BCRA | plata 900 | 25 g | 37 mm | estriado | proof | FNMT-RCM | F-0489, F-0168 | confirmado |
-| $2 Independencia | bimetálica: anillo dorado Cu 92 / Al 6 / Ni 2; núcleo plateado Cu 75 / Ni 25 | 7,2 g | 24,5 mm (núcleo 17 mm) | no descripto | circulación | S.E. Casa de Moneda | F-1602, F-1603, F-0489 | confirmado |
+| $2 Independencia | bimetálica: anillo dorado Cu 92 / Al 6 / Ni 2; núcleo plateado Cu 75 / Ni 25 | 7,2 g (7,20) | 24,5 mm (núcleo 17 mm) | liso y ranurado alternado (ver Acuñación) | circulación | S.E. Casa de Moneda | F-1602, F-1603, F-0489, F-1619 | confirmado (canto: lectura de un agente de la "A" 6073) |
 | $5 Rusia 2018 | plata 925 | 27 g | 40 mm | estriado | proof | FNMT-RCM | F-0489 | confirmado |
+| $2 2017 no emitidas (Antártida, Iguazú, Bandera) | cuproníquel Cu75 / Ni25 | 10,4 g | 30 mm | estriado; 5.000 por tipo de canto liso | circulación (no emitidas) | "SEDCD M" (S.E. Casa de Moneda) | F-0566 | probable (estudio que cita datos del BCRA; la sigla de ceca está partida en el original) |
 
 - La $2 de 2016 tiene la misma composición, peso y medidas que la $2 bimetálica de la línea 2010–2016 y que la de Malvinas 2012 (series 34 y 41) [F-1602, F-1267, F-1566] · confirmado.
-- Canto de la $2 2016: el catálogo Numista da "segmented reeding" en las especificaciones y "8 points" en la descripción [F-1618] · a confirmar (solo pista; el "8 points" podría ser la gráfila de 8 puntos del diseño mal entendida como canto).
+- Canto de la $2 2016: la tabla de la "A" 6073 da "Ranurado/Liso (alternado)" y "Liso" [F-1619] · confirmado (el reparto por fila, a confirmar); coincide con el canto alternado de la $2 corriente [F-0940]. El catálogo Numista da "segmented reeding" en las especificaciones y "8 points" en la descripción [F-1618] · a confirmar (solo pista; el "8 points" podría ser la gráfila de 8 puntos del diseño mal entendida como canto).
 - Eje: ninguna fuente oficial lo da. Numista da alineación medalla para la $2 2016 [F-1618] · a confirmar (solo pista).
 
 ## Acuñación y tiradas
@@ -73,19 +79,29 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 | $5 El Tango | 1.500 | estuche, cápsula y certificado | F-0489, F-1600 | confirmado | reverso fechado 2013; la prensa repite 1.500 [F-1609] |
 | $5 El Payador | 1.000 | estuche, cápsula y certificado | F-0489, F-1601 | confirmado | la menor tirada de la serie |
 | $1 plata 80° BCRA | 7.000 | cápsula de acrílico, bolsita de pana y certificado | F-0489 | confirmado (una sola fuente oficial, leída por la sesión principal) | la ficha web no da la tirada [F-0168] |
-| $2 Independencia | 200.000.000 anunciadas | circulación | F-1602, F-1603, F-1607, F-1608 | confirmado como cifra anunciada | el texto ordenado no da cantidad; la acuñación real no se conoce; Numista repite 200.000.000 [F-1618] (pista) |
+| $2 Independencia | 199.985.000 + 15.000 (*) = 200.000.000 | "Para canje" y "Estuche" | F-1619, F-0489, F-1602 | confirmado (cantidades de la hoja; el reparto de presentación y canto por fila, probable) | el comunicado anunció 200 millones [F-1602, F-1603, F-1607, F-1608]; la tabla está en las hojas de la "A" 6073 [F-1619] y en la página 30 del texto ordenado vigente [F-0489]; "(*) No está prevista la fecha de lanzamiento"; Numista repite 200.000.000 [F-1618] (pista) |
 | $5 Rusia 2018 | 1.900 | estuche, cápsula y certificado | F-0489 | confirmado | la noticia del BCRA y la prensa no dan tirada [F-1604, F-1605] |
+| $2 2017 "Permanencia en la Antártida" (no emitida) | 995.000 estriadas + 5.000 lisas | canto liso para blíster | F-0566 | probable | Janson (CJ 7.15): 995.000, sin las lisas |
+| $2 2017 "Cataratas del Iguazú" (no emitida) | 1.995.100 estriadas + 5.000 lisas | ídem | F-0566 | probable | Janson (CJ 7.16): 995.000 |
+| $2 2017 "Monumento Nacional a la Bandera" (no emitida) | 2.970.800 estriadas + 5.000 lisas | ídem | F-0566 | probable | Janson (CJ 7.17): 995.000 |
 
 - Suma propia de las cinco piezas de plata: 13.900 ejemplares · dato calculado.
+- Suma propia de las tres $2 de 2017: 5.960.900 estriadas y 15.000 lisas · dato calculado.
+- $2 2016, lectura del texto ordenado vigente (página 30, "A" 7572): la tabla de $2 bimetálica, calidad "Circulación", con "199.985.000" y "15.000 (*)", cantos "Ranurado/Liso (alternado)" y "Liso" y presentaciones "Para canje" y "Estuche", sale desordenada en la extracción [F-0489] · confirmado (leído por la sesión principal). La investigación 1 había leído que el 7.44 no daba cantidad: corregido.
 
 ## Circulación, retiro, desmonetización y fundiciones
 - $2 2016: distribución a los bancos "a partir del lunes 11" de julio de 2016 para su puesta en circulación [F-1607] · probable (prensa); el comunicado dice "a partir del próximo lunes" [F-1602] · confirmado.
-- La de Rusia se vendía al público en el stand numismático del hall del BCRA (Reconquista 250, planta baja), de lunes a viernes de 10 a 15 [F-1604, F-1605, F-1606] · confirmado. De las demás piezas de plata no se encontró dónde ni cómo se vendieron, y de ninguna el precio de venta · constancia.
+- $2 2016: las 15.000 de la tabla llevan la nota "(*) No está prevista la fecha de lanzamiento" [F-1619, F-1620] · confirmado; no se encontró si llegaron a venderse · constancia.
+- La de Brasil salió a la venta el jueves 12/06/2014 en el Stand Numismático del hall de Reconquista 250, en estuche, a $290 [F-1621] · probable (una nota de blog).
+- La de Rusia se vendía al público en el stand numismático del hall del BCRA (Reconquista 250, planta baja), de lunes a viernes de 10 a 15 [F-1604, F-1605, F-1606] · confirmado. Del Tango, el Payador y el 80° no se encontró dónde ni cómo se vendieron ni su precio; de Rusia tampoco el precio · constancia. La página actual del stand no da precios de piezas de 2013–2018 [F-1623] · constancia.
 - En la página de emisiones conmemorativas del BCRA todas las piezas de la serie figuran como "No disponible" [F-0711] · confirmado (copia del 30/12/2026).
 - No se encontraron datos de retiro, desmonetización ni destrucción de la $2 2016 ni del $1 "1813-2013" · constancia.
+- $2 2017: nunca se pusieron en circulación; según Dabbah, lo destruido de ellas en 2022 (junto con las 25 y 50 c de 2013, en la provincia de Buenos Aires) fue "muy inferior a lo acuñado" [F-0566] · probable; el autor infiere que el Banco conserva casi la totalidad · opinión del autor.
 
 ## Rareza real y supervivencia
 - Tiradas de la plata entre 1.000 y 7.000 [F-0489]. No se encontraron ventas realizadas ni censos PCGS de estas piezas; el censo NGC no mostró filas legibles (la tabla de 5 pesos de plata no carga) · constancia.
+- Censo NGC, página "Peso" (copia sin fecha): 2013 MS 1 y 2016 MS 25, sin poder atribuirlas a las piezas de la serie (pueden ser pesos comunes) [F-0179] · a confirmar.
+- $2 2017: no se encontró ningún ejemplar en manos de coleccionistas ni en el mercado; el estudio no menciona ninguno [F-0566] · constancia.
 - El Payador (1.000) es la menor tirada de la serie y se pide en PF70 a más del doble que un Tango PF68 en comercios en línea (grados distintos, no comparables) [F-1613, F-1614] · dato de mercado, no de rareza.
 
 ## Por año
@@ -93,16 +109,20 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - 23/07/2013: $1 de circulación con "1813-2013" (7.38) [F-0489]; el Informe al Congreso del BCRA de 2013 (VI.2, p. 72) registra la misma fecha [F-1004] · confirmado.
 - Piezas de plata acuñadas con el año 2013 en el reverso pero emitidas en 2014: Brasil y Tango [F-0489] · confirmado.
 ### 2014
-- 11/06/2014 Brasil; 25/08/2014 Tango; 10/11/2014 Payador [F-0489] · confirmado.
+- 11/06/2014 Brasil; 25/08/2014 Tango; 10/11/2014 Payador [F-0489] · confirmado. Billiken repite el 10/11/2014 y las mil piezas del Payador [F-1627].
+- Brasil: presentada en el Museo Histórico y Numismático del BCRA al inaugurar la muestra "Campeonatos mundiales de fútbol en la numismática"; venta desde el jueves 12/06/2014 a $290 [F-1621] · probable.
 ### 2015
 - 10/06/2015: $1 plata del 80° aniversario, 7.000 piezas [F-0489] · confirmado.
 ### 2016
-- 07/07/2016: $2 del Bicentenario de la Independencia; comunicado "P" 50771 del mismo día [F-0489, F-1602] · confirmado.
+- 07/07/2016: $2 del Bicentenario de la Independencia; comunicado "P" 50771 del mismo día [F-0489, F-1602] · confirmado. 04/08/2016: la "A" 6010 se publica en el Boletín Oficial [F-1620]. 30/09/2016: la "A" 6073 rehace las hojas con la tabla de 199.985.000 + 15.000 (BO 10/11/2016) [F-1619] · confirmado.
 ### 2017
-- El texto ordenado no registra conmemorativas de 2017 fuera de la XI Iberoamericana (24/07/2017, $25 plata, serie 43) [F-0489] · confirmado. Las "emisiones 2017 (Antártida, Iguazú, Bandera)" no se identificaron (ver Discrepancias).
-- El estudio de IFINRA "Monedas Argentinas no emitidas 2013-2017" trata, además de los 25 y 50 centavos de 2013, piezas de 2 pesos de 2017 [F-0566] · probable (nota de una lectura anterior; no se releyó para esta serie).
+- El texto ordenado no registra conmemorativas de 2017 fuera de la XI Iberoamericana (24/07/2017, $25 plata, serie 43) [F-0489] · confirmado.
+- Tres monedas conmemorativas de $2 fechadas 2017 acuñadas en la Casa de Moneda y no emitidas: "Permanencia en la Antártida", "Cataratas del Iguazú" y "Monumento Nacional a la Bandera", cuproníquel, 30 mm, 10,4 g; 995.000, 1.995.100 y 2.970.800 de canto estriado y 5.000 de canto liso por tipo "para ser utilizadas en la presentación de tipo Blister", según datos del BCRA (pedido de información pública Nº 3720) publicados por Ariel Dabbah en IFINRA en 2022 [F-0566] · probable (una fuente de investigación que cita al BCRA; leída por tres agentes y la sesión principal, por resumen). Son las "emisiones 2017 (Antártida, Iguazú, Bandera)" del índice.
+- El estudio no da el motivo de la no emisión ni fechas de acuñación; deja a las autoridades del Banco decidir si se emiten, se venden en estuche o se destruyen, y cree lo más probable que terminen trituradas [F-0566] · probable (opinión del autor).
+- 24/08/2017: apertura de ofertas de la licitación de 7.500 sobres para presentación de monedas conmemorativas [F-1624] · confirmado.
 - Medallas de 2017, no monedas: "Bicentenario del Cruce de los Andes 1817-2017" (FENyMA, bronce, 55 mm, 120 piezas) y una del centenario de la muerte de Rosario Grande (Academia Argentina de Numismática y Medallística, 50 piezas), según la Gacetilla del CNBA de julio de 2017 [F-0022] · probable (lectura por resumen de un agente).
 ### 2018
+- Diario de Cuyo, en su edición del 08/06/2018, dice que el BCRA la presentó "ayer" [F-1622] · a confirmar (ver Discrepancias).
 - 08/06/2018: $5 plata Rusia, presentada ese día en la muestra "Fútbol, una pasión de multitudes" del Museo Histórico y Numismático Héctor C. Janson [F-0489, F-1604, F-1605] · confirmado.
 ### 2019
 - Ninguna conmemorativa en el texto ordenado ni en la página de emisiones del BCRA [F-0489, F-0711] · constancia.
@@ -112,6 +132,7 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 |---|---|---|---|
 | — | No se encontraron variantes ni errores de ninguna pieza de la serie (búsquedas en español, inglés y portugués en foros, Numista, Foronum, Reddit y prensa) | — | constancia |
 
+- Investigación 2: tampoco aparecieron errores, variantes ni falsas en YouTube, Taringa, X, Reddit, MercadoLibre ni en la ficha de Foronum de la $2 2016, que la califica "Very common" [F-1618] · constancia.
 - Notas de prensa sobre una "$2 con error que se vende a $5.000.000" se refieren a la $2 de 2011 (sol con falla de relieve), no a la de 2016; la cifra es un precio pedido en un aviso [F-1282] · constancia para no confundirlas.
 
 ## Falsificaciones conocidas
@@ -121,33 +142,45 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - Gerencia de Planeamiento Estratégico de Tesoro, Subgerencia de Emisiones Numismáticas del BCRA: diseño de Brasil, Tango y Payador [F-1599, F-1600, F-1601] · confirmado.
 - Eugène André Oudiné: autor de la Libertad que reproduce el $1 del 80° [F-0168] · confirmado (su biografía está en las series 03 y 04).
 - Raúl Alfonsín: su perfil iba en la $2 del proyecto 8518-D-2012 [F-1589] · confirmado el proyecto; probablemente no acuñada [F-0489].
+- René Luis Gracia (Gerente Principal de Tesoro) y Julio César Pando (Subgerente General de Medios de Pago) firman la "A" 6010 y la "A" 6073 (2016) [F-1619, F-1620] · confirmado. Marta Elisabet Azzaretti y Pando firman la "A" 5722 (2015) [F-0940] · confirmado.
+- Ariel Dabbah, investigador de IFINRA: publicó en 2022 los datos de las $2 de 2017 no emitidas obtenidos del BCRA [F-0566] · confirmado.
+- Juan Nava y Gabino Ezeiza, payadores de la payada de Paysandú de 1884, evocados por El Cronista a propósito del $5 del Payador [F-1628] · probable (la moneda no los nombra).
 - Los presidentes del BCRA de cada emisión no aparecen en lo leído · constancia.
 
 ## Fabricación
 - Cinco piezas de plata en la FNMT-Real Casa de Moneda de España; la $2 2016 y el $1 "1813-2013" en la Casa de Moneda argentina (el 7.38 no indica ceca; la $2 por el comunicado y el texto ordenado) [F-0489, F-1602] · confirmado. El $1 "1813-2013", por ser de la línea vigente, se supone de Casa de Moneda: ver Supuestos.
+- Las tres $2 de 2017 se acuñaron en la Casa de Moneda argentina (sigla "SEDCD M") en cospeles de cuproníquel de 30 mm y 10,4 g [F-0566] · probable. No se conocen fechas de acuñación ni cuños.
 - Brasil y Tango se acuñaron con el año 2013 y se emitieron en 2014 [F-0489] · confirmado; billetesargentinos.com.ar dice que el Tango se acuñó en 2013 y se emitió en 2014 [F-1610], y Billiken, que está fechado 2013 y se oficializó el 25/08/2014 [F-1609] · probable.
 
 ## La voz de la época (prensa, debates, testimonios)
 - Julio de 2016: la prensa reprodujo el comunicado del BCRA casi sin cambios (200 millones, convivencia con billetes y monedas de $2, distribución desde el lunes 11); no recogió reacciones del público ni frases de funcionarios [F-1607, F-1608] · confirmado lo que dicen.
 - Junio de 2018: iProfesional y La Voz de San Justo (con la agencia NA) describieron la moneda del Mundial y el lugar de venta, sin precio ni tirada [F-1605, F-1606] · confirmado lo que dicen.
-- Billiken dedicó notas de divulgación a las monedas de plata del tango y de los payadores [F-1609] · confirmado (leída solo la del tango).
+- Billiken dedicó notas de divulgación a las monedas de plata del tango y de los payadores [F-1609, F-1627] · confirmado (leídas las dos).
+- Junio de 2014: EconoBlog contó la presentación de la moneda de Brasil en el museo del Banco y su precio [F-1621] · probable.
+- Octubre de 2023: El Cronista presentó el $5 del Payador como "extraña moneda" pensada para coleccionistas de América Latina y recordó la payada de Nava y Ezeiza de 1884 [F-1628] · confirmado lo que dice (el título no se corresponde con el contenido leído).
+- De las $2 de 2017 no se encontró ninguna mención de prensa ni de coleccionistas fuera del estudio de Dabbah · constancia.
 - No se encontraron testimonios de cómo recibió el público la $2 de 2016 ni el $1 "1813-2013" (foros, Reddit, redes) · constancia.
 
 ## Vida posterior (existencias guardadas, ventas oficiales, tesoros, colecciones célebres)
 - Todas figuran como "No disponible" en la página del BCRA [F-0711] · confirmado (no prueba agotamiento); no se sabe si se agotaron ni cuándo · constancia.
+- $2 2017: en 2022 el Banco tenía guardada casi la totalidad de las tres monedas, según la inferencia de Dabbah a partir de las cantidades destruidas [F-0566] · probable (inferencia del autor; el cuadro de destrucción no se pudo leer).
 
 ## Historias y curiosidades
 - El $1 del 80° aniversario reproduce el Medio Patacón de plata de 1881 ochenta años después de creado el Banco y 134 después de la moneda original [F-0168, F-0489] · confirmado (los años son cálculo propio).
 - La ficha web del Mundial de Brasil tendría una imagen con el texto alternativo "40 años de Democracia" y un archivo llamado "rusia" (error de carga de la página) [F-1599] · a confirmar (lo informó el lector automático).
 - El programa "Fabulosos 15" nombra solo nueve países con la Argentina en las fuentes leídas [F-1600, F-1609, F-1610] · confirmado lo que dicen; billetesargentinos.com.ar presenta a la Argentina como "anfitriona" [F-1610] · a confirmar.
 - Existen piezas de fantasía "ANTARTIDA ARGENTINA" fechadas 2015 con el rótulo "PRUEBA SIN CURSO LEGAL" (10, 100, 500 y 1000 pesos; la de 500 bimetálica, 13,8 g, 35 mm), catalogadas como exonumia [F-1612] · probable (catálogo, solo pista de existencia; no son de curso legal).
-- La moneda de plata de las Cataratas del Iguazú del BCRA es de diciembre de 2026 (Serie Iberoamericana), no de 2017 [F-1617] · probable (solo títulos de prensa; va en la serie 43).
+- La moneda de plata de las Cataratas del Iguazú del BCRA es de diciembre de 2026 ($25, XIV Serie Iberoamericana, 2.500 piezas, $200.000 en el stand), no la $2 de 2017 [F-1623, F-1617] · confirmado (va en la serie 43 o 44). El tema Iguazú volvió así a una moneda argentina nueve años después de la $2 no emitida (cuenta propia).
+- Existen monedas de 2013 de Andorra y de Canadá (Maple Leaf) con una marca "F15", descriptas por un comercio como parte de una colección anual de monedas de plata de 15 países [F-1625] · a confirmar (solo comercio); la Royal Canadian Mint vendió en 2014 un set "The Fabulous 15 of 2014" de monedas de inversión de varios países [F-1626] · confirmado como producto. No se sabe si es el mismo programa que las piezas argentinas con "F15".
+- El $1 "1813-2013" aparece en subastas electrónicas de CGB (París), en MS, con cierre el 08/06/2026 [F-1629] · probable (presencia).
 
 ## Observaciones de mercado
 - Tango, NGC PF68 UC ("Top Pop" según el vendedor), pedido USD 199 u oferta, eBay.de, publicación activa actualizada el 17/12/2025; el vendedor la da como KM#179 [F-1613] · confirmado como oferta, no venta.
 - Payador, NGC PF70 UC ("Top Pop"), pedido USD 421,86 más envío, Dilmarks en MA-Shops, sin fecha [F-1614] · confirmado como oferta.
 - Presencia en eBay.de de la $5 Rusia 2018 en NGC PF69 UC y de la $5 Brasil (titulada "2013") sin precio visto; la $2 2016 se ofrece suelta en CGB (Francia) [F-1615] · probable (solo títulos).
-- No se encontraron ventas realizadas de ninguna pieza en Heritage, Stack's Bowers, Spink, Tauler & Fau, Ibercoin, Jesús Vico ni eBay; tampoco ofertas del $1 del 80° ni de la $2 2016 en estuche · constancia.
+- Otra publicación de eBay.de, 205048260714, de un Payador NGC PF70 UC "Top Pop", vista solo por el título [F-1615] · a confirmar.
+- $1 2013 "1813-2013" en subasta electrónica de CGB, MS, cierre 08/06/2026, sin resultado visible [F-1629] · probable.
+- No se encontraron ventas realizadas de ninguna pieza en Heritage, Stack's Bowers, Spink, Tauler & Fau, Ibercoin, Jesús Vico ni eBay; tampoco ofertas del $1 del 80° ni de la $2 2016 en estuche · constancia. Investigación 2: tampoco en Numisbids, casas argentinas (Roldán, Numismática Buenos Aires), MercadoLibre ni en el censo NGC de 5 pesos de plata (sin datos) · constancia.
 
 ## Graduación: puntos de desgaste y problemas típicos
 - Ninguna fuente describe desgaste ni problemas típicos (manchas, toning, rayas de la plata proof, oxidación del núcleo) · constancia.
@@ -156,25 +189,31 @@ Cada dato con su fuente `[F-####]` y su confianza: `confirmado` · `probable` ·
 - **Canto del $5 Brasil 2014 (resuelta en esta sesión):** una primera lectura por resumen del texto ordenado dio "estriado"; el agente de nivel 1 y el auditor, que leyó dos veces el 7.40, dan "ranurado", igual que la ficha [F-0489, F-1599]. Queda "ranurado".
 - **Canto del Tango y del Payador:** el texto ordenado y la ficha dan "ranurado" [F-0489, F-1600]; billetesargentinos.com.ar da "estriado" [F-1610]. Prevalece la fuente oficial; abierta solo como diferencia de palabra.
 - **Año de las piezas y año de emisión:** Brasil y Tango llevan 2013 y se emitieron en 2014 [F-0489]; catálogos y comercios las titulan "2013 5 pesos" (pista). No es contradicción, pero hay que fijar cómo se catalogan.
-- **Tirada de la $2 2016:** 200 millones anunciados [F-1602]; no hay cifra de acuñación en el texto ordenado [F-0489]. Numista da 200.000.000 (pista). Abierta.
-- **Fabulosos 15:** el nombre sugiere quince participantes; las fuentes leídas nombran nueve países [F-1600, F-1609, F-1610]. Tampoco se sabe si tiene relación con la colección homónima de la Royal Canadian Mint [F-1611]. Abierta.
-- **"Emisiones 2017 (Antártida, Iguazú, Bandera)" del índice:** no figuran en la página de emisiones del BCRA [F-0711] ni en el texto ordenado [F-0489]; no aparecieron en prensa, catálogos, foros ni mercado. Lo único cercano: fantasías "Antártida Argentina" de 2015 sin curso legal [F-1612], la Iberoamericana de Iguazú de 2026 [F-1617 · probable] y la XI Iberoamericana de 2017 (Serranías del Hornocal, serie 43) [F-0489, F-0022]. Abierta: ver Supuestos y Pistas.
+- **Tirada de la $2 2016 (casi resuelta en la investigación 2):** 200 millones anunciados [F-1602]; las hojas de la "A" 6073 y del texto ordenado vigente dan 199.985.000 + 15.000 (*), que suman exactamente esa cifra [F-1619, F-0489]. La investigación 1 había leído que el texto no daba cantidad (la tabla sale desordenada en la extracción). Queda abierto el reparto de canto y presentación por fila y si las 15.000 se lanzaron.
+- **Fabulosos 15:** el nombre sugiere quince participantes; las fuentes leídas nombran nueve países [F-1600, F-1609, F-1610, F-1627]. Hay monedas de Andorra y de Canadá de 2013 con marca "F15" [F-1625] y sets "Fabulous 15" de la Royal Canadian Mint de monedas de inversión de varios países [F-1611, F-1626]: no se sabe si es el mismo programa. Organizador desconocido. Abierta.
+- **"Emisiones 2017 (Antártida, Iguazú, Bandera)" del índice (resuelta en la investigación 2):** son las tres $2 de cuproníquel de 2017 acuñadas y no emitidas del estudio de Dabbah [F-0566]. Por eso no figuran en la página de emisiones del BCRA [F-0711] ni en el texto ordenado [F-0489]. No deben confundirse con las fantasías "Antártida Argentina" de 2015 [F-1612] ni con la $25 de plata de Iguazú de 2026 [F-1623].
+- **Tiradas de las $2 de 2017:** el BCRA (vía Dabbah) da 995.000, 1.995.100 y 2.970.800 de canto estriado y 5.000 lisas por tipo; el catálogo de Janson, 995.000 de cada una y ninguna lisa [F-0566]. Prevalece el dato atribuido al BCRA; el autor dice que la cantidad acuñada "fue sustancialmente más alta en algunos tipos". Abierta hasta ver la respuesta oficial al pedido 3720.
+- **Fecha de presentación de Brasil:** el texto ordenado da la emisión el 11/06/2014 [F-0489]; EconoBlog, en una nota del 13/06, dice que se presentó "el día de ayer" (12/06) y que se vendía desde el jueves 12 [F-1621]. Puede ser la diferencia entre fecha de emisión y de presentación o venta. Abierta (menor).
+- **Fecha de presentación de Rusia:** el texto ordenado y la noticia del BCRA dan el 08/06/2018 [F-0489, F-1604]; Diario de Cuyo, en su edición del 08/06, dice que se presentó "ayer" [F-1622]. Abierta (menor; puede ser una nota escrita la víspera de su publicación).
 
 ## Pistas para la próxima sesión
-- **2017:** releer el estudio de Ariel Dabbah (IFINRA, "Monedas Argentinas no emitidas 2013-2017") [F-0566] y su entrada web (https://ifinra.org/2022/05/26/monedas-argentinas-no-emitidas-2013-2017/) buscando las $2 de 2017 y sus motivos; si son Antártida, Iguazú y Bandera, la línea del índice se explica. Buscar también "2 pesos 2017 no emitida" y el Museo Janson, "Ensayos" (PDF de senip.cultura.gob.ar, #421).
-- Comunicaciones "A" 5463, 5594, 5621, 5662, 5762, 6010 y 6520: firmantes, precios, cantidad y canto de la $2 2016 (probar site:bcra.gob.ar con el número y argentina.gob.ar/normativa). La "A" 6073 aparece en studylib.
+- **$2 2017 (investigación 2: identificadas):** falta la fuente oficial. Buscar la respuesta al pedido de acceso a la información pública Nº 3720 (portal de acceso del BCRA), el Cuadro 2 del estudio de Dabbah como imagen (#305), diseños (anverso y reverso), fechas de acuñación, la nota de Diario Jornada "En 2017 habrá nuevas monedas" (#425), memorias de Casa de Moneda 2017, informes al Congreso 2017–2018, el Museo Janson "Ensayos" (#421) y fotos en foros. También si la licitación de 7.500 sobres de 2017 [F-1624] tuvo adjudicación y para qué moneda.
+- Comunicaciones "A" 5463, 5594, 5621, 5662, 5762 y 6520: firmantes, precios (probar site:boletinoficial.gob.ar con "CIRMO 3-" y el número de circular). Documento del BO sin identificar #424. La "A" 6073 está también en studylib (7622058).
+- $2 2016: reparto por fila de canto y presentación de la tabla (199.985.000 / 15.000): abrir la hoja 7.44 de la "A" 6073 como imagen o el PDF a6073.pdf del BCRA; averiguar si las 15.000 en estuche llegaron a venderse.
 - Versiones archivadas del texto ordenado de 2014–2018 (v-cirmo3_16-09-29 [F-0980], v-cirmo3_17-11-29 [F-0955], v-cirmo3_18-03-05 [F-0954]) para ver si la $2 2016 tuvo cantidad o si cambiaron las hojas.
-- Precios de venta: Diario de Cuyo 327677 (Rusia), econoblog 23752 (Brasil), Diario Jornada 99042 (Brasil, falló), El Cronista "joya preciada", monedasuruguay tel066 (posible 80°), pliego "Provision-monedas-plata.pdf" del BCRA.
+- Precios de venta: Brasil resuelto ($290, [F-1621]); faltan Tango, Payador, 80° y Rusia (Diario de Cuyo 327677 no los da; probar iProfesional 269687 con offset, El Cronista "joya preciada", tel066 #428). El pliego "Provision-monedas-plata.pdf" es de 2019 (Árboles y Flores) y no sirve para esta serie (lectura de un agente).
 - Ficha de la Primera Moneda Patria 2013 (https://www.bcra.gob.ar/bicentenario-de-la-primera-moneda-patria-2/) y la de Rusia 2018 en la web del BCRA; noticia del BCRA de Brasil 2014.
 - Informes al Congreso del BCRA 2013 y 2014 (inf2013.pdf, inf2014.pdf): la leyenda "1813-2013" figura en el Informe 2013, p. 72 [F-1004], sin cantidad en lo leído; buscar tiradas del $1 de 2013 con leyenda y el Informe 2014 para Brasil, Tango y Payador.
-- Fabulosos 15: organizador y participantes (Coin Update, World Coin News, FNMT, casas de moneda de los países nombrados); por qué tango y payada (Patrimonio Cultural Inmaterial de la UNESCO en el caso del tango: sin fuente todavía).
+- Fabulosos 15: organizador y participantes; seguir el rastro de la marca "F15" (Andorra y Maple Leaf 2013 [F-1625]; pack mint.ca 2013, #427); por qué tango y payada (Patrimonio Cultural Inmaterial de la UNESCO en el caso del tango: sin fuente todavía).
 - Presidentes del BCRA y presentaciones públicas de cada moneda (no salieron en lo leído).
 - Mercado: casas argentinas (Roldán, Numismática Buenos Aires, Jaime Peña, CNBA), Catawiki, Künker, Áureo; Greysheet ("2013 5 pesos" Brasil y Tango, gsid 236288–236289, solo pista); censo NGC S5P (#420).
 - Comunidad: recepción de la $2 2016, errores de bimetálica (tipología de Dabbah, [F-1294]), falsas.
 
 ## Supuestos
 - El $1 "1813-2013" se habría acuñado en la Casa de Moneda argentina como el resto del $1 bimetálico de esos años. Se apoya en: el 7.38 dice que es "la moneda de $1 de la línea vigente" [F-0489]. · supuesto
-- Las "emisiones 2017 (Antártida, Iguazú, Bandera)" del índice podrían ser monedas de 2 pesos de 2017 proyectadas y no emitidas. Se apoya en: el estudio de IFINRA sobre monedas no emitidas 2013–2017 trata piezas de 2 pesos de 2017 [F-0566], y ninguna fuente oficial registra conmemorativas de 2017 [F-0489, F-0711]. Para confirmarlo hay que leer ese estudio. · supuesto
+- (Resuelto en la investigación 2.) El supuesto de la investigación 1, que las "emisiones 2017" del índice fueran $2 de 2017 proyectadas y no emitidas, se confirmó en lo esencial con una precisión: no solo se proyectaron, se acuñaron [F-0566].
+- En la $2 2016, las 199.985.000 serían las piezas "para canje" de canto alternado y las 15.000 las de estuche de canto liso, como en la $2 de Malvinas 2012 (4.985.000 para canje y 15.000 lisas en estuche, serie 41). Se apoya en: los cantos y presentaciones que aparecen en la tabla [F-1619, F-0489] y el antecedente de Malvinas [F-1587]. · supuesto
+- Las $2 de 2017 habrían seguido el mismo esquema que la de 2016 y la de Malvinas: piezas de circulación con canto estriado y una pequeña partida de canto liso para presentación. Se apoya en: 5.000 lisas por tipo "para blíster" [F-0566] y las 15.000 de 2016 [F-1619]. Que la licitación de 7.500 sobres de 2017 [F-1624] fuera para ellas no tiene apoyo más allá de la coincidencia de año. · supuesto
 - La $2 de 2016 se habría acuñado sobre el mismo cospel bimetálico de la $2 corriente, con otros cuños. Se apoya en: misma composición, peso y medidas [F-1602, F-1267, F-1566]. · supuesto
 - La falta de ventas registradas de la plata podría deberse a que las tiradas quedaron en manos de coleccionistas argentinos que compraban en el Banco y rara vez venden en subastas internacionales. Se apoya en: la venta en el mostrador del Banco documentada para Rusia [F-1605] y la ausencia de lotes en las casas consultadas. · supuesto
 - La Argentina habría fechado 2013 las piezas de Brasil y del Tango porque se acuñaron en España ese año para emitirlas después. Se apoya en: el 7.40 y el 7.41 dan el año 2013 en el reverso y la emisión en 2014 [F-0489], y un sitio de coleccionistas dice que el Tango se acuñó en 2013 [F-1610]. · supuesto
