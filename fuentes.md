@@ -11747,6 +11747,7 @@ Formato de cada entrada:
 - Usada en: serie 34
 - Nota 2026-12-27 (serie 35, investigación 1; sin nueva lectura): usada también en serie 35.
 
+- Usada también en serie 42 (2027-01-01, investigación 2): apoyo de un supuesto sobre la no emisión de las $2 de 2017.
 ### F-1273
 - Título: "Argentina tendrá nueva moneda de 2 pesos, pero bimetálica" (27/01/2011)
 - Autor / institución: Panorama Numismático
@@ -11941,6 +11942,7 @@ Formato de cada entrada:
 - Cita clave: Con datos del BCRA, a fines de septiembre de 2017 había 567 millones de monedas de $2 y 415,1 millones de billetes de $2 en circulación; plazo previsto de seis meses para el canje; la moneda circula desde 2011 y seguirá; se planeaba una nueva serie de $2, $5 y $10. El economista Nicolás Bridger: el billete "no tiene mucha utilidad hoy por hoy" (paráfrasis del lector).
 - Usada en: serie 34
 
+- Usada también en serie 42 (2027-01-01, investigación 2): apoyo de un supuesto sobre la no emisión de las $2 de 2017.
 ### F-1292
 - Título: "Arranque de las nuevas monedas" (12/12/2011)
 - Autor / institución: Diario de Cuyo (redacción)
@@ -15004,6 +15006,7 @@ Formato de cada entrada:
 - Usada en: serie 41
 - Verificación del auditor (2027-01-01, serie 41, investigación 2; argentina.gob.ar, norma 203136, por resumen): Boletín Oficial n.º 32.498, p. 27, 11/10/2012; la ficha no muestra el número de aviso ni el texto.
 
+- Usada también en serie 42 (2027-01-01, investigación 2): antecedente del reparto 4.985.000 + 15.000 para un supuesto sobre la $2 de 2016.
 ### F-1588
 - Título: recorte de prensa sobre el proyecto de moneda "Año 2012: a treinta años de la gesta de las Islas Malvinas Argentinas" de la diputada Liliana Fadul (Avanza.pdf, fechado jueves 16/06/2011)
 - Autor / institución: diario no identificado ("Avanza", según el nombre del archivo), alojado en el sitio Malvinas de ARCA
